@@ -1,6 +1,7 @@
 import { iconicQuestions } from './iconic-moments.js';
 import { historyQuestions } from './history-questions.js';
 import { createRound as createQuestionRound } from './quiz-engine.js';
+import { matchesAnswer } from './answer-match.js';
 
 // Curated IPL Tournament Trivia and Franchise Chronicles
 const bank = [
@@ -1348,7 +1349,7 @@ function submit() {
   }
   locked = true;
   let item = round[index];
-  let ok = item.a.some(x => norm(x) === val);
+  let ok = matchesAnswer(rawVal, item.a);
 
   userRoundHistory.push({
     item,

@@ -1,6 +1,7 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js';
 import { getAuth, signInAnonymously } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js';
 import { getFirestore, collection, doc, getDoc, onSnapshot, runTransaction, serverTimestamp, setDoc, updateDoc } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
+import { matchesAnswer } from './answer-match.js';
 let firebaseConfig = {
   apiKey: "PASTE_YOUR_API_KEY_HERE",
   authDomain: "PASTE_YOUR_PROJECT_ID.firebaseapp.com",
@@ -28,10 +29,6 @@ const configReady = Boolean(
   !firebaseConfig.projectId.includes('PASTE_')
 );
 let auth, db, uid, roomId, myPlayer, roomData, playerData = [], unsubRoom, unsubPlayers, waitingForAdvance = false;
-const answersMatch = (value, variants) => {
-  const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
-  return variants.some(answer => normalize(answer) === normalize(value));
-};
 const roundQuestions = () => {
   const round = window.makeFootballRound?.();
   return Array.isArray(round) ? round : [];
@@ -166,7 +163,7 @@ async function submitAnswer() {
   const item = roomData.questions[myPlayer.index]; if (!item) return;
   const variants = Array.isArray(item.a) ? item.a : [];
   const fact = typeof item.fact === 'string' ? item.fact : '';
-  const correct = answersMatch(text, variants); waitingForAdvance = true;
+  const correct = matchesAnswer(text, variants); waitingForAdvance = true;
   $('multiFeedback').textContent = correct ? `CORRECT. ${fact}` : `NOT QUITE. ${fact}`;
   $('multiFeedback').className = `feedback ${correct ? 'correct' : 'wrong'}`;
   $('multiAnswer').disabled = $('multiSubmit').disabled = true;

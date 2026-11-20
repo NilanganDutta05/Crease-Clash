@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "test": "npm run check && node --test",
-    "check": "node --check app.js && node --check app_bank.js && node --check multiplayer.js && node --check iconic-moments.js && node --check history-questions.js && node --check quiz-engine.js"
+    "check": "node --check app.js && node --check app_bank.js && node --check answer-match.js && node --check multiplayer.js && node --check iconic-moments.js && node --check history-questions.js && node --check quiz-engine.js"
   },
   "dependencies": {
     "firebase": "^13.4.0"
