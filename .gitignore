@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Firebase credentials: the committed firebase-config.js holds the public web
+# config; only the local override is kept private.
+firebase-config.local.js
+.env
+.env.local
+.env.*.local
+
+# Logs and debug output
+firebase-debug.log
+*.log
+
+# Editor and OS metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.kilo/

@@ -1,23 +1,48 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js';
 import { getAuth, signInAnonymously } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js';
 import { getFirestore, collection, doc, getDoc, onSnapshot, runTransaction, serverTimestamp, setDoc, updateDoc } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
-import { firebaseConfig } from './firebase-config.js';
+let firebaseConfig = {
+  apiKey: "PASTE_YOUR_API_KEY_HERE",
+  authDomain: "PASTE_YOUR_PROJECT_ID.firebaseapp.com",
+  projectId: "PASTE_YOUR_PROJECT_ID",
+  appId: "PASTE_YOUR_APP_ID"
+};
+
+try {
+  const mod = await import('./firebase-config.js');
+  if (mod?.firebaseConfig) firebaseConfig = mod.firebaseConfig;
+} catch {
+  try {
+    const ex = await import('./firebase-config.example.js');
+    if (ex?.firebaseConfig) firebaseConfig = ex.firebaseConfig;
+  } catch {}
+}
 
 const $ = id => document.getElementById(id);
-const configReady = firebaseConfig.apiKey && firebaseConfig.projectId && firebaseConfig.appId && !firebaseConfig.apiKey.includes('PASTE_') && !firebaseConfig.projectId.includes('PASTE_');
+const configReady = Boolean(
+  firebaseConfig.apiKey &&
+  firebaseConfig.projectId &&
+  firebaseConfig.appId &&
+  !firebaseConfig.apiKey.includes('PASTE_') &&
+  !firebaseConfig.apiKey.includes('HASHED') &&
+  !firebaseConfig.projectId.includes('PASTE_')
+);
 let auth, db, uid, roomId, myPlayer, roomData, playerData = [], unsubRoom, unsubPlayers, waitingForAdvance = false;
 const answersMatch = (value, variants) => {
   const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
   return variants.some(answer => normalize(answer) === normalize(value));
 };
-const roundQuestions = () => window.makeFootballRound?.() || [];
+const roundQuestions = () => {
+  const round = window.makeFootballRound?.();
+  return Array.isArray(round) ? round : [];
+};
 function section(id, visible) { $(id).classList.toggle('hidden', !visible); }
 function showMultiPanel() {
   ['intro','quiz','results','multi'].forEach(id => $(id).classList.toggle('hidden', id !== 'multi'));
   section('multiLobby', true); section('multiWaiting', false); section('multiMatch', false);
 }
 function lobbyMessage(message, error = false) { $('lobbyMessage').textContent = message; $('lobbyMessage').classList.toggle('error', error); }
-function playerName() { return $('playerName').value.trim().replace(/[<>]/g, '').slice(0, 18) || 'FOOTBALL FAN'; }
+function playerName() { return $('playerName').value.trim().replace(/[<>]/g, '').slice(0, 18) || 'CRICKET FAN'; }
 async function connect() {
   if (!configReady) throw new Error('Add your Firebase project values to firebase-config.js, then enable Anonymous sign-in and create a Firestore database. See README for steps.');
   if (!auth) {
@@ -41,7 +66,7 @@ function listenToRoom() {
   unsubPlayers = onSnapshot(collection(db, 'rooms', roomId, 'players'), snap => {
     playerData = snap.docs.map(item => ({ id: item.id, ...item.data() }));
     const count = playerData.length;
-    $('waitingPlayers').textContent = `${count}/8 PLAYERS · ${count < 2 ? 'NEED 2 TO KICK OFF' : 'WAITING FOR PLAYERS OR HOST TO START'}`;
+    $('waitingPlayers').textContent = `${count}/8 PLAYERS · ${count < 2 ? 'NEED 2 TO TOSS COIN' : 'WAITING FOR PLAYERS OR HOST TO START'}`;
     $('beginMatch').classList.toggle('hidden', !(roomData?.host === uid && count >= 2 && count <= 8 && roomData.status === 'waiting'));
     refreshMultiplayer();
   }, error => lobbyMessage(error.message, true));
@@ -63,26 +88,27 @@ function refreshMultiplayer() {
   });
   const allFinished = playerData.length >= 2 && playerData.every(player => player.finished);
   const unfinished = playerData.filter(player => !player.finished).length;
-  $('opponentStatus').textContent = allFinished ? 'FULL TIME · FINAL STANDINGS ABOVE' : `${unfinished} PLAYER${unfinished === 1 ? '' : 'S'} STILL PLAYING`;
+  $('opponentStatus').textContent = allFinished ? 'MATCH CONCLUDED · FINAL STANDINGS ABOVE' : `${unfinished} PLAYER${unfinished === 1 ? '' : 'S'} STILL PLAYING`;
   if (roomData.status === 'waiting') return;
   if (allFinished) {
-    $('multiQuestion').textContent = 'THE FINAL WHISTLE.';
+    $('multiQuestion').textContent = 'THE INNINGS CONCLUDES.';
     $('multiAnswer').disabled = true; $('multiSubmit').disabled = true;
-    $('multiCounter').textContent = 'FULL TIME';
+    $('multiCounter').textContent = 'MATCH OVER';
     $('opponentStatus').textContent = 'FINAL STANDINGS ABOVE';
     $('multiFinal').classList.remove('hidden');
     const bestScore = Math.max(...playerData.map(player => player.score || 0));
     const leaders = playerData.filter(player => (player.score || 0) === bestScore);
-    $('multiFinal').textContent = me.score < bestScore ? 'THEY TAKE THE POINTS.' : leaders.length > 1 ? 'IT’S A TIE AT THE TOP.' : 'YOU WIN. CLASS ACT.';
+    $('multiFinal').textContent = (me.score || 0) < bestScore ? 'THEY TAKE THE MATCH.' : leaders.length > 1 ? 'IT’S A TIE AT THE TOP.' : 'YOU WIN. CHAMPIONSHIP CLASS.';
     return;
   }
   if (me.finished) {
-    $('multiQuestion').textContent = 'YOU’RE FULL TIME.';
+    $('multiQuestion').textContent = 'YOUR INNINGS IS COMPLETE.';
     $('multiAnswer').disabled = true; $('multiSubmit').disabled = true;
     $('multiCounter').textContent = '15 / 15'; $('opponentStatus').textContent = `WAITING FOR ${unfinished} PLAYER${unfinished === 1 ? '' : 'S'} TO FINISH`;
     return;
   }
   $('multiFinal').classList.add('hidden');
+  if (!Array.isArray(roomData.questions)) return;
   const item = roomData.questions[me.index];
   if (!item) return;
   $('multiCategory').textContent = item.cat; $('multiCounter').textContent = `${String(me.index + 1).padStart(2, '0')} / 15`;
@@ -129,14 +155,19 @@ async function kickOff() {
   try {
     if (playerData.length < 2 || playerData.length > 8 || roomData?.host !== uid) return;
     await window.questionBankReady;
-    await updateDoc(doc(db, 'rooms', roomId), { status: 'playing', questions: roundQuestions() });
+    const questions = roundQuestions();
+    if (questions.length !== 15) throw new Error('Could not build a full round of 15 questions. Reload the page and try again.');
+    await updateDoc(doc(db, 'rooms', roomId), { status: 'playing', questions });
   } catch (error) { lobbyMessage(error.message, true); }
 }
 async function submitAnswer() {
   const text = $('multiAnswer').value.trim(); if (!text || waitingForAdvance || !myPlayer || !roomData) return;
+  if (!Array.isArray(roomData.questions)) return;
   const item = roomData.questions[myPlayer.index]; if (!item) return;
-  const correct = answersMatch(text, item.a); waitingForAdvance = true;
-  $('multiFeedback').textContent = correct ? `CORRECT. ${item.fact}` : `NOT QUITE. ${item.fact}`;
+  const variants = Array.isArray(item.a) ? item.a : [];
+  const fact = typeof item.fact === 'string' ? item.fact : '';
+  const correct = answersMatch(text, variants); waitingForAdvance = true;
+  $('multiFeedback').textContent = correct ? `CORRECT. ${fact}` : `NOT QUITE. ${fact}`;
   $('multiFeedback').className = `feedback ${correct ? 'correct' : 'wrong'}`;
   $('multiAnswer').disabled = $('multiSubmit').disabled = true;
   try {

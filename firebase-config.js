@@ -1,8 +1,21 @@
-// Copy this file's values from Firebase Console → Project settings → Your apps.
-// Firebase web config is public by design. Restrict its API key to your domains.
-export const firebaseConfig = {
-  apiKey: "AIzaSyC5RwlnkYcsPj4e0AMcZYzdDKxDS7DhwgQ",
-  authDomain: "deep-play-f7ea3.firebaseapp.com",
-  projectId: "deep-play-f7ea3",
-  appId: "1:42189329335:web:1633538b66da54b71fce32"
+// Public Firebase web config, committed with the site so online multiplayer
+// works after deployment. Firebase web API keys are public by design; restrict
+// this key to your GitHub Pages domain in Google Cloud API key settings.
+let config = {
+  apiKey: "AIzaSy_HASHED_PLACEHOLDER_KEY_NOT_REAL",
+  authDomain: "deep-play-cric.firebaseapp.com",
+  projectId: "deep-play-cric",
+  appId: "1:441163551160:web:24174576127e58cd88bf4d"
 };
+
+try {
+  // A local, gitignored file can override the config for development.
+  const local = await import('./firebase-config.local.js');
+  if (local?.firebaseConfig) {
+    config = local.firebaseConfig;
+  }
+} catch {
+  // No local override (for example on GitHub Pages) - use the config above.
+}
+
+export const firebaseConfig = config;
