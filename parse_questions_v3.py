@@ -1,0 +1,232 @@
+import re
+import json
+
+with open('IPL_MASTER_QUESTION_BANK.md', 'r', encoding='utf-8') as f:
+    content = f.read()
+
+# Split by question headers
+header_pattern = r'### Q(\d+)\. Level (\d+) \u2014 ([^\n]+)'
+headers = list(re.finditer(header_pattern, content))
+
+questions = []
+for i, header in enumerate(headers):
+    q_num = header.group(1)
+    level = header.group(2)
+    title = header.group(3)
+    start = header.end()
+    
+    if i + 1 < len(headers):
+        end = headers[i + 1].start()
+    else:
+        end = len(content)
+    
+    section = content[start:end].strip()
+
+    # Optional **Accepted:** block: hand-authored answers that are short enough
+    # for a player to type into the 60-character answer box. It replaces the
+    # generated answer keys so regenerating the bank never loses them.
+    accepted = []
+    accepted_match = re.search(
+        r'\*\*Accepted:\*\*\s*(.*?)\s*(?=\*\*(?:Answer|Why|Additional fact check):\*\*)',
+        section,
+        re.S,
+    )
+    if accepted_match:
+        accepted = [line.strip() for line in accepted_match.group(1).splitlines() if line.strip()]
+        section = section[:accepted_match.start()] + section[accepted_match.end():]
+
+    # Every entry must carry **Answer:**, **Why:** and **Additional fact check:**
+    # in that order. Fill in any missing heading instead of dropping the question,
+    # so a single malformed entry can never silently vanish from the game bank.
+    if '**Answer:**' not in section:
+        print(f'SKIPPED Q{q_num}: no **Answer:** block')
+        continue
+    if '**Why:**' not in section:
+        derived = re.search(r'\*\*Answer:\*\*\s*(.*?)\s*(?=\*\*Additional fact check:\*\*|$)', section, re.S)
+        derived_why = re.sub(r'\s+', ' ', derived.group(1)).strip() if derived else ''
+        section = section.replace('**Additional fact check:**', f'**Why:** \n{derived_why}\n\n**Additional fact check:**', 1)
+        print(f'Q{q_num}: missing **Why:** block, derived it from the answer')
+    if '**Additional fact check:**' not in section:
+        section = section.rstrip() + '\n\n**Additional fact check:** \n'
+        print(f'Q{q_num}: missing **Additional fact check:** block, left it blank')
+
+    # Parse the section
+    parts = re.split(r'\*\*(Answer|Why|Additional fact check):\*\*', section)
+    
+    if len(parts) >= 7:
+        question_text = parts[0].strip()
+        answer = parts[2].strip()
+        why = parts[4].strip()
+        fact_check = parts[6].strip()
+        
+        # Clean up
+        question_text = re.sub(r'\n+', ' ', question_text).strip()
+        answer = re.sub(r'\n+', ' ', answer).strip()
+        why = re.sub(r'\n+', ' ', why).strip()
+        fact_check = re.sub(r'\n+', ' ', fact_check).strip()
+        
+        # Extract clean answer keys - focus on proper nouns and key entities
+        answer_keys = []
+        
+        # First, get the first sentence as a full answer
+        first_sentence = answer.split('.')[0].strip()
+        if first_sentence:
+            answer_keys.append(first_sentence.lower())
+        
+        # Extract names (capitalized words) from the answer
+        # Look for patterns like "Name Surname" or "Name"
+        # Common IPL entities: player names, team names, venues
+        known_players = [
+            'virat kohli', 'ms dhoni', 'rohit sharma', 'sachin tendulkar', 'rahul dravid',
+            'sourav ganguly', 'yuvraj singh', 'vvs laxman', 'gautam gambhir', 'shane warne',
+            'shane watson', 'brendon mccullum', 'chris gayle', 'ab de villiers', 'david warner',
+            'lasith malinga', 'sunil narine', 'andre russell', 'ravindra jadeja', 'ravichandran ashwin',
+            'jasprit bumrah', 'bhuvneshwar kumar', 'mohammed shami', 'rashid khan', 'yuzvendra chahal',
+            'kl rahul', 'hardik pandya', 'rishabh pant', 'shubman gill', 'ruturaj gaikwad',
+            'manish pandey', 'ambati rayudu', 'suresh raina', 'dinesh karthik', 'robin uthappa',
+            'parthiv patel', 'wriddhiman saha', 'naman ojha', 'quinton de kock', 'faf du plessis',
+            'kane williamson', 'steve smith', 'ben stokes', 'jos buttler', 'jonny bairstow',
+            'travis head', 'mitchell starc', 'pat cummins', 'glenn maxwell', 'marcus stoinis',
+            'marnus labuschagne', 'cameron green', 'tim david', 'nicholas pooran', 'shimron hetmyer',
+            'kieron pollard', 'dwayne bravo', 'albie morkel', 'michael hussey', 'matthew hayden',
+            'adam gilchrist', 'shane bond', 'daniel vettori', 'brendon mccullum', 'nathan coulter-nile',
+            'trent boult', 'lockie ferguson', 'kyle jamieson', 'adam milne', 'ish sodhi',
+            'muttiah muralitharan', 'harbhajan singh', 'anil kumble', 'praveen kumar', 'zaheer khan',
+            'sreesanth', 'irfan pathan', 'yusuf pathan', 'rp singh', 'munaf patel', 'ashish nehra',
+            'zaheer khan', 'sohail tanvir', 'mohammad asif', 'shoaib akhtar', 'umar gul',
+            'aaron finch', 'david warner', 'shane watson', 'glenn maxwell', 'mitchell johnson',
+            'james faulkner', 'mitchell starc', 'pat cummins', 'josh hazlewood', 'nathan lyon',
+            'adam zampa', 'ashton agar', 'marcus stoinis', 'glenn maxwell', 'aaron finch',
+            'david warner', 'steve smith', 'marc sullivan', 'travis head', 'marcus stoinis',
+            'josh philippe', 'cameron green', 'tim david', 'nathan ellis', 'jhye richardson',
+            'kane williamson', 'martin guptill', 'trent boult', 'tim southee', 'lockie ferguson',
+            'ish sodhi', 'matt henry', 'adam milne', 'blair tickner', 'ben lister',
+            'kagiso rabada', 'anrich nortje', 'lunge ngidi', 'dwaine pretorius', 'marco jansen',
+            'heino kuhn', 'rian van der duyven', 'tabraiz shamsi', 'kwena maphaka', 'gerald coetzee',
+            'rassie van der duyven', 'reza hendricks', 'aiden markram', 'david miller', 'quinton de kock',
+            'faf du plessis', 'janneman malan', 'hannes leonard', 'wihan lubbe', 'donovan ferreira',
+            'jofra archer', 'chris woakes', 'tom curran', 'sam curran', 'liam livingstone',
+            'harry brook', 'phil salt', 'will jacks', 'rehan ahmed', 'adid rashid',
+            'jos buttler', 'jonny bairstow', 'jason roy', 'alex hales', 'david malan',
+            'ben stokes', 'moeen ali', 'adid rashid', 'liam livingstone', 'chris jordan',
+            'tymal mills', 'reece topley', 'david willey', 'chris woakes', 'tom curran',
+            'george garton', 'richard gleeson', 'brydon carse', 'luke wood', 'saqib mahmood',
+            'nitish rana', 'shivam mavi', 'kartik tyagi', 'arjun tendulkar', 'yashasvi jaiswal',
+            'tilak varma', 'nehal wadhera', 'suyash sharma', 'vaibhav arora', 'harshit rana',
+            'akash madhwal', 'akash deep', 'mukesh kumar', 'navdeep saini', 'awesh khan',
+            'prasidh krishna', 'avish khan', 'umran malik', 'yash dayal', 'vaibhav arora',
+            'shashank singh', 'prabhsimran singh', 'ashutosh sharma', 'abhishek sharma', 'nitish kumar reddy',
+            'ramesh nair', 'rahul tewatia', 'rahul tripathi', 'rahul dravid', 'rahul sharma',
+            'piyush chawla', 'amit mishra', 'pravin tambe', 'rajat bhatia', 'jaydev unadkat',
+            'thisara perera', 'shikhar dhawan', 'murali vijay', 'shreyas iyer', 'shubman gill',
+            'prithvi shaw', 'devdutt padikkal', 'yashasvi jaiswal', 'tilak varma', 'nehal wadhera',
+            'karn sharma', 'shahbaz nadeem', 'vijay shankar', 'washington sundar', 'krishnappa gowtham',
+            'shardul thakur', 'deepak chahar', 'rahul chahar', 'khaleel ahmed', 'navdeep saini',
+            't nathan', 'mohammed siraj', 'mohammed shami', 'jasprit bumrah', 'bhuvneshwar kumar',
+            'arshdeep singh', 'avish khan', 'prasidh krishna', 'kartik tyagi', 'umran malik',
+            'yash dayal', 'akash deep', 'akash madhwal', 'mukesh kumar', 'navdeep saini',
+            'mahipal lomror', 'abhishek sharma', 'nitish kumar reddy', 'ramesh nair', 'rahul tewatia',
+            'shashank singh', 'prabhsimran singh', 'ashutosh sharma', 'abhishek sharma',
+            'nitish kumar reddy', 'ramesh nair', 'rahul tewatia', 'shashank singh',
+            'prabhsimran singh', 'ashutosh sharma', 'abhishek sharma', 'nitish kumar reddy',
+            'heindrich klaasen', 'henrich klaasen', 'klasen', 'klasen', 'klasen'
+        ]
+        
+        known_teams = [
+            'chennai super kings', 'csk', 'mumbai indians', 'mi', 'royal challengers bangalore',
+            'rcb', 'royal challengers bengaluru', 'kolkata knight riders', 'kkr', 'sunrisers hyderabad',
+            'srh', 'rajasthan royals', 'rr', 'delhi capitals', 'dc', 'delhi daredevils', 'kings xi punjab',
+            'kxip', 'punjab kings', 'pbks', 'gujarat titans', 'gt', 'lucknow super giants', 'lsg',
+            'deccan chargers', 'kochi tuskers kerala', 'pune warriors india', 'rising pune supergiant',
+            'rpsg', 'gujarat lions', 'rising pune supergiants'
+        ]
+        
+        known_venues = [
+            'chinnaswamy', 'chepauk', 'wankhede', 'eden gardens', 'narendra modi stadium',
+            'dubai', 'abu dhabi', 'sharjah', 'wankhede', 'chidambaram', 'ma chidambaram',
+            'dy patil', 'dy patil stadium', 'navi mumbai', 'firoz shah kotla', 'feroz shah kotla',
+            'arun jaitley', 'rajiv gandhi', 'uppal', 'sawai mansingh', 'jaipur', 'pca stadium',
+            'mohali', 'dharamshala', 'hpca', 'hpca stadium', 'brabourne', 'brabourne stadium',
+            'cuttack', 'barabati', 'barabati stadium', 'green park', 'kanpur', 'indore', 'holkar',
+            'hubble', 'newlands', 'cape town', 'centurion', 'supersport park', 'wanderers',
+            'johannesburg', 'dubai international', 'sheikh zayed', 'abudhabi', 'sharjah cricket'
+        ]
+        
+        # Extract from answer using known entities
+        answer_lower = answer.lower()
+        
+        for player in known_players:
+            if player in answer_lower:
+                answer_keys.append(player)
+        
+        for team in known_teams:
+            if team in answer_lower:
+                answer_keys.append(team)
+        
+        for venue in known_venues:
+            if venue in answer_lower:
+                answer_keys.append(venue)
+        
+        # Also extract capitalized words (proper nouns)
+        # Find sequences of capitalized words
+        proper_nouns = re.findall(r'\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+)*\b', answer)
+        for noun in proper_nouns:
+            if len(noun) > 2 and noun.lower() not in ['the', 'and', 'for', 'with', 'from', 'against', 'captain', 'player', 'match', 'final', 'season', 'auction', 'over', 'ball', 'runs', 'wickets', 'balls', 'overs', 'innings', 'powerplay', 'death', 'middle', 'opening', 'chase', 'target', 'score', 'total', 'record', 'history', 'tournament', 'league', 'franchise', 'team', 'side', 'captaincy', 'wicketkeeper', 'batsman', 'bowler', 'allrounder', 'all-rounder', 'spinner', 'pacer', 'fielder', 'catch', 'stumping', 'run-out', 'lbw', 'bowled', 'caught', 'hit', 'four', 'six', 'boundary', 'dot', 'maiden', 'economy', 'strike', 'rate', 'average', 'century', 'half-century', 'fifty', 'hundred', 'debut', 'retirement', 'injury', 'replacement', 'trade', 'transfer', 'retention', 'release', 'auction', 'mega', 'mini', 'draft', 'pick', 'bid', 'base', 'price', 'crore', 'lakh', 'million', 'dollar', 'rupee', 'indian', 'overseas', 'foreign', 'domestic', 'international', 'world', 'cup', 't20', 'odi', 'test', 'icc', 'bcci', 'ipl', 'champions', 'winner', 'runner', 'up', 'finalist', 'semifinal', 'qualifier', 'eliminator', 'playoff', 'points', 'table', 'net', 'run', 'rate', 'nrr', 'dls', 'method', 'rain', 'interruption', 'reserve', 'day', 'super', 'over', 'tie', 'tied', 'bowl-out', 'bowl', 'out', 'umpire', 'referee', 'match', 'referee', 'third', 'tv', 'umpire', 'drs', 'review', 'challenge', 'wide', 'no-ball', 'no', 'ball', 'free', 'hit', 'penalty', 'runs', 'awarded', 'fair', 'play', 'spirit', 'cricket', 'mcc', 'law', 'spirit', 'cricket', 'non-striker', 'run', 'out', 'mankad', 'mankading', 'controversy', 'debate', 'spirit', 'game']:
+                answer_keys.append(noun.lower())
+        
+        # Deduplicate
+        answer_keys = list(dict.fromkeys(answer_keys))
+        # Limit
+        answer_keys = answer_keys[:10]
+
+        # Hand-authored accepted answers win over the generated keys.
+        if accepted:
+            answer_keys = accepted
+        
+        # Determine category
+        cat = 'IPL TOURNAMENT TRIVIA'
+        if 'Auction' in title or 'Trade' in title or 'Transfer' in title or 'Retention' in title:
+            cat = 'IPL AUCTIONS & TRANSFERS'
+        elif 'Franchise' in title or 'Ownership' in title or 'Rebranding' in title or 'Expansion' in title or 'Championship' in title:
+            cat = 'FRANCHISE CHRONICLES'
+        elif 'Career' in title or 'Nomad' in title or 'Journey' in title or 'Player' in title:
+            cat = 'IPL ICONIC PLAYERS'
+        elif 'Moment' in title or 'Final' in title or 'Match' in title or 'Super Over' in title or 'Hat-Trick' in title or 'Century' in title or 'Opener' in title:
+            cat = 'IPL ICONIC MOMENTS'
+        elif 'Season' in title:
+            cat = 'IPL TOURNAMENT TRIVIA'
+        elif 'Relationship' in title or 'Partnership' in title or 'Identification' in title:
+            cat = 'IPL ICONIC PLAYERS'
+        elif 'Award' in title or 'Orange Cap' in title or 'Purple Cap' in title or 'MVP' in title or 'Fair Play' in title or 'Emerging' in title:
+            cat = 'IPL TOURNAMENT TRIVIA'
+        elif 'Controversy' in title or 'Regulatory' in title or 'Trap' in title:
+            cat = 'IPL TOURNAMENT TRIVIA'
+        
+        # Fact is first sentence of answer
+        fact = first_sentence + '.' if first_sentence and not first_sentence.endswith('.') else first_sentence
+        
+        questions.append({
+            'cat': cat,
+            'q': question_text,
+            'a': answer_keys,
+            'fact': fact,
+            'why': why,
+            'factCheck': fact_check
+        })
+
+# Save
+if len(questions) != len(headers):
+    print(f'WARNING: parsed {len(questions)} of {len(headers)} question headers - check the entries above')
+
+with open('extracted_questions_v3.json', 'w', encoding='utf-8') as f:
+    json.dump(questions, f, indent=2, ensure_ascii=False)
+
+print(f"Extracted {len(questions)} questions")
+if questions:
+    print("\nSample:")
+    for q in questions[:5]:
+        print(f"  Cat: {q['cat']}")
+        print(f"  Q: {q['q'][:80]}...")
+        print(f"  A: {q['a']}")
+        print(f"  Fact: {q['fact'][:80]}...")
+        print()

@@ -1,6 +1,6 @@
 # DEEP PLAY
 
-A no-options football trivia game built as a static website, with 500 curated questions: 65 tournament-trivia questions, 185 iconic-moment questions, 125 transfer questions, and 125 player questions. Match-result archive questions are not included. Each 15-question round mixes tournament trivia, iconic moments, transfers, and player history. Answers are typed; accepted accents and common short name variants are normalized automatically. Questions are remembered on each browser and will not repeat there until fewer than 15 unused questions remain. Play solo, or play a live, share-code group match with up to eight players.
+A no-options IPL trivia game built as a static website, with 250 curated questions: 115 tournament-trivia, 40 franchise-chronicles, 37 iconic-moment, 13 auction-and-transfer, and 45 iconic-player questions. Each 15-question round mixes all five topics. Answers are typed; accepted accents and common short name variants are normalized automatically. Questions are remembered on each browser and will not repeat there until fewer than 15 unused questions remain. Play solo, or play a live, share-code group match with up to eight players.
 
 ## Run locally
 
@@ -28,7 +28,18 @@ The site is served directly from the repository root. The supplied workflow at `
 
 ## Add questions
 
-Edit the `bank` array in `app.js` for tournament trivia, `iconic-moments.js` for curated moment questions, or `history-questions.js` for transfers and players. Each entry has a `cat`, `q`, accepted `a` strings, and a short explanatory `fact`. Each round draws 15 questions across these topics.
+The source of truth is `IPL_MASTER_QUESTION_BANK.md`. Each entry needs a prose question, an `**Answer:**`, a `**Why:**`, and an `**Additional fact check:**` block; an optional `**Accepted:**` block lists the short answers a player can type (the answer box holds 60 characters). To rebuild the JavaScript bank from the markdown, run:
+
+```powershell
+python parse_questions_v3.py
+python generate_js_files_v2.py
+python update_app.py
+python update_history.py
+python update_iconic.py
+npm test
+```
+
+`generate_js_files_v2.py` writes `app_bank.js` (used by the tests) plus temporary `*_new.js` files that the `update_*.py` scripts splice into `app.js`, `history-questions.js`, and `iconic-moments.js`. Question text is also accepted directly in those three JavaScript files; each entry has a `cat`, `q`, accepted `a` strings, and explanatory `fact`/`why` fields. `npm test` checks that every markdown question reaches the live bank and that every accepted answer fits the answer box.
 
 ## Sources
 
