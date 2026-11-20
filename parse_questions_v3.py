@@ -56,6 +56,7 @@ for i, header in enumerate(headers):
     if len(parts) >= 7:
         question_text = parts[0].strip()
         answer = parts[2].strip()
+        answer_raw = answer
         why = parts[4].strip()
         fact_check = parts[6].strip()
         
@@ -152,19 +153,23 @@ for i, header in enumerate(headers):
             'johannesburg', 'dubai international', 'sheikh zayed', 'abudhabi', 'sharjah cricket'
         ]
         
-        # Extract from answer using known entities
+        # Extract from answer using known entities. Short abbreviations such as
+        # "mi" or "dc" must match whole words, otherwise "Amit" becomes "MI".
         answer_lower = answer.lower()
-        
+
+        def has_entity(entity):
+            return re.search(r'\b' + re.escape(entity) + r'\b', answer_lower) is not None
+
         for player in known_players:
-            if player in answer_lower:
+            if has_entity(player):
                 answer_keys.append(player)
-        
+
         for team in known_teams:
-            if team in answer_lower:
+            if has_entity(team):
                 answer_keys.append(team)
-        
+
         for venue in known_venues:
-            if venue in answer_lower:
+            if has_entity(venue):
                 answer_keys.append(venue)
         
         # Also extract capitalized words (proper nouns)
@@ -182,7 +187,37 @@ for i, header in enumerate(headers):
         # Hand-authored accepted answers win over the generated keys.
         if accepted:
             answer_keys = accepted
-        
+
+        # Multi-part answers: the markdown writes one labelled line per entity.
+        # Each part gets its own accepted answers so the UI can show one input
+        # per entity and check them independently.
+        parts = []
+        labelled_lines = [
+            line.strip() for line in answer_raw.split('\n')
+            if re.match(r'^[-–]\s*[A-Za-z0-9][^:]{0,60}:\s*\S', line.strip())
+        ]
+        if len(labelled_lines) >= 2:
+            for line in labelled_lines:
+                label, value = line.lstrip('-– ').split(':', 1)
+                value = value.strip()
+                keys = []
+                first = value.split('.')[0].strip()
+                if first:
+                    keys.append(first.lower())
+                value_lower = value.lower()
+                for player in known_players:
+                    if re.search(r'\b' + re.escape(player) + r'\b', value_lower):
+                        keys.append(player)
+                for team in known_teams:
+                    if re.search(r'\b' + re.escape(team) + r'\b', value_lower):
+                        keys.append(team)
+                for venue in known_venues:
+                    if re.search(r'\b' + re.escape(venue) + r'\b', value_lower):
+                        keys.append(venue)
+                keys = list(dict.fromkeys(keys))[:10]
+                if keys:
+                    parts.append({'label': label.strip(), 'answers': keys})
+
         # Determine category
         cat = 'IPL TOURNAMENT TRIVIA'
         if 'Auction' in title or 'Trade' in title or 'Transfer' in title or 'Retention' in title:
@@ -211,7 +246,8 @@ for i, header in enumerate(headers):
             'a': answer_keys,
             'fact': fact,
             'why': why,
-            'factCheck': fact_check
+            'factCheck': fact_check,
+            'parts': parts
         })
 
 # Save

@@ -11,10 +11,24 @@ export const historyQuestions = [
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
     q: 'To ensure regional fan engagement ahead of the inaugural season, the IPL introduced the concept of \"Icon Players.\" These pre-selected marquee Indian cricketers were excused from the auction floor and allocated directly to their respective home-state franchises, guaranteed a contract value equivalent to 15% more than the highest bid placed for any other player acquired by their team. While four legendary figures accepted this designation across four different franchises, a fifth eligible regional icon voluntarily declined the status to preserve his team\'s bidding purse, enabling them to build a squad that included international stars like Adam Gilchrist and Andrew Symonds. Identify the five franchises originally designated to carry icon players, the player who opted out, and the individual who subsequently emerged as the most expensive player overall in the open 2008 auction.',
-    a: ['- five designated franchises: mumbai indians, kolkata knight riders, royal challengers bangalore, kings xi punjab, and deccan chargers', 'chennai super kings', 'mumbai indians', 'mi', 'royal challengers bangalore', 'kolkata knight riders', 'kings xi punjab', 'deccan chargers', 'five', 'kings'],
+    a: ['- five designated franchises: mumbai indians, kolkata knight riders, royal challengers bangalore, kings xi punjab, and deccan chargers', 'chennai super kings', 'mumbai indians', 'royal challengers bangalore', 'kolkata knight riders', 'kings xi punjab', 'deccan chargers', 'five', 'kings', 'punjab'],
     fact: '- Five designated franchises: Mumbai Indians, Kolkata Knight Riders, Royal Challengers Bangalore, Kings XI Punjab, and Deccan Chargers.',
     why: 'Sachin Tendulkar (Mumbai), Sourav Ganguly (Kolkata), Rahul Dravid (Bangalore), and Yuvraj Singh (Punjab) served as icons. V.V.S. Laxman was offered the icon role for the Hyderabad-based Deccan Chargers. Recognizing that the mandatory 15% premium over their highest purchase would drastically restrict their overall salary cap ($5 million purse limit), Laxman chose to enter the normal player pool, allowing Deccan Chargers to aggressively sign Andrew Symonds ($1.35 million) and Adam Gilchrist ($700,000). Chennai Super Kings and Rajasthan Royals had no home icon designated; CSK utilised their complete financial freedom to secure India\'s newly crowned T20 World Cup-winning skipper, MS Dhoni, for $1.5 million (approx ₹6 crore).',
-    factCheck: 'Delhi Daredevils also operated without a designated icon after Virender Sehwag agreed to take a standard marquee salary rather than invoking the punitive 15% top-up premium formula, which protected Delhi\'s auction purse to buy players like Gautam Gambhir, AB de Villiers, and Glenn McGrath. ---'
+    factCheck: 'Delhi Daredevils also operated without a designated icon after Virender Sehwag agreed to take a standard marquee salary rather than invoking the punitive 15% top-up premium formula, which protected Delhi\'s auction purse to buy players like Gautam Gambhir, AB de Villiers, and Glenn McGrath. ---',
+    parts: [
+      {
+        label: 'Five designated franchises',
+        answers: ['mumbai indians, kolkata knight riders, royal challengers bangalore, kings xi punjab, and deccan chargers', 'mumbai indians', 'royal challengers bangalore', 'kolkata knight riders', 'kings xi punjab', 'deccan chargers']
+      },
+      {
+        label: 'Player who declined icon status',
+        answers: ['v', 'deccan chargers']
+      },
+      {
+        label: 'Most expensive player in the open auction',
+        answers: ['mahendra singh dhoni ($1', 'chennai super kings']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -110,7 +124,25 @@ export const historyQuestions = [
     a: ['- player: shane watson', 'shane warne', 'shane watson', 'chennai super kings', 'rajasthan royals', 'defeated'],
     fact: '- Player: Shane Watson.',
     why: 'Shane Watson\'s performances at No. 3 and with the ball anchored Rajasthan Royals\' fairytale title run in 2008 under Shane Warne\'s leadership. In the final on June 1, 2008, at the D.Y. Patil Stadium in Navi Mumbai, Watson scored 28 runs and took 3/29 in four overs. Rajasthan won off the final delivery of the match when Sohail Tanvir pulled Lakshmipathy Balaji for a single with Shane Warne at the non-striker\'s end, clinching a 3-wicket victory. Watson was officially named the Player of the Tournament.',
-    factCheck: 'Five years later, in 2013, Watson won his second Player of the Tournament / MVP award (scoring 543 runs and taking 13 wickets), making him the first player in IPL history to win the MVP award twice for the same franchise. Sunil Narine and Andre Russell later matched the record of multiple MVP titles. ---'
+    factCheck: 'Five years later, in 2013, Watson won his second Player of the Tournament / MVP award (scoring 543 runs and taking 13 wickets), making him the first player in IPL history to win the MVP award twice for the same franchise. Sunil Narine and Andre Russell later matched the record of multiple MVP titles. ---',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['shane watson']
+      },
+      {
+        label: 'Franchise',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Captain',
+        answers: ['shane warne']
+      },
+      {
+        label: 'Defeated finalist',
+        answers: ['chennai super kings']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -118,7 +150,25 @@ export const historyQuestions = [
     a: ['- first impact player: tushar deshpande', 'ambati rayudu', 'kane williamson', 'chennai super kings', 'gujarat titans', 'first impact player', 'tushar deshpande', 'substituted', 'opposing', 'impact player'],
     fact: '- First Impact Player: Tushar Deshpande.',
     why: 'After CSK batted first and posted 178/7, MS Dhoni substituted batsman Ambati Rayudu (who had scored 12 off 12 balls) before the start of the Gujarat Titans chase and introduced medium-pacer Tushar Deshpande to bowl, officially making Deshpande the first Impact Player in tournament history. Later in the same game, Gujarat Titans introduced Tamil Nadu batter B. Sai Sudharsan as their Impact Player, replacing New Zealand captain Kane Williamson, who had suffered a severe knee injury while fielding at the deep mid-wicket boundary during CSK\'s batting innings.',
-    factCheck: 'While Deshpande conceded 51 runs in 3.1 overs in his debut as the first Impact Player, he rebounded over the course of the tournament to become Chennai\'s leading wicket-taker in the 2023 championship campaign, claiming 21 wickets in 16 matches. ---'
+    factCheck: 'While Deshpande conceded 51 runs in 3.1 overs in his debut as the first Impact Player, he rebounded over the course of the tournament to become Chennai\'s leading wicket-taker in the 2023 championship campaign, claiming 21 wickets in 16 matches. ---',
+    parts: [
+      {
+        label: 'First Impact Player',
+        answers: ['tushar deshpande']
+      },
+      {
+        label: 'Substituted batsman',
+        answers: ['ambati rayudu']
+      },
+      {
+        label: 'Franchise',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Opposing second Impact Player',
+        answers: ['sai sudharsan (gujarat titans, replacing the injured kane williamson)', 'kane williamson', 'gujarat titans']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -259,7 +309,7 @@ export const historyQuestions = [
   {
     cat: 'IPL ICONIC PLAYERS',
     q: 'On May 28, 2011, at the M.A. Chidambaram Stadium in Chennai, defending champions Chennai Super Kings batted first in the final against Royal Challengers Bangalore. The match was settled in the opening 15 overs courtesy of a record 159-run opening partnership between a stylish local Tamil Nadu opener and a seasoned Australian left-hander nicknamed \"Mr. Cricket.\" The Indian batsman hammered 95 off 52 balls (with 4 fours and 6 sixes) to win Player of the Match, while his overseas partner compiled a flawless 63 off 45 balls, powering CSK to 205/5 and securing the first successful title defence in tournament history. Identify both opening batsmen.',
-    a: ['murali vijay and michael hussey', 'michael hussey', 'murali vijay', 'mi'],
+    a: ['murali vijay and michael hussey', 'michael hussey', 'murali vijay'],
     fact: 'Murali Vijay and Michael Hussey.',
     why: 'Vijay and Hussey’s 159-run stand remained the highest partnership for any wicket in an IPL final for over a decade. Vijay’s 95 stood as the highest individual score in an IPL final until Wriddhiman Saha scored 115* in 2014.',
     factCheck: 'Hussey also won the Orange Cap in 2013 for CSK, scoring 733 runs, tying Chris Gayle\'s record at the time. ---'
@@ -267,7 +317,7 @@ export const historyQuestions = [
   {
     cat: 'IPL ICONIC PLAYERS',
     q: 'The 2014 season witnessed one of the most explosive batting lineups in tournament history, carrying Kings XI Punjab to the top of the league table and their first-ever final. Their campaign was spearheaded by an international trio: an Australian reverse-sweeping all-rounder who was named tournament MVP after scoring 552 runs at a strike rate of 187.75; a South African left-handed finisher nicknamed \"Killer\" who scored 446 runs at an average of 44.60; and an iconic Indian veteran opener who blazed 122 off 58 balls against Chennai Super Kings in Qualifier 2 at the Wankhede Stadium. Identify all three batters.',
-    a: ['glenn maxwell, david miller, and virender sehwag', 'glenn maxwell', 'david miller', 'mi', 'virender sehwag'],
+    a: ['glenn maxwell, david miller, and virender sehwag', 'glenn maxwell', 'david miller', 'virender sehwag'],
     fact: 'Glenn Maxwell, David Miller, and Virender Sehwag.',
     why: 'Maxwell, Miller, and Sehwag formed the core of George Bailey’s 2014 Kings XI Punjab team. Maxwell dominated the UAE leg with scores of 95, 89, and 95; Miller provided finishing power; and Sehwag\'s 122 in Qualifier 2 destroyed CSK\'s bowling attack despite Suresh Raina\'s 87 off 25 balls in response.',
     factCheck: 'In that 2014 season, Kings XI Punjab chased down scores exceeding 200 twice against Chennai Super Kings in the regular league phase, before beating them a third time in Qualifier 2. ---'
@@ -291,7 +341,7 @@ export const historyQuestions = [
   {
     cat: 'IPL ICONIC PLAYERS',
     q: 'In 2016, a temporary franchise based in Maharashtra made its IPL debut with India’s most successful white-ball captain at the helm, while an Australian batting prodigy served as his key top-order overseas batsman. However, following a disappointing seventh-place finish, the franchise ownership removed the Indian legend from the captaincy ahead of the 2017 season and handed the reins to the Australian. The Indian veteran graciously accepted the demotion, batting under the Australian\'s leadership and helping guide the team to the 2017 championship final, where they fell by one run to Mumbai Indians. Identify both cricketers and the franchise.',
-    a: ['ms dhoni and steve smith (rising pune supergiant)', 'ms dhoni', 'steve smith', 'mi', 'rising pune supergiant', 'dhoni'],
+    a: ['ms dhoni and steve smith (rising pune supergiant)', 'ms dhoni', 'steve smith', 'rising pune supergiant', 'dhoni'],
     fact: 'MS Dhoni and Steve Smith (Rising Pune Supergiant).',
     why: 'Sanjiv Goenka\'s Rising Pune Supergiant made headlines in February 2017 by replacing MS Dhoni with Steve Smith as captain. Despite intense media speculation, Dhoni and Smith collaborated smoothly, with Dhoni offering tactical field placements from behind the stumps and scoring crucial death-overs runs in Qualifier 1 against Mumbai Indians.',
     factCheck: 'This 2017 campaign was the only IPL season between 2008 and 2023 in which MS Dhoni played an entire tournament purely as a specialist wicketkeeper-batsman without serving as captain of his team. ---'
@@ -339,7 +389,7 @@ export const historyQuestions = [
   {
     cat: 'IPL ICONIC PLAYERS',
     q: 'In the 2023 season, Gujarat Titans reached their second consecutive final courtesy of an unprecedented bowling partnership that dominated both the powerplay and the middle overs. Their pace spearhead, an Indian seam maestro, took 28 wickets to claim the Purple Cap, while their Afghan leg-spin wizard claimed 27 wickets (including a stunning hat-trick against Kolkata Knight Riders at Ahmedabad). Together, they occupied the top two spots on the tournament wicket charts, taking 55 wickets between them. Identify both bowlers.',
-    a: ['mohammed shami and rashid khan', 'mohammed shami', 'rashid khan', 'mi'],
+    a: ['mohammed shami and rashid khan', 'mohammed shami', 'rashid khan'],
     fact: 'Mohammed Shami and Rashid Khan.',
     why: 'Shami claimed 17 of his 28 wickets in the powerplay (overs 1–6), an all-time IPL record for powerplay wickets in a single season. Rashid Khan dismantled middle orders, finishing second on the Purple Cap leaderboard just one wicket behind his teammate.',
     factCheck: 'GT teammate Mohit Sharma also claimed 27 wickets in the 2023 season, meaning the top three wicket-takers in IPL 2023 all belonged to the Gujarat Titans (Shami 28, Rashid 27, Mohit 27). ---'
@@ -363,7 +413,7 @@ export const historyQuestions = [
   {
     cat: 'IPL ICONIC PLAYERS',
     q: 'The inaugural 2008 season established the bowler\'s ability to turn T20 contests through sudden breakthroughs, producing three distinct hat-tricks across the tournament. The first occurred on May 10 in Chennai when a local Tamil Nadu fast-medium bowler took three wickets in the final over against Kings XI Punjab; the second occurred five days later on May 15 at Delhi when an Indian leg-spinner dismissed three Deccan Chargers batsmen; and the third occurred on May 18 at Eden Gardens when a South African fast-bowling legend took a hat-trick for Chennai Super Kings against Kolkata Knight Riders. Identify all three bowlers in chronological order.',
-    a: ['lakshmipathy balaji, amit mishra, and makhaya ntini', 'amit mishra', 'mi', 'lakshmipathy balaji', 'makhaya ntini'],
+    a: ['lakshmipathy balaji, amit mishra, and makhaya ntini', 'amit mishra', 'lakshmipathy balaji', 'makhaya ntini'],
     fact: 'Lakshmipathy Balaji, Amit Mishra, and Makhaya Ntini.',
     why: 'Balaji took the first hat-trick in IPL history on May 10, 2008 (CSK vs KXIP). Amit Mishra took the second on May 15, 2008 (Delhi Daredevils vs Deccan Chargers). Makhaya Ntini took the third on May 18, 2008 (CSK vs KKR, dismissing Sourav Ganguly, Debabrata Das, and David Hussey).',
     factCheck: 'Chennai Super Kings became the first franchise in IPL history to have two different bowlers (Balaji and Ntini) take hat-tricks in the very same season. --- # PART 5: SEASON-BY-SEASON CHRONICLE (2008–2024): CAMPAIGNS, TURNING POINTS, AND OFFICIAL AWARDS ---'
@@ -371,10 +421,20 @@ export const historyQuestions = [
   {
     cat: 'IPL ICONIC PLAYERS',
     q: 'Since the inaugural 2008 season, the IPL has presented the \"Emerging Player of the Tournament\" award to recognize exceptional talent under 23 years of age who have played limited international cricket. In 2008, an Under-19 World Cup-winning wicketkeeper from Bengal won the award for Royal Challengers Bangalore; in 2009, Rohit Sharma won it for Deccan Chargers; in 2018, Rishabh Pant won it for Delhi; in 2021, Ruturaj Gaikwad won it for CSK; and in 2024, a seam-bowling all-rounder from Andhra Pradesh won it for Sunrisers Hyderabad after scoring 303 runs and taking 3 wickets. Identify the inaugural 2008 Emerging Player and the 2024 Emerging Player.',
-    a: ['- 2008 emerging player: shreevats goswami (royal challengers bangalore)', 'nitish kumar reddy', 'mi', 'royal challengers bangalore', 'sunrisers hyderabad', 'emerging player', 'shreevats goswami'],
+    a: ['- 2008 emerging player: shreevats goswami (royal challengers bangalore)', 'nitish kumar reddy', 'royal challengers bangalore', 'sunrisers hyderabad', 'emerging player', 'shreevats goswami'],
     fact: '- 2008 Emerging Player: Shreevats Goswami (Royal Challengers Bangalore).',
     why: 'Shreevats Goswami scored 82 runs in four matches for RCB in 2008, including a half-century (52) against Delhi Daredevils. Nitish Kumar Reddy was the standout Indian uncapped player of 2024, playing match-winning cameos for SRH against Punjab Kings and Rajasthan Royals.',
-    factCheck: 'Mustafizur Rahman (2016 for Sunrisers Hyderabad) remains the only overseas cricketer to ever win the Emerging Player of the Tournament award in IPL history. ---'
+    factCheck: 'Mustafizur Rahman (2016 for Sunrisers Hyderabad) remains the only overseas cricketer to ever win the Emerging Player of the Tournament award in IPL history. ---',
+    parts: [
+      {
+        label: '2008 Emerging Player',
+        answers: ['shreevats goswami (royal challengers bangalore)', 'royal challengers bangalore']
+      },
+      {
+        label: '2024 Emerging Player',
+        answers: ['nitish kumar reddy (sunrisers hyderabad)', 'nitish kumar reddy', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -403,7 +463,7 @@ export const historyQuestions = [
   {
     cat: 'IPL ICONIC PLAYERS',
     q: 'While modern Emerging Player winners like Rishabh Pant, Shubman Gill, and Yashasvi Jaiswal have gone on to become world superstars, the very first recipient of the award in 2008 had a far quieter career trajectory. Having been the first-choice wicketkeeper for India\'s victorious 2008 U-19 World Cup team under Virat Kohli, he played for Royal Challengers Bangalore in the inaugural IPL season, winning the \'Best Under-19 Player of the Tournament\' (precursor to the Emerging Player award). Name this Bengal wicketkeeper-batsman.',
-    a: ['shreevats goswami', 'mi'],
+    a: ['shreevats goswami'],
     fact: 'Shreevats Goswami.',
     why: 'Goswami played four matches for RCB in 2008, scoring 82 runs with a high score of 52, and claimed three dismissals behind the stumps. He later played for Kolkata Knight Riders, Rajasthan Royals, and Sunrisers Hyderabad.',
     factCheck: 'In the 2009 edition in South Africa, the award was officially renamed the \'Emerging Player of the Tournament\' and was won by Deccan Chargers batsman Rohit Sharma. ---'
@@ -464,4 +524,4 @@ export const historyQuestions = [
     why: 'Kumble\'s 4/16 (dismissing Gilchrist, Sohal, Symonds, and Venugopal Rao) strangled Deccan Chargers to 143/6, but RCB were choked by Pragyan Ojha and RP Singh, finishing on 137/9. The adjudicators acknowledged Kumble\'s spell as the game\'s outstanding individual performance.',
     factCheck: 'Kumble\'s 4/16 stood as the best bowling figures in an IPL final for twelve years until Mitchell Starc took 2/14 and Lockie Ferguson 3/16 in subsequent low-scoring finals. ---'
   }
-];;;
+];;;;;;;

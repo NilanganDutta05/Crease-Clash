@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { matchesAnswer } from '../answer-match.js';
+import { matchesAnswer, checkAnswer } from '../answer-match.js';
 
 test('the exact answer still matches, ignoring case, accents and punctuation', () => {
   assert.equal(matchesAnswer('Virat Kohli', ['virat kohli']), true);
@@ -40,6 +40,46 @@ test('generic words in a long answer are not mistaken for names', () => {
   assert.equal(matchesAnswer('indian', ['Highest individual score by an Indian batsman']), false);
   assert.equal(matchesAnswer('score', ['The highest individual score by an Indian']), false);
   assert.equal(matchesAnswer('ICL', ['The Indian Cricket League (ICL); Lalit Modi; 2008']), true);
+});
+
+test('keyword phrases are accepted from long answers', () => {
+  const answer = ['He bowled a wicket maiden over that included a hat trick'];
+
+  assert.equal(matchesAnswer('hat trick', answer), true);
+  assert.equal(matchesAnswer('wicket maiden', answer), true);
+  assert.equal(matchesAnswer('maiden over', answer), true);
+  assert.equal(matchesAnswer('included a hat trick', answer), true);
+  assert.equal(matchesAnswer('hat trick maiden', answer), false);
+  assert.equal(matchesAnswer('hat trickks', answer), false);
+});
+
+test('each part of a multi-part question is checked against its own answers', () => {
+  const question = {
+    a: ['- bowler: amit mishra', 'amit mishra', 'sunrisers hyderabad', 'delhi daredevils', 'ashoke dinda'],
+    parts: [
+      { label: 'Bowler', answers: ['amit mishra'] },
+      { label: '2008 franchise', answers: ['delhi daredevils'] },
+      { label: '2013 franchise', answers: ['sunrisers hyderabad'] },
+      { label: 'Batsman', answers: ['ashoke dinda'] }
+    ]
+  };
+
+  const all = checkAnswer(['Amit Mishra', 'Delhi Daredevils', 'Sunrisers Hyderabad', 'Ashoke Dinda'], question);
+  assert.equal(all.correct, true);
+  assert.deepEqual(all.results, [true, true, true, true]);
+
+  const wrong = checkAnswer(['Kohli', 'Delhi Daredevils', 'Sunrisers Hyderabad', 'Ashoke Dinda'], question);
+  assert.equal(wrong.correct, false);
+  assert.deepEqual(wrong.results, [false, true, true, true]);
+
+  const incomplete = checkAnswer(['Amit Mishra'], question);
+  assert.equal(incomplete.correct, false);
+});
+
+test('single-part questions only need their one answer', () => {
+  const question = { a: ['Virat Kohli'] };
+  assert.equal(checkAnswer(['Kohli'], question).correct, true);
+  assert.equal(checkAnswer(['Rohit'], question).correct, false);
 });
 
 test('spelling mistakes are still rejected', () => {

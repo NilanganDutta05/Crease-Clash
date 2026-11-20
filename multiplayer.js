@@ -1,7 +1,7 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js';
 import { getAuth, signInAnonymously } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js';
 import { getFirestore, collection, doc, getDoc, onSnapshot, runTransaction, serverTimestamp, setDoc, updateDoc } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
-import { matchesAnswer } from './answer-match.js';
+import { checkAnswer } from './answer-match.js';
 let firebaseConfig = {
   apiKey: "PASTE_YOUR_API_KEY_HERE",
   authDomain: "PASTE_YOUR_PROJECT_ID.firebaseapp.com",
@@ -28,7 +28,40 @@ const configReady = Boolean(
   !firebaseConfig.apiKey.includes('HASHED') &&
   !firebaseConfig.projectId.includes('PASTE_')
 );
-let auth, db, uid, roomId, myPlayer, roomData, playerData = [], unsubRoom, unsubPlayers, waitingForAdvance = false;
+let auth, db, uid, roomId, myPlayer, roomData, playerData = [], unsubRoom, unsubPlayers, waitingForAdvance = false, multiInputsKey = '';
+
+function buildMultiAnswerInputs(item, key) {
+  const extra = $('multiExtraAnswers');
+  if (!extra || key === multiInputsKey) return;
+  multiInputsKey = key;
+  extra.replaceChildren();
+
+  const parts = Array.isArray(item.parts) ? item.parts : [];
+  $('multiAnswer').placeholder = parts.length ? (parts[0].label || 'ANSWER 1') : 'TYPE IT HERE…';
+  const prompt = document.querySelector('#multi .answer-prompt');
+  if (prompt) prompt.textContent = parts.length ? 'YOUR ANSWERS' : 'YOUR ANSWER';
+
+  for (let i = 1; i < parts.length; i += 1) {
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.autocomplete = 'off';
+    input.spellcheck = false;
+    input.maxLength = 60;
+    input.placeholder = parts[i].label || `ANSWER ${i + 1}`;
+    input.setAttribute('aria-label', input.placeholder);
+    extra.appendChild(input);
+  }
+}
+
+function multiAnswerValues() {
+  const values = [$('multiAnswer').value];
+  const extra = $('multiExtraAnswers');
+  if (extra) {
+    values.push(...[...extra.querySelectorAll('input')].map(input => input.value));
+  }
+  return values;
+}
+
 const roundQuestions = () => {
   const round = window.makeFootballRound?.();
   return Array.isArray(round) ? round : [];
@@ -110,7 +143,9 @@ function refreshMultiplayer() {
   if (!item) return;
   $('multiCategory').textContent = item.cat; $('multiCounter').textContent = `${String(me.index + 1).padStart(2, '0')} / 15`;
   $('multiQuestion').textContent = item.q;
+  buildMultiAnswerInputs(item, `${roomId}:${me.index}`);
   $('multiAnswer').disabled = waitingForAdvance; $('multiSubmit').disabled = waitingForAdvance;
+  document.querySelectorAll('#multiExtraAnswers input').forEach(input => { input.disabled = waitingForAdvance; });
   $('opponentStatus').textContent = `${playerData.filter(player => player.finished).length}/${playerData.length} PLAYERS FINISHED`;
 }
 async function createRoom() {
@@ -158,15 +193,26 @@ async function kickOff() {
   } catch (error) { lobbyMessage(error.message, true); }
 }
 async function submitAnswer() {
-  const text = $('multiAnswer').value.trim(); if (!text || waitingForAdvance || !myPlayer || !roomData) return;
+  if (waitingForAdvance || !myPlayer || !roomData) return;
   if (!Array.isArray(roomData.questions)) return;
   const item = roomData.questions[myPlayer.index]; if (!item) return;
-  const variants = Array.isArray(item.a) ? item.a : [];
+  const values = multiAnswerValues();
+  if (!values.some(value => value.trim())) return;
+  if (values.some(value => !value.trim())) {
+    $('multiFeedback').textContent = 'Enter an answer for every part.';
+    $('multiFeedback').className = 'feedback wrong';
+    return;
+  }
+  const { correct, results } = checkAnswer(values, item);
+  waitingForAdvance = true;
   const fact = typeof item.fact === 'string' ? item.fact : '';
-  const correct = matchesAnswer(text, variants); waitingForAdvance = true;
-  $('multiFeedback').textContent = correct ? `CORRECT. ${fact}` : `NOT QUITE. ${fact}`;
+  const partSummary = Array.isArray(item.parts) && item.parts.length
+    ? ' ' + item.parts.map((part, i) => `${part.label.toUpperCase()} ${results[i] ? '✓' : '✗'}`).join(' · ')
+    : '';
+  $('multiFeedback').textContent = correct ? `CORRECT. ${fact}${partSummary}` : `NOT QUITE. ${fact}${partSummary}`;
   $('multiFeedback').className = `feedback ${correct ? 'correct' : 'wrong'}`;
   $('multiAnswer').disabled = $('multiSubmit').disabled = true;
+  document.querySelectorAll('#multiExtraAnswers input').forEach(input => { input.disabled = true; });
   try {
     const ref = doc(db, 'rooms', roomId, 'players', uid); const next = myPlayer.index + 1;
     await runTransaction(db, async tx => {
@@ -175,10 +221,11 @@ async function submitAnswer() {
       tx.update(ref, { index: next, score: (latest.score || 0) + (correct ? 1 : 0), finished: next >= 15 });
     });
   } catch (error) { $('multiFeedback').textContent = `Could not save answer: ${error.message}`; $('multiFeedback').className = 'feedback wrong'; }
-  setTimeout(() => { waitingForAdvance = false; $('multiAnswer').value = ''; $('multiFeedback').textContent = ''; $('multiFeedback').className = 'feedback'; refreshMultiplayer(); if (!myPlayer.finished) $('multiAnswer').focus(); }, 1500);
+  setTimeout(() => { waitingForAdvance = false; $('multiAnswer').value = ''; document.querySelectorAll('#multiExtraAnswers input').forEach(input => { input.value = ''; }); $('multiFeedback').textContent = ''; $('multiFeedback').className = 'feedback'; refreshMultiplayer(); if (!myPlayer.finished) $('multiAnswer').focus(); }, 1500);
 }
 $('onlineBtn').addEventListener('click', () => { showMultiPanel(); if (!configReady) lobbyMessage('Add Firebase config and follow the setup steps in README.md to enable online rooms.'); });
-$('multiBack').addEventListener('click', () => { clearListeners(); showMultiPanel(); section('multi', false); section('intro', true); roomId = undefined; roomData = undefined; myPlayer = undefined; playerData = []; waitingForAdvance = false; });
+$('multiBack').addEventListener('click', () => { clearListeners(); showMultiPanel(); section('multi', false); section('intro', true); roomId = undefined; roomData = undefined; myPlayer = undefined; playerData = []; waitingForAdvance = false; multiInputsKey = ''; });
 $('createRoom').addEventListener('click', createRoom); $('joinRoom').addEventListener('click', joinRoom); $('beginMatch').addEventListener('click', kickOff);
 $('multiSubmit').addEventListener('click', submitAnswer); $('multiAnswer').addEventListener('keydown', event => { if (event.key === 'Enter') submitAnswer(); });
+$('multiExtraAnswers')?.addEventListener('keydown', event => { if (event.key === 'Enter') submitAnswer(); });
 $('copyCode').addEventListener('click', async () => { try { await navigator.clipboard.writeText(roomId); $('copyCode').textContent = 'COPIED'; setTimeout(() => $('copyCode').textContent = 'COPY CODE', 1600); } catch { $('copyCode').textContent = `CODE: ${roomId}`; } });

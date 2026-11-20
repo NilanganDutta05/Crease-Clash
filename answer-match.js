@@ -42,7 +42,7 @@ const franchiseShortNames = {
 // "Sharma", "Singh" and similar surnames are deliberately not in this list.
 const genericWords = new Set(`
   a an the and or but if then than that this these those there here where when why how who whom whose
-  what which while with without within from into onto upon about against between among over under above
+  what which while with without within from into onto upon about against between among over under above in
   below across behind beyond before after during since until up down out off on at by for to of as is are
   was were be been being have has had do does did not no nor so yes can could would should may might must
   shall will just only also too very more most less least many much some any all each every both either
@@ -70,6 +70,14 @@ const genericWords = new Set(`
   found reported announced revealed confirmed denied
 `.trim().split(/\s+/));
 
+// Cricket phrases whose individual words are generic but which are meaningful
+// on their own (for example "wicket maiden" in a long answer).
+const meaningfulPhrases = new Set([
+  'wicket maiden', 'maiden over', 'wicket maiden over', 'hat trick',
+  'wicket maiden hat trick', 'five wicket haul', 'double century',
+  'triple century', 'golden duck', 'super over', 'player of the match'
+]);
+
 function aliasesFor(answer) {
   const aliases = new Set();
   const normalized = normalize(answer);
@@ -81,9 +89,21 @@ function aliasesFor(answer) {
     }
   }
 
-  for (const word of normalized.split(' ')) {
+  const words = normalized.split(' ');
+  for (const word of words) {
     if (word.length >= 3 && /^[a-z]+$/.test(word) && !genericWords.has(word)) {
       aliases.add(word);
+    }
+  }
+
+  // Short keyword phrases from long answers, e.g. "hat trick" or
+  // "wicket maiden". Phrases made only of generic words are ignored unless
+  // they are a known cricket phrase.
+  for (let size = 2; size <= 4; size += 1) {
+    for (let index = 0; index <= words.length - size; index += 1) {
+      const phrase = words.slice(index, index + size).join(' ');
+      const meaningful = phrase.split(' ').some(word => !genericWords.has(word));
+      if (meaningful || meaningfulPhrases.has(phrase)) aliases.add(phrase);
     }
   }
 
@@ -102,4 +122,23 @@ export function matchesAnswer(value, acceptedAnswers) {
   }
 
   return false;
+}
+
+// Checks all the input boxes for one question. When the question has labelled
+// parts, each box is checked against its own answers; a question scores only
+// when every part is right.
+export function checkAnswer(values, question) {
+  const parts = Array.isArray(question.parts) && question.parts.length ? question.parts : null;
+
+  if (!parts) {
+    const correct = matchesAnswer(values[0], question.a);
+    return { correct, results: [correct] };
+  }
+
+  if (!Array.isArray(values) || values.length !== parts.length) {
+    return { correct: false, results: parts.map(() => false) };
+  }
+
+  const results = parts.map((part, index) => matchesAnswer(values[index], part.answers));
+  return { correct: results.every(Boolean), results };
 }

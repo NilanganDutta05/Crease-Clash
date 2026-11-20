@@ -2066,6 +2066,11 @@ While low-scoring matches frequently occur in rain-shortened fixtures, defending
 **Answer:** 
 It is the lowest first-innings total successfully defended by any team across a full, uninterrupted 20-over match in IPL history.
 
+**Accepted:** 
+Lowest total defended in a full 20 over match
+Lowest first innings total successfully defended
+Lowest total defended in IPL history
+
 **Why:** 
 CSK's 116/9 against Kings XI Punjab at Durban remains the lowest score defended in 20 overs. (Sunrisers Hyderabad defended 118 against Mumbai Indians at the Wankhede in 2018, but MI were bowled out for 87 in 18.5 overs; CSK restricted Punjab for the full 20 overs).
 

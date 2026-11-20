@@ -6,31 +6,95 @@ export const iconicQuestions = [
     a: ['- bowler of the first ball: praveen kumar (rcb)', 'sourav ganguly', 'brendon mccullum', 'praveen kumar', 'zaheer khan', 'rcb', 'kkr', 'brendon'],
     fact: '- Bowler of the first ball: Praveen Kumar (RCB).',
     why: 'Rahul Dravid won the toss and elected to bowl. Praveen Kumar opened the bowling for RCB; his opening delivery swung into left-handed Sourav Ganguly, struck his pad, and rolled to fine leg for a single leg-bye. In the second over, Zaheer Khan came on to bowl to Brendon McCullum. On delivery 1.2 (the eighth ball of the match), McCullum punched Zaheer through extra cover/mid-wicket for four, and on 1.4, he edged an attempted lofted stroke over the third-man boundary for the IPL\'s maiden six.',
-    factCheck: 'Ganguly did not score off the bat until the third over of the match, meaning the first five runs in IPL history comprised one leg-bye, McCullum\'s boundary, and a single. ---'
+    factCheck: 'Ganguly did not score off the bat until the third over of the match, meaning the first five runs in IPL history comprised one leg-bye, McCullum\'s boundary, and a single. ---',
+    parts: [
+      {
+        label: 'Bowler of the first ball',
+        answers: ['praveen kumar (rcb)', 'praveen kumar', 'rcb']
+      },
+      {
+        label: 'Batsman facing the first ball',
+        answers: ['sourav ganguly (kkr)', 'sourav ganguly', 'kkr']
+      },
+      {
+        label: 'Bowler conceding the first boundary and six',
+        answers: ['zaheer khan (rcb)', 'zaheer khan', 'rcb']
+      },
+      {
+        label: 'Batsman who hit the first boundary and six',
+        answers: ['brendon mccullum (kkr)', 'brendon mccullum', 'kkr']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
     q: 'While Brendon McCullum\'s unbeaten 158 off 73 deliveries dominated the headlines of the opening encounter, the match also established the template for dismissals in the tournament. In the sixth over of the Kolkata Knight Riders\' innings, a 61-run opening partnership was broken when the bowling side\'s pace spearhead induced an edge from the batsman into the slip cordon, where a world-class South African all-rounder held the catch. Identify the bowler credited with the first wicket in IPL history, the batsman dismissed, the catcher at slip, and the exact score of the batting side when the breakthrough occurred.',
-    a: ['- bowler: zaheer khan', 'sourav ganguly', 'zaheer khan', 'mi', 'catcher', 'jacques kallis', 'fall'],
+    a: ['- bowler: zaheer khan', 'sourav ganguly', 'zaheer khan', 'catcher', 'jacques kallis', 'fall'],
     fact: '- Bowler: Zaheer Khan.',
     why: 'Zaheer Khan returned for his second spell to bowl the final over of the fielding restrictions. On the second delivery of the sixth over (5.2), Ganguly (10 off 12 balls) attempted an expansive cut/drive against a delivery angled across him, generating an edge that travelled waist-high to Jacques Kallis stationed at first slip.',
-    factCheck: 'The first bowled dismissal in IPL history arrived later that same evening during RCB\'s run chase: Ashok Dinda cleaned up Virat Kohli for 1 run (off 5 balls) in the fifth over of Bangalore\'s innings, reducing them to 24/3. ---'
+    factCheck: 'The first bowled dismissal in IPL history arrived later that same evening during RCB\'s run chase: Ashok Dinda cleaned up Virat Kohli for 1 run (off 5 balls) in the fifth over of Bangalore\'s innings, reducing them to 24/3. ---',
+    parts: [
+      {
+        label: 'Bowler',
+        answers: ['zaheer khan']
+      },
+      {
+        label: 'Batsman dismissed',
+        answers: ['sourav ganguly']
+      },
+      {
+        label: 'Catcher',
+        answers: ['jacques kallis']
+      },
+      {
+        label: 'Fall of wicket score',
+        answers: ['61/1 (5']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
     q: 'The second match of the 2008 tournament shifted to the Punjab Cricket Association Stadium in Mohali, featuring a high-scoring encounter where Chennai Super Kings piled up 240/5 courtesy of a Michael Hussey century. Amidst the flurry of boundaries, the match recorded the very first Leg Before Wicket (LBW) decision in IPL history. The dismissal produced an unexpected duck for a player who had just been signed as the highest-earning asset of the 2008 auction, trapped on his pads after facing just two balls by an Australian seam-bowling all-rounder. Identify the dismissed batsman, the bowler who trapped him, and the umpire who raised the finger.',
-    a: ['- dismissed batsman: mahendra singh dhoni', 'mi', 'kings xi punjab', 'dismissed', 'mahendra singh dhoni', 'james hopes', 'kings', 'punjab', 'daryl harper'],
+    a: ['- dismissed batsman: mahendra singh dhoni', 'kings xi punjab', 'dismissed', 'mahendra singh dhoni', 'james hopes', 'kings', 'punjab', 'daryl harper'],
     fact: '- Dismissed batsman: Mahendra Singh Dhoni.',
     why: 'Entering at No. 4 with CSK at 169/2 in the 15th over following Suresh Raina\'s blitz, MS Dhoni faced James Hopes. After defending his first ball for no run, Dhoni played across the line to an incoming delivery on the second ball and was struck on the front pad in front of middle stump. Australian umpire Daryl Harper upheld the appeal, sending Dhoni back for a 2-ball duck.',
-    factCheck: 'Despite Dhoni\'s early dismissal, CSK\'s total of 240/5 remained the highest team total in the inaugural edition, anchored by Michael Hussey\'s 116 not out from 54 deliveries (featuring 8 fours and 9 sixes). ---'
+    factCheck: 'Despite Dhoni\'s early dismissal, CSK\'s total of 240/5 remained the highest team total in the inaugural edition, anchored by Michael Hussey\'s 116 not out from 54 deliveries (featuring 8 fours and 9 sixes). ---',
+    parts: [
+      {
+        label: 'Dismissed batsman',
+        answers: ['mahendra singh dhoni']
+      },
+      {
+        label: 'Bowler',
+        answers: ['james hopes (kings xi punjab)', 'kings xi punjab']
+      },
+      {
+        label: 'Umpire',
+        answers: ['daryl harper']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
     q: 'Six days after the league\'s first five-wicket haul, the tournament registered its inaugural hat-trick on May 10, 2008, at the M.A. Chidambaram Stadium in Chennai. The achievement held personal significance: the bowler, a local Tamil Nadu fast-medium seamer, had undergone major spinal surgery that sidelined him from international and domestic cricket for over two years. Entrusted with bowling the 20th over of a tense match against Kings XI Punjab, he dismissed two Australian-tour-tested Indian all-rounders and an Indian domestic quick across three consecutive legal deliveries, finishing with figures of 5 for 24. Identify the bowler, the batsman dismissed on the decisive third hat-trick delivery, and the player who held the catch to complete it.',
-    a: ['- bowler: lakshmipathy balaji (chennai super kings)', 'ms dhoni', 'chennai super kings', 'mi', 'lakshmipathy balaji', 'dismissed', 'singh', 'catcher', 'dhoni'],
+    a: ['- bowler: lakshmipathy balaji (chennai super kings)', 'ms dhoni', 'chennai super kings', 'lakshmipathy balaji', 'dismissed', 'singh', 'catcher', 'dhoni'],
     fact: '- Bowler: Lakshmipathy Balaji (Chennai Super Kings).',
     why: 'With Kings XI Punjab chasing 182, Balaji was tasked with the final over. On delivery 19.3, Irfan Pathan (40) sliced a catch to Suresh Raina at deep mid-wicket. On 19.4, Piyush Chawla attempted a big heave and holed out to Chamara Kapugedera at long-off. On 19.5, VRV Singh edged a slash straight behind to wicketkeeper and captain MS Dhoni, sealing the first-ever hat-trick in IPL history.',
-    factCheck: 'The 2008 season saw two further hat-tricks: Amit Mishra took the second for Delhi Daredevils against Deccan Chargers on May 15, and Makhaya Ntini claimed the third for Chennai Super Kings against Kolkata Knight Riders at Eden Gardens on May 18. ---'
+    factCheck: 'The 2008 season saw two further hat-tricks: Amit Mishra took the second for Delhi Daredevils against Deccan Chargers on May 15, and Makhaya Ntini claimed the third for Chennai Super Kings against Kolkata Knight Riders at Eden Gardens on May 18. ---',
+    parts: [
+      {
+        label: 'Bowler',
+        answers: ['lakshmipathy balaji (chennai super kings)', 'chennai super kings']
+      },
+      {
+        label: 'Dismissed batsman on the third ball',
+        answers: ['vrv singh']
+      },
+      {
+        label: 'Catcher on the hat-trick ball',
+        answers: ['ms dhoni']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -38,7 +102,25 @@ export const iconicQuestions = [
     a: ['- player: manish pandey', 'manish pandey', 'royal challengers bangalore', 'deccan chargers', 'centurion', 'supersport park', 'opposition', 'venue', 'park'],
     fact: '- Player: Manish Pandey.',
     why: 'With RCB needing a victory to secure a semi-final berth in the 2009 South Africa edition, captain Anil Kumble promoted Karnataka teenager Manish Pandey to open alongside Jacques Kallis. Pandey batted through the 20 overs, hitting 10 fours and 4 sixes to finish 114 not out from 73 balls, leading RCB to 170/4 and an 18-run victory. He became the first Indian in IPL history to score a hundred.',
-    factCheck: 'Five years later, Pandey became the first player to win the Player of the Match award in an IPL final without ever having held a regular spot in India\'s senior international XI, scoring 94 for Kolkata Knight Riders against Kings XI Punjab in the 2014 title clash at Bangalore. ---'
+    factCheck: 'Five years later, Pandey became the first player to win the Player of the Match award in an IPL final without ever having held a regular spot in India\'s senior international XI, scoring 94 for Kolkata Knight Riders against Kings XI Punjab in the 2014 title clash at Bangalore. ---',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['manish pandey']
+      },
+      {
+        label: 'Franchise',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Opposition',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Venue',
+        answers: ['supersport park, centurion', 'centurion', 'supersport park']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -46,15 +128,47 @@ export const iconicQuestions = [
     a: ['- franchises: rajasthan royals and kolkata knight riders', 'yusuf pathan', 'kolkata knight riders', 'rajasthan royals', 'franchises', 'bowlers', 'kamran khan', 'ajantha mendis'],
     fact: '- Franchises: Rajasthan Royals and Kolkata Knight Riders.',
     why: 'Both teams finished their 20 overs on 150. In the Super Over, KKR batted first: Chris Gayle scored 15 runs off Shane Warne\'s rookie left-arm quick Kamran Khan (with Kamran dismissing Sourav Ganguly on the final delivery to restrict KKR to 15/1). In response, Warne sent Yusuf Pathan to face Sri Lankan mystery spinner Ajantha Mendis. Pathan struck 6, 2, 6, and 4 off consecutive deliveries, reaching the 16-run target in just four balls to win the match for Rajasthan Royals with two balls to spare.',
-    factCheck: 'Kamran Khan, discovered by Rajasthan Royals\' scouting network in a tennis-ball tournament in Uttar Pradesh, played with an unconventional round-arm action that was later reported to the match referee for suspect bowling mechanics, requiring remedial biomechanical coaching in Australia later that winter. ---'
+    factCheck: 'Kamran Khan, discovered by Rajasthan Royals\' scouting network in a tennis-ball tournament in Uttar Pradesh, played with an unconventional round-arm action that was later reported to the match referee for suspect bowling mechanics, requiring remedial biomechanical coaching in Australia later that winter. ---',
+    parts: [
+      {
+        label: 'Franchises',
+        answers: ['rajasthan royals and kolkata knight riders', 'kolkata knight riders', 'rajasthan royals']
+      },
+      {
+        label: 'Bowlers',
+        answers: ['kamran khan (rajasthan royals) and ajantha mendis (kolkata knight riders)', 'kolkata knight riders', 'rajasthan royals']
+      },
+      {
+        label: 'Batsman who hit winning runs',
+        answers: ['yusuf pathan']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
     q: 'While over 20 hat-tricks have been recorded across the tournament\'s history, one Indian leg-spinner stands as the only bowler to have taken three hat-tricks in the IPL, remarkably achieving the feat while representing three different franchises across three different editions. His first hat-trick occurred in the inaugural 2008 season for his home franchise against Deccan Chargers; his second occurred in 2011 for Deccan Chargers against Kings XI Punjab; and his third occurred in 2013 against Pune Warriors India while playing for an expansion successor franchise based in the same city. Identify the bowler, his first hat-trick franchise in 2008, his third hat-trick franchise in 2013, and the batsman he dismissed on the decisive third ball in his 2013 hat-trick.',
-    a: ['- bowler: amit mishra', 'amit mishra', 'mi', 'sunrisers hyderabad', 'delhi daredevils', 'ashoke dinda'],
+    a: ['- bowler: amit mishra', 'amit mishra', 'sunrisers hyderabad', 'delhi daredevils', 'ashoke dinda'],
     fact: '- Bowler: Amit Mishra.',
     why: 'Amit Mishra took his first IPL hat-trick on May 15, 2008, for Delhi Daredevils against Deccan Chargers (dismissing Ravi Teja, RP Singh, and Pragyan Ojha). On May 21, 2011, playing for Deccan Chargers against Kings XI Punjab at Dharamshala, he took his second (dismissing Ryan McLaren, Mandeep Singh, and Ryan Harris). On April 17, 2013, representing Sunrisers Hyderabad against Pune Warriors India at Cuttack, he dismantled Pune\'s tail in the 19th over by dismissing Bhuvneshwar Kumar, Rahul Sharma, and Ashoke Dinda off consecutive deliveries to finish with 4/19, becoming the only bowler in IPL history to record three hat-tricks, each for a different franchise.',
-    factCheck: 'Yuvraj Singh is the only other bowler in IPL history to have taken multiple hat-tricks in the tournament, claiming two hat-tricks in a single season (2009 for Kings XI Punjab vs Royal Challengers Bangalore and Deccan Chargers). --- # PART 2: PLAYER CAREER JOURNEYS, FRANCHISE MOVEMENTS, AND MULTI-FRANCHISE NOMADS ---'
+    factCheck: 'Yuvraj Singh is the only other bowler in IPL history to have taken multiple hat-tricks in the tournament, claiming two hat-tricks in a single season (2009 for Kings XI Punjab vs Royal Challengers Bangalore and Deccan Chargers). --- # PART 2: PLAYER CAREER JOURNEYS, FRANCHISE MOVEMENTS, AND MULTI-FRANCHISE NOMADS ---',
+    parts: [
+      {
+        label: 'Bowler',
+        answers: ['amit mishra']
+      },
+      {
+        label: '2008 franchise',
+        answers: ['delhi daredevils']
+      },
+      {
+        label: '2013 franchise',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Batsman on the third ball of 2013 hat-trick',
+        answers: ['ashoke dinda']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -62,7 +176,17 @@ export const iconicQuestions = [
     a: ['- player of the match in final: manish pandey (94 off 50 balls)', 'manish pandey', 'robin uthappa', 'orange cap'],
     fact: '- Player of the Match in final: Manish Pandey (94 off 50 balls).',
     why: 'Uthappa scored 40 or more in ten consecutive matches, while Pandey anchored KKR’s chase of 200 in the final after Uthappa and Gambhir fell early, winning with three balls to spare.',
-    factCheck: 'Wriddhiman Saha became the first player in IPL history to score a century in an IPL final, scoring 115 not out from 55 balls for Kings XI Punjab in vain. ---'
+    factCheck: 'Wriddhiman Saha became the first player in IPL history to score a century in an IPL final, scoring 115 not out from 55 balls for Kings XI Punjab in vain. ---',
+    parts: [
+      {
+        label: 'Player of the Match in final',
+        answers: ['manish pandey (94 off 50 balls)', 'manish pandey']
+      },
+      {
+        label: 'Orange Cap winner',
+        answers: ['robin uthappa (660 runs)', 'robin uthappa']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -70,7 +194,17 @@ export const iconicQuestions = [
     a: ['- player of the match in final: jasprit bumrah (2/14 in 4 overs)', 'andre russell', 'jasprit bumrah', 'kolkata knight riders'],
     fact: '- Player of the Match in final: Jasprit Bumrah (2/14 in 4 overs).',
     why: 'Jasprit Bumrah bowled an extraordinary spell under pressure, conceding only 14 runs in four overs and removing Ambati Rayudu and Dwayne Bravo. Andre Russell won the MVP award for smashing 510 runs at a tournament-record strike rate of 204.81 and claiming 11 wickets.',
-    factCheck: 'Imran Tahir won the 2019 Purple Cap at age 40 with 26 wickets for Chennai Super Kings, becoming the oldest player in IPL history to win the award. ---'
+    factCheck: 'Imran Tahir won the 2019 Purple Cap at age 40 with 26 wickets for Chennai Super Kings, becoming the oldest player in IPL history to win the award. ---',
+    parts: [
+      {
+        label: 'Player of the Match in final',
+        answers: ['jasprit bumrah (2/14 in 4 overs)', 'jasprit bumrah']
+      },
+      {
+        label: 'Tournament MVP',
+        answers: ['andre russell (kolkata knight riders)', 'andre russell', 'kolkata knight riders']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -219,7 +353,7 @@ export const iconicQuestions = [
   {
     cat: 'IPL ICONIC MOMENTS',
     q: 'When quiz participants are asked to name the bowler who took the first hat-trick in IPL history, the overwhelming majority incorrectly answer Amit Mishra (who took three hat-tricks in his career) or Makhaya Ntini. In reality, the first hat-trick in IPL history was claimed on May 10, 2008, at the M.A. Chidambaram Stadium by a Tamil Nadu seam bowler playing for Chennai Super Kings against Kings XI Punjab, dismissing Irfan Pathan, Piyush Chawla, and VRV Singh in the final over of the match. Name this bowler.',
-    a: ['lakshmipathy balaji', 'mi'],
+    a: ['lakshmipathy balaji'],
     fact: 'Lakshmipathy Balaji.',
     why: 'Balaji achieved the milestone on May 10, 2008 (Match 31), taking 5/24, which included the historic first hat-trick. Amit Mishra\'s first hat-trick for Delhi Daredevils came a week later on May 17, 2008, against Deccan Chargers.',
     factCheck: 'Makhaya Ntini took the third hat-trick of the 2008 season on May 18, 2008, for CSK against Kolkata Knight Riders, giving CSK two bowlers with hat-tricks inside eight days. ---'
@@ -296,4 +430,4 @@ export const iconicQuestions = [
     why: 'Kohli was drafted by RCB as an uncapped U-19 draft pick in March 2008 for $30,000. He has played 252 matches across seventeen consecutive seasons (2008–2024), scored 8,004 runs, hit 8 centuries, captained the franchise from 2013 to 2021, and has never entered an IPL auction or worn any jersey other than RCB\'s red, black, and gold.',
     factCheck: 'MS Dhoni has also played in all seventeen seasons, but represented Rising Pune Supergiant in 2016 and 2017 during Chennai Super Kings\' two-year suspension, making Virat Kohli the only one-club player to participate in every season of the Indian Premier League.'
   }
-];;;;
+];;;;;;;;

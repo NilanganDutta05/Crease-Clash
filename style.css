@@ -147,3 +147,7 @@
   color: #bdc3b8;
   margin: 0;
 }
+
+.extra-answers{display:grid;gap:10px;margin-top:12px}
+.extra-answers input{background:transparent;border:0;border-bottom:1px solid #596256;border-radius:0;color:var(--green);outline:none;width:100%;padding:10px 4px;font:12px var(--mono);letter-spacing:.08em}
+.extra-answers input:focus{border-color:var(--green)}

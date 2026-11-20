@@ -1,25 +1,57 @@
 import { iconicQuestions } from './iconic-moments.js';
 import { historyQuestions } from './history-questions.js';
 import { createRound as createQuestionRound } from './quiz-engine.js';
-import { matchesAnswer } from './answer-match.js';
+import { checkAnswer } from './answer-match.js';
 
 // Curated IPL Tournament Trivia and Franchise Chronicles
 const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'On May 4, 2008, at the Sawai Mansingh Stadium in Jaipur, a visiting Chennai Super Kings side was dismantled by a Pakistani left-arm paceman operating with a unique bowling technique, releasing deliveries off the \"wrong foot\" (planting the right foot on the release crease). His devastating swing tore through the visitors\' top and lower order, producing sensational figures of 6 for 14 in four overs—a single-innings bowling benchmark that stood unbeaten in the tournament for over a decade. Identify the bowler, his franchise, the Australian legend captaining the side, and the West Indian who eventually broke this record in 2019.',
-    a: ['- bowler: sohail tanvir', 'shane warne', 'sohail tanvir', 'mumbai indians', 'sunrisers hyderabad', 'rajasthan royals', 'rr', 'alzarri joseph'],
+    a: ['- bowler: sohail tanvir', 'shane warne', 'sohail tanvir', 'mumbai indians', 'sunrisers hyderabad', 'rajasthan royals', 'alzarri joseph'],
     fact: '- Bowler: Sohail Tanvir.',
     why: 'Sohail Tanvir dismissed Parthiv Patel and Stephen Fleming off the third and fourth balls of CSK\'s innings, later removing Vidyut Sivaramakrishnan, Albie Morkel, Muttiah Muralitharan, and Makhaya Ntini to finish with 6/14. Shane Warne\'s Rajasthan Royals chased down the modest target of 110 in 14.2 overs. Tanvir\'s 6/14 stood as the all-time best bowling performance in IPL history until April 6, 2019, when Alzarri Joseph took 6/12 for Mumbai Indians on his debut against Sunrisers Hyderabad.',
-    factCheck: 'Tanvir went on to claim 22 wickets in the 2008 season, becoming the inaugural winner of the Purple Cap and remaining the only Pakistani cricketer to hold an official individual season performance cap in IPL history due to Pakistani players being excluded from subsequent editions following the 2008 Mumbai attacks. ---'
+    factCheck: 'Tanvir went on to claim 22 wickets in the 2008 season, becoming the inaugural winner of the Purple Cap and remaining the only Pakistani cricketer to hold an official individual season performance cap in IPL history due to Pakistani players being excluded from subsequent editions following the 2008 Mumbai attacks. ---',
+    parts: [
+      {
+        label: 'Bowler',
+        answers: ['sohail tanvir']
+      },
+      {
+        label: 'Franchise',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Captain',
+        answers: ['shane warne']
+      },
+      {
+        label: 'Record-breaker in 2019',
+        answers: ['alzarri joseph (6/12 for mumbai indians vs sunrisers hyderabad)', 'mumbai indians', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'The first four matches of the 2008 season produced bowled, caught, leg-before-wicket, and run-out dismissals, but the wicketkeeping art of stumping did not register until Match 5 on April 20, 2008, at the Wankhede Stadium. An Indian top-order batsman representing Mumbai Indians charged down the wicket to a local Karnataka medium-pacer bowling for Royal Challengers Bangalore, missed the ball outside off-stump, and was neatly stumped by a seasoned South African gloveman. Identify the batsman stumped, the bowler credited with the wicket, and the wicketkeeper who effected the dismissal.',
-    a: ['- batsman dismissed: robin uthappa (mumbai indians)', 'robin uthappa', 'mumbai indians', 'mi', 'royal challengers bangalore', 'balachandra akhil', 'mark boucher'],
+    a: ['- batsman dismissed: robin uthappa (mumbai indians)', 'robin uthappa', 'mumbai indians', 'royal challengers bangalore', 'balachandra akhil', 'mark boucher'],
     fact: '- Batsman dismissed: Robin Uthappa (Mumbai Indians).',
     why: 'During Mumbai Indians\' chase of 166, Robin Uthappa advanced down the pitch on the fourth ball of the 13th over against medium-pacer Balachandra Akhil. He was beaten by the line and bounce outside off stump, allowing Mark Boucher to collect and whip off the bails with Uthappa well out of his ground, recording the first stumping dismissal in IPL history.',
-    factCheck: 'Balachandra Akhil\'s stumping was his only wicket of the match, but he later played a match-winning cameo with the bat in other encounters, while Boucher kept wickets in all 14 games for Bangalore that season, finishing with 9 dismissals (8 catches, 1 stumping). ---'
+    factCheck: 'Balachandra Akhil\'s stumping was his only wicket of the match, but he later played a match-winning cameo with the bat in other encounters, while Boucher kept wickets in all 14 games for Bangalore that season, finishing with 9 dismissals (8 catches, 1 stumping). ---',
+    parts: [
+      {
+        label: 'Batsman dismissed',
+        answers: ['robin uthappa (mumbai indians)', 'robin uthappa', 'mumbai indians']
+      },
+      {
+        label: 'Bowler',
+        answers: ['balachandra akhil (royal challengers bangalore)', 'royal challengers bangalore']
+      },
+      {
+        label: 'Wicketkeeper',
+        answers: ['mark boucher (royal challengers bangalore)', 'royal challengers bangalore']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -27,7 +59,21 @@ const bank = [
     a: ['- franchises: deccan chargers (home side) and rajasthan royals (visiting side)', 'yusuf pathan', 'rajasthan royals', 'deccan chargers', 'centurion', 'franchises', 'andrew symonds'],
     fact: '- Franchises: Deccan Chargers (home side) and Rajasthan Royals (visiting side).',
     why: 'Andrew Symonds struck the third century in IPL history (117*) to propel Deccan Chargers to 214/5. In response, Graeme Smith laid the platform with 71 off 45 balls before Yusuf Pathan unleashed an onslaught, reaching his half-century in 21 deliveries. Rajasthan Royals scored 217/7 in 19.4 overs, becoming the first team in IPL history to successfully chase down a 200-plus target.',
-    factCheck: 'Rajasthan Royals\' 217/7 stood as the highest successful chase in IPL history until May 25, 2014, when Kolkata Knight Riders chased down 200 against Kings XI Punjab in the 2014 final, and was later comprehensively eclipsed by Rajasthan Royals themselves chasing 224 against PBKS at Sharjah in 2020. ---'
+    factCheck: 'Rajasthan Royals\' 217/7 stood as the highest successful chase in IPL history until May 25, 2014, when Kolkata Knight Riders chased down 200 against Kings XI Punjab in the 2014 final, and was later comprehensively eclipsed by Rajasthan Royals themselves chasing 224 against PBKS at Sharjah in 2020. ---',
+    parts: [
+      {
+        label: 'Franchises',
+        answers: ['deccan chargers (home side) and rajasthan royals (visiting side)', 'rajasthan royals', 'deccan chargers']
+      },
+      {
+        label: 'Centurion in vain',
+        answers: ['andrew symonds (117* off 53 balls)']
+      },
+      {
+        label: 'Indian all-rounder',
+        answers: ['yusuf pathan (61 off 28 balls, 4 fours, 6 sixes)', 'yusuf pathan']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -35,7 +81,25 @@ const bank = [
     a: ['- bowler: glenn mcgrath', 'rajasthan royals', 'delhi daredevils', 'glenn', 'taruwar kohli', 'opposition'],
     fact: '- Bowler: Glenn McGrath.',
     why: 'In Match 3 of the 2008 season, Rajasthan Royals were put in to bat by Delhi Daredevils. In the third over of the innings, Glenn McGrath bowled a maiden over to Taruwar Kohli, who played six consecutive defensive and mistimed strokes without rotating the strike. McGrath finished the match with figures of 4-1-21-1, dismissing Shane Watson.',
-    factCheck: 'Despite his age (38 at the time) and recent retirement from international cricket in 2007, Glenn McGrath finished the 2008 season as Delhi\'s most economical specialist pace bowler, taking 12 wickets in 14 matches at an economy rate of 6.61. ---'
+    factCheck: 'Despite his age (38 at the time) and recent retirement from international cricket in 2007, Glenn McGrath finished the 2008 season as Delhi\'s most economical specialist pace bowler, taking 12 wickets in 14 matches at an economy rate of 6.61. ---',
+    parts: [
+      {
+        label: 'Bowler',
+        answers: ['glenn mcgrath']
+      },
+      {
+        label: 'Franchise',
+        answers: ['delhi daredevils']
+      },
+      {
+        label: 'Batsman kept scoreless',
+        answers: ['taruwar kohli']
+      },
+      {
+        label: 'Opposition franchise',
+        answers: ['rajasthan royals']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -48,18 +112,42 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'Due to security arrangements surrounding India\'s general elections, the Indian government expressed an inability to provide state police protection for matches across two distinct editions in the league\'s first seven years. Rather than cancelling the multi-billion-dollar enterprise, the BCCI moved the tournament overseas. In the first instance, the entire 59-match competition was relocated to an overseas nation within a preparation window of just three weeks. In the second instance, the tournament\'s first 20 matches were staged in a Middle Eastern federation before returning to India for the remaining games. Identify the nation that hosted the 2009 edition, the venue of the 2009 final, and the three stadiums utilized during the foreign leg of the 2014 season.',
-    a: ['- 2009 host nation: south africa', 'mi', 'dubai', 'abu dhabi', 'sharjah', 'wanderers', 'johannesburg', 'dubai international', 'sheikh zayed', 'sharjah cricket'],
+    a: ['- 2009 host nation: south africa', 'dubai', 'abu dhabi', 'sharjah', 'wanderers', 'johannesburg', 'dubai international', 'sheikh zayed', 'sharjah cricket', 'host'],
     fact: '- 2009 Host nation: South Africa.',
     why: 'In April 2009, following the refusal of central security clearance due to the Indian general elections, Lalit Modi moved the entire 59-match season to South Africa across eight venues, with the final held at the Wanderers in Johannesburg (where Deccan Chargers defeated RCB by 6 runs). In 2014, with general elections again underway, the first phase (April 16 to April 30, spanning 20 matches) was staged across the UAE\'s three primary venues in Abu Dhabi, Dubai, and Sharjah, before the tournament returned to India on May 2, 2014, with Chennai playing Kolkata at Ranchi.',
-    factCheck: 'The 2009 relocation was completed in roughly 21 days between the BCCI\'s official overseas announcement on March 24, 2009, and the tournament\'s opening match at Newlands on April 18, 2009. ---'
+    factCheck: 'The 2009 relocation was completed in roughly 21 days between the BCCI\'s official overseas announcement on March 24, 2009, and the tournament\'s opening match at Newlands on April 18, 2009. ---',
+    parts: [
+      {
+        label: '2009 Host nation',
+        answers: ['south africa']
+      },
+      {
+        label: '2009 Final venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      },
+      {
+        label: '2014 Host nation and three stadiums',
+        answers: ['united arab emirates (uae) — sheikh zayed stadium (abu dhabi), dubai international cricket stadium (dubai), and sharjah cricket stadium (sharjah)', 'dubai', 'abu dhabi', 'sharjah', 'dubai international', 'sheikh zayed', 'sharjah cricket']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'In contemporary IPL broadcasts, the \"Strategic Timeout\" is an accepted structural feature of every innings, but its introduction in 2009 was met with severe backlash. When unveiled in South Africa in 2009 under the name \"Tactical Timeout,\" the rule mandated an extended mid-innings commercial pause that drew public criticism from players, coaches, and broadcasters for artificially disrupting batting momentum and prolonging match broadcast durations. In response to this universal discontent, the IPL Governing Council completely redesigned the rule for the 2010 season, introducing the current duration and allocation framework. Reconstruct the original 2009 timeout format (its duration and timing) and state the revised structure introduced in 2010 that remains in place today.',
-    a: ['- original 2009 format: a single mandatory 7', 'mi', 'original', 'tactical timeout', 'revised', 'two', 'strategic timeouts', 'one'],
+    a: ['- original 2009 format: a single mandatory 7', 'original', 'tactical timeout', 'revised', 'two', 'strategic timeouts', 'one'],
     fact: '- Original 2009 format: A single mandatory 7.',
     why: 'In 2009, the IPL introduced a 7.5-minute timeout at the conclusion of the 10th over of every innings to allow for tactical coach-captain discussions and television commercial inventory. It was widely panned by captains and commentators for breaking the rhythm of the game. Ahead of the 2010 edition, the IPL Governing Council split the time into two 2.5-minute windows per innings, giving fielding captains control over one window (overs 6 through 9) and batting teams control over the second (overs 13 through 16).',
-    factCheck: 'Failure to take a Strategic Timeout within the designated mandatory over windows results in the on-field umpires automatically calling the timeout at the conclusion of the 9th and 16th overs respectively. ---'
+    factCheck: 'Failure to take a Strategic Timeout within the designated mandatory over windows results in the on-field umpires automatically calling the timeout at the conclusion of the 9th and 16th overs respectively. ---',
+    parts: [
+      {
+        label: 'Original 2009 format',
+        answers: ['a single mandatory 7']
+      },
+      {
+        label: 'Revised 2010 format',
+        answers: ['two 2']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -83,15 +171,35 @@ const bank = [
     a: ['- mumbai indians captain (orange cap): sachin tendulkar', 'sachin tendulkar', 'suresh raina', 'mumbai indians', 'mumbai indians captain', 'orange cap'],
     fact: '- Mumbai Indians Captain (Orange Cap): Sachin Tendulkar.',
     why: 'Sachin Tendulkar scored 618 runs in 2010, becoming the first Indian player in tournament history to win the Orange Cap and the Player of the Tournament award. Suresh Raina anchored CSK\'s 168/5 with an unbeaten 57 and dismissed Harbhajan Singh in Mumbai\'s chase.',
-    factCheck: 'CSK had won only 2 of their first 7 matches in 2010 and were on the brink of elimination before MS Dhoni\'s final-over heroics against Irfan Pathan at Dharamshala secured their semi-final berth. ---'
+    factCheck: 'CSK had won only 2 of their first 7 matches in 2010 and were on the brink of elimination before MS Dhoni\'s final-over heroics against Irfan Pathan at Dharamshala secured their semi-final berth. ---',
+    parts: [
+      {
+        label: 'Mumbai Indians Captain (Orange Cap)',
+        answers: ['sachin tendulkar']
+      },
+      {
+        label: 'Player of the Match in final',
+        answers: ['suresh raina (57* off 35 balls and 1/21)', 'suresh raina']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'The 2011 tournament expanded to ten teams with the arrival of Pune Warriors India and Kochi Tuskers Kerala, while introducing the modern four-match playoff system. The season was dominated by an overseas powerhouse who went unsold in the January auction, joined Royal Challengers Bangalore as an injury replacement, and won the Orange Cap with 608 runs and two centuries. However, in the final at Chepauk, Chennai Super Kings blasted 205/5 behind Murali Vijay’s 95, before an Indian off-spinner dismissed the dangerous Jamaican for a three-ball duck in the first over of the chase to win by 58 runs. Identify the replacement Orange Cap winner and the bowler who dismissed him in the final.',
-    a: ['- replacement orange cap winner: chris gayle (rcb)', 'chris gayle', 'ravichandran ashwin', 'csk', 'mi', 'rcb', 'replacement orange cap'],
+    a: ['- replacement orange cap winner: chris gayle (rcb)', 'chris gayle', 'ravichandran ashwin', 'csk', 'rcb', 'replacement orange cap'],
     fact: '- Replacement Orange Cap winner: Chris Gayle (RCB).',
     why: 'Gayle\'s arrival mid-season transformed RCB, but in the final, MS Dhoni opened the bowling with Ashwin; on the fourth ball of the innings, Gayle edged behind to Dhoni for a duck, extinguishing Bangalore\'s hopes.',
-    factCheck: 'Lasith Malinga claimed the 2011 Purple Cap with 28 wickets for Mumbai Indians, at the time the highest wicket tally in a single IPL season. ---'
+    factCheck: 'Lasith Malinga claimed the 2011 Purple Cap with 28 wickets for Mumbai Indians, at the time the highest wicket tally in a single IPL season. ---',
+    parts: [
+      {
+        label: 'Replacement Orange Cap winner',
+        answers: ['chris gayle (rcb)', 'chris gayle', 'rcb']
+      },
+      {
+        label: 'Bowler who dismissed him',
+        answers: ['ravichandran ashwin (csk)', 'ravichandran ashwin', 'csk']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -99,7 +207,17 @@ const bank = [
     a: ['- player of the match in final: manvinder bisla', 'sunil narine', 'manvinder bisla'],
     fact: '- Player of the Match in final: Manvinder Bisla.',
     why: 'Bisla teamed with Jacques Kallis (69 off 49) in a 136-run partnership to stun the Chennai crowd. Sunil Narine’s revolutionary debut season featured 24 wickets, conceding just 5.47 runs per over to win the tournament MVP award.',
-    factCheck: 'Manoj Tiwary struck the championship-winning boundary off Dwayne Bravo in the final over, leaving KKR fans celebrating their first title on the streets of Kolkata. ---'
+    factCheck: 'Manoj Tiwary struck the championship-winning boundary off Dwayne Bravo in the final over, leaving KKR fans celebrating their first title on the streets of Kolkata. ---',
+    parts: [
+      {
+        label: 'Player of the Match in final',
+        answers: ['manvinder bisla']
+      },
+      {
+        label: 'Player of the Tournament / MVP',
+        answers: ['sunil narine (24 wickets at economy 5', 'sunil narine']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -107,7 +225,17 @@ const bank = [
     a: ['- player of the match in final: rohit sharma (50 off 26 balls)', 'rohit sharma', 'andre russell', 'kolkata knight riders'],
     fact: '- Player of the Match in final: Rohit Sharma (50 off 26 balls).',
     why: 'Rohit Sharma and Lendl Simmons (68) put on a 119-run second-wicket partnership to power MI past 200, while Mitchell McClenaghan, Lasith Malinga, and Harbhajan Singh dismantled CSK’s chase.',
-    factCheck: 'Dwayne Bravo won his second Purple Cap in 2015 with 26 wickets, making him the only overseas bowler in IPL history to win the Purple Cap twice. ---'
+    factCheck: 'Dwayne Bravo won his second Purple Cap in 2015 with 26 wickets, making him the only overseas bowler in IPL history to win the Purple Cap twice. ---',
+    parts: [
+      {
+        label: 'Player of the Match in final',
+        answers: ['rohit sharma (50 off 26 balls)', 'rohit sharma']
+      },
+      {
+        label: 'Tournament MVP',
+        answers: ['andre russell (kolkata knight riders)', 'andre russell', 'kolkata knight riders']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -115,7 +243,21 @@ const bank = [
     a: ['- rcb captain (orange cap & mvp): virat kohli', 'virat kohli', 'david warner', 'rcb', 'srh', 'orange cap', 'ben cutting'],
     fact: '- RCB Captain (Orange Cap & MVP): Virat Kohli.',
     why: 'Kohli\'s 973 runs broke all existing T20 benchmarks, but Ben Cutting\'s late assault (including 24 runs off Shane Watson\'s 20th over) and wickets of Chris Gayle and KL Rahul sealed the title for SRH.',
-    factCheck: 'Bhuvneshwar Kumar won the 2016 Purple Cap with 23 wickets, while Mustafizur Rahman was named Emerging Player with 17 wickets, making SRH the first team to sweep both primary bowling awards and the championship in the same season. ---'
+    factCheck: 'Bhuvneshwar Kumar won the 2016 Purple Cap with 23 wickets, while Mustafizur Rahman was named Emerging Player with 17 wickets, making SRH the first team to sweep both primary bowling awards and the championship in the same season. ---',
+    parts: [
+      {
+        label: 'RCB Captain (Orange Cap & MVP)',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'SRH Captain',
+        answers: ['david warner (848 runs)', 'david warner']
+      },
+      {
+        label: 'Player of the Match in final',
+        answers: ['ben cutting (39* off 15 balls and 2/35)']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -123,7 +265,17 @@ const bank = [
     a: ['- final centurion: shane watson (csk)', 'shane watson', 'kane williamson', 'csk', 'srh', 'centurion', 'orange cap'],
     fact: '- Final centurion: Shane Watson (CSK).',
     why: 'Shane Watson became the first batter in IPL history to score a century in a final while successfully chasing. Kane Williamson captained SRH in place of the banned David Warner, scoring 735 runs with 8 half-centuries.',
-    factCheck: 'Andrew Tye won the 2018 Purple Cap with 24 wickets for Kings XI Punjab, featuring three separate four-wicket hauls during the season. ---'
+    factCheck: 'Andrew Tye won the 2018 Purple Cap with 24 wickets for Kings XI Punjab, featuring three separate four-wicket hauls during the season. ---',
+    parts: [
+      {
+        label: 'Final centurion',
+        answers: ['shane watson (csk)', 'shane watson', 'csk']
+      },
+      {
+        label: 'Orange Cap winner',
+        answers: ['kane williamson (srh)', 'kane williamson', 'srh']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -131,7 +283,21 @@ const bank = [
     a: ['- orange cap: kl rahul (670 runs for kxip)', 'kl rahul', 'kagiso rabada', 'jofra archer', 'rajasthan royals', 'delhi capitals', 'kxip', 'orange cap', 'rahul', 'purple cap'],
     fact: '- Orange Cap: KL Rahul (670 runs for KXIP).',
     why: 'KL Rahul scored 670 runs including 132* against RCB, Rabada took 30 wickets to power Delhi to their maiden final, and Jofra Archer won the MVP award despite Rajasthan Royals finishing last on the points table.',
-    factCheck: 'Trent Boult was named Player of the Match in the 2020 final, taking 3 for 30 in four overs, dismissing Marcus Stoinis with the very first ball of the match. ---'
+    factCheck: 'Trent Boult was named Player of the Match in the 2020 final, taking 3 for 30 in four overs, dismissing Marcus Stoinis with the very first ball of the match. ---',
+    parts: [
+      {
+        label: 'Orange Cap',
+        answers: ['kl rahul (670 runs for kxip)', 'kl rahul', 'kxip']
+      },
+      {
+        label: 'Purple Cap',
+        answers: ['kagiso rabada (30 wickets for delhi capitals)', 'kagiso rabada', 'delhi capitals']
+      },
+      {
+        label: 'Tournament MVP',
+        answers: ['jofra archer (rajasthan royals — 20 wickets at economy 6', 'jofra archer', 'rajasthan royals']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -139,23 +305,53 @@ const bank = [
     a: ['- purple cap & mvp: harshal patel (rcb — 32 wickets)', 'ruturaj gaikwad', 'csk', 'rcb', 'purple cap', 'harshal patel', 'orange cap'],
     fact: '- Purple Cap & MVP: Harshal Patel (RCB — 32 wickets).',
     why: 'Harshal Patel took a 5-wicket haul and a hat-trick against Mumbai Indians during his 32-wicket campaign. Ruturaj Gaikwad paired with Faf du Plessis (633 runs) to give CSK dominant opening partnerships, scoring 32 in the final.',
-    factCheck: 'Faf du Plessis was named Player of the Match in the 2021 final for his 86 off 59 balls, falling just two runs short of his opening partner Gaikwad on the Orange Cap leaderboard. ---'
+    factCheck: 'Faf du Plessis was named Player of the Match in the 2021 final for his 86 off 59 balls, falling just two runs short of his opening partner Gaikwad on the Orange Cap leaderboard. ---',
+    parts: [
+      {
+        label: 'Purple Cap & MVP',
+        answers: ['harshal patel (rcb — 32 wickets)', 'rcb']
+      },
+      {
+        label: 'Orange Cap',
+        answers: ['ruturaj gaikwad (csk — 635 runs)', 'ruturaj gaikwad', 'csk']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'The 2023 final at Ahmedabad was postponed by torrential rain on Sunday night and pushed to the reserve day on Monday. Gujarat Titans batted first and posted 214/4, driven by Tamil Nadu batter Sai Sudharsan’s 96 off 47 balls. Rain intervened after just three balls of Chennai Super Kings’ chase, reducing the target to 171 in 15 overs. With 10 runs required off the final two deliveries from Mohit Sharma, Ravindra Jadeja hit a straight six and a fine-leg four to seal a five-wicket DLS victory at 3:00 AM. Identify the Gujarat Titans opener who won the Orange Cap and MVP with 890 runs, and the GT pacer who won the Purple Cap with 28 wickets.',
-    a: ['- orange cap & mvp: shubman gill (890 runs, 3 centuries)', 'mohammed shami', 'shubman gill', 'mi', 'orange cap', 'purple cap'],
+    a: ['- orange cap & mvp: shubman gill (890 runs, 3 centuries)', 'mohammed shami', 'shubman gill', 'orange cap', 'purple cap'],
     fact: '- Orange Cap & MVP: Shubman Gill (890 runs, 3 centuries).',
     why: 'Shubman Gill scored 890 runs (the second-highest single-season tally in IPL history), while Mohammed Shami led a Gujarat Titans pace attack that swept the top three Purple Cap positions (Shami 28, Rashid Khan 27, Mohit Sharma 27).',
-    factCheck: 'Devon Conway was named Player of the Match in the 2023 final for his brisk 47 off 25 balls that ignited CSK\'s shortened 15-over run chase. ---'
+    factCheck: 'Devon Conway was named Player of the Match in the 2023 final for his brisk 47 off 25 balls that ignited CSK\'s shortened 15-over run chase. ---',
+    parts: [
+      {
+        label: 'Orange Cap & MVP',
+        answers: ['shubman gill (890 runs, 3 centuries)', 'shubman gill']
+      },
+      {
+        label: 'Purple Cap',
+        answers: ['mohammed shami (28 wickets)', 'mohammed shami']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'The 2024 season rewritten the parameters of T20 scoring, with teams breaching the 250-run mark on eight separate occasions and Punjab Kings chasing down 262 against Kolkata Knight Riders. Despite the batting revolution, Kolkata Knight Riders dominated the postseason under mentor Gautam Gambhir and captain Shreyas Iyer, bowling Sunrisers Hyderabad out for 113 in the final at Chepauk and chasing it down in 10.3 overs. Identify the Australian left-arm quick who was named Player of the Match in both Qualifier 1 and the Final, and the KKR opening all-rounder who was crowned tournament MVP for a record third time.',
-    a: ['- player of the match in final: mitchell starc (2/14 in 3 overs)', 'sunil narine', 'mitchell starc', 'mi'],
+    a: ['- player of the match in final: mitchell starc (2/14 in 3 overs)', 'sunil narine', 'mitchell starc'],
     fact: '- Player of the Match in final: Mitchell Starc (2/14 in 3 overs).',
     why: 'Starc justified his record ₹24.75 crore auction fee with playoff performances, removing Abhishek Sharma with an unplayable outswinger in the final. Sunil Narine was named MVP for the third time in his career (2012, 2018, 2024).',
-    factCheck: 'Virat Kohli won his second career Orange Cap in 2024 with 741 runs for Royal Challengers Bengaluru, while Harshal Patel won his second career Purple Cap with 24 wickets for Punjab Kings. ---'
+    factCheck: 'Virat Kohli won his second career Orange Cap in 2024 with 741 runs for Royal Challengers Bengaluru, while Harshal Patel won his second career Purple Cap with 24 wickets for Punjab Kings. ---',
+    parts: [
+      {
+        label: 'Player of the Match in final',
+        answers: ['mitchell starc (2/14 in 3 overs)', 'mitchell starc']
+      },
+      {
+        label: 'Tournament MVP',
+        answers: ['sunil narine (488 runs and 17 wickets)', 'sunil narine']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -240,7 +436,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'For eleven years, Pakistani left-arm paceman Sohail Tanvir\'s 6/14 for Rajasthan Royals against Chennai Super Kings in the inaugural 2008 season stood as the undisputed holy grail of IPL bowling figures. On April 6, 2019, at the Rajiv Gandhi International Stadium in Hyderabad, Mumbai Indians handed an IPL debut to a young Antiguan fast bowler who had been flown in as an injury replacement for Adam Milne. Defending a modest total of 136, he produced a spell of searing pace and bounce, taking 6 wickets for just 12 runs in 3.4 overs to dismantle Sunrisers Hyderabad for 96. Name this West Indian fast bowler who holds the best bowling figures in IPL history.',
-    a: ['alzarri joseph', 'rr'],
+    a: ['alzarri joseph'],
     fact: 'Alzarri Joseph.',
     why: 'Joseph took 6/12 on his IPL debut, dismissing David Warner, Vijay Shankar, Deepak Hooda, Rashid Khan, Bhuvneshwar Kumar, and Siddarth Kaul, breaking Tanvir\'s long-standing record of 6/14.',
     factCheck: 'Remarkably, Joseph\'s fairytale debut was cut short later that same season when he suffered a severe dislocated right shoulder while fielding on the boundary against Rajasthan Royals, ruling him out of the rest of the 2019 tournament. ---'
@@ -272,7 +468,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'While low-scoring matches frequently occur in rain-shortened fixtures, defending a sub-120 total across a complete 20-over second innings requires extraordinary bowling discipline and tactical squeeze. On May 20, 2009, at Kingsmead in Durban during the South African edition, Chennai Super Kings were strangled by Kings XI Punjab\'s bowlers, limping to 116/9 in their 20 overs (Parthiv Patel top-scoring with 32). In response, CSK\'s spin trio of Muttiah Muralitharan (2/8 in 4 overs), Ravichandran Ashwin (2/13), and Suresh Raina (2/17), backed by Lakshmipathy Balaji, suffocated Punjab to 92/8 in 20 overs, winning by 24 runs. What historical milestone does this 116/9 total hold in the annals of the IPL?',
-    a: ['it is the lowest first-innings total successfully defended by any team across a full, uninterrupted 20-over match in ipl history', 'rr'],
+    a: ['Lowest total defended in a full 20 over match', 'Lowest first innings total successfully defended', 'Lowest total defended in IPL history'],
     fact: 'It is the lowest first-innings total successfully defended by any team across a full, uninterrupted 20-over match in IPL history.',
     why: 'CSK\'s 116/9 against Kings XI Punjab at Durban remains the lowest score defended in 20 overs. (Sunrisers Hyderabad defended 118 against Mumbai Indians at the Wankhede in 2018, but MI were bowled out for 87 in 18.5 overs; CSK restricted Punjab for the full 20 overs).',
     factCheck: 'Muttiah Muralitharan\'s figures of 4-0-8-2 included 16 dot balls, conceding just one boundary in his entire spell. ---'
@@ -360,7 +556,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'The 2010 mini-auction in Mumbai operated under a strict individual player bidding ceiling of $750,000 imposed by the IPL Governing Council to prevent runaway spending. When 22-year-old Trinidadian sensation Kieron Pollard came up for bidding following his explosive displays in the 2009 Champions League Twenty20, four franchises—Mumbai Indians, Chennai Super Kings, Royal Challengers Bangalore, and Kolkata Knight Riders—all bid the maximum allowed sum of $750,000. Under tournament regulations, how was the deadlock broken, who won the player, and where did the excess financial outlay go?',
-    a: ['the deadlock was broken via a \"silent tie-breaker bid\" submitted in sealed envelopes to the ipl governing council; mumbai indians won pollard with the highest undisclosed bid, and the excess money went directly to the bcci/ipl, not to the player', 'mumbai indians', 'mi', 'governing council', 'pollard'],
+    a: ['the deadlock was broken via a \"silent tie-breaker bid\" submitted in sealed envelopes to the ipl governing council; mumbai indians won pollard with the highest undisclosed bid, and the excess money went directly to the bcci/ipl, not to the player', 'mumbai indians', 'governing council', 'pollard'],
     fact: 'The deadlock was broken via a \"silent tie-breaker bid\" submitted in sealed envelopes to the IPL Governing Council; Mumbai Indians won Pollard with the highest undisclosed bid, and the excess money went directly to the BCCI/IPL, not to the player.',
     why: 'Under the 2010 auction rules, when multiple franchises hit the $750,000 cap, each submitted a secret written bid representing the additional amount they were willing to pay. Pollard received the maximum salary of $750,000, while Mumbai Indians\' secret bid (rumoured to be over $2 million) was paid directly into the IPL\'s central revenue pool.',
     factCheck: 'New Zealand fast bowler Shane Bond hit the exact same $750,000 ceiling in the very same auction; Kolkata Knight Riders won him in a silent tie-breaker against Deccan Chargers. ---'
@@ -368,7 +564,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'On December 19, 2023, the IPL held its player auction outside India for the first time in history, convening at the Coca-Cola Arena in Dubai. Earlier in the afternoon, Sunrisers Hyderabad had stunned observers by acquiring Australian World Cup-winning captain Pat Cummins for INR 20.50 crore, making him the first player in IPL history to breach the 20-crore barrier. Just two hours later, an intense bidding war erupted between Gujarat Titans and Kolkata Knight Riders for Cummins\'s Australian teammate, a lethal left-arm fast bowler who had not played in the IPL since 2015. KKR ultimately secured him for an eye-watering INR 24.75 crore ($2.98 million). Name this bowler who stands as the most expensive player in IPL auction history.',
-    a: ['mitchell starc', 'mi'],
+    a: ['mitchell starc'],
     fact: 'Mitchell Starc.',
     why: 'Starc was bought by Kolkata Knight Riders for INR 24.75 crore, shattering Cummins\'s short-lived record of 20.50 crore. Despite an inconsistent league stage, Starc proved his worth by winning Player of the Match awards in both Qualifier 1 and the 2024 Final to deliver KKR\'s third championship.',
     factCheck: 'Starc\'s price tag meant he earned approximately INR 7.3 lakh ($8,800) for every single legal delivery he bowled during the 2024 season. ---'
@@ -376,7 +572,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'At the February 2021 mini-auction in Chennai, Rajasthan Royals, Punjab Kings, and Royal Challengers Bangalore engaged in a ferocious bidding war for an experienced South African bowling all-rounder known for his yorkers, slower balls, and lower-order power-hitting. When the gavel finally fell, Rajasthan Royals had secured his services for INR 16.25 crore, officially breaking Yuvraj Singh\'s six-year record to make him the most expensive overseas cricketer in IPL auction history at that time. Name this cricketer.',
-    a: ['chris morris', 'rr'],
+    a: ['chris morris'],
     fact: 'Chris Morris.',
     why: 'Morris was purchased for INR 16.25 crore (surpassing Yuvraj\'s 16 crore in 2015 and Pat Cummins\'s 15.5 crore in 2020). He justified the price tag in his very first season for Rajasthan, taking 15 wickets in 11 matches, before retiring from professional cricket in early 2022.',
     factCheck: 'Morris had been released by Royal Challengers Bangalore ahead of the 2021 auction after having played for them in 2020 on a 10-crore contract. ---'
@@ -576,7 +772,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'On May 6, 2014, at the Wankhede Stadium, a bitter clash erupted between Mumbai Indians all-rounder Kieron Pollard and Royal Challengers Bangalore fast bowler Mitchell Starc. In the 17th over, Starc bowled a bouncer past Pollard\'s helmet and aimed verbal barbs at him. On the next delivery, as Starc ran in to bowl, Pollard backed away from his batting stance, signalling he was not ready. Starc deliberately fired the ball directly at Pollard\'s legs anyway. In sheer fury, what dangerous retaliatory action did Pollard take that resulted in a heavy fine from the match referee?',
-    a: ['pollard hurled his cricket bat in the direction of mitchell starc', 'mitchell starc', 'mi', 'pollard'],
+    a: ['pollard hurled his cricket bat in the direction of mitchell starc', 'mitchell starc', 'pollard'],
     fact: 'Pollard hurled his cricket bat in the direction of Mitchell Starc.',
     why: 'Pollard cocked his bat and flung it aggressively across the pitch towards Starc. The bat slipped from Pollard\'s hand and crashed onto the turf approximately 30 feet away towards the covers. Both players were summoned by match referee Andy Pycroft: Pollard was fined 75% of his match fee, while Starc was fined 50%.',
     factCheck: 'Earlier in the very same over, Mitchell Starc had collided with Rohit Sharma at the non-striker\'s end, setting an intensely hostile atmosphere before the bat-throwing incident. ---'
@@ -592,7 +788,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'In the 2009 edition in South Africa, the IPL Governing Council introduced the commercial concept of a \'Strategic Timeout\' to generate additional broadcast advertising revenue. However, the initial format was heavily criticized by players, coaches, and international broadcasters for completely destroying match momentum. What was the exact structure and duration of this timeout in 2009, and how was it reformed in 2010 into the format used today?',
-    a: ['in 2009, it was a single mandatory 7', 'mi'],
+    a: ['in 2009, it was a single mandatory 7'],
     fact: 'In 2009, it was a single mandatory 7.',
     why: 'Captains complained that sitting idle for seven and a half minutes cooled down bowlers, broke batsmen\'s rhythm, and prolonged matches past four hours. The 2010 modification reduced the total stoppage time to 5 minutes per innings split across two tactical windows.',
     factCheck: 'During the 7.5-minute timeouts in South Africa in 2009, television networks used the extended window to conduct live on-pitch interviews with coaches and celebrity franchise owners. ---'
@@ -600,7 +796,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'In international Twenty20 cricket under ICC standard playing conditions, bowlers are strictly restricted to bowling a maximum of one bouncer (a short-pitched ball passing above shoulder height of the batsman standing upright) per over; any subsequent short ball above shoulder height is penalized with a no-ball and a free hit. In the 2024 IPL, the BCCI broke ranks with global T20 conditions by introducing a new playing condition to give fast bowlers a weapon against rampant power-hitting. What was this rule change?',
-    a: ['bowlers were permitted to bowl two bouncers (short-pitched deliveries above shoulder height) per over', 'mi', 'bowlers'],
+    a: ['bowlers were permitted to bowl two bouncers (short-pitched deliveries above shoulder height) per over', 'bowlers'],
     fact: 'Bowlers were permitted to bowl two bouncers (short-pitched deliveries above shoulder height) per over.',
     why: 'The IPL became the first major T20 league to allow two bouncers per over, aiming to restore balance between bat and ball and provide fast bowlers with tactical leverage against batsmen pre-meditating scoops and boundary ramps.',
     factCheck: 'Fast bowlers like Pat Cummins, Harshit Rana, and Jasprit Bumrah utilized the second bouncer to great effect during the 2024 playoffs, using the threat of the second short ball to push batsmen onto the back foot. ---'
@@ -616,7 +812,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'On the evening of April 25, 2010, the grand closing ceremony of the third IPL season was held at the DY Patil Stadium in Navi Mumbai, where Chennai Super Kings were crowned champions. IPL architect, Chairman, and Commissioner Lalit Modi presented the trophy to MS Dhoni. Just minutes after leaving the podium, Modi was served a suspension notice via email from BCCI President Shashank Manohar, containing 22 formal charges of financial impropriety, bid manipulation, and unauthorized secret stakes in the newly bid Kochi and Pune franchises. Who replaced Lalit Modi as the interim Chairman of the IPL?',
-    a: ['chirayu amin', 'mi'],
+    a: ['chirayu amin'],
     fact: 'Chirayu Amin.',
     why: 'Amin (head of the Baroda Cricket Association) was appointed interim Chairman of the IPL, while Rajiv Shukla later took over as regular Chairman. Lalit Modi left India for London shortly afterwards and was permanently expelled from the BCCI in September 2013.',
     factCheck: 'The conflict had erupted weeks earlier on Twitter (now X) when Lalit Modi publicly leaked the ownership pattern and sweat equity details of the Kochi franchise, revealing Union Minister Shashi Tharoor\'s late wife Sunanda Pushkar\'s stake, leading to Tharoor\'s resignation as Minister of State for External Affairs. ---'
@@ -624,7 +820,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'In April 2016, amidst one of the worst droughts in Maharashtra\'s history, non-governmental organizations filed a Public Interest Litigation (PIL) in the Bombay High Court arguing that over 60 lakh litres of potable water were being wasted on watering cricket grounds while farmers in Marathwada and Vidarbha suffered severe water shortages. On April 13, 2016, the High Court ordered the BCCI to shift all 13 IPL matches scheduled in Maharashtra after April 30 out of the state. Which Andhra Pradesh coastal city was chosen as the temporary adopted home ground for both Mumbai Indians and Rising Pune Supergiants?',
-    a: ['visakhapatnam (dr', 'dc', 'visakhapatnam', 'rajasekhara reddy', 'cricket stadium'],
+    a: ['visakhapatnam (dr', 'visakhapatnam', 'rajasekhara reddy', 'cricket stadium'],
     fact: 'Visakhapatnam (Dr.',
     why: 'Rising Pune Supergiants shifted their remaining home games to Visakhapatnam, where MS Dhoni famously chased 23 runs in the 20th over against Axar Patel. Mumbai Indians played three home games in Visakhapatnam, while the final was shifted from Mumbai to Bengaluru.',
     factCheck: 'The BCCI and Maharashtra cricket associations argued in vain that treated sewage water, not potable drinking water, was being used to maintain the outfields, but the High Court prioritized public sentiment and state resources. ---'
@@ -640,7 +836,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'On September 19, 2011, after just one season of competition, the BCCI summarily terminated the franchise agreement of Kochi Tuskers Kerala, alleging that the ownership consortium (Rendezvous Sports World) had failed to submit a mandatory 10% annual bank guarantee of INR 156 crore. Kochi Tuskers challenged the termination in court, taking the BCCI to independent arbitration. In 2015, retired Supreme Court judge Justice R.C. Lahoti delivered an arbitration award that dealt the BCCI an embarrassing legal defeat. What did the arbitrator rule?',
-    a: ['the arbitrator ruled that the bcci\'s termination of kochi tuskers kerala was illegal and wrongful, and ordered the bcci to pay the franchise over inr 850 crore ($130 million) in damages plus 18% annual interest', 'mi', 'kochi tuskers kerala'],
+    a: ['the arbitrator ruled that the bcci\'s termination of kochi tuskers kerala was illegal and wrongful, and ordered the bcci to pay the franchise over inr 850 crore ($130 million) in damages plus 18% annual interest', 'kochi tuskers kerala'],
     fact: 'The arbitrator ruled that the BCCI\'s termination of Kochi Tuskers Kerala was illegal and wrongful, and ordered the BCCI to pay the franchise over INR 850 crore ($130 million) in damages plus 18% annual interest.',
     why: 'The arbitrator found that the BCCI had not given Kochi Tuskers the statutory 30-day cure notice required under the contract before terminating the agreement. Despite multiple appeals, the Bombay High Court upheld the arbitral award against the BCCI.',
     factCheck: 'Because the BCCI refused to reinstate the team into an expanded tournament, the legal battle over the final financial settlement dragging on for years into the 2020s. ---'
@@ -656,7 +852,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'Prior to 2024, television umpire reviews for stumpings, run-outs, and catches relied on a traditional broadcast director selecting camera angles and feeding them sequentially to the TV umpire, often leading to slow, fragmented reviews. In the 2024 season, the IPL introduced a cutting-edge technological upgrade known as the \'Smart Replay System\'. How does this system function, and how did it eliminate the traditional broadcast delay?',
-    a: ['the tv umpire sits in the same room directly alongside two dedicated hawk-eye operators, receiving instantaneous multi-angle split-screen video feeds directly from eight high-speed cameras, completely bypassing the broadcast director', 'dc', 'hawk', 'eye'],
+    a: ['the tv umpire sits in the same room directly alongside two dedicated hawk-eye operators, receiving instantaneous multi-angle split-screen video feeds directly from eight high-speed cameras, completely bypassing the broadcast director', 'hawk', 'eye'],
     fact: 'The TV umpire sits in the same room directly alongside two dedicated Hawk-Eye operators, receiving instantaneous multi-angle split-screen video feeds directly from eight high-speed cameras, completely bypassing the broadcast director.',
     why: 'By eliminating the broadcast director intermediary, the TV umpire can directly instruct the Hawk-Eye technicians to display synchronized split-screen views (e.g. side-on crease view combined with front-on bail-dislodgement) in real-time. This slashed review times by nearly 50% and provided crystal-clear precision on stumpings and catches.',
     factCheck: 'The Smart Replay System also introduced dedicated boundary-rider cameras positioned at 90-degree angles to capture catches on the boundary rope with micro-precision. ---'
@@ -768,7 +964,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'In the inaugural 2008 season, Shane Watson\'s sensational all-round campaign (472 runs and 17 wickets) won him the inaugural Player of the Tournament award and carried Rajasthan Royals to the championship. Yet, his fairytale season began with an embarrassing failure in Rajasthan\'s very first match on April 19, 2008, against Delhi Daredevils at the Feroz Shah Kotla. What did Watson achieve on his very first ball faced in the IPL, and who dismissed him?',
-    a: ['he was dismissed for a golden duck (first ball), bowled by australian fast bowler glenn mcgrath', 'mi', 'australian', 'glenn'],
+    a: ['he was dismissed for a golden duck (first ball), bowled by australian fast bowler glenn mcgrath', 'australian', 'glenn'],
     fact: 'He was dismissed for a golden duck (first ball), bowled by Australian fast bowler Glenn McGrath.',
     why: 'Shane Watson walked out at No. 4 and was cleaned up first ball by Glenn McGrath as Rajasthan crashed to 129 all out and lost by 9 wickets, before rebounding to win the tournament.',
     factCheck: 'Watson also failed with the ball in that match, bowling two overs for 20 runs without taking a wicket. ---'
@@ -920,7 +1116,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'While batsmen like Virat Kohli and MS Dhoni have played in all seventeen seasons of the IPL from 2008 to 2024, fast bowling and spin bowling take an immense physical toll on the body, leading to frequent injury lay-offs and retirements. Only ONE specialist bowler in the entire history of the Indian Premier League has bowled at least one over in every single IPL season without exception from 2008 to 2024. He represented Delhi Daredevils, Deccan Chargers, Sunrisers Hyderabad, and Lucknow Super Giants. Name this ageless leg-spinner.',
-    a: ['amit mishra', 'mi'],
+    a: ['amit mishra'],
     fact: 'Amit Mishra.',
     why: 'Mishra bowled in 2008, 2009, 2010 (DD), 2011, 2012 (DC), 2013, 2014, 2015, 2016, 2017 (SRH/DD), 2018, 2019, 2020, 2021 (DC), and 2023, 2024 (LSG). In 2022 he went unsold, but in 2023 and 2024 he was drafted by LSG as an Impact Player specialist, maintaining his unbroken 17-season bowling record.',
     factCheck: 'Piyush Chawla also played in 16 seasons, but missed the 2022 edition entirely as an unsold player and commentator before returning in 2023 with Mumbai Indians. ---'
@@ -931,12 +1127,30 @@ const bank = [
     a: ['- franchise: chennai super kings', 'ms dhoni', 'murali vijay', 'chennai super kings', 'royal challengers bangalore', 'dhoni', 'defeated'],
     fact: '- Franchise: Chennai Super Kings.',
     why: 'CSK, having won their maiden title against Mumbai Indians in 2010 at Navi Mumbai, qualified for the 2011 final hosted at their home ground, the M.A. Chidambaram Stadium in Chennai, on May 28, 2011. Opening batsman Murali Vijay scored 95 off 52 balls, combining with Michael Hussey (63) in a record 159-run opening partnership to post 205/5. RCB were restricted to 147/8, making CSK the first franchise to successfully defend an IPL title.',
-    factCheck: 'CSK\'s feat of back-to-back titles (2010 and 2011) stood as an unmatched individual record for nine years until Mumbai Indians achieved consecutive championships in 2019 and 2020 under Rohit Sharma. ---'
+    factCheck: 'CSK\'s feat of back-to-back titles (2010 and 2011) stood as an unmatched individual record for nine years until Mumbai Indians achieved consecutive championships in 2019 and 2020 under Rohit Sharma. ---',
+    parts: [
+      {
+        label: 'Franchise',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Captain',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'Player of the Match in final',
+        answers: ['murali vijay']
+      },
+      {
+        label: 'Defeated opponent',
+        answers: ['royal challengers bangalore']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'In March 2010, the BCCI conducted an expansion auction in Chennai to introduce two new teams for the 2011 season, expanding the league from eight to ten franchises and generating bids exceeding $300 million for each side. One franchise represented a coastal southern state and was purchased by a consortium called Rendezvous Sports World, while the other represented a western Indian city and was bought by the Sahara Adventure Sports group. Both franchises endured brief, turbulent lifespans: the southern team was terminated by the BCCI after just a single season due to internal shareholder disputes and bank guarantee defaults, while the western team withdrew and was officially terminated after three seasons. Identify both expansion franchises, their debut season, and their respective primary home cities.',
-    a: ['- kochi tuskers kerala (based in kochi, kerala)', 'rr', 'kochi tuskers kerala', 'pune warriors india', 'kochi', 'kerala', 'pune', 'maharashtra'],
+    a: ['- kochi tuskers kerala (based in kochi, kerala)', 'kochi tuskers kerala', 'pune warriors india', 'kochi', 'kerala', 'pune', 'maharashtra'],
     fact: '- Kochi Tuskers Kerala (based in Kochi, Kerala).',
     why: 'On March 21, 2010, Sahara Adventure Sports acquired the Pune franchise for $370 million (₹1,702 crore), naming them Pune Warriors India. Rendezvous Sports World led a consortium that won the Kochi franchise for $333.33 million (₹1,533 crore), naming them Kochi Tuskers Kerala (initially Indi Commandos). Both debuted in 2011. Kochi Tuskers Kerala played only the 2011 season (finishing eighth with 6 wins from 14 matches) before the BCCI terminated their contract in September 2011 over a failure to provide an annual bank guarantee. Pune Warriors India played three seasons (2011, 2012, and 2013) before terminating operations in 2013 due to financial disagreements with the BCCI regarding franchise fee reductions.',
     factCheck: 'Kochi Tuskers Kerala successfully challenged their termination in arbitration and court litigation; in 2015, a court-appointed arbitrator ordered the BCCI to pay Kochi Tuskers an indemnity of over ₹850 crore (plus 18% annual interest) for wrongful termination. ---'
@@ -1003,7 +1217,21 @@ const bank = [
     a: ['- expansion franchises: lucknow super giants and gujarat titans', 'gujarat titans', 'lucknow super giants', 'rpsg', 'expansion', 'conglomerate', 'sanjiv goenka group', 'group', 'private', 'capital partners'],
     fact: '- Expansion franchises: Lucknow Super Giants and Gujarat Titans.',
     why: 'Sanjiv Goenka\'s RPSG Group outbid international consortiums to secure the Lucknow franchise for ₹7,090 crore, making it the most expensive sports franchise acquisition in Indian history. CVC Capital Partners secured Ahmedabad for ₹5,625 crore. Both franchises debuted in IPL 2022.',
-    factCheck: 'The combined bids of ₹12,715 crore (~$1.7 billion) for the two franchises exceeded the BCCI\'s original internal revenue projections by more than 75%. ---'
+    factCheck: 'The combined bids of ₹12,715 crore (~$1.7 billion) for the two franchises exceeded the BCCI\'s original internal revenue projections by more than 75%. ---',
+    parts: [
+      {
+        label: 'Expansion franchises',
+        answers: ['lucknow super giants and gujarat titans', 'gujarat titans', 'lucknow super giants']
+      },
+      {
+        label: 'Conglomerate',
+        answers: ['rp-sanjiv goenka group (rpsg group)', 'rpsg']
+      },
+      {
+        label: 'Private equity firm',
+        answers: ['cvc capital partners (acquired gujarat titans)', 'gujarat titans']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -1011,7 +1239,17 @@ const bank = [
     a: ['- defeated finalist: delhi capitals', 'rohit sharma', 'delhi capitals', 'defeated'],
     fact: '- Defeated finalist: Delhi Capitals.',
     why: 'Mumbai Indians defeated Delhi Capitals by 5 wickets in the final at the Dubai International Stadium on November 10, 2020, chasing down 157 with Rohit Sharma scoring 68 off 51 balls. This made Mumbai only the second team in IPL history (after CSK in 2010–2011) to successfully defend their championship title.',
-    factCheck: 'Mumbai Indians played Delhi Capitals four times in the 2020 season (two league games, Qualifier 1, and the Final) and defeated them convincingly in all four encounters. ---'
+    factCheck: 'Mumbai Indians played Delhi Capitals four times in the 2020 season (two league games, Qualifier 1, and the Final) and defeated them convincingly in all four encounters. ---',
+    parts: [
+      {
+        label: 'Defeated finalist',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Captain',
+        answers: ['rohit sharma']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -1019,7 +1257,21 @@ const bank = [
     a: ['- franchise: kolkata knight riders', 'gautam gambhir', 'shreyas iyer', 'kolkata knight riders', 'mentor'],
     fact: '- Franchise: Kolkata Knight Riders.',
     why: 'Gautam Gambhir\'s tactical return as mentor transformed KKR: he promoted Sunil Narine to open, backed young fast bowlers Harshit Rana and Vaibhav Arora, and gave captain Shreyas Iyer tactical clarity. KKR bowled SRH out for 113 in the final—the lowest first-innings total in an IPL final—and chased it down in 10.3 overs.',
-    factCheck: 'Shreyas Iyer became the first captain in IPL history to lead two different franchises to an IPL final: Delhi Capitals in 2020 and Kolkata Knight Riders in 2024. ---'
+    factCheck: 'Shreyas Iyer became the first captain in IPL history to lead two different franchises to an IPL final: Delhi Capitals in 2020 and Kolkata Knight Riders in 2024. ---',
+    parts: [
+      {
+        label: 'Franchise',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: '2024 Captain',
+        answers: ['shreyas iyer']
+      },
+      {
+        label: 'Mentor',
+        answers: ['gautam gambhir']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -1035,23 +1287,53 @@ const bank = [
     a: ['- original moniker: delhi daredevils', 'delhi capitals', 'delhi daredevils', 'original', 'rebranded'],
     fact: '- Original moniker: Delhi Daredevils.',
     why: 'Under the new identity of Delhi Capitals and the captaincy of Shreyas Iyer, the team reached the playoffs in 2019 (their first in seven years), reached their maiden championship final in 2020 in Dubai, and topped the league table in 2021 with 20 points.',
-    factCheck: 'Delhi Daredevils and Kings XI Punjab were the only two founding franchises from the original eight in 2008 that had never won an IPL title nor reached a final in the tournament\'s first twelve editions. ---'
+    factCheck: 'Delhi Daredevils and Kings XI Punjab were the only two founding franchises from the original eight in 2008 that had never won an IPL title nor reached a final in the tournament\'s first twelve editions. ---',
+    parts: [
+      {
+        label: 'Original moniker',
+        answers: ['delhi daredevils']
+      },
+      {
+        label: 'Rebranded name',
+        answers: ['delhi capitals']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'The city of Pune in Maharashtra has hosted two distinct IPL franchises in tournament history, both of which operated under separate ownerships and had entirely independent lifespans. The first franchise entered as an expansion team in 2011, was owned by Sahara Adventure Sports, played in black and turquoise jerseys, and folded after three turbulent seasons in 2013 following financial disputes with the BCCI. The second franchise was introduced in 2016 as a temporary two-year replacement team, was owned by the RP-Sanjiv Goenka Group, and reached the championship final in 2017 under Steve Smith. Identify both distinct franchises.',
-    a: ['- first franchise (2011–2013): pune warriors india', 'rr', 'pune warriors india', 'rising pune supergiant', 'rising pune supergiants', 'first', 'second'],
+    a: ['- first franchise (2011–2013): pune warriors india', 'pune warriors india', 'rising pune supergiant', 'rising pune supergiants', 'first', 'second'],
     fact: '- First franchise (2011–2013): Pune Warriors India.',
     why: 'Cricket historians and quizmasters carefully distinguish between Pune Warriors India (Sahara Group, 2011–2013) and Rising Pune Supergiant (RPSG Group, 2016–2017). PWI never qualified for the playoffs, while RPSG finished runners-up by 1 run to Mumbai Indians in the 2017 final.',
-    factCheck: 'Ahead of the 2017 season, Rising Pune Supergiants dropped the plural \"s\" from their name on the advice of an astrologer, becoming Rising Pune Supergiant, and replaced MS Dhoni with Steve Smith as captain. ---'
+    factCheck: 'Ahead of the 2017 season, Rising Pune Supergiants dropped the plural \"s\" from their name on the advice of an astrologer, becoming Rising Pune Supergiant, and replaced MS Dhoni with Steve Smith as captain. ---',
+    parts: [
+      {
+        label: 'First franchise (2011–2013)',
+        answers: ['pune warriors india']
+      },
+      {
+        label: 'Second franchise (2016–2017)',
+        answers: ['rising pune supergiant (initially rising pune supergiants)', 'rising pune supergiant', 'rising pune supergiants']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'In May 2009, this franchise pulled off the greatest turnaround in early IPL history, winning the championship at Johannesburg under Adam Gilchrist after finishing dead last in the inaugural 2008 edition. However, within three years, severe financial insolvency, mounting debts, and legal disputes over auction bank guarantees forced the BCCI to terminate the franchise agreement in October 2012. The BCCI subsequently auctioned the Hyderabad market to Sun TV Network, creating an entirely new entity for 2013. Identify the terminated 2009 championship franchise and the replacement franchise created in 2013.',
-    a: ['- terminated franchise: deccan chargers (owned by deccan chronicle holdings)', 'mi', 'sunrisers hyderabad', 'deccan chargers', 'terminated', 'deccan chronicle holdings', 'sun', 'network'],
+    a: ['- terminated franchise: deccan chargers (owned by deccan chronicle holdings)', 'sunrisers hyderabad', 'deccan chargers', 'terminated', 'deccan chronicle holdings', 'sun', 'network'],
     fact: '- Terminated franchise: Deccan Chargers (owned by Deccan Chronicle Holdings).',
     why: 'Deccan Chargers won the 2009 title and qualified for the 2010 semi-finals before financial collapse struck the parent media company. When they failed to furnish a ₹100 crore bank guarantee, the BCCI terminated the team. Sun TV Network bought the Hyderabad rights for ₹85.05 crore per year, naming the team Sunrisers Hyderabad.',
-    factCheck: 'Although Sunrisers Hyderabad retained 20 players from the 2012 Deccan Chargers roster (including Dale Steyn, Kumar Sangakkara, and Shikhar Dhawan), the IPL considers DC and SRH two legally and statistically distinct franchises. ---'
+    factCheck: 'Although Sunrisers Hyderabad retained 20 players from the 2012 Deccan Chargers roster (including Dale Steyn, Kumar Sangakkara, and Shikhar Dhawan), the IPL considers DC and SRH two legally and statistically distinct franchises. ---',
+    parts: [
+      {
+        label: 'Terminated franchise',
+        answers: ['deccan chargers (owned by deccan chronicle holdings)', 'deccan chargers']
+      },
+      {
+        label: 'Replacement franchise',
+        answers: ['sunrisers hyderabad (owned by sun tv network)', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -1067,7 +1349,21 @@ const bank = [
     a: ['- franchise: gujarat titans', 'hardik pandya', 'ashish nehra', 'gujarat titans', 'head coach'],
     fact: '- Franchise: Gujarat Titans.',
     why: 'Hardik Pandya delivered a Player of the Match performance in the final, taking 3/17 in four overs (dismissing Sanju Samson, Jos Buttler, and Shimron Hetmyer) and scoring 34 off 30 balls. Ashish Nehra became the first Indian head coach in IPL history to win the championship.',
-    factCheck: 'Gujarat Titans nearly defended their crown in 2023, finishing as runners-up to Chennai Super Kings off the final ball of a rain-affected reserve-day final. ---'
+    factCheck: 'Gujarat Titans nearly defended their crown in 2023, finishing as runners-up to Chennai Super Kings off the final ball of a rain-affected reserve-day final. ---',
+    parts: [
+      {
+        label: 'Franchise',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Captain',
+        answers: ['hardik pandya']
+      },
+      {
+        label: 'Head Coach',
+        answers: ['ashish nehra']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -1075,7 +1371,21 @@ const bank = [
     a: ['- 2009 final: adam gilchrist (deccan chargers)', 'ms dhoni', 'david warner', 'adam gilchrist', 'chennai super kings', 'sunrisers hyderabad', 'deccan chargers', 'dhoni'],
     fact: '- 2009 Final: Adam Gilchrist (Deccan Chargers).',
     why: 'In 2009, Gilchrist’s Deccan Chargers defended 143/6 at the Wanderers. In 2011, Dhoni’s CSK posted 205/5 at Chepauk and restricted RCB to 147/8. In 2016, Warner’s SRH scored 208/7 at the Chinnaswamy, with RCB finishing on 200/7 despite Gayle and Kohli putting on a 114-run opening stand.',
-    factCheck: 'RCB’s three final defeats (2009, 2011, 2016) make them the franchise with the most finals appearances without ever winning an IPL championship title. ---'
+    factCheck: 'RCB’s three final defeats (2009, 2011, 2016) make them the franchise with the most finals appearances without ever winning an IPL championship title. ---',
+    parts: [
+      {
+        label: '2009 Final',
+        answers: ['adam gilchrist (deccan chargers)', 'adam gilchrist', 'deccan chargers']
+      },
+      {
+        label: '2011 Final',
+        answers: ['ms dhoni (chennai super kings)', 'ms dhoni', 'chennai super kings']
+      },
+      {
+        label: '2016 Final',
+        answers: ['david warner (sunrisers hyderabad)', 'david warner', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -1088,10 +1398,20 @@ const bank = [
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'Founded in 2008 by a high-profile consortium including Bollywood actress Preity Zinta, industrialists Ness Wadia, Mohit Burman, and Karan Paul, this northern franchise enjoyed its most successful season in 2014 when Australian captain George Bailey and blaster Glenn Maxwell carried them to their only final appearance. In February 2021, seeking a psychological reboot after years of missing the playoffs, the franchise dropped the Roman numeral from its name and rebranded with a new lion-faced crest. Identify their original name and their current name.',
-    a: ['- original name: kings xi punjab (kxip)', 'rr', 'kings xi punjab', 'kxip', 'punjab kings', 'pbks', 'original', 'kings', 'punjab', 'current'],
+    a: ['- original name: kings xi punjab (kxip)', 'kings xi punjab', 'kxip', 'punjab kings', 'pbks', 'original', 'kings', 'punjab', 'current'],
     fact: '- Original name: Kings XI Punjab (KXIP).',
     why: 'The team dropped \"XI\" to form \"Punjab Kings\" ahead of the 2021 auction, expressing a desire to represent the broader fanbase of the Punjab region rather than simply the playing eleven on the field.',
-    factCheck: 'Despite the 2021 rebranding, Punjab Kings have not qualified for the IPL playoffs since their 2014 final appearance, representing a ten-season postseason drought through 2024. ---'
+    factCheck: 'Despite the 2021 rebranding, Punjab Kings have not qualified for the IPL playoffs since their 2014 final appearance, representing a ten-season postseason drought through 2024. ---',
+    parts: [
+      {
+        label: 'Original name',
+        answers: ['kings xi punjab (kxip)', 'kings xi punjab', 'kxip']
+      },
+      {
+        label: 'Current name',
+        answers: ['punjab kings (pbks)', 'punjab kings', 'pbks']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -1104,7 +1424,7 @@ const bank = [
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'In the early seasons of the IPL, Chennai Super Kings were owned directly by The India Cements Limited, a corporate arrangement that created immense institutional controversy because the Managing Director of India Cements, N. Srinivasan, was simultaneously serving as the President of the BCCI. Following a landmark Supreme Court ruling on conflicts of interest, India Cements spun off the franchise into a distinct standalone company in February 2015, transferring shares directly to its corporate stockholders. Identify the official name of the corporate entity that owns CSK today.',
-    a: ['chennai super kings cricket limited (cskcl)', 'chennai super kings', 'csk', 'mi', 'chennai super kings cricket limited'],
+    a: ['chennai super kings cricket limited (cskcl)', 'chennai super kings', 'chennai super kings cricket limited'],
     fact: 'Chennai Super Kings Cricket Limited (CSKCL).',
     why: 'To separate the governance of the BCCI from franchise ownership and insulate the cricket team from India Cements\' primary manufacturing liabilities, India Cements formed CSKCL as a dedicated non-cement sports management corporation.',
     factCheck: 'CSKCL shares trade actively in the Indian unlisted gray market, making Chennai Super Kings India\'s first sports franchise to achieve an unofficial unlisted market capitalization exceeding $1 billion. ---'
@@ -1112,7 +1432,7 @@ const bank = [
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'During the first half of the 2024 IPL season, Delhi Capitals were unable to use their primary home ground, the Arun Jaitley Stadium in New Delhi, for their opening home fixtures. The Delhi & District Cricket Association (DDCA) informed the IPL that the pitches and square needed restorative maintenance after hosting eleven matches of the Women\'s Premier League (WPL), including the WPL final, just days earlier. Consequently, Delhi adopted a coastal city in Andhra Pradesh as their second home venue for matches against CSK and KKR. Identify the city and the stadium that served as Delhi\'s temporary venue.',
-    a: ['visakhapatnam (vizag) — dr', 'dc', 'visakhapatnam', 'vizag', 'rajasekhara reddy', 'cricket stadium'],
+    a: ['visakhapatnam (vizag) — dr', 'visakhapatnam', 'vizag', 'rajasekhara reddy', 'cricket stadium'],
     fact: 'Visakhapatnam (Vizag) — Dr.',
     why: 'Delhi played two home fixtures in Vizag in late March and early April 2024: defeating Chennai Super Kings by 20 runs (where MS Dhoni smashed 37* off 16 balls) and losing heavily to Kolkata Knight Riders after KKR piled up 272/7.',
     factCheck: 'Vizag had previously served as a secondary home venue for Deccan Chargers in 2012 and Sunrisers Hyderabad in 2015. ---'
@@ -1168,18 +1488,42 @@ const bank = [
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'The 2013 season witnessed a seismic transition for Mumbai Indians. After winning only three of their first six matches, their high-profile Australian captain stepped down due to poor batting form, handing the reins to a 26-year-old Indian batsman. Under the new skipper, Mumbai transformed into an unstoppable juggernaut, culminating in a 23-run victory over Chennai Super Kings in the final at Eden Gardens to lift their first-ever IPL trophy. Identify the Australian captain who relinquished his role, the Indian batsman who took over, and the West Indian all-rounder who top-scored with 60 not out in the final.',
-    a: ['- relinquished captain: ricky ponting', 'rohit sharma', 'kieron pollard', 'mi', 'relinquished', 'ricky ponting', 'incoming'],
+    a: ['- relinquished captain: ricky ponting', 'rohit sharma', 'kieron pollard', 'relinquished', 'ricky ponting', 'incoming'],
     fact: '- Relinquished captain: Ricky Ponting.',
     why: 'Ponting voluntarily benched himself to allow Mitchell Johnson and Lasith Malinga to play together. Rohit Sharma won 8 of his 10 matches as captain in 2013, while Pollard’s counter-attacking 60 rescued MI from 52/4 to post a match-winning 148/9 in the final.',
-    factCheck: 'Dwayne Bravo won the 2013 Purple Cap with an all-time tournament record of 32 wickets, while Michael Hussey won the Orange Cap with 733 runs. ---'
+    factCheck: 'Dwayne Bravo won the 2013 Purple Cap with an all-time tournament record of 32 wickets, while Michael Hussey won the Orange Cap with 733 runs. ---',
+    parts: [
+      {
+        label: 'Relinquished captain',
+        answers: ['ricky ponting']
+      },
+      {
+        label: 'Incoming championship captain',
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'Final top-scorer',
+        answers: ['kieron pollard (60* off 32 balls)', 'kieron pollard']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'The 2017 final at the Rajiv Gandhi International Stadium in Hyderabad produced the lowest-scoring thriller in IPL championship history. Batting first against Rising Pune Supergiant, Mumbai Indians collapsed to 79/7 before an Indian all-rounder scored a vital 47 to push the total to 129/8. In reply, Pune captain Steve Smith appeared to be anchoring the chase, needing 11 runs in the final over with 7 wickets in hand. An Australian veteran seamer held his nerve, dismissing Manoj Tiwary and Steve Smith off consecutive balls to win by 1 run. Identify the Player of the Match in the final and the bowler who delivered the final over.',
-    a: ['- player of the match: krunal pandya (47 off 38 balls)', 'mitchell johnson', 'mi', 'krunal pandya'],
+    a: ['- player of the match: krunal pandya (47 off 38 balls)', 'mitchell johnson', 'krunal pandya'],
     fact: '- Player of the Match: Krunal Pandya (47 off 38 balls).',
     why: 'Krunal Pandya’s lone resistance gave MI a defendable target, and Mitchell Johnson conceded only 9 runs in the 20th over, ending with Dan Christian run out attempting a third run on the final ball.',
-    factCheck: 'Ben Stokes was named the 2017 Most Valuable Player for Rising Pune Supergiant (scoring 316 runs and taking 12 wickets), despite missing the playoffs due to international duty with England. ---'
+    factCheck: 'Ben Stokes was named the 2017 Most Valuable Player for Rising Pune Supergiant (scoring 316 runs and taking 12 wickets), despite missing the playoffs due to international duty with England. ---',
+    parts: [
+      {
+        label: 'Player of the Match',
+        answers: ['krunal pandya (47 off 38 balls)']
+      },
+      {
+        label: 'Final-over bowler',
+        answers: ['mitchell johnson (3/26 in 4 overs)', 'mitchell johnson']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -1187,12 +1531,22 @@ const bank = [
     a: ['- orange cap & mvp: jos buttler (rajasthan royals)', 'yuzvendra chahal', 'jos buttler', 'rajasthan royals', 'orange cap', 'purple cap'],
     fact: '- Orange Cap & MVP: Jos Buttler (Rajasthan Royals).',
     why: 'Jos Buttler equaled Virat Kohli’s record of four centuries in a single season, while Yuzvendra Chahal took a hat-trick against KKR on his way to 27 wickets. Despite their awards sweep, Rajasthan were defeated in the final by Gujarat Titans.',
-    factCheck: 'Hardik Pandya was named Player of the Match in the 2022 final, taking 3 for 17 in four overs (dismissing Buttler, Samson, and Hetmyer) and scoring 34 off 30 balls. ---'
+    factCheck: 'Hardik Pandya was named Player of the Match in the 2022 final, taking 3 for 17 in four overs (dismissing Buttler, Samson, and Hetmyer) and scoring 34 off 30 balls. ---',
+    parts: [
+      {
+        label: 'Orange Cap & MVP',
+        answers: ['jos buttler (rajasthan royals)', 'jos buttler', 'rajasthan royals']
+      },
+      {
+        label: 'Purple Cap',
+        answers: ['yuzvendra chahal (rajasthan royals — 27 wickets)', 'yuzvendra chahal', 'rajasthan royals']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'The 2017 IPL final in Hyderabad witnessed one of the lowest-scoring thrillers in championship history. Mumbai Indians were restricted to a modest 129/8, rescued only by Krunal Pandya\'s 47 off 38 balls. In response, their Maharashtra derby rivals, Rising Pune Supergiant, led by Steve Smith, were coasting comfortably at 98/2. However, tight overs from Jasprit Bumrah and Lasith Malinga left Pune needing 11 runs off the 20th over. Which Australian veteran fast bowler was handed the ball by Rohit Sharma, conceded a boundary off the first ball, and then took two consecutive wickets (Manoj Tiwary and Steve Smith) before Dan Christian was run out on the final ball attempting a third run to tie the match, securing a 1-run victory for Mumbai Indians?',
-    a: ['mitchell johnson', 'mi'],
+    a: ['mitchell johnson'],
     fact: 'Mitchell Johnson.',
     why: 'Johnson had replaced Mitchell McClenaghan earlier in the playoffs. In the final over: Tiwary hit a four (7 off 5), Tiwary was caught at deep square leg (7 off 4), Smith was caught at deep cover by Ambati Rayudu (7 off 3), Washington Sundar scrambled a bye (6 off 2), Dan Christian hit two runs (4 off 1), and off the final ball Christian was run out at the striker\'s end by Parthiv Patel while attempting a desperate third run.',
     factCheck: 'Krunal Pandya was named Player of the Match for his fighting 47, while Mumbai Indians became the first franchise in IPL history to win three IPL titles (2013, 2015, 2017). ---'
@@ -1200,7 +1554,7 @@ const bank = [
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'Taking a hat-trick in Twenty20 cricket requires extraordinary skill and fortune; taking multiple hat-tricks across an IPL career is a statistical anomaly achieved by only two bowlers. While Yuvraj Singh took two hat-tricks in a single season (2009 for Kings XI Punjab), which Indian leg-spinner stands alone in cricket history as the only bowler to claim three IPL hat-tricks, achieving them for three completely different franchises: Delhi Daredevils in 2008 (vs Deccan Chargers), Deccan Chargers in 2011 (vs Kings XI Punjab), and Sunrisers Hyderabad in 2013 (vs Pune Warriors India)?',
-    a: ['amit mishra', 'mi'],
+    a: ['amit mishra'],
     fact: 'Amit Mishra.',
     why: 'Mishra\'s three hat-tricks: 1. 2008 for Delhi Daredevils against Deccan Chargers (dismissed Ravi Teja, RP Singh, and Pragyan Ojha). 2. 2011 for Deccan Chargers against Kings XI Punjab (dismissed Ryan McLaren, Mandeep Singh, and Ryan Harris). 3. 2013 for Sunrisers Hyderabad against Pune Warriors India (dismissed Bhuvneshwar Kumar, Rahul Sharma, and Ashok Dinda).',
     factCheck: 'Mishra took 174 wickets in 162 IPL matches, remaining among the top five wicket-takers in tournament history well into his forties. ---'
@@ -1240,7 +1594,7 @@ const bank = [
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'Scoring a century on an IPL debut is a moment of pure sporting theatre. On April 18, 2008, Brendon McCullum smashed 158* on his IPL debut for Kolkata Knight Riders. Incredibly, on the very next afternoon—April 19, 2008—at the PCA Stadium in Mohali, an Australian middle-order maestro playing for Chennai Super Kings against Kings XI Punjab became the second batsman in IPL history to score an unbeaten century on his IPL debut, blasting 116 not out off 54 balls with 8 fours and 9 sixes. Name him.',
-    a: ['michael hussey (nicknamed \'mr', 'michael hussey', 'mi'],
+    a: ['michael hussey (nicknamed \'mr', 'michael hussey'],
     fact: 'Michael Hussey (nicknamed \'Mr.',
     why: 'Hussey\'s 116* propelled CSK to 240/5 (the second-highest team total of the 2008 season), defeating Kings XI Punjab by 33 runs despite James Hopes\'s 71.',
     factCheck: 'Brendon McCullum and Michael Hussey remain the only two cricketers in tournament history to score a century in their very first IPL match. ---'
@@ -1316,6 +1670,38 @@ function show(which) {
   ['intro', 'quiz', 'results'].forEach(id => $(id)?.classList.toggle('hidden', id !== which));
 }
 
+function buildAnswerInputs(item) {
+  const extra = $('extraAnswers');
+  if (!extra) return;
+  extra.replaceChildren();
+
+  const parts = Array.isArray(item.parts) ? item.parts : [];
+  $('answer').placeholder = parts.length ? (parts[0].label || 'ANSWER 1') : 'TYPE IT HERE…';
+  const prompt = document.querySelector('#quiz .answer-prompt');
+  if (prompt) prompt.textContent = parts.length ? 'YOUR ANSWERS' : 'YOUR ANSWER';
+
+  for (let i = 1; i < parts.length; i += 1) {
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.autocomplete = 'off';
+    input.spellcheck = false;
+    input.maxLength = 60;
+    input.className = 'extra-answer';
+    input.placeholder = parts[i].label || `ANSWER ${i + 1}`;
+    input.setAttribute('aria-label', input.placeholder);
+    extra.appendChild(input);
+  }
+}
+
+function answerValues() {
+  const values = [$('answer').value];
+  const extra = $('extraAnswers');
+  if (extra) {
+    values.push(...[...extra.querySelectorAll('input')].map(input => input.value));
+  }
+  return values;
+}
+
 function draw() {
   locked = false;
   let item = round[index];
@@ -1329,7 +1715,12 @@ function draw() {
   $('progress').style.width = `${(index / 15) * 100}%`;
   $('questionIndex').textContent = String(index + 1).padStart(2, '0');
   $('question').textContent = item.q;
+  buildAnswerInputs(item);
   $('answer').value = '';
+  document.querySelectorAll('#extraAnswers input').forEach(input => {
+    input.value = '';
+    input.disabled = false;
+  });
   $('answer').disabled = false;
   $('submitBtn').disabled = false;
   $('feedback').textContent = '';
@@ -1339,38 +1730,47 @@ function draw() {
 
 function submit() {
   if (locked) return;
-  let rawVal = $('answer').value;
-  let val = norm(rawVal);
-  if (!val) {
+  const values = answerValues();
+  if (!values.some(value => norm(value))) {
     $('feedback').textContent = 'Enter an answer first.';
     $('feedback').className = 'feedback wrong';
     $('answer').focus();
     return;
   }
+  if (values.some(value => !norm(value))) {
+    $('feedback').textContent = 'Enter an answer for every part.';
+    $('feedback').className = 'feedback wrong';
+    return;
+  }
   locked = true;
   let item = round[index];
-  let ok = matchesAnswer(rawVal, item.a);
+  const { correct, results } = checkAnswer(values, item);
+  let ok = correct;
+  const partSummary = item.parts && item.parts.length
+    ? ' ' + item.parts.map((part, i) => `${part.label.toUpperCase()} ${results[i] ? '✓' : '✗'}`).join(' · ')
+    : '';
 
   userRoundHistory.push({
     item,
-    userAnswer: rawVal,
+    userAnswer: values.join(' / '),
     isCorrect: ok
   });
 
   if (ok) {
     score++;
     streak++;
-    $('feedback').textContent = `ON THE MONEY. ${item.fact}`;
+    $('feedback').textContent = `ON THE MONEY. ${item.fact}${partSummary}`;
     $('feedback').className = 'feedback correct';
   } else {
     streak = 0;
-    $('feedback').textContent = `NOT QUITE. ${item.fact}`;
+    $('feedback').textContent = `NOT QUITE. ${item.fact}${partSummary}`;
     $('feedback').className = 'feedback wrong';
   }
 
   $('score').textContent = String(score).padStart(2, '0');
   $('streak').textContent = `${streak} STREAK`;
   $('answer').disabled = true;
+  document.querySelectorAll('#extraAnswers input').forEach(input => { input.disabled = true; });
   $('submitBtn').disabled = true;
   $('progress').style.width = `${((index + 1) / 15) * 100}%`;
 
@@ -1493,6 +1893,9 @@ $('startBtn')?.addEventListener('click', begin);
 $('replayBtn')?.addEventListener('click', begin);
 $('submitBtn')?.addEventListener('click', submit);
 $('answer')?.addEventListener('keydown', e => {
+  if (e.key === 'Enter') submit();
+});
+$('extraAnswers')?.addEventListener('keydown', e => {
   if (e.key === 'Enter') submit();
 });
 

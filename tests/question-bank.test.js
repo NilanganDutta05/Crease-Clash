@@ -132,3 +132,24 @@ test('no two questions share the same text, so the seen pool keys stay unique', 
 
   assert.deepEqual(duplicates, []);
 });
+
+test('multi-part questions expose one labelled answer set per input', () => {
+  const withParts = questionBank.filter(question => Array.isArray(question.parts) && question.parts.length);
+
+  assert.ok(withParts.length >= 2, 'at least some questions should have per-part answers');
+  for (const question of withParts) {
+    assert.ok(question.parts.length >= 2);
+    for (const part of question.parts) {
+      assert.equal(typeof part.label, 'string');
+      assert.ok(part.label.length > 0);
+      assert.ok(Array.isArray(part.answers) && part.answers.length > 0);
+    }
+  }
+
+  const mishra = questionBank.find(question => question.q.includes('only bowler to have taken three hat-tricks'));
+  assert.ok(mishra);
+  assert.equal(mishra.parts.length, 4);
+  assert.equal(mishra.parts[1].answers[0], 'delhi daredevils');
+  assert.equal(mishra.parts[2].answers[0], 'sunrisers hyderabad');
+  assert.ok(!mishra.a.includes('mi'));
+});

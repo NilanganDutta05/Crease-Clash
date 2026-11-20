@@ -21,14 +21,24 @@ def format_question(q):
     
     # Format answer array
     a_str = ', '.join([f"'{esc(ans)}'" for ans in q['a']])
-    
+
+    # Optional per-entity answers for questions that ask for several things.
+    parts = q.get('parts') or []
+    parts_str = ''
+    if parts:
+        entries = []
+        for part in parts:
+            part_answers = ', '.join([f"'{esc(ans)}'" for ans in part['answers']])
+            entries.append("{\n        label: '%s',\n        answers: [%s]\n      }" % (esc(part['label']), part_answers))
+        parts_str = ",\n    parts: [\n      " + ",\n      ".join(entries) + "\n    ]"
+
     return f"""  {{
     cat: '{esc(q['cat'])}',
     q: '{esc(q['q'])}',
     a: [{a_str}],
     fact: '{esc(q['fact'])}',
     why: '{esc(q['why'])}',
-    factCheck: '{esc(q['factCheck'])}'
+    factCheck: '{esc(q['factCheck'])}'{parts_str}
   }}"""
 
 # Generate content for each file
