@@ -1,6 +1,8 @@
-// Public Firebase web config, committed with the site so online multiplayer
-// works after deployment. Firebase web API keys are public by design; restrict
-// this key to your GitHub Pages domain in Google Cloud API key settings.
+// Public / Tracked Firebase configuration.
+// This file deliberately contains a placeholder API key. The real web config
+// is injected at deploy time by .github/workflows/pages.yml from the
+// FIREBASE_WEB_CONFIG repository secret. For local development, put your
+// config in the gitignored firebase-config.local.js; it overrides this file.
 let config = {
   apiKey: "AIzaSy_HASHED_PLACEHOLDER_KEY_NOT_REAL",
   authDomain: "deep-play-cric.firebaseapp.com",
@@ -9,7 +11,6 @@ let config = {
 };
 
 try {
-  // A local, gitignored file can override the config for development.
   const local = await import('./firebase-config.local.js');
   if (local?.firebaseConfig) {
     config = local.firebaseConfig;
