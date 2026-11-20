@@ -10,11 +10,42 @@ service cloud.firestore {
         get(/databases/$(database)/documents/rooms/$(roomId)).data.playerIds;
     }
 
+    // The host publishes the round once, when the match starts. Every client
+    // reads these questions, so the shape is checked here rather than trusted:
+    // a malformed entry would throw while a client renders or scores it.
+    function validQuestion(question) {
+      return question is map
+        && 'cat' in question
+        && question.cat is string
+        && 'q' in question
+        && question.q is string
+        && question.q.size() > 0
+        && 'a' in question
+        && question.a is list
+        && question.a.size() >= 1
+        && question.a[0] is string
+        && 'fact' in question
+        && question.fact is string;
+    }
+
+    // Firestore rules cap expression evaluations at 1000 per request and
+    // cannot iterate a list. Checking the length plus a few sample positions
+    // rejects truncated/garbage rounds; the clients also guard each field.
+    function validQuestions(questions) {
+      return questions is list
+        && questions.size() == 15
+        && validQuestion(questions[0])
+        && validQuestion(questions[7])
+        && validQuestion(questions[14]);
+    }
+
     match /rooms/{roomId} {
       allow create: if signedIn()
         && request.resource.data.host == request.auth.uid
         && request.resource.data.playerIds == [request.auth.uid]
-        && request.resource.data.status == 'waiting';
+        && request.resource.data.status == 'waiting'
+        && (!('questions' in request.resource.data)
+            || request.resource.data.questions == []);
       // Room creation checks whether a randomly generated code is already in
       // use. Let signed-in players read a missing room, while keeping existing
       // rooms limited to their players (or joiners while waiting).
@@ -27,10 +58,11 @@ service cloud.firestore {
         (request.auth.uid == resource.data.host
           && resource.data.status == 'waiting'
           && request.resource.data.status == 'playing'
-          && resource.data.playerIds.size() >= 2
-          && resource.data.playerIds.size() <= 8
+          && request.resource.data.playerIds.size() >= 2
+          && request.resource.data.playerIds.size() <= 8
           && request.resource.data.playerIds == resource.data.playerIds
-          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'questions']))
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'questions'])
+          && validQuestions(request.resource.data.questions))
         || (resource.data.status == 'waiting'
           && resource.data.playerIds.size() < 8
           && request.resource.data.playerIds.size() == resource.data.playerIds.size() + 1
@@ -44,7 +76,27 @@ service cloud.firestore {
 
     match /rooms/{roomId}/players/{playerId} {
       allow read: if isPlayer(roomId);
-      allow create, update: if isPlayer(roomId) && request.auth.uid == playerId;
+      // A score is earned by answering, so a player document may only ever
+      // advance one question at a time and gain at most one point per
+      // question, and never more points than questions answered. The name is
+      // fixed when the player joins.
+      allow create: if isPlayer(roomId)
+        && request.auth.uid == playerId
+        && request.resource.data.keys().hasOnly(['name', 'score', 'index', 'finished'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 18
+        && request.resource.data.score == 0
+        && request.resource.data.index == 0
+        && request.resource.data.finished == false;
+      allow update: if isPlayer(roomId)
+        && request.auth.uid == playerId
+        && resource.data.keys().hasOnly(['name', 'score', 'index', 'finished'])
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['score', 'index', 'finished'])
+        && request.resource.data.index == resource.data.index + 1
+        && request.resource.data.score in [resource.data.score, resource.data.score + 1]
+        && request.resource.data.score <= request.resource.data.index
+        && request.resource.data.finished == (request.resource.data.index == 15);
       allow delete: if isPlayer(roomId) && request.auth.uid == playerId;
     }
   }
