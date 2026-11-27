@@ -3004,7 +3004,7 @@ let userRoundHistory = []; // Stores answers and metadata for the post-round Stu
 
 const poolStatus = $('questionPoolStatus');
 if (poolStatus) {
-  poolStatus.textContent = `${bank.length} CURATED IPL QUESTIONS · PROSE CASE-STUDIES`;
+  poolStatus.textContent = `${bank.length} IPL QUESTIONS · 2008–2026 · PROSE CASE-STUDIES`;
 }
 
 // Normalizer: cleans accents, lowercases, strips special characters, collapses spaces
