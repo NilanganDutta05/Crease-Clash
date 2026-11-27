@@ -3000,7 +3000,7 @@ bank.push(...historyQuestions);
 window.questionBankReady = Promise.resolve(bank);
 
 const $ = id => document.getElementById(id);
-let round = [], index = 0, score = 0, streak = 0, locked = false;
+let round = [], index = 0, score = 0, streak = 0, locked = false, advanceTimer = null;
 let userRoundHistory = []; // Stores answers and metadata for the post-round Study Mode
 
 const poolStatus = $('questionPoolStatus');
@@ -3049,6 +3049,7 @@ window.rememberFootballQuestions = rememberQuestions;
 
 async function begin() {
   playCue('start');
+  if (advanceTimer) { clearTimeout(advanceTimer); advanceTimer = null; }
   const button = $('startBtn');
   if (button) button.disabled = true;
   await window.questionBankReady;
@@ -3194,7 +3195,8 @@ function submit() {
   $('submitBtn').disabled = true;
   $('progress').style.width = `${((index + 1) / 15) * 100}%`;
 
-  setTimeout(() => {
+  advanceTimer = setTimeout(() => {
+    advanceTimer = null;
     index++;
     if (index === 15) finish();
     else draw();
@@ -3313,6 +3315,11 @@ window.renderStudyMode = renderStudyMode;
 
 $('startBtn')?.addEventListener('click', begin);
 $('replayBtn')?.addEventListener('click', begin);
+$('quizBack')?.addEventListener('click', () => {
+  if (advanceTimer) { clearTimeout(advanceTimer); advanceTimer = null; }
+  locked = false;
+  show('intro');
+});
 $('submitBtn')?.addEventListener('click', submit);
 $('answer')?.addEventListener('keydown', e => {
   if (e.key === 'Enter') submit();
