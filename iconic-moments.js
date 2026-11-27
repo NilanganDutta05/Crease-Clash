@@ -456,7 +456,7 @@ export const iconicQuestions = [
   },
   {
     cat: 'IPL ICONIC MOMENTS',
-    q: 'Nine days after his IPL debut, the same teenage opener hammered a century against Gujarat Titans at Jaipur, reaching three figures in only 35 balls. At 14 years and 32 days he became the youngest centurion in the competition\'s history, and his eleven sixes equalled an Indian record. Reconstruct the innings.',
+    q: 'Nine days after his IPL debut, the same teenage opener hammered a century at Jaipur against the side that finished third in the 2025 league, reaching three figures in only 35 balls. At 14 years and 32 days he became the youngest centurion in the competition\'s history, and his eleven sixes equalled an Indian record. Reconstruct the innings: identify the centurion, the opposition, the number of balls he faced and the sixes he hit.',
     a: ['- century-maker: vaibhav sooryavanshi - opponent: gujarat titans - balls faced: 38 - sixes hit: 11', 'gujarat titans', 'vaibhav sooryavanshi', 'opponent', 'sixes'],
     fact: '- Century-maker: Vaibhav Sooryavanshi - Opponent: Gujarat Titans - Balls faced: 38 - Sixes hit: 11.',
     why: 'On 28 April 2025, Vaibhav Sooryavanshi scored 101 off 38 balls against Gujarat Titans at Sawai Mansingh Stadium, reaching his hundred in 35 balls. That was the second-fastest IPL century by balls faced, behind Chris Gayle\'s 30-ball effort, and the fastest by an Indian. His 11 sixes equalled Murali Vijay\'s record for most sixes in an IPL innings by an Indian, and he was Player of the Match in Rajasthan\'s eight-wicket win.',
@@ -840,7 +840,7 @@ export const iconicQuestions = [
   },
   {
     cat: 'IPL ICONIC MOMENTS',
-    q: 'On 28 April 2025 at Jaipur, a teenager who had made his IPL debut only nine days earlier walked in against Gujarat Titans and reached a century in 35 deliveries. He finished on 101 from 38 balls as his side chased 209/4 with 25 balls to spare. Identify the centurion, his franchise and the opposing team.',
+    q: 'On 28 April 2025 at Jaipur, a teenager who had made his IPL debut only nine days earlier walked in against the side that finished third in the league and reached a century in 35 deliveries. He finished on 101 from 38 balls as his side chased 209/4 with 25 balls to spare. Identify the centurion, his franchise and the opposing team.',
     a: ['vaibhav sooryavanshi', 'rajasthan royals', 'gujarat titans'],
     fact: 'Vaibhav Sooryavanshi of Rajasthan Royals scored 101 against Gujarat Titans at Jaipur on 28 April 2025.',
     why: 'Sooryavanshi\'s 101 off 38 balls powered Rajasthan to 212/2 in 15.5 overs, breaking Manish Pandey\'s long-standing mark as the youngest IPL centurion. He had debuted against Lucknow Super Giants at the same ground on 19 April.',
@@ -940,7 +940,7 @@ export const iconicQuestions = [
   },
   {
     cat: 'IPL ICONIC MOMENTS',
-    q: 'A Mumbai Indians middle-order batsman scored his first IPL century in 2026 against Gujarat Titans at Ahmedabad. His unbeaten innings helped his side post 224/4 and win by 99 runs, and he was named Player of the Match. Identify the centurion and the opposition.',
+    q: 'A Mumbai Indians middle-order batsman scored his first IPL century in 2026 against the team that finished runners-up, at Ahmedabad. His unbeaten innings helped his side post 224/4 and win by 99 runs, and he was named Player of the Match. Identify the centurion and the opposition.',
     a: ['tilak varma', 'gujarat titans'],
     fact: 'Tilak Varma, against Gujarat Titans.',
     why: 'Tilak Varma\'s maiden IPL hundred anchored Mumbai\'s 224/4; Gujarat were bowled out or restricted well short, handing Mumbai a 99-run win at the Narendra Modi Stadium.',
@@ -1040,7 +1040,7 @@ export const iconicQuestions = [
   },
   {
     cat: 'IPL ICONIC MOMENTS',
-    q: 'A 2025 league match at the Sawai Mansingh Stadium saw Mumbai Indians post 217/2 and then bowl Rajasthan Royals out for 117. The margin was exactly 100 runs, and an opener\'s 61 off 38 balls earned Player of the Match. Name the two franchises and the Player of the Match.',
+    q: 'A 2025 league match at the Sawai Mansingh Stadium saw a five-time champion side from Mumbai post 217/2 and then bowl a Jaipur-based side out for 117. The margin was exactly 100 runs, and an opener\'s 61 off 38 balls earned Player of the Match. Name the two franchises and the Player of the Match.',
     a: ['mumbai indians', 'rajasthan royals', 'ryan rickelton'],
     fact: 'Mumbai Indians beat Rajasthan Royals by 100 runs at Jaipur in 2025, with Ryan Rickelton named Player of the Match.',
     why: 'Rickelton\'s 61 helped Mumbai reach 217/2, and a disciplined bowling display, led by Karn Sharma\'s 3/23, skittled Rajasthan for 117 on 1 May 2025.',
@@ -1072,7 +1072,7 @@ export const iconicQuestions = [
   },
   {
     cat: 'IPL ICONIC MOMENTS',
-    q: 'Nine days before smashing the youngest IPL century on record, a fourteen-year-old made his tournament debut at the same Jaipur ground. He faced Lucknow Super Giants in a two-run defeat and was already the youngest player ever bought at auction. Identify the debutant and the opposition.',
+    q: 'Nine days before smashing the youngest IPL century on record, a fourteen-year-old made his tournament debut at the same Jaipur ground. He faced the side that finished seventh in the 2025 table in a two-run defeat and was already the youngest player ever bought at auction. Identify the debutant and the opposition.',
     a: ['vaibhav sooryavanshi', 'lucknow super giants'],
     fact: 'Vaibhav Sooryavanshi; Lucknow Super Giants.',
     why: 'Sooryavanshi debuted for Rajasthan Royals against Lucknow Super Giants on 19 April 2025 at the Sawai Mansingh Stadium; Rajasthan lost by two runs despite Yashasvi Jaiswal\'s 74.',
@@ -1088,7 +1088,7 @@ export const iconicQuestions = [
   },
   {
     cat: 'IPL ICONIC MOMENTS',
-    q: 'After the 2025 suspension, the playoff fixtures were completely reassigned: the first two knockout games went to one Punjab venue and the last two to a stadium in Ahmedabad. The original plan had placed the first pair in Hyderabad and the second pair in Kolkata. Identify both reassignments.',
+    q: 'After the 2025 suspension, the playoff fixtures were completely reassigned: the first two knockout games went to a venue in the Punjab hills and the last two to the city that hosts the world\'s largest cricket stadium. The original plan had placed the first pair in the southern city that staged India\'s 2019 World Cup semi-final and the second pair at the ground where the 2013 and 2015 finals were played. Identify both reassignments.',
     a: ['mullanpur', 'ahmedabad', 'narendra modi stadium'],
     fact: 'The 2025 playoffs were reassigned from Hyderabad to Mullanpur for Qualifier 1 and the Eliminator, and from Kolkata to Ahmedabad for Qualifier 2 and the final.',
     why: 'The revised schedule announced on 20 May 2025 moved Qualifier 1 and the Eliminator to Mullanpur on 29 and 30 May, and Qualifier 2 and the final to Ahmedabad on 1 and 3 June.',
@@ -1102,4 +1102,4 @@ export const iconicQuestions = [
     why: 'The 2026 final at the Narendra Modi Stadium featured Kailash Kher, a laser light show and fireworks during the innings break. RCB went on to beat Gujarat Titans by five wickets.',
     factCheck: 'By contrast, the 2025 final\'s closing ceremony was held before the match began, with a musical tribute that reflected the sombre mood following the season\'s suspension.'
   }
-];;;;;;;;;;
+];;;;;;;;;;;

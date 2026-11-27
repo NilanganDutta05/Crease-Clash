@@ -41,7 +41,7 @@ If you keep **Deploy from a branch** instead, the workflow does not run: the com
 
 ## Add questions
 
-The source of truth is `IPL_MASTER_QUESTION_BANK.md`. Each entry needs a prose question, an `**Answer:**`, a `**Why:**`, and an `**Additional fact check:**` block; an optional `**Accepted:**` block lists the short answers a player can type (the answer box holds 60 characters). Answers written as labelled lines in the `**Answer:**` block become per-entity inputs in the game; a question scores only when every part is correct. Short keyword phrases from long answers, such as `wicket maiden` or `hat trick`, are also accepted. To rebuild the JavaScript bank from the markdown, run:
+The source of truth is `IPL_MASTER_QUESTION_BANK.md`. Each entry needs a prose question, an `**Answer:**`, a `**Why:**`, and an `**Additional fact check:**` block; an optional `**Accepted:**` block lists the short answers a player can type (the answer box holds 60 characters). Answers written as labelled lines in the `**Answer:**` block become per-entity inputs in the game; a question scores only when every part is correct. Short keyword phrases from long answers, such as `wicket maiden` or `hat trick`, are also accepted. Prompts should hide the answer: never name the entity being asked for or state the exact answer value in the question text — use indirect clues instead. To rebuild the JavaScript bank from the markdown, run:
 
 ```powershell
 python parse_questions_v3.py

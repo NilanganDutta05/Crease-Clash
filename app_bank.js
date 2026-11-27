@@ -1223,7 +1223,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
-    q: 'Two specialised 2025 awards went to players from different ends of the same tournament. The most sixes came from a West Indian wicketkeeper-batter at Lucknow Super Giants, while the most dot balls were bowled by a Gujarat Titans pacer who had previously played for RCB. Identify both award winners and their 2025 franchises.',
+    q: 'Two specialised 2025 awards went to players from different ends of the same tournament table. The most sixes came from a West Indian wicketkeeper-batter at a franchise based in Lucknow, while the most dot balls were bowled by a pacer who had previously played for RCB and now turned out for the side that finished third in the league. Identify both award winners and their 2025 franchises.',
     a: ['- most sixes: nicholas pooran - his franchise: lucknow super giants - most dot balls: mohammed siraj - his 2025 franchise: gujarat titans', 'nicholas pooran', 'mohammed siraj', 'gujarat titans', 'lucknow super giants', 'most', 'his'],
     fact: '- Most sixes: Nicholas Pooran - His franchise: Lucknow Super Giants - Most dot balls: Mohammed Siraj - His 2025 franchise: Gujarat Titans.',
     why: 'Nicholas Pooran won the most-sixes award for Lucknow Super Giants, having been retained for ₹21 crore before the auction. Mohammed Siraj won the most-dot-balls award after moving from Royal Challengers Bengaluru to Gujarat Titans for the 2025 season. Each award carried ₹10 lakh and a trophy.',
@@ -1249,7 +1249,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
-    q: 'The 2025 awards night also recognised a spectacular fielder, a venue and a team\'s behaviour. The catch of the season went to a Sri Lankan all-rounder at Sunrisers Hyderabad, the best pitch award and its ₹50 lakh prize went to a Delhi ground, and the fair-play award went to a five-time champion side that finished last. Name all three.',
+    q: 'The 2025 awards night also recognised a spectacular fielder, a venue and a team\'s behaviour. The catch of the season went to a Sri Lankan all-rounder with the franchise that finished sixth, the best pitch award and its ₹50 lakh prize went to a ground in the national capital, and the fair-play award went to a five-time champion side that finished bottom. Name all three winners.',
     a: ['- catch of the season: kamindu mendis - his franchise: sunrisers hyderabad - best pitch: arun jaitley cricket stadium - fair play team: chennai super kings', 'chennai super kings', 'sunrisers hyderabad', 'arun jaitley', 'kamindu mendis', 'his', 'best', 'arun jaitley cricket stadium'],
     fact: '- Catch of the season: Kamindu Mendis - His franchise: Sunrisers Hyderabad - Best pitch: Arun Jaitley Cricket Stadium - Fair play team: Chennai Super Kings.',
     why: 'Kamindu Mendis of Sunrisers Hyderabad won the 2025 catch-of-the-season award. Arun Jaitley Cricket Stadium in Delhi won the best-pitch prize of ₹50 lakh, the largest single award of the night. Chennai Super Kings took the team fair-play award despite finishing tenth on the table.',
@@ -1725,7 +1725,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
-    q: 'The 2025 edition was interrupted after about two-thirds of the league matches, with the remaining fixtures postponed and later compressed into a second window beginning on 17 May. Only six venues were used after the restart, and all four playoff matches were reassigned. The championship match ultimately took place on 3 June, just a week before another major ICC final. State the original and revised dates of the final, and the two venues that hosted the rescheduled playoffs.',
+    q: 'The 2025 edition was interrupted after about two-thirds of the league matches, with the remaining fixtures postponed and later compressed into a second window beginning on 17 May. Only six venues were used after the restart, and all four playoff matches were reassigned. The championship match ultimately took place early in the following month, just a week before the World Test Championship final. State the original date and the revised date of the final, and how the rescheduled playoffs were split between two venues.',
     a: ['25 may', '3 june', 'mullanpur', 'ahmedabad'],
     fact: 'The final was moved from 25 May 2025 to 3 June 2025, with the rescheduled playoffs split between Mullanpur and the Narendra Modi Stadium in Ahmedabad.',
     why: 'The league was suspended on 9 May and resumed on 17 May at six grounds. Qualifier 1 and the Eliminator were moved to the Maharaja Yadavindra Singh Stadium at Mullanpur (29–30 May), while Qualifier 2 and the final went to Ahmedabad (1 and 3 June).',
@@ -1741,7 +1741,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
-    q: 'A Gujarat Titans opener topped the 2025 run charts with 759 runs, comfortably ahead of the league\'s other leading batsmen. Unusually, he also collected the Emerging Player award and the most-fours prize in the same season. His prolific campaign included an eighty in the Eliminator and a fighting knock in a losing cause against the table-toppers. Name the batsman and his franchise.',
+    q: 'An opener for the side that finished third in the 2025 league topped the run charts with 759 runs, comfortably ahead of the tournament\'s other leading batsmen. Unusually, he also collected the Emerging Player award and the most-fours prize in the same season. His prolific campaign included an eighty in the Eliminator and a fighting knock in a losing cause against the side that finished second. Identify the batsman and his franchise.',
     a: ['sai sudharsan', 'gujarat titans'],
     fact: 'Sai Sudharsan of Gujarat Titans.',
     why: 'Sudharsan\'s 759 runs were the most in IPL 2025, and he added the Emerging Player and most-fours honours to his Orange Cap. His 80 against Mumbai Indians in the Eliminator came in a 20-run defeat.',
@@ -1749,7 +1749,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
-    q: 'The 2026 Orange Cap went to a Rajasthan Royals batsman who also won the MVP, Emerging Player and most-sixes awards in the same season. He amassed 776 runs, comfortably ahead of Shubman Gill\'s 732, and collected a car for the highest strike-rate prize. Name the player and the franchise.',
+    q: 'The 2026 Orange Cap went to a batsman from the side that finished fourth in the league, a player who also won the MVP, Emerging Player and most-sixes awards in the same season. He amassed more than 750 runs, comfortably ahead of the next-best batsman, and collected a car for the highest strike-rate prize. Name the player and the franchise.',
     a: ['vaibhav sooryavanshi', 'rajasthan royals'],
     fact: 'Vaibhav Sooryavanshi of Rajasthan Royals.',
     why: 'Sooryavanshi led all batsmen with 776 runs and swept the Orange Cap, Most Valuable Player, Emerging Player, most sixes and highest strike-rate honours in 2026.',
@@ -1893,7 +1893,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
-    q: 'Chennai Super Kings had built a reputation as the IPL\'s most disciplined side, winning the Fair Play Award repeatedly under MS Dhoni. In 2025, they added another such award despite finishing last, while the 2026 honour went to a franchise that had just lost the final. Identify the two winners.',
+    q: 'A much-fancied southern franchise had built a reputation as the IPL\'s most disciplined side, winning the Fair Play Award repeatedly under its long-serving captain. In 2025, it added another such award despite finishing last, while the 2026 honour went to a side that had just lost the final. Identify the two winners.',
     a: ['chennai super kings', 'punjab kings'],
     fact: 'Chennai Super Kings won the 2025 Fair Play Award and Punjab Kings won it in 2026.',
     why: 'CSK\'s discipline earned them the 2025 Fair Play prize even though they finished tenth. Punjab Kings won the equivalent award in 2026, the year they reached the final as runners-up.',
@@ -1901,7 +1901,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
-    q: 'The most-dot-balls prize was won in both 2025 and 2026 by the same fast bowler, though the franchises he represented in those seasons were listed differently in the awards tables. He was with Gujarat Titans in both years and also ranked second on the 2026 Purple Cap list through his Bengaluru teammate. Identify the bowler and the franchise named alongside him for the dot-ball award.',
+    q: 'The most-dot-balls prize was won in both 2025 and 2026 by the same fast bowler, though the franchises listed in the two awards tables were subtly different. He was with the side that finished fourth in 2026 in both years and also ranked second on that season\'s Purple Cap list through his Bengaluru teammate. Identify the bowler and the franchise.',
     a: ['mohammed siraj', 'gujarat titans'],
     fact: 'Mohammed Siraj; Gujarat Titans.',
     why: 'Siraj won the most-dot-balls award in 2025 and again in 2026, both times credited to Gujarat Titans in the official awards list. His control at the death and in the powerplay underpinned both seasons.',
@@ -1999,7 +1999,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'In the early seasons of the tournament, parity among the franchises prevented any team from dominating back-to-back editions: Rajasthan Royals won in 2008, Deccan Chargers in 2009, and Chennai Super Kings in 2010. The 2011 season, which saw the tournament expand to ten teams and introduce a playoff system featuring Qualifiers and an Eliminator to replace traditional semi-finals, culminated with the first team in IPL history to successfully retain the championship trophy. Identify the franchise, the captain who led them, the opening batsman who was awarded Player of the Match in the final, and the team they defeated in the title clash.',
+    q: 'In the early seasons of the tournament, parity among the franchises prevented any side from dominating back-to-back editions: the inaugural winners came from Jaipur, the 2009 champions were based in Hyderabad, and the 2010 title went to a side from Chennai. The 2011 season, which expanded the league to ten teams and introduced a playoff system featuring Qualifiers and an Eliminator, ended with that same southern side successfully defending its crown. Identify the franchise that completed the first successful title defence, its captain, the Player of the Match in the final, and the team it beat in the decider.',
     a: ['- franchise: chennai super kings', 'ms dhoni', 'murali vijay', 'chennai super kings', 'royal challengers bangalore', 'dhoni', 'defeated'],
     fact: '- Franchise: Chennai Super Kings.',
     why: 'CSK, having won their maiden title against Mumbai Indians in 2010 at Navi Mumbai, qualified for the 2011 final hosted at their home ground, the M.A. Chidambaram Stadium in Chennai, on May 28, 2011. Opening batsman Murali Vijay scored 95 off 52 balls, combining with Michael Hussey (63) in a record 159-run opening partnership to post 205/5. RCB were restricted to 147/8, making CSK the first franchise to successfully defend an IPL title.',
@@ -2129,7 +2129,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'After capturing championships in 2012 and 2014, Kolkata Knight Riders spent a full decade chasing their third title, reaching the final only once in 2021 where they lost to Chennai Super Kings in Dubai. Ahead of the 2024 season, franchise principal Shah Rukh Khan convinced their two-time championship-winning captain to return in the role of team mentor. Paired with head coach Chandrakant Pandit, the franchise completely revamped its approach, topped the league standings with 20 points, and steamrolled Sunrisers Hyderabad in the final at Chepauk by 8 wickets. Identify the franchise, their 2024 captain, and the mentor who engineered the triumph.',
+    q: 'After capturing championships in 2012 and 2014, a Kolkata-based franchise spent a full decade chasing a third title, reaching the final only once in 2021 where it lost to the defending champions in Dubai. Ahead of the 2024 season, the franchise\'s principal convinced its two-time championship-winning captain to return from a rival, with the man who had guided the side to both earlier titles installed as mentor. Identify the franchise, its 2024 captain and its mentor.',
     a: ['- franchise: kolkata knight riders', 'gautam gambhir', 'shreyas iyer', 'kolkata knight riders', 'mentor'],
     fact: '- Franchise: Kolkata Knight Riders.',
     why: 'Gautam Gambhir\'s tactical return as mentor transformed KKR: he promoted Sunil Narine to open, backed young fast bowlers Harshit Rana and Vaibhav Arora, and gave captain Shreyas Iyer tactical clarity. KKR bowled SRH out for 113 in the final—the lowest first-innings total in an IPL final—and chased it down in 10.3 overs.',
@@ -2565,7 +2565,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'The IPL Governing Council had publicly indicated that the tournament would grow from 74 matches to a larger figure in both 2026 and 2027, with a further increase to 94 games from 2028 once the old full double round-robin returned. When the 2026 fixtures were finally released in March, however, the league stage still contained the same number of games as the previous four editions. State the originally announced match count for 2026 and 2027, the figure actually retained for 2026, and the season from which 94 matches and the complete double round-robin were expected.',
+    q: 'The IPL Governing Council had publicly indicated that the tournament would grow from 74 matches to a larger figure in both 2026 and 2027, with a further increase from 2028 once the old format in which every side met each other twice returned. When the 2026 fixtures were finally released in March, however, the league stage still contained the same number of games as the previous four editions. State the originally announced match count for 2026 and 2027, the figure actually retained for 2026, and the season from which the fully expanded schedule was expected.',
     a: ['84 matches', '74 matches retained', '94 matches from 2028', 'full double round robin'],
     fact: '84 matches had been announced for 2026 and 2027, but 74 were retained in 2026; 94 matches with a full double round-robin were expected from 2028.',
     why: 'The expansion plan was reported well before the 2025 auction, with 2026 and 2027 earmarked for 84 matches. The complete double round-robin, in which every side plays each other twice, had been used until 2021 before the tournament adopted a group-based structure. In the event, the 2026 schedule released on 26 March kept 70 league games and four playoff games, the same as in 2022–2025.',
@@ -2835,7 +2835,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'At the inaugural franchise auction in January 2008, an Indian conglomerate paid US$111.9 million for the rights to a Mumbai team, edging out the US$111.6 million bid for a Bengaluru franchise by a slender margin. A third bidder secured the Jaipur franchise for just US$67 million — the cheapest entry in the league — and promptly won the first tournament. Name the Mumbai owner, the amount and the difference from the Bangalore price.',
+    q: 'At the inaugural franchise auction in January 2008, an Indian conglomerate paid a record amount for the rights to a Mumbai team, edging out the bid for a Bengaluru franchise by a slender margin. A third bidder secured the Jaipur franchise for a much smaller sum — the cheapest entry in the league — and promptly assembled the side that won the first tournament. Identify the Mumbai owners, the price they paid and how much more it was than the Bengaluru bid.',
     a: ['reliance industries', '111.9 million', '0.3 million', 'mumbai indians'],
     fact: 'Reliance Industries; US$111.',
     why: 'Reliance\'s bid was the highest of the eight founding franchises. Mumbai went on to win five IPL titles, the most by any club, while the $67 million Jaipur franchise — Emerging Media\'s Rajasthan Royals — won the inaugural season under Shane Warne.',
@@ -2851,7 +2851,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'The least expensive of the eight franchises sold in 2008 — bought by an emerging-media company for US$67 million — won the inaugural tournament that same year. Eighteen seasons later, in May 2026, it was sold to a consortium led by an Indian steel magnate and a vaccine businessman for US$1.65 billion, with the original owner retaining a small stake. Name the franchise, the two lead buyers and the sale price.',
+    q: 'The least expensive of the eight franchises sold in 2008 — bought by an emerging-media company for US$67 million — won the inaugural tournament that same year. Eighteen seasons later, in May 2026, it was sold to a consortium led by an Indian steel magnate and a vaccine businessman for a record sum, with the original owner retaining a minority stake. Identify the franchise, the two lead buyers and the 2026 valuation.',
     a: ['rajasthan royals', 'lakshmi mittal', 'adar poonawalla', '1.65 billion'],
     fact: 'Rajasthan Royals; Lakshmi Mittal and Adar Poonawalla; US$1.',
     why: 'Emerging Media bought the Jaipur franchise for $67 million in 2008, the lowest of the eight bids, and Shane Warne led it to the first IPL title. In May 2026 a consortium gave Lakshmi Mittal 75 per cent and Adar Poonawalla 18 per cent, with Manoj Badale retaining 7 per cent.',
@@ -2909,7 +2909,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'In 2023 a Bengaluru franchise paid ₹901 crore for a team in the fledgling women\'s league, a sum that was then the highest bid for a Women\'s Premier League franchise. Three years later, the same organisation achieved a unique double: its men\'s and women\'s sides both won their respective titles in the same calendar year. Name the franchise, the fee, the year of the women\'s-team purchase and the women\'s competition.',
+    q: 'In 2023 a Bengaluru franchise paid a record amount to buy a team in the fledgling women\'s competition, at the time the highest bid for any franchise in that league. Three years later, the same organisation achieved a unique double: its men\'s and women\'s sides both won their respective titles in the same calendar year. Name the organisation, the 2023 price, the year and the women\'s competition.',
     a: ['royal challengers bengaluru', '901 crore', '2023', 'women\'s premier league'],
     fact: 'Royal Challengers Bengaluru; ₹901 crore; 2023; Women\'s Premier League.',
     why: 'RCB acquired its WPL franchise in the 2023 auction for ₹901 crore (about US$110 million). In 2026, after the men won the IPL, the women\'s side also lifted the WPL trophy, making RCB the first organisation to win both in one year.',
@@ -2957,7 +2957,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'In 2026 a single franchise achieved a feat no other had managed: lifting both the men\'s Indian Premier League trophy and the Women\'s Premier League title in the same calendar year. The men\'s side sealed the double by beating Gujarat Titans by five wickets in the final at Ahmedabad. Which franchise achieved this, and which competition supplied the second trophy?',
+    q: 'In 2026 a single franchise achieved a feat no other had managed: lifting both the men\'s Indian Premier League trophy and the women\'s equivalent title in the same calendar year. The men\'s side sealed the double by beating the runners-up by five wickets in the final at Ahmedabad. Which franchise achieved this, and which competition did its women\'s side win?',
     a: ['royal challengers bengaluru', 'wpl', 'women\'s premier league'],
     fact: 'Royal Challengers Bengaluru; the Women\'s Premier League.',
     why: 'RCB\'s women\'s team won the 2026 WPL earlier in the year, and the men\'s team completed the double with their five-wicket final win over Gujarat Titans on 31 May.',

@@ -267,7 +267,7 @@ Marsh's performance in the 2008 IPL directly paved the way for his international
 
 ### Q14. Level 2 — The First Successful Championship Title Defence
 
-In the early seasons of the tournament, parity among the franchises prevented any team from dominating back-to-back editions: Rajasthan Royals won in 2008, Deccan Chargers in 2009, and Chennai Super Kings in 2010. The 2011 season, which saw the tournament expand to ten teams and introduce a playoff system featuring Qualifiers and an Eliminator to replace traditional semi-finals, culminated with the first team in IPL history to successfully retain the championship trophy. Identify the franchise, the captain who led them, the opening batsman who was awarded Player of the Match in the final, and the team they defeated in the title clash.
+In the early seasons of the tournament, parity among the franchises prevented any side from dominating back-to-back editions: the inaugural winners came from Jaipur, the 2009 champions were based in Hyderabad, and the 2010 title went to a side from Chennai. The 2011 season, which expanded the league to ten teams and introduced a playoff system featuring Qualifiers and an Eliminator, ended with that same southern side successfully defending its crown. Identify the franchise that completed the first successful title defence, its captain, the Player of the Match in the final, and the team it beat in the decider.
 
 **Answer:** 
 - Franchise: Chennai Super Kings.
@@ -336,7 +336,7 @@ Failure to take a Strategic Timeout within the designated mandatory over windows
 
 ### Q18. Level 4 — Regulatory Evolution: The Dawn of the Impact Player
 
-On March 31, 2023, the opening match of the 16th IPL season at the Narendra Modi Stadium in Ahmedabad between Gujarat Titans and Chennai Super Kings witnessed the single biggest tactical regulation change since the league's inception: the introduction of the "Impact Player" rule, allowing teams to name five substitutes on their team sheet and introduce one during any break in play to bat and bowl as a full playing XI member. During this opening match, a seam bowler from Maharashtra became the first Impact Player ever deployed in IPL history, brought on at the start of the second innings to replace a veteran Indian middle-order batsman. Identify the player who made history as the first Impact Player, the batsman he substituted, their franchise, and the opposing player who became the second Impact Player during the very same match.
+On March 31, 2023, the opening match of the 16th IPL season at the Narendra Modi Stadium in Ahmedabad brought together the previous season's two finalists and witnessed the single biggest tactical regulation change since the league's inception: the introduction of the "Impact Player" rule, allowing teams to name five substitutes on their matchday squad. One of the two sides sent a bowler out in the twelfth over in place of a senior middle-order batsman, and the opposition later made its own switch. Identify the first Impact Player, the batsman he replaced, his franchise, and the opposing second Impact Player.
 
 **Answer:** 
 - First Impact Player: Tushar Deshpande.
@@ -733,7 +733,7 @@ Mumbai Indians played Delhi Capitals four times in the 2020 season (two league g
 
 ### Q43. Level 3 — Franchise Histories: The Ten-Year Championship Drought Broken
 
-After capturing championships in 2012 and 2014, Kolkata Knight Riders spent a full decade chasing their third title, reaching the final only once in 2021 where they lost to Chennai Super Kings in Dubai. Ahead of the 2024 season, franchise principal Shah Rukh Khan convinced their two-time championship-winning captain to return in the role of team mentor. Paired with head coach Chandrakant Pandit, the franchise completely revamped its approach, topped the league standings with 20 points, and steamrolled Sunrisers Hyderabad in the final at Chepauk by 8 wickets. Identify the franchise, their 2024 captain, and the mentor who engineered the triumph.
+After capturing championships in 2012 and 2014, a Kolkata-based franchise spent a full decade chasing a third title, reaching the final only once in 2021 where it lost to the defending champions in Dubai. Ahead of the 2024 season, the franchise's principal convinced its two-time championship-winning captain to return from a rival, with the man who had guided the side to both earlier titles installed as mentor. Identify the franchise, its 2024 captain and its mentor.
 
 **Answer:** 
 - Franchise: Kolkata Knight Riders.
@@ -4431,7 +4431,7 @@ prasidh krishna
 
 ### Q272. Level 3 — Award: The Six-Hitter and the Dot-Ball Machine (Multi-Part)
 
-Two specialised 2025 awards went to players from different ends of the same tournament. The most sixes came from a West Indian wicketkeeper-batter at Lucknow Super Giants, while the most dot balls were bowled by a Gujarat Titans pacer who had previously played for RCB. Identify both award winners and their 2025 franchises.
+Two specialised 2025 awards went to players from different ends of the same tournament table. The most sixes came from a West Indian wicketkeeper-batter at a franchise based in Lucknow, while the most dot balls were bowled by a pacer who had previously played for RCB and now turned out for the side that finished third in the league. Identify both award winners and their 2025 franchises.
 
 **Answer:** 
 - Most sixes: Nicholas Pooran
@@ -4449,7 +4449,7 @@ Pooran's sixes came in a Lucknow side that finished seventh with 12 points, whil
 
 ### Q273. Level 4 — Award: The Catch, the Pitch and the Fair-Play Team (Multi-Part)
 
-The 2025 awards night also recognised a spectacular fielder, a venue and a team's behaviour. The catch of the season went to a Sri Lankan all-rounder at Sunrisers Hyderabad, the best pitch award and its ₹50 lakh prize went to a Delhi ground, and the fair-play award went to a five-time champion side that finished last. Name all three.
+The 2025 awards night also recognised a spectacular fielder, a venue and a team's behaviour. The catch of the season went to a Sri Lankan all-rounder with the franchise that finished sixth, the best pitch award and its ₹50 lakh prize went to a ground in the national capital, and the fair-play award went to a five-time champion side that finished bottom. Name all three winners.
 
 **Answer:** 
 - Catch of the season: Kamindu Mendis
@@ -4600,7 +4600,7 @@ vaibhav suryavanshi
 
 ### Q281. Level 4 — Century: 101 Off 38 at Fourteen (Multi-Part)
 
-Nine days after his IPL debut, the same teenage opener hammered a century against Gujarat Titans at Jaipur, reaching three figures in only 35 balls. At 14 years and 32 days he became the youngest centurion in the competition's history, and his eleven sixes equalled an Indian record. Reconstruct the innings.
+Nine days after his IPL debut, the same teenage opener hammered a century at Jaipur against the side that finished third in the 2025 league, reaching three figures in only 35 balls. At 14 years and 32 days he became the youngest centurion in the competition's history, and his eleven sixes equalled an Indian record. Reconstruct the innings: identify the centurion, the opposition, the number of balls he faced and the sixes he hit.
 
 **Answer:** 
 - Century-maker: Vaibhav Sooryavanshi
@@ -4742,7 +4742,7 @@ twice against other group
 
 ### Q288. Level 3 — Expansion: The Postponed Eighty-Four-Match Plan
 
-The IPL Governing Council had publicly indicated that the tournament would grow from 74 matches to a larger figure in both 2026 and 2027, with a further increase to 94 games from 2028 once the old full double round-robin returned. When the 2026 fixtures were finally released in March, however, the league stage still contained the same number of games as the previous four editions. State the originally announced match count for 2026 and 2027, the figure actually retained for 2026, and the season from which 94 matches and the complete double round-robin were expected.
+The IPL Governing Council had publicly indicated that the tournament would grow from 74 matches to a larger figure in both 2026 and 2027, with a further increase from 2028 once the old format in which every side met each other twice returned. When the 2026 fixtures were finally released in March, however, the league stage still contained the same number of games as the previous four editions. State the originally announced match count for 2026 and 2027, the figure actually retained for 2026, and the season from which the fully expanded schedule was expected.
 
 **Answer:** 
 84 matches had been announced for 2026 and 2027, but 74 were retained in 2026; 94 matches with a full double round-robin were expected from 2028.
@@ -5160,7 +5160,7 @@ first opener win since 2012
 
 ### Q308. Level 3 — Auction: The Twenty-Five-Crore Australian
 
-At the December 2025 auction in Abu Dhabi, an Australian all-rounder became the most expensive overseas player in IPL history when a Kolkata franchise paid ₹25.20 crore for him, making him also the third-most expensive player overall. That franchise made the most selections of any team at the auction, while a Punjab side made the fewest. Name the player, his franchise, his price and the franchises with the most and fewest picks.
+At the December 2025 auction in Abu Dhabi, an Australian all-rounder became the most expensive overseas player in IPL history when a franchise from Kolkata paid a record sum for him, making him also the third-most expensive player overall. That franchise made the most selections of any team at the auction, while a side from Punjab made the fewest. Identify the player, his franchise and the number of picks each of those two teams made.
 
 **Answer:** 
 Cameron Green went to Kolkata Knight Riders for ₹25.20 crore; Kolkata made 13 selections, the most, and Punjab Kings made 4, the fewest.
@@ -5204,7 +5204,7 @@ kartik sharma debut at guwahati
 
 ### Q310. Level 4 — Auction: The Abu Dhabi Ledger
 
-The 2026 mini auction was a one-day event held outside India, with a per-franchise purse of ₹125 crore and a long registration list that was progressively reduced before the bidding began. Seventy-seven players were sold across eleven rounds, while 173 men had been retained by the ten franchises before the retention deadline in mid-November 2025. Supply the auction date and city, the purse, the number of players sold and the number retained.
+The 2026 mini auction was a one-day event held outside India, with a per-franchise purse that was the largest the league had ever offered and a long registration list that was progressively reduced before the bidding began. Seventy-seven players were sold across eleven rounds, while 173 men had been retained by the ten franchises before the retention deadline. Identify the auction date, its venue, the purse per franchise, and the number of players sold and retained.
 
 **Answer:** 
 - Auction date: 16 December 2025
@@ -6713,7 +6713,7 @@ ms dhoni
 
 ### Q389. Level 3 — Auction Histories: The Twin Fourteen-Crore Uncapped Buys
 
-At the Abu Dhabi auction held ahead of the nineteenth edition, a franchise coming off a last-place finish made headlines by spending ₹14.20 crore apiece on two uncapped Indian players — a joint record for an uncapped cricketer in IPL auction history. One was a Uttar Pradesh all-rounder, the other a wicketkeeper-batter from Rajasthan. Identify the buying franchise and the two players.
+At the Abu Dhabi auction held ahead of the nineteenth edition, a franchise coming off a last-place finish made headlines by spending a record sum apiece on two uncapped Indian players — a joint record for an uncapped cricketer in IPL auction history. One was an Uttar Pradesh all-rounder, the other a wicketkeeper-batter from Rajasthan. Identify the buying franchise, both players and the price paid for each.
 
 **Answer:** 
 Chennai Super Kings bought Prashant Veer and Kartik Sharma, each for ₹14.20 crore.
@@ -6751,7 +6751,7 @@ Samson had been Rajasthan's leading run-scorer and captain; Curran had been part
 
 ### Q391. Level 4 — Retention Histories: The Four-Crore Captain Kept Twice
 
-A wicketkeeper who led his side to five IPL titles was retained for a modest ₹4 crore in two successive retention cycles, even after formally handing the armband to a younger top-order batsman. That younger leader then withdrew mid-season in 2025, prompting the veteran to resume charge for the rest of the campaign. Identify the wicketkeeper, his franchise, the retention amount and the younger captain.
+A wicketkeeper who led his side to five IPL titles was retained for a modest sum in two successive retention cycles, even after formally handing the armband to a younger top-order batsman. That younger leader then withdrew mid-season in 2025, prompting the veteran to resume charge for the rest of the campaign. Identify the wicketkeeper, his franchise, the retention price and the batsman who stepped down.
 
 **Answer:** 
 MS Dhoni; Chennai Super Kings; ₹4 crore; Ruturaj Gaikwad.
@@ -7093,7 +7093,7 @@ chennai super kings
 
 ### Q408. Level 4 — Franchise Histories: The 2008 Bid That Set the Benchmark
 
-At the inaugural franchise auction in January 2008, an Indian conglomerate paid US$111.9 million for the rights to a Mumbai team, edging out the US$111.6 million bid for a Bengaluru franchise by a slender margin. A third bidder secured the Jaipur franchise for just US$67 million — the cheapest entry in the league — and promptly won the first tournament. Name the Mumbai owner, the amount and the difference from the Bangalore price.
+At the inaugural franchise auction in January 2008, an Indian conglomerate paid a record amount for the rights to a Mumbai team, edging out the bid for a Bengaluru franchise by a slender margin. A third bidder secured the Jaipur franchise for a much smaller sum — the cheapest entry in the league — and promptly assembled the side that won the first tournament. Identify the Mumbai owners, the price they paid and how much more it was than the Bengaluru bid.
 
 **Answer:** 
 Reliance Industries; US$111.9 million; US$0.3 million more than Vijay Mallya's US$111.6 million for Bangalore.
@@ -7234,7 +7234,7 @@ It was the first IPL auction held in Saudi Arabia and the first mega auction sin
 
 ### Q415. Level 3 — Auction Histories: Two Records Set in One Afternoon
 
-In the marquee set at Jeddah, a Delhi wicketkeeper-batter who had led his franchise for six seasons was bought by Lucknow for ₹27 crore, overtaking a Mumbai-born batsman who had been sold to Punjab for ₹26.75 crore earlier that same day. The previous overall record had been set the previous winter when Kolkata paid ₹24.75 crore for an Australian left-arm quick. Name the two Indian record-breakers in the order their bids fell.
+In the marquee set at Jeddah, a Delhi wicketkeeper-batter who had led his franchise for six seasons was bought by the Lucknow-based side for a record price, overtaking a Mumbai-born batsman who had been sold to a Punjab franchise earlier that same day. The previous overall record had been set the previous winter when a Kolkata franchise paid for an Australian fast bowler. Identify the two Indian batters, their new franchises and the amounts they fetched.
 
 **Answer:** 
 Shreyas Iyer (₹26.75 crore, Punjab Kings) first, then Rishabh Pant (₹27 crore, Lucknow Super Giants).
@@ -7255,7 +7255,7 @@ rishabh pant
 
 ### Q416. Level 3 — Auction Histories: The Thirteen-Year-Old at One Point One Crore
 
-The youngest player ever sold at an IPL auction was a Bihar-born batter bought by Rajasthan for ₹1.1 crore at the 2025 mega auction, aged just thirteen. Twelve months later he won both the Orange Cap and the Most Valuable Player award with 776 runs, becoming the leading light of a new generation. Name the player and his franchise.
+The youngest player ever sold at an IPL auction was a schoolboy from Bihar bought by a Rajasthan-based franchise at the 2025 mega auction, aged just thirteen. Twelve months later he won both the Orange Cap and the Most Valuable Player award with a 700-plus run haul, becoming the leading light of a new generation. Name the player and his franchise.
 
 **Answer:** 
 Vaibhav Sooryavanshi; Rajasthan Royals.
@@ -7276,7 +7276,7 @@ rajasthan royals
 
 ### Q417. Level 4 — Auction Histories: The Right-to-Match That Cost Eighteen Crore
 
-A Punjab franchise entered the 2025 auction with only two retained players, which entitled it to Right-to-Match cards. When its home-grown left-arm fast bowler came up in the first marquee set, the franchise used a card to reclaim him for ₹18 crore — far above his previous salary. Name the bowler, the franchise and the mechanism used.
+A Punjab franchise entered the 2025 auction with only two retained players, which entitled it to a special mechanism allowing it to reclaim one of its own players. When its home-grown left-arm fast bowler came up in the first marquee set, the franchise used that mechanism to bring him back for ₹18 crore — far above his previous salary. Name the bowler, the franchise and the mechanism.
 
 **Answer:** 
 Arshdeep Singh; Punjab Kings; Right-to-Match (RTM) card.
@@ -7428,7 +7428,7 @@ The same trade window also sent Nitish Rana from Jaipur back to Delhi for ₹4.2
 
 ### Q425. Level 3 — Transfer Histories: Nitish Rana's Return to Delhi
 
-A former Kolkata captain was traded in November 2025 from Rajasthan to Delhi for ₹4.2 crore, then retained by his new franchise at exactly the same price for the 2026 season. The move reunited him with a head coach who had previously worked with him at another franchise. Name the player, his old and new teams and the trade value.
+A former Kolkata captain was traded in November 2025 from a Rajasthan-based side to a Delhi-based one for a fee that his new franchise then matched exactly in its 2026 retention list. The move reunited him with a head coach who had previously worked with him at another franchise. Name the player, his old and new teams and the trade value.
 
 **Answer:** 
 Nitish Rana; Rajasthan Royals to Delhi Capitals; ₹4.2 crore.
@@ -7470,7 +7470,7 @@ abu dhabi
 
 ### Q427. Level 3 — Ownership Histories: The Cheapest Franchise Becomes a Unicorn
 
-The least expensive of the eight franchises sold in 2008 — bought by an emerging-media company for US$67 million — won the inaugural tournament that same year. Eighteen seasons later, in May 2026, it was sold to a consortium led by an Indian steel magnate and a vaccine businessman for US$1.65 billion, with the original owner retaining a small stake. Name the franchise, the two lead buyers and the sale price.
+The least expensive of the eight franchises sold in 2008 — bought by an emerging-media company for US$67 million — won the inaugural tournament that same year. Eighteen seasons later, in May 2026, it was sold to a consortium led by an Indian steel magnate and a vaccine businessman for a record sum, with the original owner retaining a minority stake. Identify the franchise, the two lead buyers and the 2026 valuation.
 
 **Answer:** 
 Rajasthan Royals; Lakshmi Mittal and Adar Poonawalla; US$1.65 billion.
@@ -7591,7 +7591,7 @@ Raipur had earlier served as a secondary home for Delhi Daredevils until 2016, s
 
 ### Q433. Level 3 — Franchise Histories: The Nine-Hundred-Crore Women's Expansion
 
-In 2023 a Bengaluru franchise paid ₹901 crore for a team in the fledgling women's league, a sum that was then the highest bid for a Women's Premier League franchise. Three years later, the same organisation achieved a unique double: its men's and women's sides both won their respective titles in the same calendar year. Name the franchise, the fee, the year of the women's-team purchase and the women's competition.
+In 2023 a Bengaluru franchise paid a record amount to buy a team in the fledgling women's competition, at the time the highest bid for any franchise in that league. Three years later, the same organisation achieved a unique double: its men's and women's sides both won their respective titles in the same calendar year. Name the organisation, the 2023 price, the year and the women's competition.
 
 **Answer:** 
 Royal Challengers Bengaluru; ₹901 crore; 2023; Women's Premier League.
@@ -7869,7 +7869,7 @@ shreyas iyer
 
 ### Q447. Level 3 — Season: The League That Stopped in May and Returned in Two Phases
 
-The 2025 edition was interrupted after about two-thirds of the league matches, with the remaining fixtures postponed and later compressed into a second window beginning on 17 May. Only six venues were used after the restart, and all four playoff matches were reassigned. The championship match ultimately took place on 3 June, just a week before another major ICC final. State the original and revised dates of the final, and the two venues that hosted the rescheduled playoffs.
+The 2025 edition was interrupted after about two-thirds of the league matches, with the remaining fixtures postponed and later compressed into a second window beginning on 17 May. Only six venues were used after the restart, and all four playoff matches were reassigned. The championship match ultimately took place early in the following month, just a week before the World Test Championship final. State the original date and the revised date of the final, and how the rescheduled playoffs were split between two venues.
 
 **Answer:** 
 The final was moved from 25 May 2025 to 3 June 2025, with the rescheduled playoffs split between Mullanpur and the Narendra Modi Stadium in Ahmedabad.
@@ -7909,7 +7909,7 @@ suryakumar yadav
 
 ### Q449. Level 3 — Orange Cap: The 759-Run Season That Came With Three Extra Prizes
 
-A Gujarat Titans opener topped the 2025 run charts with 759 runs, comfortably ahead of the league's other leading batsmen. Unusually, he also collected the Emerging Player award and the most-fours prize in the same season. His prolific campaign included an eighty in the Eliminator and a fighting knock in a losing cause against the table-toppers. Name the batsman and his franchise.
+An opener for the side that finished third in the 2025 league topped the run charts with 759 runs, comfortably ahead of the tournament's other leading batsmen. Unusually, he also collected the Emerging Player award and the most-fours prize in the same season. His prolific campaign included an eighty in the Eliminator and a fighting knock in a losing cause against the side that finished second. Identify the batsman and his franchise.
 
 **Answer:** 
 Sai Sudharsan of Gujarat Titans.
@@ -7947,7 +7947,7 @@ mohammed siraj
 
 ### Q451. Level 3 — Century: The Fourteen-Year-Old Who Rewrote the Record Book
 
-On 28 April 2025 at Jaipur, a teenager who had made his IPL debut only nine days earlier walked in against Gujarat Titans and reached a century in 35 deliveries. He finished on 101 from 38 balls as his side chased 209/4 with 25 balls to spare. Identify the centurion, his franchise and the opposing team.
+On 28 April 2025 at Jaipur, a teenager who had made his IPL debut only nine days earlier walked in against the side that finished third in the league and reached a century in 35 deliveries. He finished on 101 from 38 balls as his side chased 209/4 with 25 balls to spare. Identify the centurion, his franchise and the opposing team.
 
 **Answer:** 
 Vaibhav Sooryavanshi of Rajasthan Royals scored 101 against Gujarat Titans at Jaipur on 28 April 2025.
@@ -8024,7 +8024,7 @@ virat kohli
 
 ### Q455. Level 3 — Championship: The First Dual-IPL-and-WPL Double
 
-In 2026 a single franchise achieved a feat no other had managed: lifting both the men's Indian Premier League trophy and the Women's Premier League title in the same calendar year. The men's side sealed the double by beating Gujarat Titans by five wickets in the final at Ahmedabad. Which franchise achieved this, and which competition supplied the second trophy?
+In 2026 a single franchise achieved a feat no other had managed: lifting both the men's Indian Premier League trophy and the women's equivalent title in the same calendar year. The men's side sealed the double by beating the runners-up by five wickets in the final at Ahmedabad. Which franchise achieved this, and which competition did its women's side win?
 
 **Answer:** 
 Royal Challengers Bengaluru; the Women's Premier League.
@@ -8104,7 +8104,7 @@ shubman gill
 
 ### Q459. Level 3 — Orange Cap: A Fifteen-Year-Old's Four-Trophy Sweep
 
-The 2026 Orange Cap went to a Rajasthan Royals batsman who also won the MVP, Emerging Player and most-sixes awards in the same season. He amassed 776 runs, comfortably ahead of Shubman Gill's 732, and collected a car for the highest strike-rate prize. Name the player and the franchise.
+The 2026 Orange Cap went to a batsman from the side that finished fourth in the league, a player who also won the MVP, Emerging Player and most-sixes awards in the same season. He amassed more than 750 runs, comfortably ahead of the next-best batsman, and collected a car for the highest strike-rate prize. Name the player and the franchise.
 
 **Answer:** 
 Vaibhav Sooryavanshi of Rajasthan Royals.
@@ -8176,7 +8176,7 @@ The game was played on 26 April 2026; the three-ball and one-ball Super Over inn
 
 ### Q463. Level 3 — Century: The Maiden Hundred That Rescued Mumbai
 
-A Mumbai Indians middle-order batsman scored his first IPL century in 2026 against Gujarat Titans at Ahmedabad. His unbeaten innings helped his side post 224/4 and win by 99 runs, and he was named Player of the Match. Identify the centurion and the opposition.
+A Mumbai Indians middle-order batsman scored his first IPL century in 2026 against the team that finished runners-up, at Ahmedabad. His unbeaten innings helped his side post 224/4 and win by 99 runs, and he was named Player of the Match. Identify the centurion and the opposition.
 
 **Answer:** 
 Tilak Varma, against Gujarat Titans.
@@ -8501,7 +8501,7 @@ vaibhav sooryavanshi
 
 ### Q480. Level 3 — Award: The Fair Play Flag That Changed Hands
 
-Chennai Super Kings had built a reputation as the IPL's most disciplined side, winning the Fair Play Award repeatedly under MS Dhoni. In 2025, they added another such award despite finishing last, while the 2026 honour went to a franchise that had just lost the final. Identify the two winners.
+A much-fancied southern franchise had built a reputation as the IPL's most disciplined side, winning the Fair Play Award repeatedly under its long-serving captain. In 2025, it added another such award despite finishing last, while the 2026 honour went to a side that had just lost the final. Identify the two winners.
 
 **Answer:** 
 Chennai Super Kings won the 2025 Fair Play Award and Punjab Kings won it in 2026.
@@ -8520,7 +8520,7 @@ punjab kings
 
 ### Q481. Level 3 — Award: The Dot-Ball King in Two Different Shirts
 
-The most-dot-balls prize was won in both 2025 and 2026 by the same fast bowler, though the franchises he represented in those seasons were listed differently in the awards tables. He was with Gujarat Titans in both years and also ranked second on the 2026 Purple Cap list through his Bengaluru teammate. Identify the bowler and the franchise named alongside him for the dot-ball award.
+The most-dot-balls prize was won in both 2025 and 2026 by the same fast bowler, though the franchises listed in the two awards tables were subtly different. He was with the side that finished fourth in 2026 in both years and also ranked second on that season's Purple Cap list through his Bengaluru teammate. Identify the bowler and the franchise.
 
 **Answer:** 
 Mohammed Siraj; Gujarat Titans.
@@ -8673,7 +8673,7 @@ Dharamshala had never hosted an IPL playoff before 2026, while Mullanpur had sta
 
 ### Q489. Level 3 — Match: The Hundred-Run Win in Jaipur
 
-A 2025 league match at the Sawai Mansingh Stadium saw Mumbai Indians post 217/2 and then bowl Rajasthan Royals out for 117. The margin was exactly 100 runs, and an opener's 61 off 38 balls earned Player of the Match. Name the two franchises and the Player of the Match.
+A 2025 league match at the Sawai Mansingh Stadium saw a five-time champion side from Mumbai post 217/2 and then bowl a Jaipur-based side out for 117. The margin was exactly 100 runs, and an opener's 61 off 38 balls earned Player of the Match. Name the two franchises and the Player of the Match.
 
 **Answer:** 
 Mumbai Indians beat Rajasthan Royals by 100 runs at Jaipur in 2025, with Ryan Rickelton named Player of the Match.
@@ -8767,7 +8767,7 @@ yashasvi jaiswal
 
 ### Q494. Level 3 — Moment: The Debut Nine Days Before the Century
 
-Nine days before smashing the youngest IPL century on record, a fourteen-year-old made his tournament debut at the same Jaipur ground. He faced Lucknow Super Giants in a two-run defeat and was already the youngest player ever bought at auction. Identify the debutant and the opposition.
+Nine days before smashing the youngest IPL century on record, a fourteen-year-old made his tournament debut at the same Jaipur ground. He faced the side that finished seventh in the 2025 table in a two-run defeat and was already the youngest player ever bought at auction. Identify the debutant and the opposition.
 
 **Answer:** 
 Vaibhav Sooryavanshi; Lucknow Super Giants.
@@ -8806,7 +8806,7 @@ world test championship final
 
 ### Q496. Level 3 — Match: The Two-Ground Playoff Map of 2025
 
-After the 2025 suspension, the playoff fixtures were completely reassigned: the first two knockout games went to one Punjab venue and the last two to a stadium in Ahmedabad. The original plan had placed the first pair in Hyderabad and the second pair in Kolkata. Identify both reassignments.
+After the 2025 suspension, the playoff fixtures were completely reassigned: the first two knockout games went to a venue in the Punjab hills and the last two to the city that hosts the world's largest cricket stadium. The original plan had placed the first pair in the southern city that staged India's 2019 World Cup semi-final and the second pair at the ground where the 2013 and 2015 finals were played. Identify both reassignments.
 
 **Answer:** 
 The 2025 playoffs were reassigned from Hyderabad to Mullanpur for Qualifier 1 and the Eliminator, and from Kolkata to Ahmedabad for Qualifier 2 and the final.

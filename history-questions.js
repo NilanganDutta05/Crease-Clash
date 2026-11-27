@@ -170,7 +170,7 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
-    q: 'At the December 2025 auction in Abu Dhabi, an Australian all-rounder became the most expensive overseas player in IPL history when a Kolkata franchise paid ₹25.20 crore for him, making him also the third-most expensive player overall. That franchise made the most selections of any team at the auction, while a Punjab side made the fewest. Name the player, his franchise, his price and the franchises with the most and fewest picks.',
+    q: 'At the December 2025 auction in Abu Dhabi, an Australian all-rounder became the most expensive overseas player in IPL history when a franchise from Kolkata paid a record sum for him, making him also the third-most expensive player overall. That franchise made the most selections of any team at the auction, while a side from Punjab made the fewest. Identify the player, his franchise and the number of picks each of those two teams made.',
     a: ['cameron green', 'kolkata knight riders', '25.20 crore', '13 selections by kkr', '4 selections by punjab kings'],
     fact: 'Cameron Green went to Kolkata Knight Riders for ₹25.',
     why: 'The 2026 auction was held on 16 December 2025 in Abu Dhabi. Cameron Green\'s ₹25.20 crore price made him the costliest overseas signing ever and third overall, behind the two ₹27 crore-class Indian buys of the 2025 auction. Kolkata Knight Riders used 13 of the 77 selections, the most of any franchise, while Punjab Kings used only four.',
@@ -186,7 +186,7 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
-    q: 'The 2026 mini auction was a one-day event held outside India, with a per-franchise purse of ₹125 crore and a long registration list that was progressively reduced before the bidding began. Seventy-seven players were sold across eleven rounds, while 173 men had been retained by the ten franchises before the retention deadline in mid-November 2025. Supply the auction date and city, the purse, the number of players sold and the number retained.',
+    q: 'The 2026 mini auction was a one-day event held outside India, with a per-franchise purse that was the largest the league had ever offered and a long registration list that was progressively reduced before the bidding began. Seventy-seven players were sold across eleven rounds, while 173 men had been retained by the ten franchises before the retention deadline. Identify the auction date, its venue, the purse per franchise, and the number of players sold and retained.',
     a: ['- auction date: 16 december 2025 - venue: abu dhabi - purse per franchise: ₹125 crore - players sold: 77 - players retained: 173', 'abu dhabi', 'december', 'venue', 'purse', 'players'],
     fact: '- Auction date: 16 December 2025 - Venue: Abu Dhabi - Purse per franchise: ₹125 crore - Players sold: 77 - Players retained: 173.',
     why: 'The auction took place on 16 December 2025 in Abu Dhabi, starting at 2:30 pm IST. Each franchise had a ₹125 crore purse and had submitted retention lists by 15 November 2025, retaining 173 players in total. Of 1,355 registered players, 369 were shortlisted and 156 featured in the auction; 77 were sold in eleven rounds and 79 went unsold, including Jonny Bairstow, Devon Conway, Jake Fraser-McGurk and Karn Sharma.',
@@ -320,7 +320,7 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
-    q: 'At the Abu Dhabi auction held ahead of the nineteenth edition, a franchise coming off a last-place finish made headlines by spending ₹14.20 crore apiece on two uncapped Indian players — a joint record for an uncapped cricketer in IPL auction history. One was a Uttar Pradesh all-rounder, the other a wicketkeeper-batter from Rajasthan. Identify the buying franchise and the two players.',
+    q: 'At the Abu Dhabi auction held ahead of the nineteenth edition, a franchise coming off a last-place finish made headlines by spending a record sum apiece on two uncapped Indian players — a joint record for an uncapped cricketer in IPL auction history. One was an Uttar Pradesh all-rounder, the other a wicketkeeper-batter from Rajasthan. Identify the buying franchise, both players and the price paid for each.',
     a: ['chennai super kings', 'prashant veer', 'kartik sharma', '14.20 crore'],
     fact: 'Chennai Super Kings bought Prashant Veer and Kartik Sharma, each for ₹14.',
     why: 'The 16 December 2025 auction saw CSK invest heavily in youth during their rebuild, with Veer and Kartik Sharma sharing the distinction of being the joint-most expensive uncapped players ever sold at an IPL auction.',
@@ -350,7 +350,7 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
-    q: 'A wicketkeeper who led his side to five IPL titles was retained for a modest ₹4 crore in two successive retention cycles, even after formally handing the armband to a younger top-order batsman. That younger leader then withdrew mid-season in 2025, prompting the veteran to resume charge for the rest of the campaign. Identify the wicketkeeper, his franchise, the retention amount and the younger captain.',
+    q: 'A wicketkeeper who led his side to five IPL titles was retained for a modest sum in two successive retention cycles, even after formally handing the armband to a younger top-order batsman. That younger leader then withdrew mid-season in 2025, prompting the veteran to resume charge for the rest of the campaign. Identify the wicketkeeper, his franchise, the retention price and the batsman who stepped down.',
     a: ['ms dhoni', 'chennai super kings', '4 crore', 'ruturaj gaikwad'],
     fact: 'MS Dhoni; Chennai Super Kings; ₹4 crore; Ruturaj Gaikwad.',
     why: 'CSK listed Dhoni at ₹4 crore before both the 2025 and 2026 seasons. Gaikwad was captain from 2024, but withdrew after five matches in 2025 and Dhoni resumed leadership for the remainder of that campaign.',
@@ -474,7 +474,7 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
-    q: 'In the marquee set at Jeddah, a Delhi wicketkeeper-batter who had led his franchise for six seasons was bought by Lucknow for ₹27 crore, overtaking a Mumbai-born batsman who had been sold to Punjab for ₹26.75 crore earlier that same day. The previous overall record had been set the previous winter when Kolkata paid ₹24.75 crore for an Australian left-arm quick. Name the two Indian record-breakers in the order their bids fell.',
+    q: 'In the marquee set at Jeddah, a Delhi wicketkeeper-batter who had led his franchise for six seasons was bought by the Lucknow-based side for a record price, overtaking a Mumbai-born batsman who had been sold to a Punjab franchise earlier that same day. The previous overall record had been set the previous winter when a Kolkata franchise paid for an Australian fast bowler. Identify the two Indian batters, their new franchises and the amounts they fetched.',
     a: ['shreyas iyer', 'rishabh pant', '27 crore', '26.75 crore'],
     fact: 'Shreyas Iyer (₹26.',
     why: 'Iyer\'s ₹26.75 crore was the first record of the day, but Pant\'s ₹27 crore bid later in the marquee round surpassed it by ₹25 lakh. Both prices dwarfed the previous high of ₹24.75 crore for Mitchell Starc in 2024.',
@@ -482,7 +482,7 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
-    q: 'The youngest player ever sold at an IPL auction was a Bihar-born batter bought by Rajasthan for ₹1.1 crore at the 2025 mega auction, aged just thirteen. Twelve months later he won both the Orange Cap and the Most Valuable Player award with 776 runs, becoming the leading light of a new generation. Name the player and his franchise.',
+    q: 'The youngest player ever sold at an IPL auction was a schoolboy from Bihar bought by a Rajasthan-based franchise at the 2025 mega auction, aged just thirteen. Twelve months later he won both the Orange Cap and the Most Valuable Player award with a 700-plus run haul, becoming the leading light of a new generation. Name the player and his franchise.',
     a: ['vaibhav sooryavanshi', 'rajasthan royals', '1.1 crore', '13 years old'],
     fact: 'Vaibhav Sooryavanshi; Rajasthan Royals.',
     why: 'Sooryavanshi was purchased at Jeddah in November 2024 and became the youngest player in auction history. In the 2026 season he scored 776 runs, took the Orange Cap and was named tournament MVP.',
@@ -490,7 +490,7 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
-    q: 'A Punjab franchise entered the 2025 auction with only two retained players, which entitled it to Right-to-Match cards. When its home-grown left-arm fast bowler came up in the first marquee set, the franchise used a card to reclaim him for ₹18 crore — far above his previous salary. Name the bowler, the franchise and the mechanism used.',
+    q: 'A Punjab franchise entered the 2025 auction with only two retained players, which entitled it to a special mechanism allowing it to reclaim one of its own players. When its home-grown left-arm fast bowler came up in the first marquee set, the franchise used that mechanism to bring him back for ₹18 crore — far above his previous salary. Name the bowler, the franchise and the mechanism.',
     a: ['arshdeep singh', 'punjab kings', 'right to match', '18 crore'],
     fact: 'Arshdeep Singh; Punjab Kings; Right-to-Match (RTM) card.',
     why: 'Punjab had retained only Shashank Singh (₹5.5 crore) and Prabhsimran Singh (₹4 crore), leaving them with RTM options. They deployed one to bring back Arshdeep for ₹18 crore, making him the highest-paid bowler at the Jeddah auction.',
@@ -596,7 +596,7 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
-    q: 'A former Kolkata captain was traded in November 2025 from Rajasthan to Delhi for ₹4.2 crore, then retained by his new franchise at exactly the same price for the 2026 season. The move reunited him with a head coach who had previously worked with him at another franchise. Name the player, his old and new teams and the trade value.',
+    q: 'A former Kolkata captain was traded in November 2025 from a Rajasthan-based side to a Delhi-based one for a fee that his new franchise then matched exactly in its 2026 retention list. The move reunited him with a head coach who had previously worked with him at another franchise. Name the player, his old and new teams and the trade value.',
     a: ['nitish rana', 'rajasthan royals', 'delhi capitals', '4.2 crore'],
     fact: 'Nitish Rana; Rajasthan Royals to Delhi Capitals; ₹4.',
     why: 'Rana was part of the cluster of trades announced on 13 November 2025 and was listed on Delhi\'s 2026 retention list at ₹4.2 crore, confirming the franchise\'s commitment to him.',
@@ -654,7 +654,7 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL ICONIC PLAYERS',
-    q: 'On March 31, 2023, the opening match of the 16th IPL season at the Narendra Modi Stadium in Ahmedabad between Gujarat Titans and Chennai Super Kings witnessed the single biggest tactical regulation change since the league\'s inception: the introduction of the \"Impact Player\" rule, allowing teams to name five substitutes on their team sheet and introduce one during any break in play to bat and bowl as a full playing XI member. During this opening match, a seam bowler from Maharashtra became the first Impact Player ever deployed in IPL history, brought on at the start of the second innings to replace a veteran Indian middle-order batsman. Identify the player who made history as the first Impact Player, the batsman he substituted, their franchise, and the opposing player who became the second Impact Player during the very same match.',
+    q: 'On March 31, 2023, the opening match of the 16th IPL season at the Narendra Modi Stadium in Ahmedabad brought together the previous season\'s two finalists and witnessed the single biggest tactical regulation change since the league\'s inception: the introduction of the \"Impact Player\" rule, allowing teams to name five substitutes on their matchday squad. One of the two sides sent a bowler out in the twelfth over in place of a senior middle-order batsman, and the opposition later made its own switch. Identify the first Impact Player, the batsman he replaced, his franchise, and the opposing second Impact Player.',
     a: ['- first impact player: tushar deshpande', 'ambati rayudu', 'kane williamson', 'chennai super kings', 'gujarat titans', 'first impact player', 'tushar deshpande', 'substituted', 'opposing', 'impact player'],
     fact: '- First Impact Player: Tushar Deshpande.',
     why: 'After CSK batted first and posted 178/7, MS Dhoni substituted batsman Ambati Rayudu (who had scored 12 off 12 balls) before the start of the Gujarat Titans chase and introduced medium-pacer Tushar Deshpande to bowl, officially making Deshpande the first Impact Player in tournament history. Later in the same game, Gujarat Titans introduced Tamil Nadu batter B. Sai Sudharsan as their Impact Player, replacing New Zealand captain Kane Williamson, who had suffered a severe knee injury while fielding at the deep mid-wicket boundary during CSK\'s batting innings.',
@@ -1340,4 +1340,4 @@ export const historyQuestions = [
     why: 'Sooryavanshi\'s 776 runs, season sixes record and all-round impact won him the 2026 Emerging Player award alongside the Orange Cap and MVP.',
     factCheck: 'Mustafizur Rahman remains the only overseas winner of the Emerging Player award, from 2016, while Sooryavanshi\'s 2026 prize came two seasons after his record-breaking debut at fourteen.'
   }
-];;;;;;;;;
+];;;;;;;;;;
