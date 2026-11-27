@@ -27,12 +27,15 @@ for i, header in enumerate(headers):
     # generated answer keys so regenerating the bank never loses them.
     accepted = []
     accepted_match = re.search(
-        r'\*\*Accepted:\*\*\s*(.*?)\s*(?=\*\*(?:Answer|Why|Additional fact check):\*\*)',
+        r'\*\*Accepted:\*\*\s*(.*?)\s*(?=\*\*(?:Answer|Why|Additional fact check):\*\*|\Z)',
         section,
         re.S,
     )
     if accepted_match:
-        accepted = [line.strip() for line in accepted_match.group(1).splitlines() if line.strip()]
+        accepted = [
+            line.strip() for line in accepted_match.group(1).splitlines()
+            if line.strip() and line.strip() != '---'
+        ]
         section = section[:accepted_match.start()] + section[accepted_match.end():]
 
     # Every entry must carry **Answer:**, **Why:** and **Additional fact check:**

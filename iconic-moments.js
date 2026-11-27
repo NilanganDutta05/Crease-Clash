@@ -428,6 +428,678 @@ export const iconicQuestions = [
     a: ['virat kohli (royal challengers bangalore / royal challengers bengaluru)', 'virat kohli', 'royal challengers bangalore', 'royal challengers bengaluru'],
     fact: 'Virat Kohli (Royal Challengers Bangalore / Royal Challengers Bengaluru).',
     why: 'Kohli was drafted by RCB as an uncapped U-19 draft pick in March 2008 for $30,000. He has played 252 matches across seventeen consecutive seasons (2008–2024), scored 8,004 runs, hit 8 centuries, captained the franchise from 2013 to 2021, and has never entered an IPL auction or worn any jersey other than RCB\'s red, black, and gold.',
-    factCheck: 'MS Dhoni has also played in all seventeen seasons, but represented Rising Pune Supergiant in 2016 and 2017 during Chennai Super Kings\' two-year suspension, making Virat Kohli the only one-club player to participate in every season of the Indian Premier League.'
+    factCheck: 'MS Dhoni has also played in all seventeen seasons, but represented Rising Pune Supergiant in 2016 and 2017 during Chennai Super Kings\' two-year suspension, making Virat Kohli the only one-club player to participate in every season of the Indian Premier League. --- # PART 6: THE 2025–2026 ERA — NEW QUESTIONS (Q251–Q500) ---'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A final originally earmarked for 25 May was to be staged at a ground that had previously hosted championship deciders in 2013 and 2015. After the mid-season disruption, the match was pushed back to 3 June and handed to a stadium that had itself staged the 2022 and 2023 finals, and which staged a World Test Championship final decider just eight days later. Which venue actually hosted the final?',
+    a: ['narendra modi stadium', 'narendra modi stadium ahmedabad', 'ahmedabad'],
+    fact: 'Narendra Modi Stadium in Ahmedabad.',
+    why: 'Eden Gardens was the original final venue for 25 May 2025, which would have been its third IPL final after 2013 and 2015. On 20 May the BCCI confirmed the revised playoff plan: the final moved to Narendra Modi Stadium on 3 June, making it the third IPL final at that ground after 2022 and 2023. The rescheduled final fell a week before the 2025 World Test Championship final on 11 June.',
+    factCheck: 'Narendra Modi Stadium is the largest cricket stadium in the world, with a listed capacity of about 132,000, and a crowd of 91,419 attended the 2025 final. Eden Gardens did still host the season\'s opening match on 22 March.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Two franchises arrived at the 2025 final both chasing a first IPL title: one had been runner-up three times, the other once. The team that batted first lost nine wickets in its 20 overs, and the chasing side finished with seven down. Which side lifted the trophy, and by what margin?',
+    a: ['royal challengers bengaluru', 'rcb', 'rcb won by 6 runs'],
+    fact: 'Royal Challengers Bengaluru won by 6 runs.',
+    why: 'At Narendra Modi Stadium on 3 June 2025, Punjab Kings won the toss and elected to field. Royal Challengers Bengaluru posted 190/9, and Punjab Kings replied with 184/7, giving RCB a six-run victory and a maiden IPL title in the franchise\'s eighteenth season. Punjab had previously been runner-up in 2014; RCB had lost finals in 2009, 2011 and 2016.',
+    factCheck: 'Despite the narrow margin, RCB never lost the game after Punjab\'s captain Shreyas Iyer fell for a single run in the tenth over with the score on 79/3. The winning franchise received ₹20 crore in prize money, against ₹12.5 crore for the runner-up.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'While the final\'s headline was a six-run win, the most destructive innings of the night came from a Punjab Kings middle-order batter who faced only 30 balls. He struck three fours and six sixes and finished not out, keeping his side in the chase long after the top order had gone. Who was he?',
+    a: ['shashank singh', 'shashank singh 61 not out'],
+    fact: 'Shashank Singh.',
+    why: 'Shashank Singh scored 61 not out off 30 balls at a strike rate of 203.33 in the 2025 final, with three fours and six sixes. He was the top scorer for Punjab Kings, who finished on 184/7. At the other end Virat Kohli top-scored for RCB with 43 off 35, and the official crowd was 91,419, with Nitin Menon and Jayaraman Madanagopal as the on-field umpires.',
+    factCheck: 'Shashank\'s innings began with Punjab at 98/4 in the 13th over and ended with the score at 184/7, meaning he was involved in almost every run added during the closing phase. He had been retained by Punjab ahead of the mega auction for ₹5.5 crore.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Nine days after his IPL debut, the same teenage opener hammered a century against Gujarat Titans at Jaipur, reaching three figures in only 35 balls. At 14 years and 32 days he became the youngest centurion in the competition\'s history, and his eleven sixes equalled an Indian record. Reconstruct the innings.',
+    a: ['- century-maker: vaibhav sooryavanshi - opponent: gujarat titans - balls faced: 38 - sixes hit: 11', 'gujarat titans', 'vaibhav sooryavanshi', 'opponent', 'sixes'],
+    fact: '- Century-maker: Vaibhav Sooryavanshi - Opponent: Gujarat Titans - Balls faced: 38 - Sixes hit: 11.',
+    why: 'On 28 April 2025, Vaibhav Sooryavanshi scored 101 off 38 balls against Gujarat Titans at Sawai Mansingh Stadium, reaching his hundred in 35 balls. That was the second-fastest IPL century by balls faced, behind Chris Gayle\'s 30-ball effort, and the fastest by an Indian. His 11 sixes equalled Murali Vijay\'s record for most sixes in an IPL innings by an Indian, and he was Player of the Match in Rajasthan\'s eight-wicket win.',
+    factCheck: 'Shubman Gill made 84 in Gujarat\'s 209/4, but Rajasthan chased it down in just 15.5 overs. Sooryavanshi\'s century came a day after his 14th birthday, and he finished the 2025 season with the award for the highest batting strike rate. ---',
+    parts: [
+      {
+        label: 'Century-maker',
+        answers: ['vaibhav sooryavanshi']
+      },
+      {
+        label: 'Opponent',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Balls faced',
+        answers: ['38']
+      },
+      {
+        label: 'Sixes hit',
+        answers: ['11']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Match 32 of the 2025 season ended with both teams on exactly 188 runs after twenty overs, at a venue that later won the best-pitch award. The visiting side then lost two wickets in a five-ball Super Over, while the home side reached the target in four deliveries. Reconstruct the key details of this tie.',
+    a: ['- date: 16 april 2025 - venue: arun jaitley cricket stadium - winning team: delhi capitals - player of the match: mitchell starc', 'mitchell starc', 'delhi capitals', 'arun jaitley', 'date', 'april', 'venue', 'arun jaitley cricket stadium', 'winning'],
+    fact: '- Date: 16 April 2025 - Venue: Arun Jaitley Cricket Stadium - Winning team: Delhi Capitals - Player of the match: Mitchell Starc.',
+    why: 'Delhi Capitals and Rajasthan Royals both finished on 188 after 20 overs at Arun Jaitley Stadium on 16 April 2025, with Abhishek Porel making 49 and Nitish Rana 51. In the Super Over, Rajasthan managed 11/2 from five balls, but Delhi reached 13/0 from four balls to win. Mitchell Starc was Player of the Match for his death-over bowling.',
+    factCheck: 'Rajasthan won the toss and chose to field, which meant Delhi batted first in the tie and second in the Super Over. It was one of the few close finishes of a league stage that otherwise featured several one-sided chases. ---',
+    parts: [
+      {
+        label: 'Date',
+        answers: ['16 april 2025']
+      },
+      {
+        label: 'Venue',
+        answers: ['arun jaitley cricket stadium', 'arun jaitley']
+      },
+      {
+        label: 'Winning team',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Player of the match',
+        answers: ['mitchell starc']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The table-toppers were skittled for 101 in 14.1 overs in a playoff match at Mohali, with a young leg-spinner taking 3/17 and being named Player of the Match. The winners then knocked off the target in just ten overs, with their opener remaining unbeaten on 56. Which team suffered the collapse?',
+    a: ['punjab kings', 'pbks', 'punjab', '# Batch 2 — Q286 to Q320 (IPL 2026)'],
+    fact: 'Punjab Kings.',
+    why: 'In Qualifier 1 on 29 May 2025 at Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur, Punjab Kings were bowled out for 101 in 14.1 overs, with Marcus Stoinis top-scoring with 26. Suyash Sharma\'s 3/17 earned him Player of the Match, and RCB reached 106/2 in ten overs thanks to Phil Salt\'s unbeaten 56. Bengaluru went on to win the final.',
+    factCheck: 'Punjab had topped the league table with 19 points and beaten RCB in one of their two league meetings, but lost both playoff encounters against the same side. Suyash Sharma was an Impact Player in the final as well, though Krunal Pandya took the Player of the Match award there.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2026 title decider was a low-scoring affair in which the side batting first lost both openers inside four overs and needed a half-century from a versatile all-rounder batting at number five to reach a respectable total. Although a seamer took three wickets to keep that total in check, the chase was guided by an unbeaten 42-ball knock containing nine fours and three sixes, and it was the batsman, not the bowler, who collected the player-of-the-match award. Supply the two innings totals, the top scorer for the team batting first, and the player of the match.',
+    a: ['- gujarat titans innings: 155/8 (20 overs) - rcb innings: 161/5 (18 overs) - top gt score: washington sundar 50 not out - player of the match: virat kohli', 'virat kohli', 'washington sundar', 'rcb', 'gujarat titans', 'gt', 'top'],
+    fact: '- Gujarat Titans innings: 155/8 (20 overs) - RCB innings: 161/5 (18 overs) - Top GT score: Washington Sundar 50 not out - Player of the match: Virat Kohli.',
+    why: 'Gujarat Titans, put in to bat, lost Shubman Gill and Sai Sudharsan in the third and fourth overs to Josh Hazlewood and Bhuvneshwar Kumar. Washington Sundar top-scored with an unbeaten 50 from 37 balls and Rasikh Salam took 3/27 for Bengaluru. Virat Kohli then made 75 not out from 42 deliveries with a strike rate of 178.57 as RCB reached the target with twelve balls to spare; he was named player of the match.',
+    factCheck: 'Only one Gujarat batter other than Sundar reached twenty — Nishant Sindhu with exactly 20 — while Jos Buttler made 19 and the chase included a 62-run opening stand between Kohli and the impact batter Venkatesh Iyer. ---',
+    parts: [
+      {
+        label: 'Gujarat Titans innings',
+        answers: ['155/8 (20 overs)']
+      },
+      {
+        label: 'RCB innings',
+        answers: ['161/5 (18 overs)']
+      },
+      {
+        label: 'Top GT score',
+        answers: ['washington sundar 50 not out', 'washington sundar']
+      },
+      {
+        label: 'Player of the match',
+        answers: ['virat kohli']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The captain who had led the 2025 title win won the toss in the 2026 decider and chose to bowl, announcing that his eleven was unchanged; the opposing skipper made one alteration, bringing an all-rounder in for a left-arm spinner. A New Zealand fast bowler who had debuted in the season opener was named as the substitute, and it was the man who came in as the impact player who shared a 62-run opening partnership before falling for 32 off 16 balls. Who won the toss, who made the 32, how large was the opening stand, and which bowler was the listed substitute?',
+    a: ['rajat patidar', 'venkatesh iyer', '62 runs', 'jacob duffy'],
+    fact: 'Rajat Patidar won the toss and elected to field; Venkatesh Iyer scored 32; the opening stand was 62 runs; Jacob Duffy was the substitute.',
+    why: 'Patidar electing to field meant Gujarat batted first. Shubman Gill confirmed that Arshad Khan replaced Sai Kishore in the Titans\' eleven. Jacob Duffy was RCB\'s listed substitute, and Venkatesh Iyer came on as the impact player in his place. Iyer struck four fours and two sixes in his 16-ball 32, adding 62 with Virat Kohli before Mohammed Siraj had him caught by Kagiso Rabada at 4.3 overs.',
+    factCheck: 'RCB were 91/4 after 8.5 overs in the chase, with Kohli still at the crease, before Tim David and Jitesh Sharma added useful runs to take them to 161/5.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the 2026 decider the governing body named two Indian on-field umpires, an Indian third umpire, an Indian reserve umpire and an Indian match referee — the first time in the competition\'s final history that every one of the five officials belonged to the host country. One of the on-field pair had also stood in the league match in which a fifteen-year-old scored 103 at Jaipur; the match referee was a former India fast bowler. Name the two on-field umpires, the match referee, and the historical first associated with the panel.',
+    a: ['k n ananthapadmanabhan', 'nitin menon', 'javagal srinath', 'all five officials indian'],
+    fact: 'K.',
+    why: 'Ananthapadmanabhan and Nitin Menon controlled the final at the Narendra Modi Stadium. Jayaraman Madanagopal was the third umpire, Virender Sharma the reserve umpire and Javagal Srinath the match referee. Contemporaneous reporting noted that this was the first time an IPL final had an entirely Indian officiating group of five.',
+    factCheck: 'Nitin Menon had also officiated the 25 April match at Jaipur in which Vaibhav Sooryavanshi scored 103 from 37 balls, while Ananthapadmanabhan stood in the Chennai match between CSK and Gujarat that was relocated because of local elections.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2026 championship match was staged at a venue that had already hosted three previous IPL finals, in 2022, 2023 and 2025, making it the most frequently used final ground in the competition\'s recent history. The closing ceremony was held during the innings break rather than after the match, featuring a live musical performance, a laser show and fireworks. Identify the stadium and city, the number of IPL finals it had hosted by 2026, and the three earlier final years.',
+    a: ['narendra modi stadium', 'ahmedabad', 'fourth final', '2022 2023 2025'],
+    fact: 'The final was at the Narendra Modi Stadium in Ahmedabad, the fourth IPL final there after 2022, 2023 and 2025.',
+    why: 'The playoff schedule confirmed on 6 May placed the decider at the Narendra Modi Stadium on 31 May 2026. Previous finals at the ground were the 2022, 2023 and 2025 editions, making 2026 the fourth. Reports noted that the venue had been chosen over Bengaluru\'s M. Chinnaswamy Stadium. The closing ceremony took place at the innings break with Kailash Kher performing alongside a laser and fireworks display.',
+    factCheck: 'The stadium\'s capacity of roughly 132,000 makes it the largest ground used in the 2026 season; it also hosted one of the two RCB–Gujarat league meetings and the Mumbai Indians versus Gujarat Titans match in which Tilak Varma scored an unbeaten century.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In the first playoff match of the 2026 season, played at a hill station ground in late May, the table-toppers posted the largest innings total ever seen in an IPL playoff, powered by an unbeaten 93 from just 33 deliveries by their captain. The opposing side, despite a 68 from a finishing specialist, were bowled out for 162 and lost by 92 runs. Name the winning team, its total, the margin, the captain\'s score and the venue.',
+    a: ['royal challengers bengaluru', '254/5', 'won by 92 runs', 'rajat patidar 93 not out', 'dharamshala'],
+    fact: 'Royal Challengers Bengaluru made 254/5 at HPCA Cricket Stadium, Dharamshala, and beat Gujarat Titans by 92 runs; Rajat Patidar scored 93 not out.',
+    why: 'Qualifier 1 was played on 26 May 2026 at the Himachal Pradesh Cricket Association Stadium in Dharamshala. Gujarat won the toss and fielded, but RCB\'s 254/5 — driven by Patidar\'s 93 off 33 balls, for which he was player of the match — was the highest playoff total in IPL history. Jacob Duffy took 3/39 for Gujarat, whose Rahul Tewatia made 68 before they were dismissed for 162 in 19.3 overs.',
+    factCheck: 'The defeat did not eliminate Gujarat: as the losing team in Qualifier 1 they dropped into Qualifier 2, from which they still reached the final.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The fourth-placed side, which had won eight league games to the third-placed side\'s nine, produced the highest total of the 2026 playoffs in the Eliminator at Mullanpur, with a young opener scoring 97 from 29 balls. The third-placed side could only reach 196 and lost by 47 runs. In the same match the opener broke a fourteen-year-old record for the most sixes in a single IPL season, previously held by a West Indian legend with 59. Identify the winner, the loser, the margin and the record-holder whose mark was broken.',
+    a: ['rajasthan royals', 'sunrisers hyderabad', 'won by 47 runs', 'chris gayle'],
+    fact: 'Rajasthan Royals beat Sunrisers Hyderabad by 47 runs in the Eliminator, and Vaibhav Sooryavanshi broke Chris Gayle\'s record of 59 sixes in an IPL season.',
+    why: 'At the Maharaja Yadavindra Singh Stadium in Mullanpur on 27 May, Rajasthan Royals posted 243/8 thanks to Sooryavanshi\'s 97 off 29 deliveries, with Praful Hinge taking 3/54. Sunrisers Hyderabad won the toss and fielded but were bowled out for 196 in 19.2 overs, with Jofra Archer taking 3/58 and Nitish Kumar Reddy making 38. Sooryavanshi was player of the match and passed Chris Gayle\'s season mark of 59 sixes.',
+    factCheck: 'Sunrisers had finished third on 18 points, above Rajasthan on 16, but the higher league seeding did not carry a playoff advantage in the 2026 bracket beyond deciding which qualifying match they entered.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The losing finalist from Qualifier 1 got a second chance at Mullanpur two days after the Eliminator and chased 215 with more than a ball an over to spare, thanks to a captain\'s century off 53 balls. The opposition\'s teenager made 96 off 47 and during the match became the fastest Indian, by number of innings, to reach 1,000 IPL runs. Name the winning team, the losing team, the margin, the century-maker and the number of innings in which the milestone was reached.',
+    a: ['gujarat titans', 'rajasthan royals', 'won by 7 wickets', 'shubman gill 104', '23 innings'],
+    fact: 'Gujarat Titans beat Rajasthan Royals by 7 wickets in Qualifier 2; Shubman Gill made 104, and Vaibhav Sooryavanshi reached 1,000 IPL runs in 23 innings.',
+    why: 'On 29 May 2026 at Mullanpur, Rajasthan won the toss and batted, making 214/6 with Sooryavanshi\'s 96 off 47. Gujarat chased the target of 215 in 18.4 overs, with Gill making 104 from 53 balls and Nandre Burger taking 1/35. Gill was player of the match, and Gujarat reached their third IPL final.',
+    factCheck: 'Sooryavanshi\'s 1,000-run landmark was the fastest by an Indian in terms of innings, taking 23 innings; in a separate T20-wide list he had already become the fastest to 1,000 T20 runs by balls faced, at 473, during the Jaipur match in April.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'At the Sawai Mansingh Stadium in April, a fifteen-year-old opener struck a century from 37 balls and his team still lost, because the visiting side chased the resulting 229 with more than an over to spare thanks to a 31-ball 74 from its captain-for-the-first-half-of-the-season. The same innings made the opener the fastest player in T20 history to 1,000 runs by balls faced, at 473. Name the two teams, the result, the centurion\'s score and the match-winning batsman.',
+    a: ['sunrisers hyderabad won by 5 wickets', 'vaibhav sooryavanshi 103 off 37', 'ishan kishan 74', '473 deliveries'],
+    fact: 'Sunrisers Hyderabad beat Rajasthan Royals by 5 wickets at Jaipur; Vaibhav Sooryavanshi scored 103 from 37 balls and Ishan Kishan made 74 from 31.',
+    why: 'On 25 April 2026 Rajasthan Royals made 228/6 at home, with Sooryavanshi\'s 103 off 37 and two wickets for Eshan Malinga. Sunrisers Hyderabad won the toss and elected to field, then reached 229/5 in 18.3 overs, led by stand-in captain Ishan Kishan\'s 74 off 31 with Jofra Archer taking 2/34. Kishan was player of the match. Sooryavanshi\'s century took him to 1,000 T20 runs in 473 deliveries, the fastest by balls faced.',
+    factCheck: 'The century came in a defeat, unlike Sooryavanshi\'s 97 in the Eliminator and his 96 in Qualifier 2, both of which came in winning causes or a close chase; he ended the tournament as Orange Cap winner despite this loss.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In a Delhi afternoon game in April, the home side\'s former captain-in-waiting remained not out on 152 from 67 balls, the highest individual score ever made by an Indian in the IPL, and his team still lost because the visitors overhauled a 265 target with six wickets and five balls in hand. A Punjab opener contributed 76 from 26 in the reply. Name the batsman, his team, the result, and the record his innings broke.',
+    a: ['kl rahul 152 not out', 'delhi capitals 264/2', 'punjab kings won by 6 wickets', 'highest indian score in ipl'],
+    fact: 'KL Rahul scored 152 not out for Delhi Capitals, but Punjab Kings won by 6 wickets; it was the highest individual score by an Indian in IPL history.',
+    why: 'On 25 April 2026 at the Arun Jaitley Stadium, Delhi Capitals won the toss and batted, making 264/2 with Rahul unbeaten on 152 off 67 and Arshdeep Singh conceding 49. Punjab Kings chased 265, reaching 265/4 in 18.5 overs thanks to Prabhsimran Singh\'s 76 from 26 balls, with Kuldeep Yadav taking 2/46. Rahul was player of the match despite being on the losing side.',
+    factCheck: 'The innings bettered the previous highest Indian score of 132 not out, also made by Rahul, in the 2020 season against Royal Challengers Bengaluru.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'At the stadium that later staged the 2026 final, a Mumbai batsman scored his first IPL hundred, finishing unbeaten on 101 from 45 balls, while a young seam bowler claimed four wickets as the same opponents were skittled for 100. The winning margin was exactly ninety-nine runs. Name the centurion, his team, the bowler with the four-wicket haul and the losing side.',
+    a: ['tilak varma 101 not out', 'mumbai indians', 'ashwani kumar 4/24', 'gujarat titans', 'won by 99 runs'],
+    fact: 'Tilak Varma scored 101 not out for Mumbai Indians, Ashwani Kumar took 4/24, and Mumbai beat Gujarat Titans by 99 runs.',
+    why: 'On 20 April 2026 at the Narendra Modi Stadium, Mumbai Indians made 199/5 with Tilak Varma\'s unbeaten 101 from 45 deliveries — his maiden IPL century — and Gujarat won the toss and elected to field. Ashwani Kumar\'s 4/24 and useful lower-order hits restricted Gujarat to 100 all out in 15.5 overs, giving Mumbai a 99-run victory. Tilak was player of the match.',
+    factCheck: 'The match also saw Hardik Pandya become the seventh player to score 2,000 runs for Mumbai Indians in the IPL, and it was one of three 2026 games in which a batsman reached a hundred in a score above 190.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The defending champions opened the 2026 tournament at their home ground against a Hyderabad side that had changed captain midway through the previous season. The visitors made 201/9, with their stand-in skipper from 2025 scoring 80, but the hosts reached 203/4 inside sixteen overs, with their own great finishing unbeaten on 69. The player of the match was a New Zealand quick taking three wickets on his IPL debut. Give the result, the two leading batsmen and the debutant.',
+    a: ['royal challengers bengaluru won by 6 wickets', 'ishan kishan 80', 'virat kohli 69 not out', 'jacob duffy 3/22'],
+    fact: 'Royal Challengers Bengaluru won by 6 wickets; Ishan Kishan made 80 for Sunrisers Hyderabad, Virat Kohli made 69 not out for RCB, and debutant Jacob Duffy took 3/22 and was player of the match.',
+    why: 'Match 1 was played on 28 March 2026 at the M. Chinnaswamy Stadium. RCB won the toss and fielded; Sunrisers made 201/9 with Ishan Kishan\'s 80 off 38, while Jacob Duffy took 3/22 and fellow debutant David Payne 2/35. Kohli\'s unbeaten 69 off 38 guided RCB to 203/4 in 15.4 overs. Duffy, playing his first IPL match, was named player of the match.',
+    factCheck: 'Abhinandan Singh made his T20 debut for RCB in the same game, and Duffy appeared as a substitute in the final — a rare opening-night-to-final arc for a player who was making his IPL debut in the first match of the season.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'On the second evening of the season at Wankhede Stadium, a Kolkata side captained by a veteran opener posted 220/4, but the hosts overhauled the target with 224/4 in 19.1 overs for their highest successful IPL chase. The player of the match was a pace all-rounder who had been traded to Mumbai only weeks earlier, and the result ended a waiting period stretching back to 2012 for a win in the season\'s opening fixture. Name the winner, the player of the match, the record achieved by the franchise and the length of the opener drought.',
+    a: ['mumbai indians won by 6 wickets', 'shardul thakur 3/39', '300 t20 matches', 'first opener win since 2012'],
+    fact: 'Mumbai Indians won by 6 wickets; Shardul Thakur was player of the match with 3/39; Mumbai became the first franchise to play 300 T20 matches and won their opening fixture for the first time since 2012.',
+    why: 'On 29 March 2026, Kolkata Knight Riders made 220/4 at Wankhede with Ajinkya Rahane scoring 67, his 200th IPL match. Mumbai won the toss and fielded, then chased 221 with Ryan Rickelton\'s 81 and Shardul Thakur\'s 3/39, reaching 224/4 in 19.1 overs. Thakur had joined Mumbai in a pre-auction trade from Lucknow. The win was Mumbai\'s first in a season opener since 2012 and their highest successful chase in the IPL.',
+    factCheck: 'The match also marked the IPL debuts of Allah Ghazanfar, Finn Allen and Blessing Muzarabani, and it set up a season in which Mumbai nevertheless finished ninth with only four wins.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A league match between Chennai and Gujarat scheduled for Ahmedabad in late April was instead played at Chepauk because of local elections in Gujarat, with the two venues exchanging fixtures. Gujarat won the rearranged game by eight wickets, their captain\'s opposite number top-scored with an unbeaten 74, and the visiting South African seamer who took three wickets was named player of the match. Describe the swap and give the result and key performers.',
+    a: ['gujarat titans won by 8 wickets', 'ruturaj gaikwad 74 not out', 'kagiso rabada 3/25', 'chepauk instead of ahmedabad'],
+    fact: 'The CSK–GT match was swapped with the Ahmedabad fixture because of the 2026 Gujarat local elections; Gujarat won by 8 wickets at Chepauk, Ruturaj Gaikwad made 74 not out and Kagiso Rabada took 3/25 and was player of the match.',
+    why: 'On 26 April 2026 at the M. A. Chidambaram Stadium, Chennai Super Kings made 158/7 with Gaikwad\'s 74 off 60 balls and Rabada\'s 3/25. Gujarat Titans reached 162/2 in 16.4 overs, led by Sai Sudharsan\'s 87 off 46, to win by eight wickets. The match had originally been listed at the Narendra Modi Stadium and was exchanged with match 66 because of the Gujarat local elections.',
+    factCheck: 'The return fixture in Ahmedabad on 21 May went the other way to the format of the Chepauk game: Gujarat beat Chennai by 89 runs, completing a season double over the five-time champions.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'When the 2026 final was reached, the man leading the defending champions became the first captain in that franchise\'s history to guide it to successive IPL finals, and only the fifth skipper overall to do so across the league\'s history. He had also led the side to the 2025 trophy, and in 2026 he scored an unbeaten 93 in Qualifier 1 and captained the five-wicket win in the final. Name the captain and the distinction, and state how many other captains had achieved back-to-back finals before him.',
+    a: ['rajat patidar', 'first rcb captain to reach back to back finals', 'fifth captain overall', 'four others before him'],
+    fact: 'Rajat Patidar was the first RCB captain to qualify for back-to-back IPL finals and the fifth captain overall to do so, meaning four others had achieved it before him.',
+    why: 'Patidar captained RCB to the 2025 title and retained the role in 2026. His 93 not out off 33 balls in Qualifier 1 against Gujarat powered the 254/5 that sent RCB to the final, and he won the toss and elected to field in the title match, which RCB won by five wickets. Contemporary reports described him as the fifth captain overall, and first for RCB, to reach consecutive IPL finals.',
+    factCheck: 'The feat is distinct from winning consecutive titles as a captain: Patidar\'s 2025 and 2026 successes came in his first two seasons as RCB skipper, after the franchise had lost each of its first three finals between 2009 and 2016.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'At Eden Gardens in mid-May, a Kolkata side put up 247/2 and won by 29 runs, with a New Zealand opener making 93 from just 35 balls. The player of the match was a West Indian spinner who took 2/29 and in the same game became the first overseas cricketer to appear in 200 IPL matches. A high-profile Australian all-rounder also reached his 1,000th IPL run during the contest. Identify the winner, the margin, the 93, the spinner and the other milestone.',
+    a: ['kolkata knight riders won by 29 runs', 'finn allen 93', 'sunil narine first overseas 200 ipl matches', 'cameron green 1000 ipl runs'],
+    fact: 'Kolkata Knight Riders beat Gujarat Titans by 29 runs; Finn Allen scored 93, Sunil Narine took 2/29 and became the first overseas player to play 200 IPL matches, and Cameron Green reached 1,000 IPL runs.',
+    why: 'On 16 May 2026 at Eden Gardens, Kolkata made 247/2 with Allen\'s 93 off 35, and Gujarat replied with 218/4. Narine\'s 2/29 and his batting support earned him player of the match. The game also marked his 200th IPL appearance, the first by an overseas player, and Green\'s 1,000th IPL run; Kolkata also became the second team to play 100 matches at a home venue.',
+    factCheck: 'Gujarat\'s Shubman Gill made 85 in the chase, but the defeat left the Titans needing their final league win to secure second place on the table; Kolkata finished seventh with 13 points.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A Mumbai-born right-hander spent two seasons at one franchise, four at another where he won a championship in his first year, and then returned to his original home for a second spell that delivered two more titles. He was named vice-captain in 2023 and led the side in a match against his former team when the regular captain was injured. After years of spectacular but largely individual brilliance, he finally topped the tournament\'s points-based all-round ranking in 2025 with 320.5 points. Name this batsman.',
+    a: ['suryakumar yadav', 'suryakumar', 'sky yadav'],
+    fact: 'Suryakumar Yadav (Mumbai Indians).',
+    why: 'Suryakumar played for Mumbai Indians in 2012–2013, moved to Kolkata Knight Riders for 2014–2017 (winning the 2014 title in his debut season), and returned to Mumbai in 2018, adding championships in 2019 and 2020. His 2025 MVP award came 13 seasons after his IPL debut, making it one of the longest waits for the honour.',
+    factCheck: 'He captained Mumbai in the 2025 season opener because Hardik Pandya was serving a slow-over-rate ban from the previous year. His best batting season by aggregate was 2023, when he scored 605 runs including his maiden IPL century.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'On 28 April 2025, a teenager walked out at Jaipur and turned a largely uneventful chase into a national talking point. He reached three figures in 35 balls and finished with 101 from 38 deliveries, becoming the youngest player to score a hundred in the competition\'s history. In the same innings he equalled an Indian record for sixes in a single IPL knock, and only one batter in the league had ever reached a century faster. Identify the prodigy and name the bowler\'s team he dismantled.',
+    a: ['vaibhav sooryavanshi', 'vaibhav suryavanshi', 'gujarat titans'],
+    fact: 'Vaibhav Sooryavanshi, against Gujarat Titans.',
+    why: 'Sooryavanshi, aged 14 years and 32 days, struck 101 off 38 balls, with eleven sixes equalling Murali Vijay\'s record for an Indian in an IPL innings. His century consumed just 35 balls, second only to Chris Gayle\'s 30-ball effort against Pune Warriors in 2013. Rajasthan Royals posted 213 and won by 40 runs.',
+    factCheck: 'He had made his IPL debut only nine days earlier against Lucknow Super Giants, scoring 34 off 20 balls including a first-ball six. He was bought at the 2024 auction for ₹1.1 crore after being identified as the youngest player ever signed in the league.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'This batsman was drafted by Bengaluru from the 2008 Under-19 World Cup winning squad and never wore another IPL jersey. He lost three finals as a player — in Johannesburg in 2009, Chennai in 2011 and Bengaluru in 2016 — before finally lifting the trophy when the 2025 final was moved from 25 May to 3 June and staged at the Narendra Modi Stadium. A year later he was named Player of the Match in another title-winning final at the same venue. Who is he?',
+    a: ['virat kohli', 'kohli'],
+    fact: 'Virat Kohli.',
+    why: 'Kohli\'s maiden IPL title came in 2025 when Royal Challengers Bengaluru beat Punjab Kings by six runs. He scored 43 in that final. In 2026, with RCB defending the title against Gujarat Titans, his contribution with the bat earned him Player of the Match as the side won by five wickets.',
+    factCheck: 'Kohli\'s three previous final defeats are catalogued in Q211: Deccan Chargers (2009), Chennai Super Kings (2011) and Sunrisers Hyderabad (2016). The 2025 final was staged a week before the World Test Championship final, having been rescheduled after the league\'s mid-season suspension.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'An English wicketkeeper-batter scored 863 runs in 2022 — the second-highest season aggregate in tournament history at the time — including four centuries, and swept both the Orange Cap and the MVP award with 387 points. He also led the fours and sixes charts that year. Identify him and his franchise.',
+    a: ['jos buttler', 'buttler', 'rajasthan royals'],
+    fact: 'Jos Buttler (Rajasthan Royals).',
+    why: 'Buttler\'s 2022 campaign of 863 runs included four hundreds, equalling the record examined in Q176. He won the Orange Cap with 863, the MVP award with 387 points, the most-fours award with 83 boundaries and the Super Sixes award with 45 maximums — a season-level quartet matched only by later winners such as Sooryavanshi in 2026.',
+    factCheck: 'Only Virat Kohli\'s 973 in 2016 and Shubman Gill\'s 890 in 2023 have exceeded Buttler\'s 2022 tally. Rajasthan Royals finished fifth that season and missed the playoffs despite his dominance.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'One all-rounder was named Player of the Match in the 2017 final for Mumbai Indians and again in the 2025 final, this time for Royal Challengers Bengaluru, becoming the only player in tournament history to win that award in two different finals. Identify him and give the margins of both final victories.',
+    a: ['- player: krunal pandya - 2017 final margin: 1 run - 2025 final margin: 6 runs', 'krunal pandya'],
+    fact: '- Player: Krunal Pandya - 2017 final margin: 1 run - 2025 final margin: 6 runs.',
+    why: 'Krunal\'s 2017 Player of the Match award came in Mumbai\'s one-run defeat of Rising Pune Supergiant in Hyderabad, where his 14 not out and economical spell proved decisive. In 2025 he took 3 wickets and scored 18 for RCB in the six-run win over Punjab Kings at the Narendra Modi Stadium.',
+    factCheck: 'No other player has won Player of the Match in two IPL finals. The 2017 one-run victory and the 2019 one-run loss are covered in Q90 and Q103 respectively; this entry focuses solely on the double award and the two margins. ---',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['krunal pandya']
+      },
+      {
+        label: '2017 final margin',
+        answers: ['1 run']
+      },
+      {
+        label: '2025 final margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'An Indian opener was bought by Sunrisers Hyderabad at the 2024 auction for ₹20 lakh and responded with 436 runs at a strike rate above 190, including a half-century off 16 balls on debut. He finished the season as the leading six-hitter with 42 maximums. Identify him.',
+    a: ['abhishek sharma', 'abhishek'],
+    fact: 'Abhishek Sharma (Sunrisers Hyderabad).',
+    why: 'Abhishek\'s 42 sixes in 2024 won the Maximum Sixes award, and his strike rate of 191.18 placed him among the season\'s most destructive batters. His 16-ball fifty against Mumbai Indians at Hyderabad was the fastest by an Indian in that season, and he shared several blistering powerplay stands with Travis Head.',
+    factCheck: 'Abhishek had earlier been part of the three-player trade that sent Shikhar Dhawan from Sunrisers to Delhi Capitals in 2019, as described in Q146. His 2024 breakthrough came five seasons after his IPL debut.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2025 final was relocated from Kolkata to Ahmedabad and pushed back from 25 May to 3 June because of the mid-season suspension. Identify the two finalists, the winning margin and the Player of the Match.',
+    a: ['- champions: royal challengers bengaluru - runners-up: punjab kings - margin: 6 runs - player of the match: krunal pandya', 'royal challengers bengaluru', 'punjab kings', 'runners', 'margin', 'krunal pandya'],
+    fact: '- Champions: Royal Challengers Bengaluru - Runners-up: Punjab Kings - Margin: 6 runs - Player of the Match: Krunal Pandya.',
+    why: 'RCB beat Punjab Kings by six runs at the Narendra Modi Stadium to win their first IPL title after eighteen seasons. Krunal Pandya\'s all-round showing — 18 with the bat and three wickets — earned Player of the Match, his second such award in a final after 2017.',
+    factCheck: 'The final was played a week before the 2025 World Test Championship final at the same venue, and Punjab Kings had topped the league table with 19 points to RCB\'s 19, with a superior net run rate. The relocation is recorded in the guide\'s verified 2025 facts. ---',
+    parts: [
+      {
+        label: 'Champions',
+        answers: ['royal challengers bengaluru']
+      },
+      {
+        label: 'Runners-up',
+        answers: ['punjab kings']
+      },
+      {
+        label: 'Margin',
+        answers: ['6 runs']
+      },
+      {
+        label: 'Player of the Match',
+        answers: ['krunal pandya']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2026 final was staged at the Narendra Modi Stadium for the fourth time, pitting the defending champions against a side seeking its first title in nine years. Identify the two finalists, the winning margin and the Player of the Match.',
+    a: ['- champions: royal challengers bengaluru - runners-up: gujarat titans - margin: 5 wickets - player of the match: virat kohli', 'virat kohli', 'royal challengers bengaluru', 'gujarat titans', 'runners', 'margin'],
+    fact: '- Champions: Royal Challengers Bengaluru - Runners-up: Gujarat Titans - Margin: 5 wickets - Player of the Match: Virat Kohli.',
+    why: 'RCB defeated Gujarat Titans by five wickets to secure back-to-back titles, their second in two years. Virat Kohli\'s decisive contribution with the bat in the chase earned him Player of the Match, his first such award in an IPL final.',
+    factCheck: 'RCB became the first franchise to win both the men\'s IPL and the Women\'s Premier League in the same calendar year. The 2026 final was the fourth at Ahmedabad after 2022, 2023 and 2025, and was played on 31 May. ---',
+    parts: [
+      {
+        label: 'Champions',
+        answers: ['royal challengers bengaluru']
+      },
+      {
+        label: 'Runners-up',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Margin',
+        answers: ['5 wickets']
+      },
+      {
+        label: 'Player of the Match',
+        answers: ['virat kohli']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2025 championship decider was moved from its original Kolkata date and stage to a venue that had already hosted two previous finals. The table-topping side won the toss and chose to field, then watched a six-run margin separate the sides after twenty overs apiece. The eventual champions had lost three earlier finals and were appearing in their fourth, while their opponents were chasing a maiden title for the second time. Name the winning franchise, the runner-up, and the venue.',
+    a: ['royal challengers bengaluru', 'punjab kings', 'rcb', 'narendra modi stadium'],
+    fact: 'Royal Challengers Bengaluru beat Punjab Kings by 6 runs at the Narendra Modi Stadium, Ahmedabad.',
+    why: 'Played on 3 June 2025, the final saw RCB post 190/9 (Virat Kohli 43; Arshdeep Singh 3/40) and then restrict Punjab Kings to 184/7. Shreyas Iyer\'s side had won the toss and fielded, but fell six runs short despite Shashank Singh\'s unbeaten 61 off 30 balls.',
+    factCheck: 'The match was originally scheduled for 25 May at Eden Gardens; the mid-season suspension pushed it to 3 June in Ahmedabad, where RCB finally won a title after eighteen seasons.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In the 2025 final, the chasing side slipped to 145/7 in the seventeenth over and looked already beaten. A No. 6 batsman who had made only modest contributions earlier in the knockouts then produced 61 not out from just 30 deliveries, with three fours and six sixes, to take the chase to within six runs. His effort came against the bowler who was named Player of the Match for his 2/17. Identify this near-matchwinning batsman.',
+    a: ['shashank singh', 'shashank singh punjab kings'],
+    fact: 'Shashank Singh (Punjab Kings).',
+    why: 'Shashank\'s unbeaten 61 came at a strike rate of 203.33 and lifted Punjab from 145/7 to 184/7. Krunal Pandya\'s tight 4-0-17-2, which included the wickets of Josh Inglis and Prabhsimran Singh, earned him the Player of the Match award and denied Punjab the title.',
+    factCheck: 'Shashank had also been a key lower-order contributor in Punjab\'s 2024 record chase of 262; his 61 in the 2025 final is the highest individual score by a Punjab Kings batsman in an IPL final.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In the 2025 playoffs, the side that finished second on the league table faced the table-toppers in Qualifier 1 at Mullanpur. The favourites were skittled for 101 in 14.1 overs, with their top scorer making 26, and the opposition reached the target in exactly ten overs. A young leg-spinner claiming 3/17 was named Player of the Match, while an English opener remained unbeaten on 56 from 27 balls. Identify the two franchises and the Player of the Match.',
+    a: ['- match: punjab kings vs royal challengers bengaluru - player of the match: suyash sharma', 'suyash sharma', 'royal challengers bengaluru', 'punjab kings'],
+    fact: '- Match: Punjab Kings vs Royal Challengers Bengaluru - Player of the Match: Suyash Sharma.',
+    why: 'RCB won the toss, elected to field, and Suyash Sharma\'s 3/17 reduced Punjab to 101 all out. Phil Salt\'s unbeaten 56 off 27 then guided RCB to 106/2 in ten overs, sending them straight to their fourth final.',
+    factCheck: 'The match was originally allotted to Hyderabad\'s Rajiv Gandhi Stadium on 20 May; after the suspension it was replayed at Mullanpur on 29 May 2025. ---',
+    parts: [
+      {
+        label: 'Match',
+        answers: ['punjab kings vs royal challengers bengaluru', 'royal challengers bengaluru', 'punjab kings']
+      },
+      {
+        label: 'Player of the Match',
+        answers: ['suyash sharma']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'At the same rescheduled Punjab venue the following evening, the fourth-placed league side faced the third-placed side in the 2025 Eliminator. Both captains produced substantial innings — one made 81 from 50 balls, the other 80 from 49 — but only one team advanced. The challengers eventually won by twenty runs and their captain was Player of the Match. Identify the winner, the loser and the winning captain.',
+    a: ['- winner: mumbai indians - loser: gujarat titans - player of the match: rohit sharma', 'rohit sharma', 'mumbai indians', 'gujarat titans', 'loser'],
+    fact: '- Winner: Mumbai Indians - Loser: Gujarat Titans - Player of the Match: Rohit Sharma.',
+    why: 'Mumbai Indians batted first and made 228/5, with Rohit Sharma\'s 81 off 50 balls anchoring the innings. Gujarat Titans replied with 208/6, Sai Sudharsan top-scoring with 80, and Mumbai won by 20 runs to reach Qualifier 2.',
+    factCheck: 'Sudharsan\'s 80 was his fifth fifty of the season; he finished the tournament as both Orange Cap winner and Emerging Player, yet Gujarat could not reach the final. ---',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Loser',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Player of the Match',
+        answers: ['rohit sharma']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2025 Qualifier 2 was staged at the same Ahmedabad ground as the final, two days earlier. A four-time champion side posted 203/6, but the table-toppers chased the target with six balls to spare. Their captain, who had been dismissed for a single in Qualifier 1, redeemed himself with an unbeaten 87 from 41 balls and won Player of the Match. Which franchise reached the final, and who was its matchwinning captain?',
+    a: ['punjab kings', 'shreyas iyer'],
+    fact: 'Punjab Kings, captained by Shreyas Iyer.',
+    why: 'Punjab won the toss and fielded, restricted Mumbai Indians to 203/6, and then reached 207/5 in 19 overs. Shreyas Iyer\'s 87 not out was the decisive innings after his 1 in Qualifier 1.',
+    factCheck: 'This was Punjab\'s second-ever IPL final, their first having been eleven years earlier in 2014; in both, they finished as runners-up.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Gujarat Titans finished third in 2025 and missed the championship decider, yet their pace attack supplied the season\'s leading wicket-taker. The right-arm seamer claimed 25 wickets across the tournament, also topping the dot-ball chart through his fellow countryman at the same franchise. Identify the Purple Cap winner and the teammate who won the most-dot-balls prize.',
+    a: ['prasidh krishna', 'mohammed siraj'],
+    fact: 'Prasidh Krishna won the 2025 Purple Cap with 25 wickets, while teammate Mohammed Siraj took the most-dot-balls prize.',
+    why: 'Prasidh Krishna\'s 25 wickets for Gujarat Titans made him the 2025 Purple Cap winner, while teammate Mohammed Siraj was recognised for bowling the most dot balls in the tournament.',
+    factCheck: 'Both players were Gujarat Titans teammates again in 2026, when the franchise reached the final but lost to Royal Challengers Bengaluru.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'On 28 April 2025 at Jaipur, a teenager who had made his IPL debut only nine days earlier walked in against Gujarat Titans and reached a century in 35 deliveries. He finished on 101 from 38 balls as his side chased 209/4 with 25 balls to spare. Identify the centurion, his franchise and the opposing team.',
+    a: ['vaibhav sooryavanshi', 'rajasthan royals', 'gujarat titans'],
+    fact: 'Vaibhav Sooryavanshi of Rajasthan Royals scored 101 against Gujarat Titans at Jaipur on 28 April 2025.',
+    why: 'Sooryavanshi\'s 101 off 38 balls powered Rajasthan to 212/2 in 15.5 overs, breaking Manish Pandey\'s long-standing mark as the youngest IPL centurion. He had debuted against Lucknow Super Giants at the same ground on 19 April.',
+    factCheck: 'His 35-ball hundred was the fastest in IPL history at the time, but the following year he himself would break another long-standing record — Chris Gayle\'s 59 sixes in a season.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'On 30 April 2025 at Chepauk, a leg-spinner who had already taken three IPL hat-tricks for three different franchises added another, this time wearing Punjab colours against the home side. He finished with 4/32 from three overs, and the result eliminated the hosts from the tournament. Identify the bowler and the team he dismissed.',
+    a: ['yuzvendra chahal', 'chennai super kings', 'punjab kings'],
+    fact: 'Yuzvendra Chahal, bowling for Punjab Kings against Chennai Super Kings.',
+    why: 'Chahal\'s hat-trick was his fourth in IPL history and his second for Punjab Kings. His 4/32 helped restrict Chennai to 190, a target Punjab chased down with four wickets and two balls to spare, eliminating the five-time champions.',
+    factCheck: 'Chahal\'s earlier hat-tricks came for Royal Challengers Bangalore, Sunrisers Hyderabad and Rajasthan Royals, making him the only bowler besides Amit Mishra with three or more IPL hat-tricks.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A 2025 league match at the Arun Jaitley Stadium ended with both teams on 188, forcing a Super Over. The visiting side\'s tie-breaker lasted just three legal balls and produced two wickets for eleven runs; the hosts needed only four deliveries to win. An Australian fast bowler who had also batted usefully in regulation was named Player of the Match. Identify the winning franchise, the losing franchise and the Player of the Match.',
+    a: ['- winner: delhi capitals - loser: rajasthan royals - player of the match: mitchell starc', 'mitchell starc', 'rajasthan royals', 'delhi capitals', 'loser'],
+    fact: '- Winner: Delhi Capitals - Loser: Rajasthan Royals - Player of the Match: Mitchell Starc.',
+    why: 'In the Super Over, Rajasthan Royals were bowled out for 11/2 in 0.5 overs, and Delhi Capitals reached 13/0 in 0.4 overs to claim two points. Starc\'s all-round contribution earned him the award.',
+    factCheck: 'The match was played on 16 April 2025; the tie-breaker\'s four-ball duration made it one of the shortest Super Overs in IPL history. ---',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Loser',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Player of the Match',
+        answers: ['mitchell starc']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2026 final returned to the same Ahmedabad venue as the previous year\'s decider. The defending champions won the toss, elected to field, and kept their opponents to 155/8 before reaching the target for the loss of five wickets with two overs unused. Their captain\'s famous opener made 75 not out from 42 balls and collected Player of the Match. Name the champion, the runner-up and the matchwinning batsman.',
+    a: ['royal challengers bengaluru', 'gujarat titans', 'virat kohli'],
+    fact: 'Royal Challengers Bengaluru beat Gujarat Titans by five wickets in the 2026 final, with Virat Kohli named Player of the Match.',
+    why: 'Gujarat Titans were held to 155/8 (Washington Sundar 50*, Rasikh Salam 3/27), and RCB chased 156 in 18 overs, finishing on 161/5. Kohli\'s unbeaten 75 at a strike rate of 178.57 earned him the award and his first IPL final Player of the Match honour.',
+    factCheck: 'RCB became the third franchise to win two successive IPL titles, after Chennai Super Kings and Mumbai Indians, and both of their maiden and second titles were won at this same venue.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2026 Qualifier 1 produced the highest team total ever recorded in an IPL playoff. At Dharamshala, the league leaders piled up 254/5, with their captain remaining unbeaten on 93 from just 33 balls, and then bowled the opposition out for 162 in 19.3 overs. Identify the two teams, the winning captain and the margin.',
+    a: ['royal challengers bengaluru', 'gujarat titans', 'rajat patidar', '92 runs'],
+    fact: 'Royal Challengers Bengaluru beat Gujarat Titans by 92 runs in the 2026 Qualifier 1 at Dharamshala, where captain Rajat Patidar made 93 not out.',
+    why: 'Patidar\'s 93 not out off 33 balls, supported by the rest of the RCB batting order, took the side to 254/5 — the highest innings total in IPL playoff history. Gujarat were held to 162, with Jacob Duffy taking 3/39, and RCB won by 92 runs.',
+    factCheck: 'The same match saw Virat Kohli become the first player to score more than 600 runs in four consecutive IPL seasons.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'At Mullanpur in the 2026 Eliminator, the fourth-placed team batted first and posted 243/8, with the season\'s leading run-scorer racing to 97 from 29 deliveries. The lower-ranked opponents were then bowled out for 196 in 19.2 overs. Identify the winning franchise, the losing franchise and the Player of the Match.',
+    a: ['rajasthan royals', 'sunrisers hyderabad', 'vaibhav sooryavanshi'],
+    fact: 'Rajasthan Royals beat Sunrisers Hyderabad by 47 runs in the 2026 Eliminator, with Vaibhav Sooryavanshi named Player of the Match.',
+    why: 'Sooryavanshi\'s 97 off 29 balls powered Rajasthan to 243/8; Jofra Archer took 3/58, and Sunrisers were dismissed for 196, giving Rajasthan a 47-run victory and a place in Qualifier 2.',
+    factCheck: 'During this innings Sooryavanshi went past Chris Gayle\'s long-standing record of 59 sixes in a single IPL season.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2026 Qualifier 2 at Mullanpur featured the same two franchises that had contested the Eliminator a day earlier. The Eliminator winners made 214/6, but their captain-opponent responded with 104 from 53 balls and reached the target in 18.4 overs. Who won the match, who scored the century, and who was the Player of the Match?',
+    a: ['gujarat titans', 'shubman gill'],
+    fact: 'Gujarat Titans beat Rajasthan Royals in the 2026 Qualifier 2, with captain Shubman Gill scoring 104 and winning Player of the Match.',
+    why: 'Gujarat Titans chased down Rajasthan Royals\' 214/6 with seven wickets and eight balls to spare, driven by Shubman Gill\'s 104 off 53 balls, which earned him the Player of the Match award and a place in the final.',
+    factCheck: 'In the same match Sooryavanshi made 96 off 47 balls and became the fastest Indian to reach 1,000 IPL runs in terms of innings (23).'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A 2026 league match at Jaipur saw a teenager score 103 from 37 balls, yet his Rajasthan Royals side lost. The opponents made 229/5 in 18.3 overs to overhaul Rajasthan\'s 228/6, driven by a wicketkeeper-batsman\'s 74 from 31 balls. The century-maker became the fastest player to reach 1,000 T20 runs in terms of balls faced. Identify the centurion and the matchwinner.',
+    a: ['vaibhav sooryavanshi', 'ishan kishan'],
+    fact: 'Vaibhav Sooryavanshi scored 103 for Rajasthan Royals in a losing cause against Sunrisers Hyderabad, whose Player of the Match was Ishan Kishan.',
+    why: 'Sooryavanshi\'s 103 off 37 balls was in vain as Sunrisers Hyderabad chased 229 with five wickets and nine balls remaining. Kishan\'s 74 off 31 balls earned him Player of the Match; Sooryavanshi reached 1,000 T20 runs in 473 deliveries during the innings.',
+    factCheck: 'This was the second high-profile \"hundred in a losing cause\" in IPL history alongside Rishabh Pant\'s 128* in 2018, though Pant remained not out and Sooryavanshi was dismissed.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A 2026 league match in Lucknow ended with both sides on 155, and the Super Over that followed lasted only a matter of seconds. The visiting team\'s tie-breaker produced two wickets in three legal balls for a single run; the hosts needed just one legal delivery to reach four. Identify the two franchises, the bowler with five wickets in regulation and the Player of the Match.',
+    a: ['- teams: kolkata knight riders vs lucknow super giants - five-wicket bowler: mohsin khan - player of the match: rinku singh', 'kolkata knight riders', 'lucknow super giants', 'teams', 'five', 'mohsin khan', 'rinku singh'],
+    fact: '- Teams: Kolkata Knight Riders vs Lucknow Super Giants - Five-wicket bowler: Mohsin Khan - Player of the Match: Rinku Singh.',
+    why: 'Mohsin Khan\'s 5/23 helped Lucknow restrict KKR to 155/7, but the match was tied. In the Super Over, Lucknow slumped to 1/2 in 0.3 overs and KKR reached 4/0 in 0.1 overs to win. Rinku Singh\'s 83* in regulation earned him the award.',
+    factCheck: 'The game was played on 26 April 2026; the three-ball and one-ball Super Over innings are among the shortest in the competition\'s history. ---',
+    parts: [
+      {
+        label: 'Teams',
+        answers: ['kolkata knight riders vs lucknow super giants', 'kolkata knight riders', 'lucknow super giants']
+      },
+      {
+        label: 'Five-wicket bowler',
+        answers: ['mohsin khan']
+      },
+      {
+        label: 'Player of the Match',
+        answers: ['rinku singh']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A Mumbai Indians middle-order batsman scored his first IPL century in 2026 against Gujarat Titans at Ahmedabad. His unbeaten innings helped his side post 224/4 and win by 99 runs, and he was named Player of the Match. Identify the centurion and the opposition.',
+    a: ['tilak varma', 'gujarat titans'],
+    fact: 'Tilak Varma, against Gujarat Titans.',
+    why: 'Tilak Varma\'s maiden IPL hundred anchored Mumbai\'s 224/4; Gujarat were bowled out or restricted well short, handing Mumbai a 99-run win at the Narendra Modi Stadium.',
+    factCheck: 'The match also featured Hardik Pandya becoming the seventh player to score 2,000 runs for Mumbai Indians in the IPL.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'At the Wankhede Stadium in 2026, a South African opener scored 123 not out from 55 balls — the fastest IPL century by a Mumbai Indians batsman. His side made 243/5, but the visitors reached 249/4 in 18.4 overs to win by six wickets, thanks to their wicketkeeper-batsman\'s Player of the Match knock. Name the centurion, the winning franchise and the Player of the Match.',
+    a: ['ryan rickelton', 'sunrisers hyderabad', 'heinrich klaasen'],
+    fact: 'Ryan Rickelton\'s 123 not out for Mumbai Indians was in vain as Sunrisers Hyderabad won, with Heinrich Klaasen named Player of the Match.',
+    why: 'Rickelton\'s 123* was the fastest hundred in Mumbai Indians history, but Sunrisers Hyderabad chased 244 with six wickets and eight balls to spare, with Klaasen named Player of the Match.',
+    factCheck: 'Rickelton had also made 81 in Mumbai\'s record chase against Kolkata Knight Riders earlier in the same season.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In April 2026 at the Arun Jaitley Stadium, Delhi posted 264/2 — their captain and opener remaining unbeaten on 152 from 67 balls, the highest individual score by an Indian in IPL history. The visitors still chased the target down in 18.5 overs, reaching 265/4. Identify the two teams, the centurion and the winning franchise.',
+    a: ['delhi capitals', 'punjab kings', 'kl rahul'],
+    fact: 'Punjab Kings chased Delhi Capitals\' 264/2 to win by six wickets, despite KL Rahul\'s unbeaten 152 for Delhi.',
+    why: 'KL Rahul\'s 152* off 67 balls, which included a fifty reached in 47 deliveries, took Delhi to 264/2. Prabhsimran Singh\'s 76 off 26 then helped Punjab Kings chase 265 with seven balls to spare, despite Rahul earning Player of the Match.',
+    factCheck: 'The 265-run chase is the highest successful run chase in IPL history, surpassing Punjab Kings\' own 262 against Kolkata Knight Riders in 2024.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In May 2026 at Lucknow, a franchise captain reached his maiden IPL century while also passing 7,000 runs in Twenty20 cricket. He finished unbeaten on 101 from 51 balls and guided his team to an eight-wicket win in eighteen overs. Identify the captain and his team.',
+    a: ['shreyas iyer', 'punjab kings'],
+    fact: 'Shreyas Iyer, captain of Punjab Kings.',
+    why: 'Iyer\'s 101 not out off 51 balls helped Punjab chase 197 with two overs to spare at the Ekana Stadium, and it came in the same match as his 7,000th T20 run.',
+    factCheck: 'Iyer had led Punjab to the 2025 final without scoring a century that season; his 87* in Qualifier 2 was his closest previous knockout effort.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Within a fortnight of the 2026 season, an Australian wicketkeeper for Punjab Kings and a New Zealand opener for Kolkata Knight Riders each scored their first IPL century. The Australian made 107 not out in a losing cause against Sunrisers Hyderabad; the New Zealander made 100 not out in an eight-wicket win over Delhi Capitals and won Player of the Match. Identify both batsmen.',
+    a: ['- punjab kings centurion: cooper connolly - kolkata knight riders centurion: finn allen', 'kolkata knight riders', 'punjab kings', 'centurion', 'cooper connolly', 'finn allen'],
+    fact: '- Punjab Kings centurion: Cooper Connolly - Kolkata Knight Riders centurion: Finn Allen.',
+    why: 'Connolly\'s 107* off 59 came in Punjab\'s 202/7 against Sunrisers\' 235/4, while Allen\'s 100* off 47 balls at Delhi powered KKR to an eight-wicket victory and earned him Player of the Match.',
+    factCheck: 'Both hundreds came during the 2026 mid-season cluster of maiden centuries that also included Tilak Varma, Ryan Rickelton and Shreyas Iyer. ---',
+    parts: [
+      {
+        label: 'Punjab Kings centurion',
+        answers: ['cooper connolly']
+      },
+      {
+        label: 'Kolkata Knight Riders centurion',
+        answers: ['finn allen']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'When the 2025 IPL resumed after its May suspension, the playoff schedule was redrawn. The first two playoff matches were staged at the same new venue in Punjab on consecutive days, while the last two moved to Ahmedabad. The second of the Punjab fixtures was the Eliminator, won by the team that had finished fourth. Identify the venue and the two playoff matches it hosted.',
+    a: ['mullanpur', 'maharaja yadavindra singh stadium'],
+    fact: '- Venue: Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur - Matches: Qualifier 1 and Eliminator.',
+    why: 'After the resumption, the BCCI confirmed that Qualifier 1 and the Eliminator would be played at the Maharaja Yadavindra Singh International Cricket Stadium in Mullanpur on 29 and 30 May 2025. Qualifier 2 and the final were then played at the Narendra Modi Stadium in Ahmedabad on 1 and 3 June.',
+    factCheck: 'Mullanpur is a secondary home venue for Punjab Kings, but the ground did not host Punjab in these playoffs: Punjab, the table-toppers, played Qualifier 1 there. The original plan had been to stage both matches in Hyderabad.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['maharaja yadavindra singh international cricket stadium, mullanpur']
+      },
+      {
+        label: 'Matches',
+        answers: ['qualifier 1 and eliminator']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'By 2026, one ground had hosted four IPL finals in five seasons, more than any other venue in that span. Its list of title deciders includes two back-to-back championship wins by the same franchise and one reserve-day classic played into the early hours. Name the stadium and the four years in which it hosted the final.',
+    a: ['narendra modi stadium', '2022', '2023', '2025', '2026'],
+    fact: 'Narendra Modi Stadium, Ahmedabad — 2022, 2023, 2025 and 2026.',
+    why: 'The venue staged the 2022 and 2023 finals, then took over the 2025 final after the schedule was reshuffled, and hosted the 2026 decider, giving it four finals in five editions.',
+    factCheck: 'Eden Gardens, by contrast, was originally booked for the 2025 final but ended up hosting none of the four; its most recent final before 2026 was in 2015.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A widely repeated statistic said a certain Indian batsman had appeared in three IPL finals and lost all three, with scores of 7, 35 and 54. That tally changed dramatically in 2025 and 2026 as his franchise won back-to-back titles. State his total number of final appearances through 2026 and how many he won.',
+    a: ['five finals', 'two wins', 'virat kohli'],
+    fact: 'Virat Kohli has played five IPL finals and won two of them (2025 and 2026).',
+    why: 'Kohli\'s earlier finals were 2009 and 2011 (both losses) and 2016 (a loss as captain). RCB\'s wins in 2025 and 2026 took his final tally to five, with two victories.',
+    factCheck: 'In the 2026 final he scored 75 not out and won Player of the Match, a stark contrast to his combined 96 runs across the three losing finals.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2025 final produced two striking audience numbers: a stadium attendance figure just short of 91,500 and a television audience reportedly exceeding 169 million. It was the first title for one of the teams and a first final for the other in eleven years. State the attendance and the franchise whose maiden triumph drew the record broadcast number.',
+    a: ['91419', '169 million', 'royal challengers bengaluru'],
+    fact: 'Attendance: 91,419; the champions were Royal Challengers Bengaluru.',
+    why: 'The final at the Narendra Modi Stadium was attended by 91,419 and drew a record 169 million viewers, the largest television audience for an IPL final. RCB\'s win was their first title after eighteen seasons.',
+    factCheck: 'The 2026 season\'s opening weekend drew 515 million digital viewers, showing how quickly the broadcast audience continued to expand after 2025.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In the 2026 season\'s second match, Mumbai Indians chased 221 at the Wankhede Stadium and won by six wickets with five balls to spare. The match gave them a first opening-match win since 2012 and made them the first franchise to appear in 300 T20 matches. An all-rounder who took 3/39 was Player of the Match. Identify the opposition and the Player of the Match.',
+    a: ['kolkata knight riders', 'shardul thakur'],
+    fact: 'Mumbai Indians beat Kolkata Knight Riders in the 2026 opener, with Shardul Thakur named Player of the Match.',
+    why: 'Kolkata made 220/4 (Ajinkya Rahane 67), but Mumbai reached 224/4 in 19.1 overs, with Ryan Rickelton\'s 81 and Shardul Thakur\'s 3/39 proving decisive.',
+    factCheck: 'The match also saw three IPL debuts and Ajinkya Rahane\'s 200th IPL appearance.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A 2025 league match at the Sawai Mansingh Stadium saw Mumbai Indians post 217/2 and then bowl Rajasthan Royals out for 117. The margin was exactly 100 runs, and an opener\'s 61 off 38 balls earned Player of the Match. Name the two franchises and the Player of the Match.',
+    a: ['mumbai indians', 'rajasthan royals', 'ryan rickelton'],
+    fact: 'Mumbai Indians beat Rajasthan Royals by 100 runs at Jaipur in 2025, with Ryan Rickelton named Player of the Match.',
+    why: 'Rickelton\'s 61 helped Mumbai reach 217/2, and a disciplined bowling display, led by Karn Sharma\'s 3/23, skittled Rajasthan for 117 on 1 May 2025.',
+    factCheck: 'Rickelton would return in 2026 as Mumbai\'s fastest-ever IPL centurion with 123* against Sunrisers Hyderabad.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In the 2025 Qualifier 1, after the favourites had been dismissed for 101, an English opener stayed unbeaten on 56 from just 27 balls as his side reached 106/2 in ten overs. He faced only a handful of deliveries but ended the contest with a strike rate above 200. Name the opener.',
+    a: ['phil salt'],
+    fact: 'Phil Salt (Royal Challengers Bengaluru).',
+    why: 'Salt\'s 56* off 27 balls, with four fours and three sixes, took RCB past Punjab Kings\' 101 with ten overs used in the 2025 Qualifier 1 at Mullanpur.',
+    factCheck: 'Salt was also an Impact Player in the final three days later, but made only 16 before being dismissed in the second over.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2026 Qualifier 2 saw a captain score 104 from 53 balls and lead his franchise to a seven-wicket win over the team that had won the Eliminator. His century came in a chase of 215 at Mullanpur. Name the centurion and his team.',
+    a: ['shubman gill', 'gujarat titans'],
+    fact: 'Shubman Gill, captain of Gujarat Titans.',
+    why: 'Gill\'s 104 guided Gujarat to 219/3 in 18.4 overs, chasing Rajasthan Royals\' 214/6 and earning him Player of the Match in the 2026 Qualifier 2.',
+    factCheck: 'Gill had also made 84 in the 2025 league match where the youngest IPL centurion announced himself, and he finished 2026 with 732 runs, second only to Vaibhav Sooryavanshi.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A Rajasthan Royals opener who holds the IPL record for the fastest fifty reached a career landmark against Mumbai Indians in the 2026 season: his hundredth six in the competition. He had earlier become the fastest Indian to reach 1,000 IPL runs in terms of innings, a mark subsequently surpassed by a teammate. Name the batsman.',
+    a: ['yashasvi jaiswal'],
+    fact: 'Yashasvi Jaiswal.',
+    why: 'Jaiswal\'s 100th IPL six came against Mumbai Indians in 2026, adding to a career that includes the competition\'s fastest fifty — reached in thirteen balls in 2023.',
+    factCheck: 'The \"fastest Indian to 1,000 IPL runs by innings\" record he held was broken later in 2026 by Rajasthan teammate Vaibhav Sooryavanshi, who got there in 23 innings.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Nine days before smashing the youngest IPL century on record, a fourteen-year-old made his tournament debut at the same Jaipur ground. He faced Lucknow Super Giants in a two-run defeat and was already the youngest player ever bought at auction. Identify the debutant and the opposition.',
+    a: ['vaibhav sooryavanshi', 'lucknow super giants'],
+    fact: 'Vaibhav Sooryavanshi; Lucknow Super Giants.',
+    why: 'Sooryavanshi debuted for Rajasthan Royals against Lucknow Super Giants on 19 April 2025 at the Sawai Mansingh Stadium; Rajasthan lost by two runs despite Yashasvi Jaiswal\'s 74.',
+    factCheck: 'The teenager had been bought for ₹1.1 crore at the 2024 auction in Jeddah when he was thirteen, making him the youngest player ever sold in an IPL auction.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2025 final was originally advertised for 25 May at Eden Gardens, with Kolkata poised to host its third title decider. By the time the rescheduled calendar was published, the match had been shifted nine days later and to a different state. The new final took place just one week before the World Test Championship final. State the revised date, venue and the other major final that followed a week later.',
+    a: ['3 june 2025', 'narendra modi stadium', 'world test championship final'],
+    fact: 'The 2025 final was moved to 3 June at the Narendra Modi Stadium in Ahmedabad, a week before the World Test Championship final.',
+    why: 'The suspension in May forced the IPL to move Qualifier 2 and the final to Ahmedabad; the final was played on 3 June, exactly a week before the WTC final on 11 June.',
+    factCheck: 'Eden Gardens instead had to wait until 2026 for its next IPL final honours, winning the Best Pitch award that year even though the final was staged in Ahmedabad.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'After the 2025 suspension, the playoff fixtures were completely reassigned: the first two knockout games went to one Punjab venue and the last two to a stadium in Ahmedabad. The original plan had placed the first pair in Hyderabad and the second pair in Kolkata. Identify both reassignments.',
+    a: ['mullanpur', 'ahmedabad', 'narendra modi stadium'],
+    fact: 'The 2025 playoffs were reassigned from Hyderabad to Mullanpur for Qualifier 1 and the Eliminator, and from Kolkata to Ahmedabad for Qualifier 2 and the final.',
+    why: 'The revised schedule announced on 20 May 2025 moved Qualifier 1 and the Eliminator to Mullanpur on 29 and 30 May, and Qualifier 2 and the final to Ahmedabad on 1 and 3 June.',
+    factCheck: 'Both Hyderabad\'s Rajiv Gandhi Stadium and Kolkata\'s Eden Gardens had been named in the original February 2025 fixture list before the reshuffle.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2026 final broke with the usual tradition of staging the closing ceremony after the match. Instead, the music, laser display and fireworks were staged during the innings break, allowing the crowd to celebrate before the second innings began. Which franchise won the final in which this happened, and which singer performed live?',
+    a: ['royal challengers bengaluru', 'kailash kher'],
+    fact: 'Royal Challengers Bengaluru won the final; Kailash Kher performed live.',
+    why: 'The 2026 final at the Narendra Modi Stadium featured Kailash Kher, a laser light show and fireworks during the innings break. RCB went on to beat Gujarat Titans by five wickets.',
+    factCheck: 'By contrast, the 2025 final\'s closing ceremony was held before the match began, with a musical tribute that reflected the sombre mood following the season\'s suspension.'
   }
-];;;;;;;;
+];;;;;;;;;;

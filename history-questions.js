@@ -119,6 +119,514 @@ export const historyQuestions = [
     factCheck: 'When Kochi Tuskers Kerala was terminated in late 2011, a special tie-breaker auction was held in February 2012 for their players. Ravindra Jadeja was the hottest property, triggering a tie-breaker between CSK and Deccan Chargers, with CSK winning him for $2 million. ## PART 9: AWARDS ARCHITECTURE: ORANGE/PURPLE CAPS, MVPS, EMERGING PLAYERS, AND OUTLIERS (Q161–Q180) ---'
   },
   {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Earlier in the same auction, an Indian wicketkeeper-batter became the costliest player in IPL history at ₹26.75 crore. Later, another Indian batter went for ₹27 crore to a franchise based in Lucknow, rewriting the record within hours. Who was the second record-breaker?',
+    a: ['rishabh pant', 'pant'],
+    fact: 'Rishabh Pant.',
+    why: 'Punjab Kings bought Shreyas Iyer for ₹26.75 crore earlier in the Jeddah auction, a fee that was then the highest in IPL history. Lucknow Super Giants subsequently paid ₹27 crore for Rishabh Pant, surpassing Iyer. The previous overall record was ₹24.75 crore paid by Kolkata Knight Riders for Mitchell Starc at the 2024 auction.',
+    factCheck: 'Pant\'s ₹27 crore made him the most expensive player in IPL history at that point, and he was named Lucknow\'s captain for 2025. Iyer\'s ₹26.75 crore price was the second-highest in the same auction, and he captained Punjab to a table-top finish.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'A school-aged left-hander from Bihar was picked up at the Jeddah mega auction for ₹1.1 crore, becoming the youngest player ever sold in the IPL. He later made his debut and scored a century in the same 2025 season. Which franchise signed him?',
+    a: ['rajasthan royals', 'rr'],
+    fact: 'Rajasthan Royals.',
+    why: 'Vaibhav Sooryavanshi was bought by Rajasthan Royals for ₹1.1 crore at the age of 13 in the November 2024 auction, making him the youngest player ever sold in the IPL. He debuted against Lucknow Super Giants on 19 April 2025 and scored 101 against Gujarat Titans nine days later.',
+    factCheck: 'Several other teenagers were signed in 2025, but none broke Sooryavanshi\'s age record. His ₹1.1 crore fee was a small fraction of the ₹27 crore spent on Rishabh Pant in the same auction.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The 2025 mega auction had a familiar auctioneer conducting proceedings for the second year running, while the ten franchises had submitted a combined list of retained players a month earlier. At the end, one team had the biggest squad and another the smallest in terms of auction selections. Fill in the four details.',
+    a: ['- auctioneer: mallika sagar - players retained overall: 46 - most selections at auction: punjab kings - fewest selections at auction: rajasthan royals', 'rajasthan royals', 'punjab kings', 'auctioneer', 'mallika sagar', 'players', 'most', 'fewest'],
+    fact: '- Auctioneer: Mallika Sagar - Players retained overall: 46 - Most selections at auction: Punjab Kings - Fewest selections at auction: Rajasthan Royals.',
+    why: 'Mallika Sagar conducted the Jeddah auction for the second consecutive year after the 2024 edition. Franchises submitted retention lists by 31 October 2024, and 46 players were retained in total. Punjab Kings bought 23 players, the most of any franchise, while Rajasthan Royals bought 14, the fewest.',
+    factCheck: 'Punjab had retained only two players, so their 23 auction selections gave them a 25-man squad, the joint-largest alongside Chennai and Gujarat. Rajasthan retained six players — the maximum — and added 14, giving them 20 players in all. ---',
+    parts: [
+      {
+        label: 'Auctioneer',
+        answers: ['mallika sagar']
+      },
+      {
+        label: 'Players retained overall',
+        answers: ['46']
+      },
+      {
+        label: 'Most selections at auction',
+        answers: ['punjab kings']
+      },
+      {
+        label: 'Fewest selections at auction',
+        answers: ['rajasthan royals']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Ahead of the 2025 mega auction, franchises had to submit their protected lists by a 31 October 2024 deadline. They could keep no more than six players, with a cap on how many of them could be capped internationals, and teams that used fewer than the maximum received a special bidding tool at the auction. What was the maximum number of players a franchise could retain?',
+    a: ['six', '6', 'maximum six players'],
+    fact: 'Six players, of whom no more than five could be capped and no more than two uncapped.',
+    why: 'The 2025 retention rules allowed a maximum of six players per franchise, the highest number permitted before any mega auction. The six could include at most five capped players and at most two uncapped players. Franchises that retained fewer than six received Right-to-Match cards at the auction.',
+    factCheck: 'The deadline was 31 October 2024, and 46 players were retained in total across the ten teams. Mumbai Indians retained five capped players and no uncapped ones, while Punjab Kings retained just two players, both uncapped.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'At the December 2025 auction in Abu Dhabi, an Australian all-rounder became the most expensive overseas player in IPL history when a Kolkata franchise paid ₹25.20 crore for him, making him also the third-most expensive player overall. That franchise made the most selections of any team at the auction, while a Punjab side made the fewest. Name the player, his franchise, his price and the franchises with the most and fewest picks.',
+    a: ['cameron green', 'kolkata knight riders', '25.20 crore', '13 selections by kkr', '4 selections by punjab kings'],
+    fact: 'Cameron Green went to Kolkata Knight Riders for ₹25.',
+    why: 'The 2026 auction was held on 16 December 2025 in Abu Dhabi. Cameron Green\'s ₹25.20 crore price made him the costliest overseas signing ever and third overall, behind the two ₹27 crore-class Indian buys of the 2025 auction. Kolkata Knight Riders used 13 of the 77 selections, the most of any franchise, while Punjab Kings used only four.',
+    factCheck: 'Green contributed with both bat and ball during the season, scoring 79 against Gujarat in a league match and reaching his 1,000th IPL run in May; his 13-man haul did not, however, take Kolkata into the 2026 playoffs.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Two uncapped Indian players were each bought for ₹14.20 crore by the same franchise at the Abu Dhabi auction, a price that made them the joint-most expensive uncapped signings in IPL history. One of them made his IPL debut in a March match at Guwahati, where the same franchise was playing Rajasthan Royals. Identify the two players, their franchise, the price, and the debutant.',
+    a: ['prashant veer', 'kartik sharma', '14.20 crore each', 'chennai super kings', 'kartik sharma debut at guwahati'],
+    fact: 'Prashant Veer and Kartik Sharma were bought by Chennai Super Kings for ₹14.',
+    why: 'At the 2026 auction, Chennai Super Kings paid ₹14.20 crore apiece for uncapped pair Prashant Veer and Kartik Sharma, the highest price ever for uncapped players and a joint record. Kartik Sharma made his IPL debut on 30 March 2026 at the ACA Stadium in Guwahati, when Rajasthan Royals beat Chennai by eight wickets.',
+    factCheck: 'The buys came in the same off-season in which Sanju Samson was traded to Chennai and Ravindra Jadeja moved the other way to Rajasthan, so Chennai\'s squad was reshaped around new wicketkeeping and uncapped batting options.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The 2026 mini auction was a one-day event held outside India, with a per-franchise purse of ₹125 crore and a long registration list that was progressively reduced before the bidding began. Seventy-seven players were sold across eleven rounds, while 173 men had been retained by the ten franchises before the retention deadline in mid-November 2025. Supply the auction date and city, the purse, the number of players sold and the number retained.',
+    a: ['- auction date: 16 december 2025 - venue: abu dhabi - purse per franchise: ₹125 crore - players sold: 77 - players retained: 173', 'abu dhabi', 'december', 'venue', 'purse', 'players'],
+    fact: '- Auction date: 16 December 2025 - Venue: Abu Dhabi - Purse per franchise: ₹125 crore - Players sold: 77 - Players retained: 173.',
+    why: 'The auction took place on 16 December 2025 in Abu Dhabi, starting at 2:30 pm IST. Each franchise had a ₹125 crore purse and had submitted retention lists by 15 November 2025, retaining 173 players in total. Of 1,355 registered players, 369 were shortlisted and 156 featured in the auction; 77 were sold in eleven rounds and 79 went unsold, including Jonny Bairstow, Devon Conway, Jake Fraser-McGurk and Karn Sharma.',
+    factCheck: 'The retention rules excluded temporary replacements signed during the 2025 season, so those short-term signings could not be carried into 2026 through the retention list. ---',
+    parts: [
+      {
+        label: 'Auction date',
+        answers: ['16 december 2025']
+      },
+      {
+        label: 'Venue',
+        answers: ['abu dhabi']
+      },
+      {
+        label: 'Purse per franchise',
+        answers: ['₹125 crore']
+      },
+      {
+        label: 'Players sold',
+        answers: ['77']
+      },
+      {
+        label: 'Players retained',
+        answers: ['173']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Before the 2026 auction, several high-profile players changed franchises through trades rather than the bidding table: a wicketkeeper-batsman and a decorated all-rounder moved in opposite directions between Rajasthan and Chennai, a seamer went from Lucknow to Mumbai, and a veteran fast bowler moved from Hyderabad to Lucknow. Map each player to his new franchise and his previous one.',
+    a: ['- sanju samson: rr to csk - ravindra jadeja: csk to rr - shardul thakur: lsg to mi - mohammed shami: srh to lsg', 'ravindra jadeja', 'mohammed shami', 'shardul thakur', 'csk', 'mi', 'srh', 'rr', 'lsg', 'sanju samson'],
+    fact: '- Sanju Samson: RR to CSK - Ravindra Jadeja: CSK to RR - Shardul Thakur: LSG to MI - Mohammed Shami: SRH to LSG.',
+    why: 'On 13 November 2025, Sanju Samson was traded from Rajasthan Royals to Chennai Super Kings for ₹18 crore, while Ravindra Jadeja moved from Chennai to Rajasthan for ₹14 crore; Sam Curran also went from Chennai to Rajasthan for ₹2.4 crore. Shardul Thakur moved from Lucknow Super Giants to Mumbai Indians for ₹2 crore on the same date. On 15 November, Mohammed Shami was traded from Sunrisers Hyderabad to Lucknow Super Giants for ₹10 crore.',
+    factCheck: 'Thakur\'s move paid off immediately: he took 3/39 and was player of the match for Mumbai in the season-opening win over Kolkata, while his former franchise Lucknow finished bottom of the 2026 table on net run rate. ---',
+    parts: [
+      {
+        label: 'Sanju Samson',
+        answers: ['rr to csk', 'csk', 'rr']
+      },
+      {
+        label: 'Ravindra Jadeja',
+        answers: ['csk to rr', 'csk', 'rr']
+      },
+      {
+        label: 'Shardul Thakur',
+        answers: ['lsg to mi', 'mi', 'lsg']
+      },
+      {
+        label: 'Mohammed Shami',
+        answers: ['srh to lsg', 'srh', 'lsg']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'In the months leading up to the December 2025 Abu Dhabi auction, three players from three different franchises announced their retirement from the IPL: an Indian spin great from Chennai in late August, a long-serving West Indian all-rounder from Kolkata in late November and a Delhi seam bowler in early December. None therefore entered the auction or the retention lists. Name all three and the months in which they retired.',
+    a: ['- csk retirement: ravichandran ashwin - kkr retirement: andre russell - dc retirement: mohit sharma - first retirement month: august 2025', 'andre russell', 'ravichandran ashwin', 'csk', 'kkr', 'dc', 'mohit sharma', 'first', 'august'],
+    fact: '- CSK retirement: Ravichandran Ashwin - KKR retirement: Andre Russell - DC retirement: Mohit Sharma - First retirement month: August 2025.',
+    why: 'Ravichandran Ashwin, then 38, announced his retirement on 27 August 2025 having last played for Chennai Super Kings. Andre Russell, 37, retired on 30 November 2025 after a long Kolkata Knight Riders career, and Mohit Sharma, 37, retired on 3 December 2025, having last represented Delhi Capitals. All three announcements preceded the 16 December 2025 auction.',
+    factCheck: 'Ashwin\'s retirement came before the 15 November retention deadline, while Russell and Mohit Sharma announced after it; their absence helped reshape Kolkata\'s auction strategy, which saw the franchise make thirteen selections including the record buy Cameron Green. ---',
+    parts: [
+      {
+        label: 'CSK retirement',
+        answers: ['ravichandran ashwin']
+      },
+      {
+        label: 'KKR retirement',
+        answers: ['andre russell']
+      },
+      {
+        label: 'DC retirement',
+        answers: ['mohit sharma']
+      },
+      {
+        label: 'First retirement month',
+        answers: ['august 2025']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'At the November 2024 auction in Jeddah, a wicketkeeper-batter became the most expensive player in league history, a Mumbai middle-order batter had earlier that same day become the costliest player ever with a bid of ₹26.75 crore, and a thirteen-year-old Bihar prodigy became the youngest player ever sold. Identify all three and state the price paid for the youngest.',
+    a: ['- most expensive: rishabh pant (₹27 crore, lucknow super giants) - earlier record holder: shreyas iyer (₹26', 'rishabh pant', 'shreyas iyer', 'rajasthan royals', 'punjab kings', 'lucknow super giants', 'most', 'earlier', 'youngest', 'vaibhav sooryavanshi'],
+    fact: '- Most expensive: Rishabh Pant (₹27 crore, Lucknow Super Giants) - Earlier record holder: Shreyas Iyer (₹26.',
+    why: 'Pant\'s ₹27 crore bid overtook Iyer\'s ₹26.75 crore within hours of the same auction, which itself had eclipsed the ₹24.75 crore paid for Mitchell Starc in 2024. Sooryavanshi, aged thirteen, was bought by Rajasthan Royals for ₹1.1 crore, becoming the youngest player ever signed in the IPL.',
+    factCheck: 'The 2024 auction purse was ₹120 crore — the highest in tournament history at the time — with 1,574 registered players and 182 sold. The following year\'s auction in Abu Dhabi raised the purse to ₹125 crore. ---',
+    parts: [
+      {
+        label: 'Most expensive',
+        answers: ['rishabh pant (₹27 crore, lucknow super giants)', 'rishabh pant', 'lucknow super giants']
+      },
+      {
+        label: 'Earlier record holder',
+        answers: ['shreyas iyer (₹26', 'shreyas iyer', 'punjab kings']
+      },
+      {
+        label: 'Youngest ever sold',
+        answers: ['vaibhav sooryavanshi (₹1', 'rajasthan royals']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The Abu Dhabi auction for 2026 created three distinct records: the costliest overseas player in league history, and two uncapped Indian players sold for the same record price to the same Chennai franchise. Identify all four names.',
+    a: ['- costliest overseas player: cameron green (₹25', 'cameron green', 'chennai super kings', 'kolkata knight riders', 'costliest', 'prashant veer', 'kartik sharma'],
+    fact: '- Costliest overseas player: Cameron Green (₹25.',
+    why: 'Green\'s ₹25.20 crore made him the third-most expensive player overall and the most expensive overseas signing ever, surpassing Mitchell Starc\'s ₹24.75 crore. Prashant Veer and Kartik Sharma became the joint-most expensive uncapped players at ₹14.20 crore apiece, both going to Chennai Super Kings.',
+    factCheck: 'The 2026 auction featured 1,355 registered players, 369 shortlisted and 77 sold from a ₹125 crore purse per franchise. A total of 173 players had been retained beforehand. ---',
+    parts: [
+      {
+        label: 'Costliest overseas player',
+        answers: ['cameron green (₹25', 'cameron green', 'kolkata knight riders']
+      },
+      {
+        label: 'Record uncapped pair',
+        answers: ['prashant veer and kartik sharma (₹14', 'chennai super kings']
+      },
+      {
+        label: 'Franchise that bought both',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Ahead of the 2025 mega auction, franchises could protect up to six players, yet the eventual champions kept only three: a record-breaking Indian batter at ₹21 crore, a Madhya Pradesh middle-order batsman at ₹11 crore and a young left-arm seamer at ₹5 crore. Those three formed the spine of a squad that ended an eighteen-year wait. Identify the franchise and its three retained players.',
+    a: ['virat kohli', 'rajat patidar', 'yash dayal', 'royal challengers bengaluru'],
+    fact: 'Royal Challengers Bengaluru — Virat Kohli (₹21 crore), Rajat Patidar (₹11 crore) and Yash Dayal (₹5 crore).',
+    why: 'RCB\'s lean retention list left a large purse for the Jeddah auction, where the club bought 19 more players to assemble a 22-man squad. Patidar, one of the three retainees, was appointed captain and led the side to the title.',
+    factCheck: 'Kohli\'s ₹21 crore was the highest retention figure at RCB, while the other two remainders cost a combined ₹16 crore — a fraction of the ₹120 crore auction purse.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'At the Abu Dhabi auction held ahead of the nineteenth edition, a franchise coming off a last-place finish made headlines by spending ₹14.20 crore apiece on two uncapped Indian players — a joint record for an uncapped cricketer in IPL auction history. One was a Uttar Pradesh all-rounder, the other a wicketkeeper-batter from Rajasthan. Identify the buying franchise and the two players.',
+    a: ['chennai super kings', 'prashant veer', 'kartik sharma', '14.20 crore'],
+    fact: 'Chennai Super Kings bought Prashant Veer and Kartik Sharma, each for ₹14.',
+    why: 'The 16 December 2025 auction saw CSK invest heavily in youth during their rebuild, with Veer and Kartik Sharma sharing the distinction of being the joint-most expensive uncapped players ever sold at an IPL auction.',
+    factCheck: 'The previous high for an uncapped player was Pawan Negi\'s ₹8.5 crore at the 2016 auction; the CSK pair\'s price was nearly ₹6 crore higher.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'In a pre-auction trade window that closed just two days before retention lists were due, two founding franchises reshaped their wicketkeeping and all-rounder stocks. A Kerala wicketkeeper-batter left Jaipur for Chennai for ₹18 crore, while a left-arm spinning all-rounder valued at ₹14 crore and an England all-rounder valued at ₹2.4 crore moved in the opposite direction. Name the three players and their destinations.',
+    a: ['- to chennai: sanju samson - to jaipur: ravindra jadeja - to jaipur: sam curran', 'ravindra jadeja', 'sam curran', 'jaipur', 'to chennai', 'sanju samson', 'to jaipur'],
+    fact: '- To Chennai: Sanju Samson - To Jaipur: Ravindra Jadeja - To Jaipur: Sam Curran.',
+    why: 'The 13 November 2025 trades sent Samson from Rajasthan Royals to Chennai Super Kings, with Jadeja and Curran travelling from Chennai to Rajasthan. It was among the biggest single-window reshuffles in league history, completed ahead of the 15 November retention deadline.',
+    factCheck: 'Samson had been Rajasthan\'s leading run-scorer and captain; Curran had been part of Chennai\'s 2023 title squad, making both moves emotionally charged for supporters of the two clubs. ---',
+    parts: [
+      {
+        label: 'To Chennai',
+        answers: ['sanju samson']
+      },
+      {
+        label: 'To Jaipur',
+        answers: ['ravindra jadeja']
+      },
+      {
+        label: 'To Jaipur',
+        answers: ['sam curran']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'A wicketkeeper who led his side to five IPL titles was retained for a modest ₹4 crore in two successive retention cycles, even after formally handing the armband to a younger top-order batsman. That younger leader then withdrew mid-season in 2025, prompting the veteran to resume charge for the rest of the campaign. Identify the wicketkeeper, his franchise, the retention amount and the younger captain.',
+    a: ['ms dhoni', 'chennai super kings', '4 crore', 'ruturaj gaikwad'],
+    fact: 'MS Dhoni; Chennai Super Kings; ₹4 crore; Ruturaj Gaikwad.',
+    why: 'CSK listed Dhoni at ₹4 crore before both the 2025 and 2026 seasons. Gaikwad was captain from 2024, but withdrew after five matches in 2025 and Dhoni resumed leadership for the remainder of that campaign.',
+    factCheck: 'Dhoni\'s ₹4 crore was the smallest of the marquee retentions at CSK, dwarfed by Gaikwad\'s ₹18 crore and Jadeja\'s ₹18 crore before the 2025 mega auction.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The opening marquee set at the 2025 mega auction in Saudi Arabia featured a former Delhi and Kolkata captain who had just been released by the defending champions. He was bought by a franchise that had not qualified for the playoffs since 2014, for a sum that was eclipsed later the very same afternoon by another Delhi wicketkeeper. Name the batsman, his new franchise and the price he fetched.',
+    a: ['shreyas iyer', 'punjab kings', '26.75 crore', 'jeddah'],
+    fact: 'Shreyas Iyer; Punjab Kings; ₹26.',
+    why: 'Iyer, Lot 2 in the marquee set, was purchased by Punjab for ₹26.75 crore — then the second-highest price in IPL history. He repaid the faith by leading PBKS to the top of the 2025 table and their second final.',
+    factCheck: 'Rishabh Pant\'s ₹27 crore bid later that day beat Iyer\'s mark by just ₹25 lakh, making the two the only players above ₹26 crore at that auction.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'At the 2026 mini-auction, one franchise used just four of the available picks — the fewest of all ten teams — while another filled its squad with thirteen selections, the most in the room. The contrast was almost the exact reverse of the previous mega auction, where the same low-spending side had made the highest number of buys. Name the franchise with four picks and the one with thirteen.',
+    a: ['punjab kings', '4 selections', 'kolkata knight riders', '13 selections'],
+    fact: 'Punjab Kings made four selections; Kolkata Knight Riders made thirteen.',
+    why: 'The 16 December 2025 auction in Abu Dhabi saw only 77 players sold across eleven rounds. Punjab, having retained a large core after their 2025 final run, added just four names, while Kolkata rebuilt aggressively with thirteen picks.',
+    factCheck: 'At the 2025 Jeddah mega auction, Punjab had made the most selections (23) and Rajasthan the fewest (14) — a complete reversal of the 2026 pattern.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The very first lot of the 2025 marquee auction was an England wicketkeeper-batter who had spent the previous season with a franchise he had helped to two consecutive finals. He was bought for ₹15.75 crore by a team that had finished eighth in 2024 and would go on to claim the Orange Cap through another retained batsman. Name the player, his new franchise and the auction venue.',
+    a: ['jos buttler', 'gujarat titans', '15.75 crore', 'jeddah'],
+    fact: 'Jos Buttler; Gujarat Titans; Jeddah, Saudi Arabia.',
+    why: 'Buttler, Lot 1 of the marquee set with a base price of ₹2 crore, was sold to Gujarat for ₹15.75 crore — the highest price paid for a wicketkeeper at that auction. He had previously been Rajasthan Royals\' leading run-scorer.',
+    factCheck: 'Gujarat\'s retained Sai Sudharsan won the 2025 Orange Cap with 759 runs, meaning the franchise\'s marquee auction buy and its home-grown retention both delivered at the top of the charts.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Before the 2025 mega auction, one franchise protected an Afghan mystery leg-spinner and its young captain at the top two retention slots, then added a Tamil Nadu left-hander who would win that season\'s Orange Cap. All three were retained at a combined price well under ₹45 crore, leaving room for a heavy auction spend. Name the franchise and the three retained players.',
+    a: ['gujarat titans', 'rashid khan', 'shubman gill', 'sai sudharsan'],
+    fact: 'Gujarat Titans — Rashid Khan (₹18 crore), Shubman Gill (₹16.',
+    why: 'Gujarat used five retention slots in total, with Rahul Tewatia and Shahrukh Khan at ₹4 crore each. Rashid and Gill were the two costliest protections, and Sudharsan\'s ₹8.5 crore proved a bargain after his 759-run season.',
+    factCheck: 'Gill was appointed captain in 2024 after Hardik Pandya\'s trade back to Mumbai, and he has led Gujarat in every season since, including the 2026 runners-up campaign.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Ahead of the 2025 mega auction, one franchise set aside ₹21 crore for a Trinidadian wicketkeeper-batter — its single largest deduction — while also protecting two all-rounders and a former captain at roughly ₹16 crore apiece. The move was surprising because the player had captained a different team for two seasons. Identify the wicketkeeper and his new franchise.',
+    a: ['nicholas pooran', 'mumbai indians', '21 crore'],
+    fact: 'Nicholas Pooran; Mumbai Indians.',
+    why: 'Mumbai retained Pooran at ₹21 crore, the top slot in their five-player list, alongside Jasprit Bumrah (₹18 crore), Suryakumar Yadav and Hardik Pandya (₹16.35 crore each) and Rohit Sharma (₹16.3 crore). Pooran had previously led Lucknow Super Giants.',
+    factCheck: 'Mumbai entered the Jeddah auction with the highest profile retained core but still had to rebuild its pace-bowling and middle-order depth through the auction room.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'In the November 2025 trade window, a Mumbai franchise added a seam-bowling all-rounder from Lucknow, a West Indian power-hitter from Ahmedabad and a leg-spinner from Kolkata, while sending a young left-arm seamer — the son of a famous batsman — to Lucknow. Name the three incoming players, their former teams and the outgoing player.',
+    a: ['- from lucknow: shardul thakur - from ahmedabad: sherfane rutherford - from kolkata: mayank markande - to lucknow: arjun tendulkar', 'arjun tendulkar', 'shardul thakur', 'from lucknow', 'from ahmedabad', 'sherfane rutherford', 'from kolkata', 'mayank markande', 'to lucknow'],
+    fact: '- From Lucknow: Shardul Thakur - From Ahmedabad: Sherfane Rutherford - From Kolkata: Mayank Markande - To Lucknow: Arjun Tendulkar.',
+    why: 'Shardul Thakur moved for ₹2 crore, Rutherford for ₹2.6 crore and Markande for ₹30 lakh, while Arjun Tendulkar moved the other way for ₹30 lakh. All deals were completed on 13 November 2025, ahead of the retention deadline.',
+    factCheck: 'Rutherford had been part of Gujarat\'s 2025 squad, while Shardul had played for Mumbai earlier in his career, making the move a familiar homecoming. ---',
+    parts: [
+      {
+        label: 'From Lucknow',
+        answers: ['shardul thakur']
+      },
+      {
+        label: 'From Ahmedabad',
+        answers: ['sherfane rutherford']
+      },
+      {
+        label: 'From Kolkata',
+        answers: ['mayank markande']
+      },
+      {
+        label: 'To Lucknow',
+        answers: ['arjun tendulkar']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'For the 2026 mini-auction, a five-time champion franchise retained a quartet that included a speed merchant at ₹18 crore, two all-rounders at ₹16.35 crore each and a former long-serving captain at ₹16.3 crore. Those four alone consumed more than half the ₹125 crore auction purse, leaving little room for marquee additions. Name the franchise, the ₹18 crore player and the former captain retained at ₹16.3 crore.',
+    a: ['jasprit bumrah', 'rohit sharma', 'mumbai indians', '67 crore'],
+    fact: 'Mumbai Indians; Jasprit Bumrah (₹18 crore); Rohit Sharma (₹16.',
+    why: 'Mumbai\'s 2026 retention list was headed by Bumrah, with Suryakumar Yadav and Hardik Pandya at ₹16.35 crore each and Rohit at ₹16.3 crore. The four combined cost exactly ₹67 crore of the ₹125 crore purse.',
+    factCheck: 'Despite retaining such an expensive core, Mumbai used only the mini-auction and trades — including Shardul Thakur and Sherfane Rutherford — to add depth rather than marquee stars.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'At the 2026 Abu Dhabi auction, one franchise used the maximum number of selections available to any team, buying thirteen players across eleven rounds. Another franchise, by contrast, bought just four. Identify the big spender and the team with the smallest haul.',
+    a: ['kolkata knight riders', '13 selections', 'punjab kings', '4 selections'],
+    fact: 'Kolkata Knight Riders made thirteen selections; Punjab Kings made four.',
+    why: 'Kolkata\'s thirteen buys led all ten franchises at the 16 December 2025 auction, where 77 players were sold in total. Punjab\'s four picks were the fewest, reflecting a settled core after their 2025 final appearance.',
+    factCheck: 'At the 2025 Jeddah mega auction, the same two franchises swapped roles: Punjab made the most purchases (23) and Kolkata bought fifteen.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Before the 2025 mega auction, a defending champion used all six permitted retention slots, keeping a West Indian all-rounder and a young Indian fast bowler at the bottom of the list while protecting three other players at twelve crore or more. Name the two players at the lower end of that six-man list and their franchise.',
+    a: ['andre russell', 'harshit rana', 'kolkata knight riders'],
+    fact: 'Andre Russell and Harshit Rana; Kolkata Knight Riders.',
+    why: 'Kolkata retained Rinku Singh (₹13 crore), Varun Chakravarthy, Sunil Narine and Andre Russell (₹12 crore each), plus Ramandeep Singh and Harshit Rana (₹4 crore each) — the full quota of six.',
+    factCheck: 'Russell announced his IPL retirement in November 2025, so only five of the six retentions were available to the franchise for 2026.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The sixth mega auction in league history was staged in a new country over two afternoon sessions in November 2024. More than fifteen hundred players registered, under six hundred were shortlisted, and just over one hundred and eighty were sold across eighteen rounds. Name the host city, the exact dates, the franchise purse and the number of players sold.',
+    a: ['- host city: jeddah - dates: 24–25 november 2024 - purse per franchise: ₹120 crore - players sold: 182', 'host', 'jeddah', 'dates', 'november', 'purse', 'players'],
+    fact: '- Host city: Jeddah - Dates: 24–25 November 2024 - Purse per franchise: ₹120 crore - Players sold: 182.',
+    why: 'The 2025 auction was held in Jeddah, Saudi Arabia, with a record ₹120 crore purse for each of the ten teams. Of 1,574 registrations, 574 were shortlisted and 182 were sold in eighteen rounds.',
+    factCheck: 'It was the first IPL auction held in Saudi Arabia and the first mega auction since 2022. ---',
+    parts: [
+      {
+        label: 'Host city',
+        answers: ['jeddah']
+      },
+      {
+        label: 'Dates',
+        answers: ['24–25 november 2024']
+      },
+      {
+        label: 'Purse per franchise',
+        answers: ['₹120 crore']
+      },
+      {
+        label: 'Players sold',
+        answers: ['182']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'In the marquee set at Jeddah, a Delhi wicketkeeper-batter who had led his franchise for six seasons was bought by Lucknow for ₹27 crore, overtaking a Mumbai-born batsman who had been sold to Punjab for ₹26.75 crore earlier that same day. The previous overall record had been set the previous winter when Kolkata paid ₹24.75 crore for an Australian left-arm quick. Name the two Indian record-breakers in the order their bids fell.',
+    a: ['shreyas iyer', 'rishabh pant', '27 crore', '26.75 crore'],
+    fact: 'Shreyas Iyer (₹26.',
+    why: 'Iyer\'s ₹26.75 crore was the first record of the day, but Pant\'s ₹27 crore bid later in the marquee round surpassed it by ₹25 lakh. Both prices dwarfed the previous high of ₹24.75 crore for Mitchell Starc in 2024.',
+    factCheck: 'Pant had never been bought for more than ₹16 crore before 2025; the ₹27 crore tag made him the first Indian wicketkeeper to top the IPL price charts.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The youngest player ever sold at an IPL auction was a Bihar-born batter bought by Rajasthan for ₹1.1 crore at the 2025 mega auction, aged just thirteen. Twelve months later he won both the Orange Cap and the Most Valuable Player award with 776 runs, becoming the leading light of a new generation. Name the player and his franchise.',
+    a: ['vaibhav sooryavanshi', 'rajasthan royals', '1.1 crore', '13 years old'],
+    fact: 'Vaibhav Sooryavanshi; Rajasthan Royals.',
+    why: 'Sooryavanshi was purchased at Jeddah in November 2024 and became the youngest player in auction history. In the 2026 season he scored 776 runs, took the Orange Cap and was named tournament MVP.',
+    factCheck: 'His 2026 Orange Cap followed Sai Sudharsan\'s 759-run winning campaign in 2025 — both teenagers from the same state, and both products of the Rajasthan and Gujarat systems respectively.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'A Punjab franchise entered the 2025 auction with only two retained players, which entitled it to Right-to-Match cards. When its home-grown left-arm fast bowler came up in the first marquee set, the franchise used a card to reclaim him for ₹18 crore — far above his previous salary. Name the bowler, the franchise and the mechanism used.',
+    a: ['arshdeep singh', 'punjab kings', 'right to match', '18 crore'],
+    fact: 'Arshdeep Singh; Punjab Kings; Right-to-Match (RTM) card.',
+    why: 'Punjab had retained only Shashank Singh (₹5.5 crore) and Prabhsimran Singh (₹4 crore), leaving them with RTM options. They deployed one to bring back Arshdeep for ₹18 crore, making him the highest-paid bowler at the Jeddah auction.',
+    factCheck: 'The RTM rule lets a franchise match the highest bid made by another team at the auction; it does not allow them to bid first, which distinguishes it from a simple retention.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The mini-auction ahead of the 2026 season was held in the United Arab Emirates in mid-December 2025, with a purse slightly larger than the one used at the previous year\'s Saudi extravaganza. Fewer than four hundred players were shortlisted, only 156 were actually presented, and seventy-seven found buyers across eleven rounds. Name the host city, the exact date, the purse and the number sold.',
+    a: ['- host city: abu dhabi - date: 16 december 2025 - purse per franchise: ₹125 crore - players sold: 77', 'abu dhabi', 'host', 'date', 'december', 'purse', 'players'],
+    fact: '- Host city: Abu Dhabi - Date: 16 December 2025 - Purse per franchise: ₹125 crore - Players sold: 77.',
+    why: 'The auction was held at Abu Dhabi with a ₹125 crore purse per team. Of 1,355 registrants, 369 were shortlisted and 156 featured; 77 were sold in eleven rounds while 79 went unsold.',
+    factCheck: 'More players were left unsold (79) than sold (77), a striking contrast with the 2025 mega auction where 182 were sold. ---',
+    parts: [
+      {
+        label: 'Host city',
+        answers: ['abu dhabi']
+      },
+      {
+        label: 'Date',
+        answers: ['16 december 2025']
+      },
+      {
+        label: 'Purse per franchise',
+        answers: ['₹125 crore']
+      },
+      {
+        label: 'Players sold',
+        answers: ['77']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Among the seventy-nine names that failed to attract a bid at the 2026 auction were several former IPL regulars: an England wicketkeeper who had opened for two different franchises, a New Zealand left-hander who had scored a century in Chennai, and a New Zealand all-rounder who had once been bought for ₹14 crore. Name these three unsold players.',
+    a: ['jonny bairstow', 'devon conway', 'daryl mitchell'],
+    fact: 'Jonny Bairstow, Devon Conway and Daryl Mitchell.',
+    why: 'Bairstow, Conway and Mitchell were all left unsold at the 16 December 2025 auction in Abu Dhabi. Their profile made their absence from any squad one of the talking points of the mini-auction.',
+    factCheck: 'Jake Fraser-McGurk, Alzarri Joseph, Gus Atkinson, Deepak Hooda and Karn Sharma were also unsold — the latter having been part of a title-winning Kolkata side in 2024.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The 2025 mega auction saw just forty-six players protected by all ten franchises combined, while the following year\'s mini-auction was preceded by a retention list more than three times as long. The difference in scale came from a change in policy: the first event capped retentions at six per team, while the second removed the ceiling entirely. Give the two totals and the seasons they belong to.',
+    a: ['46 players', '173 players', '2025 season', '2026 season'],
+    fact: '46 retained before the 2025 season; 173 retained before the 2026 season.',
+    why: 'Ahead of the 2025 mega auction, each franchise could keep at most six players, producing a league-wide total of 46. For the 2026 mini-auction, any number of players could be retained, taking the total to 173.',
+    factCheck: 'The 2026 rule allowed traded players to be retained as well, but specifically excluded cricketers signed as temporary replacements during the previous season.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Before the sixth mega auction, the IPL governing council fixed a precise composition for the maximum retention list: a team could protect no more than six players, but no more than five of them could be capped, and at most two could be uncapped. Teams that did not use all six slots received a mechanism to reclaim players later. State the composition limits and the name of that mechanism.',
+    a: ['six players maximum', 'five capped', 'two uncapped', 'right to match'],
+    fact: 'Maximum six players, of whom at most five capped and at most two uncapped; teams retaining fewer received Right-to-Match (RTM) cards.',
+    why: 'The 2025 rules let franchises hold up to six names with a five-capped/two-uncapped split. Those that left slots unused were granted RTM cards, allowing them to match the highest bid for a former player during the auction.',
+    factCheck: 'In 2026 the ceiling was removed, enabling 173 retentions league-wide — a complete reversal of the previous year\'s restrictive policy.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'When the 2025 season was halted in May and restarted later that month, several franchises signed short-term players to cover clashes with the international calendar, including West Indies tours and the World Test Championship final. A specific regulation declared that this class of signing would be unavailable for protection ahead of the following season\'s auction. Which category of player was barred from retention in 2026?',
+    a: ['temporary replacement players'],
+    fact: 'Temporary replacement players signed after the 2025 suspension and rescheduling.',
+    why: 'The IPL allowed temporary signings once play resumed on 17 May 2025, but stated explicitly that those players would not be eligible for retention at the 2026 auction.',
+    factCheck: 'The restriction existed because the replacements were short-term contracts outside the normal registered squad, unlike players acquired through trade or the auction.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The 2025 auction regulations contained two technical provisions: one defined when an Indian player who had played international cricket would still be treated as uncapped, and the other fixed a per-match payment for every member of the playing eleven plus the Impact Player. State both criteria and the fee.',
+    a: ['- criterion 1: no international starting xi appearance in the preceding five calendar years - criterion 2: no current bcci central contract - match fee: ₹7', 'criterion', 'impact player'],
+    fact: '- Criterion 1: No international starting XI appearance in the preceding five calendar years - Criterion 2: No current BCCI central contract - Match fee: ₹7.',
+    why: 'Under the 2025 rules, a capped Indian cricketer was classed as uncapped if he had not been named in India\'s starting XI in Tests, ODIs or T20Is in the prior five calendar years, or did not hold a BCCI central contract. Every player in the matchday eleven, including the Impact Player, earned ₹7.5 lakh per game on top of their auctioned salary.',
+    factCheck: 'The five-year look-back was designed to prevent veterans who had long since fallen out of the national side from occupying a capped slot in the auction matrix. ---',
+    parts: [
+      {
+        label: 'Criterion 1',
+        answers: ['no international starting xi appearance in the preceding five calendar years']
+      },
+      {
+        label: 'Criterion 2',
+        answers: ['no current bcci central contract']
+      },
+      {
+        label: 'Match fee',
+        answers: ['₹7']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The 15 November 2025 trade window moved a veteran Indian fast bowler from Hyderabad to Lucknow for ₹10 crore and a South African wicketkeeper-batter from Delhi to Jaipur for ₹1 crore. Name the two players and the franchises they left and joined.',
+    a: ['- to lucknow: mohammed shami (from sunrisers hyderabad) - to jaipur: donovan ferreira (from delhi capitals)', 'mohammed shami', 'donovan ferreira', 'sunrisers hyderabad', 'delhi capitals', 'jaipur', 'to lucknow', 'to jaipur'],
+    fact: '- To Lucknow: Mohammed Shami (from Sunrisers Hyderabad) - To Jaipur: Donovan Ferreira (from Delhi Capitals).',
+    why: 'Mohammed Shami moved for ₹10 crore, the larger of the two deals, while Donovan Ferreira went for ₹1 crore. Both trades were completed just before the retention deadline for the 2026 season.',
+    factCheck: 'The same trade window also sent Nitish Rana from Jaipur back to Delhi for ₹4.2 crore, illustrating how active the pre-auction market had become. ---',
+    parts: [
+      {
+        label: 'To Lucknow',
+        answers: ['mohammed shami (from sunrisers hyderabad)', 'mohammed shami', 'sunrisers hyderabad']
+      },
+      {
+        label: 'To Jaipur',
+        answers: ['donovan ferreira (from delhi capitals)', 'donovan ferreira', 'delhi capitals']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'A former Kolkata captain was traded in November 2025 from Rajasthan to Delhi for ₹4.2 crore, then retained by his new franchise at exactly the same price for the 2026 season. The move reunited him with a head coach who had previously worked with him at another franchise. Name the player, his old and new teams and the trade value.',
+    a: ['nitish rana', 'rajasthan royals', 'delhi capitals', '4.2 crore'],
+    fact: 'Nitish Rana; Rajasthan Royals to Delhi Capitals; ₹4.',
+    why: 'Rana was part of the cluster of trades announced on 13 November 2025 and was listed on Delhi\'s 2026 retention list at ₹4.2 crore, confirming the franchise\'s commitment to him.',
+    factCheck: 'Rana had earlier captained Kolkata Knight Riders, making him one of several players in the 2026 trade cycle with prior leadership experience at a third franchise.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'The same professional auctioneer who had conducted the 2024 auction in Dubai was brought back to preside over the 2025 mega auction in Saudi Arabia. She returned again for the 2026 mini-auction, becoming the first woman to helm three consecutive IPL auctions. Name her and the two venues of her first two assignments in this sequence.',
+    a: ['mallika sagar', 'dubai', 'jeddah', 'abu dhabi'],
+    fact: 'Mallika Sagar; Dubai (2024) and Jeddah (2025).',
+    why: 'Mallika Sagar oversaw the 2024 auction at Dubai\'s Coca-Cola Arena, then the two-day 2025 mega auction in Jeddah, and the 2026 auction in Abu Dhabi.',
+    factCheck: 'The inaugural 2008 auction had been conducted by Richard Madley in New Delhi, making Sagar\'s run a departure from the league\'s early tradition.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Before the 2026 mini-auction, a franchise that had rebranded from Daredevils to Capitals in 2018 retained its all-rounder captain at ₹16.5 crore, a wrist-spinner at ₹13.25 crore and an Australian left-arm paceman at ₹11.75 crore. The Australian had cost another franchise ₹24.75 crore two years earlier. Name the franchise, the all-rounder and the Australian bowler.',
+    a: ['delhi capitals', 'axar patel', 'mitchell starc', '11.75 crore'],
+    fact: 'Delhi Capitals; Axar Patel; Mitchell Starc.',
+    why: 'Axar Patel, Kuldeep Yadav and Mitchell Starc were three of Delhi\'s seventeen 2026 retentions, with the captain costing ₹16.5 crore and Starc ₹11.75 crore. Starc had been bought by Kolkata for ₹24.75 crore at the 2024 auction.',
+    factCheck: 'The ₹11.75 crore retention was less than half Starc\'s original record price, showing how quickly auction valuations can shift for an overseas fast bowler.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Before the 2025 mega auction, the franchise that won the inaugural IPL retained two Indian players at ₹18 crore each, a wicketkeeper-batter and a young opening batsman, while also protecting a Rajasthan-born all-rounder at ₹14 crore. Name the two ₹18 crore retentions and the franchise.',
+    a: ['sanju samson', 'yashasvi jaiswal', 'rajasthan royals', '18 crore'],
+    fact: 'Sanju Samson and Yashasvi Jaiswal; Rajasthan Royals.',
+    why: 'Rajasthan used the full quota of six retentions, with Samson and Jaiswal at ₹18 crore apiece, Dhruv Jurel and Riyan Parag at ₹14 crore, Shimron Hetmyer at ₹11 crore and Sandeep Sharma at ₹4 crore.',
+    factCheck: 'Both retained stars were part of the 2022 finalist side; Samson captained that team while Jaiswal provided the bulk of the runs, and Parag eventually took the armband in 2026.'
+  },
+  {
     cat: 'IPL ICONIC PLAYERS',
     q: 'At the 2008 player auction, this Australian seam-bowling all-rounder, whose international career had been repeatedly stalled by stress fractures, hamstring tears, and shoulder dislocations, was signed as a budget international recruit for just $125,000 by a franchise operating on the lowest overall payroll in the league. Over the course of the season, his captain placed him at No. 3 in the batting order and made him the primary first-change bowler. He responded with 472 runs at a strike rate of 151.76 and claimed 17 wickets at an average of 22.52, earning the league\'s first-ever Player of the Tournament / Most Valuable Player award. Identify the cricketer, his franchise, his captain, and the opponent his team defeated off the final ball of the championship final.',
     a: ['- player: shane watson', 'shane warne', 'shane watson', 'chennai super kings', 'rajasthan royals', 'defeated'],
@@ -380,10 +888,10 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL ICONIC PLAYERS',
-    q: 'In tournament history, only two Indian batsmen have ever scored an IPL century before turning 21 years of age. One achieved the feat in 2009 at Centurion at the age of 19 years and 253 days, carrying his bat for 114 not out for Royal Challengers Bangalore against Deccan Chargers; the second achieved the feat at age 20 years and 218 days at the Feroz Shah Kotla in May 2018, blasting an unbeaten 128 off 63 balls with 15 fours and 7 sixes for Delhi Daredevils against Sunrisers Hyderabad. Identify both young record-breakers.',
+    q: 'For more than a decade, only two Indian batsmen had scored an IPL century before turning 21 years of age. One achieved the feat in 2009 at Centurion at the age of 19 years and 253 days, carrying his bat for 114 not out for Royal Challengers Bangalore against Deccan Chargers; the second achieved the feat at age 20 years and 218 days at the Feroz Shah Kotla in May 2018, blasting an unbeaten 128 off 63 balls with 15 fours and 7 sixes for Delhi Daredevils against Sunrisers Hyderabad. Identify both pioneers, whose records were later surpassed by a teenager from Bihar.',
     a: ['manish pandey and rishabh pant', 'rishabh pant', 'manish pandey'],
     fact: 'Manish Pandey and Rishabh Pant.',
-    why: 'Pandey and Pant stand as the two youngest Indian centurions in IPL history. Pant\'s 128* in 2018 included taking 26 runs off Bhuvneshwar Kumar\'s final over, which was the highest individual score by an Indian in the IPL until KL Rahul scored 132* in 2020.',
+    why: 'Pandey and Pant were the youngest Indian centurions until Vaibhav Sooryavanshi reached three figures off 35 balls for Rajasthan Royals in 2025 aged 14. Pant\'s 128* in 2018 included taking 26 runs off Bhuvneshwar Kumar\'s final over, and was the highest individual score by an Indian until KL Rahul\'s 132* in 2020; Rahul himself raised the mark to 152* in 2026.',
     factCheck: 'Despite Pant’s 128 not out against Sunrisers Hyderabad, Delhi lost the match by 9 wickets after Shikhar Dhawan (92*) and Kane Williamson (83*) completed the chase with an unbroken 176-run stand. ---'
   },
   {
@@ -523,5 +1031,313 @@ export const historyQuestions = [
     fact: 'Anil Kumble remains the only cricketer in IPL history to be named Player of the Match in an IPL final while playing for the losing team.',
     why: 'Kumble\'s 4/16 (dismissing Gilchrist, Sohal, Symonds, and Venugopal Rao) strangled Deccan Chargers to 143/6, but RCB were choked by Pragyan Ojha and RP Singh, finishing on 137/9. The adjudicators acknowledged Kumble\'s spell as the game\'s outstanding individual performance.',
     factCheck: 'Kumble\'s 4/16 stood as the best bowling figures in an IPL final for twelve years until Mitchell Starc took 2/14 and Lockie Ferguson 3/16 in subsequent low-scoring finals. ---'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'The all-rounder who changed the 2025 final with the ball had once scored 47 off 38 balls in a famous low-scoring 2017 final for Mumbai Indians. In Ahmedabad he bowled four overs for just 17 runs and took two wickets, including that of the dangerous Josh Inglis. Who was he, and what unique final record did he set?',
+    a: ['krunal pandya', 'first player to win player of the match in two ipl finals'],
+    fact: 'Krunal Pandya, who became the first player to win Player of the Match awards in two IPL finals.',
+    why: 'Krunal Pandya\'s 2/17 in four overs restricted Punjab Kings in the chase, and he also ran out or dismissed key middle-order batters; he was named Player of the Match in the 2025 final. His earlier Player of the Match award came in the 2017 final, where his 47 helped Mumbai Indians beat Rising Pune Supergiant by one run. No other player had won the award in two IPL finals before him.',
+    factCheck: 'Krunal\'s brother Hardik Pandya won Player of the Match in the 2023 final, making the Pandya brothers the only siblings to each win the award in an IPL final. Krunal\'s economical spell came despite RCB\'s other bowlers conceding heavily — Josh Hazlewood went for 54 in his four overs.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A schoolboy opener walked out for Rajasthan Royals against Lucknow Super Giants in Jaipur on 19 April 2025 and immediately dispatched the first ball he faced over the boundary. He finished with 34 from 20 deliveries and became the youngest player to appear in the IPL. Who was he?',
+    a: ['vaibhav sooryavanshi', 'vaibhav suryavanshi'],
+    fact: 'Vaibhav Sooryavanshi.',
+    why: 'Vaibhav Sooryavanshi made his IPL debut against Lucknow Super Giants at Sawai Mansingh Stadium, Jaipur, on 19 April 2025, scoring 34 off 20 balls with a six off the first delivery he faced. At 13 years old he became the youngest debutant in IPL history. Lucknow won the match by two runs despite his cameo.',
+    factCheck: 'The six off the first ball made him one of the youngest players to hit a boundary on debut in any professional T20 league. He had been bought for ₹1.1 crore at the previous November\'s mega auction and was 14 by the time he scored his maiden IPL century.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'The player of the match in the 2026 final finished the season with 675 runs, which placed him fourth in the run chart but completed a run of four successive editions with at least 600 runs — a first in the competition\'s history. He had also made 69 not out in the opening match and 75 not out in the final. Name the batsman, his 2026 aggregate and the record.',
+    a: ['virat kohli', '675 runs', '600 runs in four consecutive seasons', 'first player'],
+    fact: 'Virat Kohli scored 675 runs in 2026 and became the first player to score more than 600 runs in four consecutive IPL seasons.',
+    why: 'Kohli\'s 675 runs placed him behind Vaibhav Sooryavanshi, Shubman Gill and Sai Sudharsan in the 2026 run chart. His unbeaten 69 came in the season opener against Sunrisers Hyderabad and his unbeaten 75 off 42 balls earned player-of-the-match honours in the final. During Qualifier 1, it was noted that he had become the first batter to pass 600 runs in four successive IPL seasons.',
+    factCheck: 'Kohli\'s 2026 tally came entirely for Royal Challengers Bengaluru, the only franchise he has represented, and his fourth consecutive 600-plus season followed campaigns in 2023, 2024 and 2025.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'He came through the Chennai Super Kings youth academy but never played a competitive match for the senior side, instead being bought by the franchise that had just won the 2022 title as a like-for-like replacement for an injured Vijay Shankar. Three seasons later, he became the youngest player ever to win a coveted season-long batting award, amassing 759 runs at an average of 54.21, and he also collected the Emerging Player prize and the most-fours honour in the same campaign. His 96 in the 2023 final had already hinted at the big stage, though that night ended in defeat. Identify this Gujarat Titans opener.',
+    a: ['sai sudharsan', 'sudharsan'],
+    fact: 'Sai Sudharsan (Gujarat Titans).',
+    why: 'Sudharsan\'s 2025 Orange Cap haul of 759 runs made him the youngest winner of the award and the youngest batter to cross 700 runs in a single IPL season. His six fifties and one century were built almost entirely from the top of the order, and his 88 fours led the tournament.',
+    factCheck: 'Sudharsan\'s 96 in the 2023 final against Chennai Super Kings came in a losing cause at Ahmedabad. The following year he became the first uncapped player to score a IPL century at Chepauk, striking 103 off 59 balls against the same opponents.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Hyderabad-born right-armer began his IPL life with the 2016 Sunrisers side, spent seven seasons as the new-ball spearhead for Royal Challengers Bangalore, and then moved to Gujarat Titans for ₹12.25 crore after not being retained. He has since led the tournament\'s dot-ball count in successive seasons. He also holds a peculiar 2020 record from Abu Dhabi involving two wicket-maidens in one spell. Name the bowler.',
+    a: ['mohammed siraj', 'siraj'],
+    fact: 'Mohammed Siraj.',
+    why: 'Siraj played for Sunrisers Hyderabad in 2017, joined Royal Challengers Bangalore in 2018 and stayed through 2024, then was bought by Gujarat Titans for ₹12.25 crore at the 2025 auction. He topped the dot-ball charts in both 2025 and 2026, a rare distinction for a fast bowler in a high-scoring era.',
+    factCheck: 'His two consecutive wicket-maidens against Kolkata Knight Riders in Abu Dhabi in October 2020 (3 wickets for 8 runs from four overs) remain unique in IPL history. Note that Q207 in this bank already examines that spell; this entry concerns his later career move and dot-ball records.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Mumbai middle-order batter won the Emerging Player award in his debut season with Delhi Daredevils, became the youngest captain in that franchise\'s history three years later, and led the rebranded Delhi Capitals to their first final in 2020. Released after an injury-hit year, he was bought by Kolkata Knight Riders for ₹12.25 crore, missed a whole season with a back problem, and returned to win the 2024 title. A record ₹26.75 crore move then took him to Punjab, where he reached another final in 2025. Identify him.',
+    a: ['shreyas iyer', 's iyer'],
+    fact: 'Shreyas Iyer.',
+    why: 'Iyer is the only captain in IPL history to have led three different franchises to a final: Delhi Capitals in 2020, Kolkata Knight Riders in 2024 (a title win), and Punjab Kings in 2025. His ₹26.75 crore price tag at the 2025 auction briefly made him the most expensive player in the league before Rishabh Pant\'s record bid later the same day.',
+    factCheck: 'His 604 runs at a strike rate of 175.10 in 2025 were his best return since his 519-run 2020 campaign. In June 2026 he was appointed India\'s T20I captain, replacing Suryakumar Yadav.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A wicketkeeper-batter from Uttarakhand debuted for Delhi Daredevils in 2016 and once scored 128 not off 63 balls against Sunrisers Hyderabad, then the highest IPL score by an Indian. He led Delhi Capitals in 2021 and 2022, then became the most expensive player in auction history when Lucknow Super Giants paid ₹27 crore for him in late 2024 and named him captain. After two seasons, he was traded back to his original franchise in a straight swap for a left-arm wrist-spinner, taking a significant pay cut. Who is he, and who was the bowler in the swap?',
+    a: ['rishabh pant', 'kuldeep yadav'],
+    fact: 'Rishabh Pant; traded for Kuldeep Yadav.',
+    why: 'Pant\'s ₹27 crore sale to Lucknow in November 2024 broke Shreyas Iyer\'s ₹26.75 crore record set hours earlier in the same Jeddah auction. On 23 June 2026 he was traded from Lucknow Super Giants back to Delhi Capitals in exchange for Kuldeep Yadav, with his salary reduced from ₹27 crore to ₹15 crore.',
+    factCheck: 'Pant scored his second IPL century against Royal Challengers Bengaluru at the Ekana Stadium in 2025. His 128 not out in 2018 had made him the second-youngest IPL centurion at the time and accounted for 68.4 per cent of Delhi\'s total.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A 198 cm Australian all-rounder was bought for ₹17.5 crore by one Mumbai franchise in 2023, was traded to Bengaluru before the next auction, and then, at the December 2025 auction in Abu Dhabi, was purchased by Kolkata for ₹25.20 crore — the highest price ever paid for an overseas player and the third-highest overall. Trace the three franchises.',
+    a: ['cameron green', 'mumbai indians', 'royal challengers bengaluru', 'kolkata knight riders'],
+    fact: 'Cameron Green — Mumbai Indians (2023), Royal Challengers Bengaluru (2024), Kolkata Knight Riders (2026).',
+    why: 'Green\'s ₹17.5 crore sale in 2023 made him the most expensive Australian in IPL history at the time. He was traded to RCB in November 2023, spent 2024 there, and then fetched ₹25.20 crore from Kolkata Knight Riders at the 2025 auction, overtaking all previous overseas price tags.',
+    factCheck: 'The same auction saw Prashant Veer and Kartik Sharma go to Chennai Super Kings for ₹14.20 crore each, the joint-highest price ever for uncapped players. Green had scored 174 not out against New Zealand at Wellington in 2024 in Test cricket.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Two opening batters, one the captain of the 2023 champion side and the other the youngest Orange Cap winner, have formed the most prolific century-partnership machine in the shortest format. In 2026 they became the first pair in men\'s T20 history to record eleven stands of 100 or more runs together. name both players and their franchise.',
+    a: ['shubman gill', 'sai sudharsan'],
+    fact: 'Shubman Gill and Sai Sudharsan (Gujarat Titans).',
+    why: 'Gill and Sudharsan shared their eleventh T20 century stand during the 2026 season, surpassing all previous pairs in the format. Sudharsan finished that season with 75 fours, the most in the tournament, while Gill captained the side to a runners-up finish.',
+    factCheck: 'The pair\'s 2025 chemistry was built around Sudharsan\'s 759-run Orange Cap campaign and Gill\'s leadership. In the 2023 final Sudharsan scored 96, then the highest score by an uncapped player in an IPL final.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Only three players in the league\'s history have topped the run charts and been named Emerging Player in the very same season. The first did it for Chennai Super Kings in 2021, the second for Gujarat Titans in 2025, and the third for Rajasthan Royals in 2026. Identify all three and their seasons.',
+    a: ['- 2021: ruturaj gaikwad - 2025: sai sudharsan - 2026: vaibhav sooryavanshi', 'ruturaj gaikwad', 'sai sudharsan', 'vaibhav sooryavanshi'],
+    fact: '- 2021: Ruturaj Gaikwad - 2025: Sai Sudharsan - 2026: Vaibhav Sooryavanshi.',
+    why: 'Ruturaj Gaikwad\'s 635 runs for Chennai Super Kings in 2021 carried both awards, a distinction catalogued in Q164. Sai Sudharsan repeated the feat with 759 runs in 2025, and Vaibhav Sooryavanshi completed a remarkable quadruple in 2026 with 776 runs, the Orange Cap, Emerging Player and MVP.',
+    factCheck: 'The award\'s eligibility rules state a player can win Emerging Player only once and must have played fewer than five Tests, 20 ODIs and 25 IPL matches at the start of the season. That is why a player like Shubman Gill, who won Emerging in 2019, could not win it again with his 2023 Orange Cap. ---',
+    parts: [
+      {
+        label: '2021',
+        answers: ['ruturaj gaikwad']
+      },
+      {
+        label: '2025',
+        answers: ['sai sudharsan']
+      },
+      {
+        label: '2026',
+        answers: ['vaibhav sooryavanshi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'The most successful captain in the tournament\'s history, with five titles, was sidelined for two seasons when his franchise was suspended, turning out for Rising Pune Supergiant instead. He returned to lead Chennai Super Kings to three more championships. In 2025, with the designated captain withdrawing after five games, he took the armband again at the age of 43 and guided a struggling side to the end of the season. He finally retired from the IPL in 2026 after nineteen seasons. Name him.',
+    a: ['ms dhoni', 'dhoni'],
+    fact: 'MS Dhoni (Chennai Super Kings; Rising Pune Supergiant in 2016–2017).',
+    why: 'Dhoni captained Chennai Super Kings to titles in 2010, 2011, 2018, 2021 and 2023, sharing the record for most IPL championships as captain with Rohit Sharma. During CSK\'s two-season suspension he played for Rising Pune Supergiant. In 2025 he replaced Ruturaj Gaikwad, who withdrew after five matches.',
+    factCheck: 'Dhoni\'s 84 not out against Royal Challengers Bangalore in 2019 remains his highest IPL score — he never made a century in the competition, as explored in Q203. He was the first wicketkeeper to pass 5,000 IPL runs and was inducted into the ICC Hall of Fame in June 2025.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Tamil Nadu opening batsman known for his unflappable temperament was signed by his home franchise in 2009, scored 458 runs in the title-winning 2010 season and topped the Champions League Twenty20 run charts that year. He spent a single season at Delhi, then moved to Punjab where he took over the captaincy midway through 2016 and scored 453 runs that year. He returned to Chennai in the 2018 auction but played only six matches across the next three seasons. Who is he?',
+    a: ['murali vijay', 'vijay'],
+    fact: 'Murali Vijay.',
+    why: 'Vijay\'s IPL journey comprised Chennai Super Kings (2009–2013 and 2018–2020), Delhi Daredevils (2014) and Kings XI Punjab (2015–2017), where he captained the side in 2016 after replacing David Miller. He scored 2,619 runs in 106 IPL matches with two centuries.',
+    factCheck: 'In the 2011 final he scored 95 off 52 balls and shared a 159-run opening stand with Michael Hussey, a record for an IPL final examined in Q66. His 294 runs in the 2010 Champions League Twenty20 made him the tournament\'s leading scorer as Chennai won the title.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Bengal wicketkeeper-batsman played for three different franchises in the IPL\'s first six seasons, including Chennai during their back-to-back title years and a Punjab side in 2014. In that 2014 final he became the first player to score a hundred in an IPL final, making 115 not out — only to finish on the losing side. He later played for Hyderabad and was part of Gujarat\'s inaugural 2022 squad before retiring in 2025. Name him.',
+    a: ['wriddhiman saha', 'saha'],
+    fact: 'Wriddhiman Saha.',
+    why: 'Saha\'s teams were Kolkata Knight Riders (2008–2010), Chennai Super Kings (2011–2013), Kings XI Punjab (2014–2017), Sunrisers Hyderabad (2018–2021) and Gujarat Titans (2022–2024). His 115 not off 55 balls against Kolkata in the 2014 final is the first century in an IPL final, though Kings XI lost by eight wickets.',
+    factCheck: 'Saha made his first-class debut for Bengal with 111 not out and once scored a 20-ball century in a club game in 2018. That 2014 final hundred was eventually surpassed as the highest final score, but remains the first. Q217 covers the record itself; this entry reconstructs his five-franchise path.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Maharashtra right-hander was in the Mumbai Indians squad in 2008–2009 but barely played. A future Rajasthan Royals captain spotted him batting in a session and pushed for his signing; under Rahul Dravid he opened the innings and scored a century in each of his first two seasons. He later turned out for Rising Pune Supergiant, Delhi Capitals and Chennai Super Kings, before returning to Kolkata Knight Riders, where he was named captain for 2025 and 2026. He retired from all cricket in July 2026. Identify him.',
+    a: ['ajinkya rahane', 'rahane'],
+    fact: 'Ajinkya Rahane.',
+    why: 'Rahane\'s franchise list reads Mumbai Indians (2008–2009), Rajasthan Royals (2011–2015, 2018–2019), Rising Pune Supergiant (2016–2017), Delhi Capitals (2020–2021), Chennai Super Kings (2023–2024) and Kolkata Knight Riders (2022, 2025–2026). Shane Watson, then at Rajasthan, was impressed by a hundred he scored against Australia A and lobbied for his purchase.',
+    factCheck: 'His 98 on debut against Kings XI Punjab in 2012 was followed by an unbeaten 103 against Royal Challengers Bangalore, making him the first batsman to score a century in that IPL season. He led India to a famous Test series win in Australia in 2020–21, as captain for the final three Tests.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Karnataka wicketkeeper-batter won the 2020 Orange Cap with 670 runs in the UAE, scored 676 runs in a single season the following year, and led three separate franchises as captain during his IPL career. He began at Rajasthan, captained Punjab, then moved to Lucknow and later Delhi. Identify him.',
+    a: ['kl rahul', 'rahul'],
+    fact: 'KL Rahul.',
+    why: 'Rahul\'s 670 runs for Kings XI Punjab in 2020 won him the Orange Cap. He captained Rajasthan Royals in 2018, Punjab Kings from 2019 to 2021 and Lucknow Super Giants from 2022 onward. He was the second-highest run-scorer in the 2022 season and was bought at a reported ₹17 crore in the pre-auction retention draft of that year, a figure examined in Q151.',
+    factCheck: 'His 2020 tally was struck at a strike rate near 136 with five half-centuries. Rahul was also named among the captains who led India in T20I cricket, and is a wicketkeeper-batter like the subject of Q343.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Madhya Pradesh right-hander took over as captain of Royal Challengers Bengaluru in 2024, having appeared in only a handful of prior seasons. He led the side to the 2025 championship — their first — and then retained the trophy in 2026, becoming the first captain in the league\'s history to win consecutive titles with Bengaluru. He also captained India at the Under-19 World Cup. Name him.',
+    a: ['rajat patidar', 'patidar'],
+    fact: 'Rajat Patidar.',
+    why: 'Patidar was appointed RCB captain for the 2024 season and led the franchise to its maiden IPL title in 2025, beating Punjab Kings by six runs in the rescheduled final. He repeated the feat in 2026 against Gujarat Titans, winning by five wickets. He had earlier captained India\'s Under-19 side.',
+    factCheck: 'Patidar was unavailable for one match in 2025, when Jitesh Sharma stood in as captain against Punjab Kings — the change reconstructed in Q341. He is the first RCB captain to lift the IPL trophy, ending a wait that stretched back to 2008.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'The 2025 Chennai Super Kings season began with a new captain but ended with a famous old one back in charge. After five matches the appointed leader withdrew from the tournament, and a veteran who had won five titles with the franchise took over for the rest of the campaign. Chennai finished level on points with Rajasthan but placed last on net run rate. Supply the three missing identities.',
+    a: ['- captain who withdrew: ruturaj gaikwad - replacement captain: ms dhoni - final league position: 10th', 'ms dhoni', 'ruturaj gaikwad', 'dhoni'],
+    fact: '- Captain who withdrew: Ruturaj Gaikwad - Replacement captain: MS Dhoni - Final league position: 10th.',
+    why: 'Ruturaj Gaikwad withdrew after five games of the 2025 season, and MS Dhoni resumed the captaincy at 43. Chennai and Rajasthan both ended on eight points from 14 matches, but CSK\'s net run rate of −0.647 placed them tenth and RR\'s −0.549 ninth — the distinction noted in the guide\'s verified 2025 facts.',
+    factCheck: 'Dhoni also captained Chennai in 2026, when Gaikwad was the appointed skipper again. The decision to revert to Dhoni in 2025 was one of the season\'s most discussed leadership changes. ---',
+    parts: [
+      {
+        label: 'Captain who withdrew',
+        answers: ['ruturaj gaikwad']
+      },
+      {
+        label: 'Replacement captain',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'Final league position',
+        answers: ['10th']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A right-handed opening batter from Pretoria was signed by Chennai Super Kings as a replacement player midway through a season, became a title-winning mainstay, and was named Player of the Match in the 2021 final. He later captained Royal Challengers Bangalore for two seasons and finished his IPL career with Delhi Capitals, where he stood in as captain for one match in 2025. Trace the three franchises.',
+    a: ['faf du plessis', 'faf'],
+    fact: 'Faf du Plessis — Chennai Super Kings, Royal Challengers Bengaluru, Delhi Capitals.',
+    why: 'Faf joined Chennai as an injury replacement, played 119 matches for the franchise and won titles in 2018 and 2021, taking Player of the Match in the 2021 final. He captained RCB from 2022 to 2024, then joined Delhi Capitals, where he stood in for Axar Patel against Mumbai Indians in 2025.',
+    factCheck: 'Faf hit 36 sixes in the 2023 season to win the Maximum Sixes award while playing for RCB. His 2021 final Player of the Match came in the Dubai-based leg of the pandemic-delayed season.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'In 2010, a Mumbai legend topped both the run charts with 618 runs and the tournament\'s Man of the Tournament ranking. He was the first Indian to win the Orange Cap, and his season included a famous unbeaten hundred at the Wankhede. He never won another IPL individual award, and his franchise lost the final that year. Name the player.',
+    a: ['sachin tendulkar', 'tendulkar'],
+    fact: 'Sachin Tendulkar (Mumbai Indians).',
+    why: 'Tendulkar\'s 618 runs in 2010 made him the first Indian Orange Cap winner, and he also took that season\'s Man of the Tournament award. Mumbai Indians reached the 2010 final but lost to Chennai Super Kings at the DY Patil Stadium in Navi Mumbai. It remains his only IPL season award.',
+    factCheck: 'Tendulkar\'s 100 not out against Kochi Tuskers Kerala in 2011 was the first IPL century by an Indian at the Wankhede. The 2010 Orange Cap tally of 618 is the lowest winning total by a full-season winner in the award\'s history.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A young wicketkeeper-batter from Jharkhand was bought by Mumbai Indians as a replacement in 2016, later became their regular opener, and won the Maximum Sixes award in 2020 with 30 maximums. In 2026 he led Sunrisers Hyderabad for the first seven matches while the appointed captain was unavailable, before handing the armband back. Name the player.',
+    a: ['ishan kishan', 'kishan'],
+    fact: 'Ishan Kishan.',
+    why: 'Kishan\'s 30 sixes for Mumbai Indians in 2020 won the season\'s Maximum Sixes award. He joined Sunrisers Hyderabad ahead of 2025 and was named stand-in captain for the first seven matches of the 2026 season while Pat Cummins was sidelined.',
+    factCheck: 'Kishan was run out for 99 off 51 balls in a 2020 tied match against Bangalore, an innings chronicled in Q240. His seven-match captaincy stint in 2026 is one of the longest stand-in spells in recent IPL history.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'The 2025 season began with three franchises under new or returning leadership: Chennai, Mumbai and Bengaluru. One team handed the armband back to a five-time winning captain after five games; one retained an all-cash trade acquisition as captain despite fan protests; and one appointed a Madhya Pradesh batter who had joined the side the previous year. Name the three captains who led those teams for most of the season.',
+    a: ['- chennai super kings: ms dhoni - mumbai indians: hardik pandya - royal challengers bengaluru: rajat patidar', 'ms dhoni', 'hardik pandya', 'chennai super kings', 'mumbai indians', 'royal challengers bengaluru', 'dhoni', 'rajat patidar'],
+    fact: '- Chennai Super Kings: MS Dhoni - Mumbai Indians: Hardik Pandya - Royal Challengers Bengaluru: Rajat Patidar.',
+    why: 'Chennai began with Ruturaj Gaikwad but reverted to Dhoni after five matches. Mumbai kept Hardik Pandya as captain following his ₹15 crore all-cash trade from Gujarat Titans in late 2023, the move reconstructed in Q27. Bengaluru appointed Rajat Patidar for 2024 and retained him for 2025, when he delivered the franchise\'s first title.',
+    factCheck: 'The three captains between them held twelve IPL championship rings at the start of 2025 — five for Dhoni, four for Hardik (with Mumbai and Gujarat) and none for Patidar, who won his first as a player in that very season. ---',
+    parts: [
+      {
+        label: 'Chennai Super Kings',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'Mumbai Indians',
+        answers: ['hardik pandya']
+      },
+      {
+        label: 'Royal Challengers Bengaluru',
+        answers: ['rajat patidar']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Mumbai fast bowler was named Player of the Match in the 2019 final for his 5 wickets, including the final-ball yorker that dismissed Shardul Thakur to secure a one-run victory. He later captained the same franchise for one match in 2026 when both the regular captain and the first stand-in were unavailable. Identify him.',
+    a: ['jasprit bumrah', 'bumrah'],
+    fact: 'Jasprit Bumrah.',
+    why: 'Bumrah\'s 5/14 in the 2019 final at Hyderabad earned him Player of the Match in Mumbai\'s one-run defeat of Chennai Super Kings, a match covered in Q92 and Q103. In 2026 he captained Mumbai Indians against Punjab Kings when Hardik Pandya and Suryakumar Yadav were both unavailable.',
+    factCheck: 'Bumrah has won five IPL titles, all with Mumbai Indians (2013, 2015, 2017, 2019, 2020), placing him behind only Rohit Sharma and Ambati Rayudu in the all-time championship list per Q208.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A South African quick reached 50 and 100 IPL wickets in fewer matches than any other bowler in the competition\'s history, claiming his hundredth in his 64th appearance in April 2023. He had earlier taken 30 wickets in a single season for Delhi Capitals and later won a second Purple Cap in 2026. Identify him.',
+    a: ['kagiso rabada', 'rabada'],
+    fact: 'Kagiso Rabada.',
+    why: 'Rabada reached 100 IPL wickets in 64 matches during the 2023 season, breaking the previous fastest-mark record. He had taken 25 wickets for Delhi in 2019 and 30 in 2020, and added a second Purple Cap with 29 wickets for Gujarat Titans in 2026.',
+    factCheck: 'Rabada\'s 100th wicket came while he was playing for Punjab Kings, the franchise he joined for ₹9.25 crore at the 2022 mega-auction. His 2020 tally of 30 remains one of only four 30-wicket seasons in the league\'s history.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A wicketkeeper-batter became the first gloveman in tournament history to score 5,000 runs, finishing his IPL career with more than 5,200 and 24 half-centuries but no century. He led his main franchise to five championships and retired from the IPL in 2026 after nineteen seasons. Who is he?',
+    a: ['ms dhoni', 'dhoni'],
+    fact: 'MS Dhoni.',
+    why: 'Dhoni\'s 5,000-run milestone came during his long tenure with Chennai Super Kings, where he played 200-plus matches and won titles in 2010, 2011, 2018, 2021 and 2023. His career-best 84 not out against Bangalore in 2019 came in a one-run defeat, as noted in Q203.',
+    factCheck: 'Dhoni\'s two-season spell with Rising Pune Supergiant during Chennai\'s suspension interrupted what would otherwise have been a one-franchise career — a distinction that belongs to Virat Kohli alone, as covered in Q26. He was named in the ICC Hall of Fame in June 2025.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Before he ever played an IPL match, the youngest player ever signed in the league had already made his first-class debut at twelve, scored a 58-ball hundred in a youth Test against Australia, and won the 2026 Under-19 World Cup final with a 175 off 80 balls against England. In November 2026 he broke the List A records for fastest century and fastest double century in the same innings. Identify him and state how many sixes he hit in that 204.',
+    a: ['- player: vaibhav sooryavanshi - sixes in the 204: 28', 'vaibhav sooryavanshi', 'sixes'],
+    fact: '- Player: Vaibhav Sooryavanshi - Sixes in the 204: 28.',
+    why: 'Sooryavanshi\'s 204 off 53 balls for India A against the UAE at Doha in November 2026 included 28 sixes and seven fours, setting world List A records for the fastest hundred (28 balls), fastest 150 (40) and fastest double century.',
+    factCheck: 'His IPL records — youngest debutant, youngest centurion, 2026 Orange Cap and MVP — are covered in Q323 and Q324. He made his Bihar first-class debut at 12 years and 284 days in January 2024. ---',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['vaibhav sooryavanshi']
+      },
+      {
+        label: 'Sixes in the 204',
+        answers: ['28']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Mumbai right-hander played just one match in his first IPL spell, was bought by Kolkata for ₹70 lakh in 2014 and won a title in his first season there, then returned to Mumbai in 2018 for ₹3.2 crore. He captained India to the 2026 T20 World Cup, becoming the third Indian captain to lift that trophy, before being replaced later that year. Who is he?',
+    a: ['suryakumar yadav', 'sky'],
+    fact: 'Suryakumar Yadav.',
+    why: 'Suryakumar\'s international career saw him win the ICC T20I Cricketer of the Year award in 2022 and 2023, hold the No. 1 T20I batting ranking and lead India to the 2025 Asia Cup and the 2026 T20 World Cup. He was replaced as India\'s T20I captain by Shreyas Iyer in June 2026 after a lean run.',
+    factCheck: 'His IPL MVP award in 2025 is covered in Q322. His four T20I centuries and the famous boundary catch in the 2024 World Cup final are among the most celebrated moments in modern Indian cricket.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'On 6 June 2026, the BCCI named a new captain for India\'s T20I team, replacing the man who had led the side to the 2026 World Cup. The new captain had earlier led three different IPL franchises to finals and had scored an unbeaten 102 on his T20I hundred debut against the West Indies later that year. Identify him.',
+    a: ['shreyas iyer', 'shreyas'],
+    fact: 'Shreyas Iyer.',
+    why: 'Iyer took over India\'s T20I captaincy in June 2026. He had become the only IPL captain to lead three different franchises to a final, as reconstructed in Q329. In October 2026 he scored an unbeaten 102 off 43 balls against the West Indies at Lucknow for his maiden T20I century.',
+    factCheck: 'His start as India captain was difficult: the team lost six of his first seven completed matches, the worst start by an Indian captain in the format. He also led India to gold at the 2026 Asian Games.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A Trinidadian left-hander retired from international cricket at 29 in June 2025, having been the West Indies\' leading T20I run-scorer at the time. He then produced a 31-ball century in Major League Cricket in July 2026 and had earlier scored 137 off 55 balls in the 2023 MLC final to win the title for MI New York. Name him.',
+    a: ['nicholas pooran', 'pooran'],
+    fact: 'Nicholas Pooran.',
+    why: 'Pooran\'s 137 in the 2023 MLC final remains one of the great franchise-T20 innings, and his 2026 hundred off 31 balls against Washington Freedom was the second-fastest in franchise T20 history behind Chris Gayle\'s 30-ball IPL effort. His 1,914 T20I runs overtook Gayle\'s West Indian record in 2024.',
+    factCheck: 'Pooran\'s IPL sixes award in 2025 is covered in Q328. He captained the West Indies limited-overs side in 2022 before stepping down in November of that year.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A right-handed opener from Fazilka won the Emerging Player award in 2019 while playing for Kolkata Knight Riders, then moved to Gujarat Titans where he became captain in 2024 and led the side to the 2026 final. He won the Orange Cap and MVP in 2023. Identify him.',
+    a: ['shubman gill', 'gill'],
+    fact: 'Shubman Gill.',
+    why: 'Gill\'s 2019 Emerging Player award came in his second IPL season with Kolkata Knight Riders. He was bought by Gujarat Titans ahead of their inaugural 2022 campaign, scored 890 runs in 2023 to win the Orange Cap and MVP, and took over as captain from Hardik Pandya in 2024.',
+    factCheck: 'Gill\'s 2023 Orange Cap of 890 runs remains the second-highest single-season total behind Kohli\'s 973. He captained India in Test cricket as well, and his 2026 final defeat to RCB is reconstructed in Q378.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'A right-arm fast bowler from Jammu and Kashmir regularly touched 150 km/h and won the Emerging Player award in 2022 while playing for Sunrisers Hyderabad, taking 8 wickets in a season where his side finished eighth. He was signed as a replacement and had played only a handful of domestic matches before his IPL breakthrough. Identify him.',
+    a: ['umran malik', 'umran'],
+    fact: 'Umran Malik.',
+    why: 'Umran Malik\'s raw pace made him one of the most talked-about young bowlers of the 2022 season. He took 8 wickets in 14 matches and claimed the Emerging Player award, becoming the first player from Jammu and Kashmir to win a major IPL individual honour.',
+    factCheck: 'Malik\'s 2022 award is listed immediately after Ruturaj Gaikwad\'s 2021 win and Yashasvi Jaiswal\'s 2023 win in the award chronology. His breakthrough came in Jammu and Kashmir\'s domestic T20 cricket, where his express speed drew national attention.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'An older quiz database states confidently that no cricketer has ever won Player of the Match in two IPL finals, pointing to seventeen different winners from 2008 to 2024. That statement was true until the 2025 final, when a Mumbai Indians and RCB all-rounder collected his second such award — his first had come in the 2017 final. Who broke the supposed record, and in which two finals did he win it?',
+    a: ['krunal pandya', '2017 and 2025'],
+    fact: 'Krunal Pandya — 2017 final (Mumbai Indians) and 2025 final (Royal Challengers Bengaluru).',
+    why: 'In 2017, Krunal\'s 47 helped Mumbai defend 129 against Rising Pune Supergiant. In 2025, his 2/17 against Punjab Kings at Ahmedabad earned him the award a second time, making him the first player in IPL history to win Player of the Match in two different finals.',
+    factCheck: 'Krunal is also one of the few players to have won Player of the Match in a final for two different franchises; every final from 2008 to 2024 had indeed produced a unique winner, with Anil Kumble in 2009 the only loser\'s-side recipient.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'The 2026 Emerging Player award was won by the same teenager who took the Orange Cap and MVP, making him one of the youngest players ever to collect the prize. At fifteen during the season, he broke new ground for a player in his second IPL campaign. Name the player.',
+    a: ['vaibhav sooryavanshi', 'rajasthan royals'],
+    fact: 'Vaibhav Sooryavanshi (Rajasthan Royals).',
+    why: 'Sooryavanshi\'s 776 runs, season sixes record and all-round impact won him the 2026 Emerging Player award alongside the Orange Cap and MVP.',
+    factCheck: 'Mustafizur Rahman remains the only overseas winner of the Emerging Player award, from 2016, while Sooryavanshi\'s 2026 prize came two seasons after his record-breaking debut at fourteen.'
   }
-];;;;;;;
+];;;;;;;;;

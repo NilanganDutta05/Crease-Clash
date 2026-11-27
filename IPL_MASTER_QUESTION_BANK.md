@@ -27,7 +27,7 @@ This question bank covers the comprehensive history of the Indian Premier League
 - **Part 2:** Player Career Journeys, Franchise Movements, and Multi-Franchise Nomads
 - **Part 3:** Franchise Histories, Ownership Evolution, Rebranding, and Championship Paths
 - **Part 4:** Two-Player, Three-Player, and Deep Relationship Identification Cases
-- **Part 5:** Season-by-Season Chronicle (2008–2024): Campaigns, Turning Points, and Context
+- **Part 5:** Season-by-Season Chronicle (2008–2026): Campaigns, Turning Points, and Context
 - **Part 6:** Famous Matches, Finals, Partnerships, and Iconic Turning Points
 - **Part 7:** Batting, Bowling, Fielding, Wicketkeeping, and Captaincy Record Case Studies
 - **Part 8:** Auctions, Retentions, Mid-Season Replacements, and Trade Anomalies
@@ -35,6 +35,7 @@ This question bank covers the comprehensive history of the Indian Premier League
 - **Part 10:** Forgotten Incidents, Regulatory Controversies, and Obscure Ground Realities
 - **Part 11:** The Trap Room: Fact-Check Traps, Common Misconceptions, and Combined Clues
 - **Part 12:** Grand Master Championship Revision Set
+- **Part 6 (expansion):** The 2025–2026 Era — Q251–Q500, added below Part 5
 
 ---
 
@@ -886,7 +887,7 @@ Founded in 2008 by a high-profile consortium including Bollywood actress Preity 
 The team dropped "XI" to form "Punjab Kings" ahead of the 2021 auction, expressing a desire to represent the broader fanbase of the Punjab region rather than simply the playing eleven on the field.
 
 **Additional fact check:** 
-Despite the 2021 rebranding, Punjab Kings have not qualified for the IPL playoffs since their 2014 final appearance, representing a ten-season postseason drought through 2024.
+The 2021 rebranding preceded a long postseason drought: Punjab Kings did not qualify between 2014 and 2024. They topped the table in 2025 and reached their second final, losing to Royal Challengers Bengaluru by six runs.
 
 ---
 
@@ -1242,13 +1243,13 @@ In 2022, the MCC formally relocated the non-striker run-out from Law 41 (Unfair 
 
 ### Q76. Level 4 — Two-Player Identification: The Record Young Indian Centurions
 
-In tournament history, only two Indian batsmen have ever scored an IPL century before turning 21 years of age. One achieved the feat in 2009 at Centurion at the age of 19 years and 253 days, carrying his bat for 114 not out for Royal Challengers Bangalore against Deccan Chargers; the second achieved the feat at age 20 years and 218 days at the Feroz Shah Kotla in May 2018, blasting an unbeaten 128 off 63 balls with 15 fours and 7 sixes for Delhi Daredevils against Sunrisers Hyderabad. Identify both young record-breakers.
+For more than a decade, only two Indian batsmen had scored an IPL century before turning 21 years of age. One achieved the feat in 2009 at Centurion at the age of 19 years and 253 days, carrying his bat for 114 not out for Royal Challengers Bangalore against Deccan Chargers; the second achieved the feat at age 20 years and 218 days at the Feroz Shah Kotla in May 2018, blasting an unbeaten 128 off 63 balls with 15 fours and 7 sixes for Delhi Daredevils against Sunrisers Hyderabad. Identify both pioneers, whose records were later surpassed by a teenager from Bihar.
 
 **Answer:** 
 Manish Pandey and Rishabh Pant.
 
 **Why:** 
-Pandey and Pant stand as the two youngest Indian centurions in IPL history. Pant's 128* in 2018 included taking 26 runs off Bhuvneshwar Kumar's final over, which was the highest individual score by an Indian in the IPL until KL Rahul scored 132* in 2020.
+Pandey and Pant were the youngest Indian centurions until Vaibhav Sooryavanshi reached three figures off 35 balls for Rajasthan Royals in 2025 aged 14. Pant's 128* in 2018 included taking 26 runs off Bhuvneshwar Kumar's final over, and was the highest individual score by an Indian until KL Rahul's 132* in 2020; Rahul himself raised the mark to 152* in 2026.
 
 **Additional fact check:** 
 Despite Pant’s 128 not out against Sunrisers Hyderabad, Delhi lost the match by 9 wickets after Shikhar Dhawan (92*) and Kane Williamson (83*) completed the chase with an unbroken 176-run stand.
@@ -2120,7 +2121,7 @@ Chris Gayle.
 Gayle's 357 sixes came in just 141 innings (4,965 runs, with over 43% of his total runs coming purely from sixes). Rohit Sharma sits second on the list with 280 sixes in 257 matches, while AB de Villiers hit 251 sixes in 184 matches.
 
 **Additional fact check:** 
-Gayle hit 59 sixes in the 2012 season alone (in 15 matches), which remains the all-time record for the most sixes hit by an individual batsman in a single IPL season.
+Gayle hit 59 sixes in the 2012 season alone (in 15 matches), a single-season record that stood until Vaibhav Sooryavanshi passed it for Rajasthan Royals in 2026.
 
 ---
 
@@ -2199,23 +2200,22 @@ Remarkably, despite Dhawan's unbeaten 106* against Kings XI Punjab, Delhi Capita
 
 ---
 
-### Q137. Level 3 — The Highest Individual Score by an Indian: 132 Not Out in Dubai (2020)
+### Q137. Level 3 — The Indian Record That Lasted Six Years: 132 Not Out in Dubai (2020)
 
-On September 24, 2020, at the Dubai International Cricket Stadium, Kings XI Punjab captain KL Rahul delivered an exhibition of classical, high-octane hitting against his former franchise, Royal Challengers Bangalore. Benefiting from two dropped catches by Virat Kohli in the deep, Rahul tore into Dale Steyn and Shivam Dube in the death overs, blasting 14 fours and 7 sixes. He finished unbeaten on 132 off 69 balls, breaking Rishabh Pant's 128* (set in 2018 for Delhi Daredevils) to claim what prestigious tournament record?
+On September 24, 2020, at the Dubai International Cricket Stadium, Kings XI Punjab captain KL Rahul delivered an exhibition of classical, high-octane hitting against his former franchise, Royal Challengers Bangalore. Benefiting from two dropped catches by Virat Kohli in the deep, Rahul tore into Dale Steyn and Shivam Dube in the death overs, blasting 14 fours and 7 sixes. He finished unbeaten on 132 off 69 balls, breaking Rishabh Pant's 128* (set in 2018 for Delhi Daredevils) to claim which record, which he himself later broke in 2026?
 
 **Answer:** 
-The highest individual score by an Indian batsman in IPL history (and the highest score by an IPL captain in tournament history).
+The highest individual score by an Indian in IPL history at the time (and the highest by an IPL captain).
 
 **Accepted:** 
-Highest individual score by an Indian batsman in IPL history
-Highest individual score by an Indian in IPL history
-Highest score by an IPL captain
+highest individual score by an indian at the time
+highest score by an indian in ipl in 2020
 
 **Why:** 
-Rahul's 132* surpassed Rishabh Pant's 128* vs SRH (2018) and Murali Vijay's 127 vs RR (2010). It remains the highest score by an Indian player and the fourth-highest overall in IPL history (behind Gayle's 175*, McCullum's 158*, and de Kock's 140*).
+Rahul's 132* surpassed Rishabh Pant's 128* vs SRH (2018) and Murali Vijay's 127 vs RR (2010), and it stood as the highest by an Indian until Rahul himself made 152 not out for Delhi Capitals against Punjab Kings in 2026. In 2020 it was the fourth-highest overall in IPL history, behind Gayle's 175*, McCullum's 158*, and de Kock's 140*.
 
 **Additional fact check:** 
-Rahul took 26 runs off Dale Steyn's 19th over, propelling Kings XI Punjab to 206/3 before bowling RCB out for 109 to secure a 97-run victory.
+Rahul took 26 runs off Dale Steyn's 19th over, propelling Kings XI Punjab to 206/3 before bowling RCB out for 109 to secure a 97-run victory. His 152* in 2026 came in a losing cause: Punjab Kings chased 265 in 18.5 overs at the Arun Jaitley Stadium.
 
 ---
 
@@ -4020,3 +4020,4878 @@ Kohli was drafted by RCB as an uncapped U-19 draft pick in March 2008 for $30,00
 
 **Additional fact check:** 
 MS Dhoni has also played in all seventeen seasons, but represented Rising Pune Supergiant in 2016 and 2017 during Chennai Super Kings' two-year suspension, making Virat Kohli the only one-club player to participate in every season of the Indian Premier League.
+
+---
+
+# PART 6: THE 2025–2026 ERA — NEW QUESTIONS (Q251–Q500)
+
+---
+
+### Q251. Level 3 — Season 2025: The Eight-Day Stoppage and the Smaller Restart
+
+The 18th edition of the IPL had been staging matches at thirteen venues since 22 March when the league announced on 9 May that all remaining fixtures were being halted. A revised itinerary was published three days later, and the tournament eventually got going again on 17 May, but only at a fraction of its original grounds. How long was the pause between the suspension and the first rescheduled match?
+
+**Answer:** 
+Eight days, from 9 May to 17 May 2025.
+
+**Why:** 
+The suspension was announced on 9 May 2025, the revised schedule was revealed on 12 May, and league play resumed on 17 May. The restarted leg was compressed into six venues — Ahmedabad, Bengaluru, Delhi, Jaipur, Lucknow and Mullanpur — instead of the thirteen used earlier in the season. The full tournament still ran its planned 74 matches, starting 22 March and ending 3 June.
+
+**Additional fact check:** 
+The original window announced in November 2024 was 14 March to 25 May; a January 2025 revision moved the start to 21 March before the opening match actually took place on 22 March. The interruption therefore pushed the final nine days past the original 25 May date rather than merely delaying the last few league games.
+
+**Accepted:** 
+eight days
+8 days
+9 may to 17 may
+
+---
+
+### Q252. Level 3 — Final: The Venue That Replaced Kolkata's Garden
+
+A final originally earmarked for 25 May was to be staged at a ground that had previously hosted championship deciders in 2013 and 2015. After the mid-season disruption, the match was pushed back to 3 June and handed to a stadium that had itself staged the 2022 and 2023 finals, and which staged a World Test Championship final decider just eight days later. Which venue actually hosted the final?
+
+**Answer:** 
+Narendra Modi Stadium in Ahmedabad.
+
+**Why:** 
+Eden Gardens was the original final venue for 25 May 2025, which would have been its third IPL final after 2013 and 2015. On 20 May the BCCI confirmed the revised playoff plan: the final moved to Narendra Modi Stadium on 3 June, making it the third IPL final at that ground after 2022 and 2023. The rescheduled final fell a week before the 2025 World Test Championship final on 11 June.
+
+**Additional fact check:** 
+Narendra Modi Stadium is the largest cricket stadium in the world, with a listed capacity of about 132,000, and a crowd of 91,419 attended the 2025 final. Eden Gardens did still host the season's opening match on 22 March.
+
+**Accepted:** 
+narendra modi stadium
+narendra modi stadium ahmedabad
+ahmedabad
+
+---
+
+### Q253. Level 4 — Season 2025: The Playoff Venue Shuffle (Multi-Part)
+
+When the original fixtures were unveiled in February 2025, the first two playoff matches were assigned to a Hyderabad ground and the last two to Kolkata. After the league was suspended and restarted, the entire playoff package was relocated: Qualifier 1 and the Eliminator went to Mohali, while Qualifier 2 and the final were moved to Ahmedabad. Reconstruct both versions of the schedule.
+
+**Answer:** 
+- Original Q1/Eliminator venue: Rajiv Gandhi International Cricket Stadium
+- Original Q2/Final venue: Eden Gardens
+- Revised Q1/Eliminator venue: Maharaja Yadavindra Singh International Cricket Stadium
+- Revised final date: 3 June 2025
+
+**Why:** 
+The 16 February 2025 fixture list put Qualifier 1 and the Eliminator at Rajiv Gandhi International Cricket Stadium, Hyderabad, on 20 and 21 May, with Qualifier 2 and the final at Eden Gardens on 23 and 25 May. After the suspension, the 20 May revision placed Qualifier 1 and the Eliminator at Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur, on 29 and 30 May, and Qualifier 2 and the final at Narendra Modi Stadium on 1 and 3 June.
+
+**Additional fact check:** 
+Mullanpur's stadium is often called the New PCA Stadium, while the Hyderabad venue is commonly called Uppal. The rescheduled dates also meant the playoffs were played entirely in the final week of May and first three days of June.
+
+---
+
+### Q254. Level 3 — Regulatory: The Signings That Could Not Be Kept
+
+Once the 2025 league resumed in May, franchises were permitted to sign short-term substitutes because the new dates clashed with the international calendar, including West Indies tours of Ireland and England and the World Test Championship final. The BCCI attached a specific condition to those signings that affected the following year's squad-building. What was the restriction?
+
+**Answer:** 
+Those temporary replacement players were not eligible to be retained for the 2026 auction.
+
+**Why:** 
+The rescheduled fixtures created availability gaps, so franchises were allowed to draft in temporary replacements for unavailable players. The league explicitly ruled that such players would not be available for retention ahead of the 2026 season, forcing teams either to release them or buy them again at the next auction.
+
+**Additional fact check:** 
+This was separate from the 2025 mega auction rules, under which players who withdrew without a valid injury or legitimate reason could face a two-year IPL ban. Temporary replacements were a scheduling workaround, not a new retention category.
+
+**Accepted:** 
+temporary replacement players could not be retained
+not eligible for retention in 2026
+temporary signings barred from 2026 retention
+
+---
+
+### Q255. Level 2 — Final: Six Runs After Eighteen Years
+
+Two franchises arrived at the 2025 final both chasing a first IPL title: one had been runner-up three times, the other once. The team that batted first lost nine wickets in its 20 overs, and the chasing side finished with seven down. Which side lifted the trophy, and by what margin?
+
+**Answer:** 
+Royal Challengers Bengaluru won by 6 runs.
+
+**Why:** 
+At Narendra Modi Stadium on 3 June 2025, Punjab Kings won the toss and elected to field. Royal Challengers Bengaluru posted 190/9, and Punjab Kings replied with 184/7, giving RCB a six-run victory and a maiden IPL title in the franchise's eighteenth season. Punjab had previously been runner-up in 2014; RCB had lost finals in 2009, 2011 and 2016.
+
+**Additional fact check:** 
+Despite the narrow margin, RCB never lost the game after Punjab's captain Shreyas Iyer fell for a single run in the tenth over with the score on 79/3. The winning franchise received ₹20 crore in prize money, against ₹12.5 crore for the runner-up.
+
+**Accepted:** 
+royal challengers bengaluru
+rcb
+rcb won by 6 runs
+
+---
+
+### Q256. Level 4 — Final: A Player of the Match Feat Repeated After Eight Years
+
+The all-rounder who changed the 2025 final with the ball had once scored 47 off 38 balls in a famous low-scoring 2017 final for Mumbai Indians. In Ahmedabad he bowled four overs for just 17 runs and took two wickets, including that of the dangerous Josh Inglis. Who was he, and what unique final record did he set?
+
+**Answer:** 
+Krunal Pandya, who became the first player to win Player of the Match awards in two IPL finals.
+
+**Why:** 
+Krunal Pandya's 2/17 in four overs restricted Punjab Kings in the chase, and he also ran out or dismissed key middle-order batters; he was named Player of the Match in the 2025 final. His earlier Player of the Match award came in the 2017 final, where his 47 helped Mumbai Indians beat Rising Pune Supergiant by one run. No other player had won the award in two IPL finals before him.
+
+**Additional fact check:** 
+Krunal's brother Hardik Pandya won Player of the Match in the 2023 final, making the Pandya brothers the only siblings to each win the award in an IPL final. Krunal's economical spell came despite RCB's other bowlers conceding heavily — Josh Hazlewood went for 54 in his four overs.
+
+**Accepted:** 
+krunal pandya
+first player to win player of the match in two ipl finals
+
+---
+
+### Q257. Level 2 — Final: The Unbeaten Thirty-Ball Thirty-One? No — Sixty-One
+
+While the final's headline was a six-run win, the most destructive innings of the night came from a Punjab Kings middle-order batter who faced only 30 balls. He struck three fours and six sixes and finished not out, keeping his side in the chase long after the top order had gone. Who was he?
+
+**Answer:** 
+Shashank Singh.
+
+**Why:** 
+Shashank Singh scored 61 not out off 30 balls at a strike rate of 203.33 in the 2025 final, with three fours and six sixes. He was the top scorer for Punjab Kings, who finished on 184/7. At the other end Virat Kohli top-scored for RCB with 43 off 35, and the official crowd was 91,419, with Nitin Menon and Jayaraman Madanagopal as the on-field umpires.
+
+**Additional fact check:** 
+Shashank's innings began with Punjab at 98/4 in the 13th over and ended with the score at 184/7, meaning he was involved in almost every run added during the closing phase. He had been retained by Punjab ahead of the mega auction for ₹5.5 crore.
+
+**Accepted:** 
+shashank singh
+shashank singh 61 not out
+
+---
+
+### Q258. Level 3 — Franchise Final: Fourth Time Lucky
+
+The 2025 champions finished second in the league table on 19 points and beat the table-toppers in Qualifier 1 to reach the final. It was their fourth appearance in a championship decider, and their first ended in victory. How many of their previous three finals had they lost?
+
+**Answer:** 
+Three — they were runners-up in 2009, 2011 and 2016 before winning in 2025.
+
+**Why:** 
+Royal Challengers Bengaluru lost the 2009 final to Deccan Chargers, the 2011 final to Chennai Super Kings and the 2016 final to Sunrisers Hyderabad. In 2025 they finished second on the table with nine wins, one no-result and a net run rate of 0.301, then beat Punjab Kings in Qualifier 1 before beating the same opponents again in the final.
+
+**Additional fact check:** 
+They are one of only a handful of franchises to lose at least three IPL finals, and their 18-year wait between appearing in a final and winning one is the longest in the league's history. Their captain in 2025 was Rajat Patidar, not Virat Kohli, who had led the side in all three earlier final defeats.
+
+**Accepted:** 
+three
+3
+all three
+
+---
+
+### Q259. Level 3 — Season 2025: Two Teams, Nineteen Points, One Table-topper
+
+At the end of the 2025 league stage, two franchises from the same group were locked on 19 points, each with nine wins, four losses and one abandoned match. Only one of them could take the top spot and the right to face the fourth-placed qualifier in the playoff structure. What separated them?
+
+**Answer:** 
+Net run rate — Punjab Kings (0.372) finished above Royal Challengers Bengaluru (0.301).
+
+**Why:** 
+Punjab Kings and Royal Challengers Bengaluru both ended with 14 matches played, nine wins, four losses, one no result and 19 points. Punjab's net run rate of 0.372 edged Bengaluru's 0.301, so PBKS took first place and RCB second; both advanced to Qualifier 1. Punjab had won seven of their last nine league matches to climb to the top.
+
+**Additional fact check:** 
+The two teams met twice in the league, splitting the results: RCB won at Bengaluru on 18 April, and Punjab won the return in Chandigarh two days later. Punjab's top finish was their first as table-toppers in the IPL, but they still lost Qualifier 1 to the same opponent.
+
+**Accepted:** 
+punjab kings
+pbks
+net run rate
+
+---
+
+### Q260. Level 3 — Season 2025: The Battle for the Bottom Two
+
+Two of the league's most decorated franchises ended the 2025 group stage with identical records of four wins and ten losses from 14 matches, earning eight points each. One of them had a former captain take the armband back mid-season; the other had a long-serving wicketkeeper-batter leading the side. Which of the two finished last?
+
+**Answer:** 
+Chennai Super Kings, who finished tenth on net run rate.
+
+**Why:** 
+Rajasthan Royals and Chennai Super Kings both finished on eight points, with identical 4-10 records. Rajasthan's net run rate was −0.549 while Chennai's was −0.647, so CSK took tenth place and Royals ninth. It was Chennai's first-ever finish at the bottom of the IPL table.
+
+**Additional fact check:** 
+Chennai's slide came in a season where Ruturaj Gaikwad stepped away after five games and MS Dhoni resumed the captaincy, while Rajasthan were led for parts of the tournament by Riyan Parag in place of Sanju Samson. Only six points separated the two from the playoff places.
+
+**Accepted:** 
+chennai super kings
+csk
+
+---
+
+### Q261. Level 2 — Season 2025: The Best Run Rate That Wasn't Enough
+
+One franchise won eight of its fourteen league games, finished fourth and just missed the top two, yet boasted the best net run rate of all ten teams. It beat Gujarat Titans in the Eliminator before losing to Punjab Kings in Qualifier 2. Which team was it?
+
+**Answer:** 
+Mumbai Indians.
+
+**Why:** 
+Mumbai Indians ended the league stage with 16 points from eight wins and six losses, and their net run rate of 1.142 was the highest in the 2025 table, ahead of Punjab's 0.372. They finished fourth, behind Punjab (19), RCB (19) and Gujarat Titans (18), then beat Gujarat in the Eliminator before falling to Punjab in Qualifier 2.
+
+**Additional fact check:** 
+That net run rate was the best in the league despite Mumbai losing their opening match to Chennai Super Kings, with Suryakumar Yadav captaining in place of the banned Hardik Pandya. Their 228/5 against Gujarat in the Eliminator was the highest score of the 2025 playoffs.
+
+**Accepted:** 
+mumbai indians
+mi
+
+---
+
+### Q262. Level 2 — Season 2025: The Champions Who Couldn't Defend
+
+The side that had beaten Sunrisers Hyderabad in the previous year's final entered 2025 as defending champion with a new overseas head coach and a new Indian captain. They managed only five wins in fourteen games, had two matches washed out, and were eliminated before the playoffs. Where did they finish?
+
+**Answer:** 
+Eighth, with 12 points.
+
+**Why:** 
+Kolkata Knight Riders, the 2024 champions, were coached by Chandrakant Pandit and captained by Ajinkya Rahane in 2025. They won five matches, lost seven and had two no-results, earning 12 points and finishing eighth on a net run rate of −0.305. Defending champions have rarely been eliminated this early, and KKR failed to reach the playoffs for the first time since 2022.
+
+**Additional fact check:** 
+One of their no-results was the 17 May match against RCB after the resumption, and the other was a rain-affected tie against Punjab on 26 April. Their campaign included a heavy defeat to Sunrisers Hyderabad, the side they had beaten in the previous final.
+
+**Accepted:** 
+eighth
+8th
+8
+
+---
+
+### Q263. Level 4 — Season 2025: One Point Short in Delhi
+
+A franchise that had spent heavily at the Jeddah mega auction won seven matches, lost six and had one no-result, finishing with 15 points and a net run rate of −0.011. They ended fifth, with only the fourth-placed team ahead of them. How many points did they miss the playoffs by?
+
+**Answer:** 
+One point — Mumbai Indians qualified with 16, Delhi Capitals finished with 15.
+
+**Why:** 
+Delhi Capitals' 7-6-1 record gave them 15 points, one behind Mumbai Indians' 16. Their net run rate of −0.011 was marginally better than sixth-placed Sunrisers Hyderabad's −0.241, but points took precedence. Delhi had bought Rishabh Pant's replacement Axar Patel as captain and had earlier beaten Mumbai during the league stage.
+
+**Additional fact check:** 
+Delhi's 15 points would have been enough for a playoff spot in several previous seasons, but the 2025 table was unusually tight: fifth, sixth and seventh places were separated by just three points. The Capitals' one no-result came in a match where they were restricted to a low total at Visakhapatnam.
+
+**Accepted:** 
+one point
+1 point
+by a single point
+
+---
+
+### Q264. Level 2 — Franchise: The Captain Who Handed the Armband Back
+
+A five-time champion franchise began 2025 under a captain who had led them to a fifth-place finish the previous year. After just five matches he withdrew from the season, and the man who had captained the side until 2023 took charge for the rest of the campaign. Who was the replacement captain?
+
+**Answer:** 
+MS Dhoni.
+
+**Why:** 
+Ruturaj Gaikwad was named Chennai Super Kings captain for 2025 but withdrew after the first five games. MS Dhoni, who had stepped down as captain after the 2023 season, resumed the role for the remainder of the tournament. Chennai still finished last on net run rate with eight points.
+
+**Additional fact check:** 
+Dhoni had been retained for ₹4 crore ahead of the mega auction, the lowest of the five CSK players retained, while Gaikwad was retained for ₹18 crore. Dhoni's return as captain did not prevent CSK from recording their worst-ever league finish.
+
+**Accepted:** 
+ms dhoni
+dhoni
+
+---
+
+### Q265. Level 3 — Franchise: Rajasthan's Captain Before Samson
+
+The 2025 Rajasthan Royals squad was built around a ₹18 crore retained wicketkeeper-batter, but an equally expensive young all-rounder led the side in the first three matches and again whenever the designated captain was unavailable. Who was the stand-in?
+
+**Answer:** 
+Riyan Parag.
+
+**Why:** 
+Sanju Samson was the Royals' official captain for 2025 and had been retained for ₹18 crore, but Riyan Parag, also retained at ₹14 crore, captained the team in the opening three games and in later matches when Samson was unavailable. Parag had taken over the role during parts of 2024 as well.
+
+**Additional fact check:** 
+Rajasthan finished ninth with eight points, one place above Chennai Super Kings on net run rate. Their season is also remembered for the IPL debut and maiden century of teenage opener Vaibhav Sooryavanshi, who was not one of the six retained players.
+
+**Accepted:** 
+riyan parag
+
+---
+
+### Q266. Level 4 — Franchise: Two Stand-In Skippers, Two Different Opponents (Multi-Part)
+
+The 2025 season saw several captains miss a game and deputies take over. In one case a wicketkeeper-batter led Royal Challengers Bengaluru against Sunrisers Hyderabad, while in another a former South African captain led Delhi Capitals against Mumbai Indians. Identify both stand-ins and the men they replaced.
+
+**Answer:** 
+- RCB stand-in captain: Jitesh Sharma
+- RCB captain he replaced: Rajat Patidar
+- DC stand-in captain: Faf du Plessis
+- DC captain he replaced: Axar Patel
+
+**Why:** 
+Jitesh Sharma captained Royal Challengers Bengaluru in the match against Sunrisers Hyderabad when Rajat Patidar was unavailable, and Faf du Plessis led Delhi Capitals against Mumbai Indians when Axar Patel could not play. Both were one-off stand-in appointments within otherwise settled captaincy structures.
+
+**Additional fact check:** 
+Jitesh was signed at the mega auction and also kept wicket for RCB, scoring 24 off 10 balls in the final. Du Plessis had himself been a full-time captain for RCB from 2022 to 2024, making his one-match stint at Delhi a notable cross-franchise footnote.
+
+---
+
+### Q267. Level 3 — Franchise: The Ban That Gave Mumbai a New Captain for a Night
+
+Mumbai Indians' regular skipper was banned for a slow over-rate offence from their final league match of the previous season, so someone else led the team in the 2025 opener against Chennai Super Kings. That stand-in went on to be named the tournament's Most Valuable Player. Who captained the opener?
+
+**Answer:** 
+Suryakumar Yadav.
+
+**Why:** 
+Hardik Pandya was banned for one match following a slow over-rate in Mumbai Indians' last 2024 league game, so Suryakumar Yadav captained MI against Chennai Super Kings in the 2025 season opener. Mumbai lost that match, but Suryakumar finished the tournament as MVP, beating the Orange Cap winner among the award recipients.
+
+**Additional fact check:** 
+The ban applied only to the opening fixture, after which Hardik resumed the captaincy for the rest of the season. Suryakumar's MVP award was the second of his IPL career, having previously been named Player of the Series in 2023.
+
+**Accepted:** 
+suryakumar yadav
+sky
+
+---
+
+### Q268. Level 4 — Franchise: Five Men Behind the Benches (Multi-Part)
+
+Every 2025 captain had a head coach alongside him, and several of those coaches were former IPL captains or stars themselves. Identify the head coaches of the eventual champions, the runners-up, the team that finished ninth, the team that finished eighth and the team that finished fourth.
+
+**Answer:** 
+- Champions' coach: Andy Flower
+- Runners-up' coach: Ricky Ponting
+- Ninth-placed team's coach: Rahul Dravid
+- Eighth-placed team's coach: Chandrakant Pandit
+- Fourth-placed team's coach: Mahela Jayawardene
+
+**Why:** 
+Royal Challengers Bengaluru were coached by Andy Flower, Punjab Kings by Ricky Ponting, Rajasthan Royals by Rahul Dravid, Kolkata Knight Riders by Chandrakant Pandit and Mumbai Indians by Mahela Jayawardene. The other five head coaches in 2025 were Stephen Fleming (CSK), Hemang Badani (DC), Ashish Nehra (GT), Justin Langer (LSG) and Daniel Vettori (SRH).
+
+**Additional fact check:** 
+Dravid moved from the India head coaching role to Rajasthan Royals, while Badani took over Delhi Capitals from Ricky Ponting, who went to Punjab. Ashish Nehra continued with Gujarat Titans despite the franchise finishing third and losing in the Eliminator.
+
+---
+
+### Q269. Level 2 — MVP: The Fourth-Place Tournament Star
+
+A Mumbai Indians batter was named the player of the tournament in 2025 even though his team finished only fourth and lost in Qualifier 2. He had also led the side in the opening game because of a ban to the regular captain. Who received the MVP trophy?
+
+**Answer:** 
+Suryakumar Yadav.
+
+**Why:** 
+Suryakumar Yadav won the 2025 Most Valuable Player award, taking ₹10 lakh and a trophy, while Mumbai Indians placed fourth with 16 points. He captained the side in the opener against Chennai Super Kings in Hardik Pandya's absence. It was his second IPL Player of the Series award.
+
+**Additional fact check:** 
+The MVP award went to a player from a non-finalist for the third time in recent seasons, underlining that individual awards are decided on league-stage and tournament-wide performance rather than silverware. Sai Sudharsan, the leading run-scorer, won four other awards but not MVP.
+
+**Accepted:** 
+suryakumar yadav
+sky
+
+---
+
+### Q270. Level 3 — Orange Cap: One Gujarat Batter, Four Trophies
+
+The 2025 leading run-scorer, who made 759 runs, also collected the Emerging Player award, the prize for the most fours and the Fantasy Player of the Season award. He had been retained for ₹8.5 crore before the mega auction and opened with Shubman Gill. Who was he?
+
+**Answer:** 
+Sai Sudharsan.
+
+**Why:** 
+Sai Sudharsan of Gujarat Titans won the 2025 Orange Cap with 759 runs, plus the Emerging Player of the Season, most fours and Fantasy Player of the Season awards. He was one of five players retained by Gujarat before the Jeddah auction, at ₹8.5 crore, and shared the opening partnership with captain Shubman Gill.
+
+**Additional fact check:** 
+Sudharsan had also scored 96 in the rain-affected 2023 final, but 2025 was his first full breakthrough season as a run-machine. His four individual awards in one season matched the kind of haul previously associated with multi-award seasons by players like Glenn Maxwell.
+
+**Accepted:** 
+sai sudharsan
+
+---
+
+### Q271. Level 2 — Purple Cap: Gujarat's Other Award Winner
+
+While a Gujarat Titans opener took the Orange Cap with 759 runs, a teammate claimed the Purple Cap with 25 wickets, giving the franchise both of the headline individual awards in 2025. Who was the bowler?
+
+**Answer:** 
+Prasidh Krishna.
+
+**Why:** 
+Prasidh Krishna took 25 wickets for Gujarat Titans in the 2025 season to win the Purple Cap and ₹10 lakh. He had been bought at the Jeddah mega auction for ₹10.75 crore after playing for Punjab Kings in 2024. His teammate Sai Sudharsan won the Orange Cap in the same season.
+
+**Additional fact check:** 
+Krishna's 25 wickets came in 14 matches, and he was notably economical in the middle overs despite Gujarat's lack of playoff success. The Purple Cap winner's tally was well below the record of 28 wickets set in 2023.
+
+**Accepted:** 
+prasidh krishna
+
+---
+
+### Q272. Level 3 — Award: The Six-Hitter and the Dot-Ball Machine (Multi-Part)
+
+Two specialised 2025 awards went to players from different ends of the same tournament. The most sixes came from a West Indian wicketkeeper-batter at Lucknow Super Giants, while the most dot balls were bowled by a Gujarat Titans pacer who had previously played for RCB. Identify both award winners and their 2025 franchises.
+
+**Answer:** 
+- Most sixes: Nicholas Pooran
+- His franchise: Lucknow Super Giants
+- Most dot balls: Mohammed Siraj
+- His 2025 franchise: Gujarat Titans
+
+**Why:** 
+Nicholas Pooran won the most-sixes award for Lucknow Super Giants, having been retained for ₹21 crore before the auction. Mohammed Siraj won the most-dot-balls award after moving from Royal Challengers Bengaluru to Gujarat Titans for the 2025 season. Each award carried ₹10 lakh and a trophy.
+
+**Additional fact check:** 
+Pooran's sixes came in a Lucknow side that finished seventh with 12 points, while Siraj's dot balls helped Gujarat take 18 points and a playoff berth. Siraj had been part of RCB's 2024 squad but was not retained for 2025.
+
+---
+
+### Q273. Level 4 — Award: The Catch, the Pitch and the Fair-Play Team (Multi-Part)
+
+The 2025 awards night also recognised a spectacular fielder, a venue and a team's behaviour. The catch of the season went to a Sri Lankan all-rounder at Sunrisers Hyderabad, the best pitch award and its ₹50 lakh prize went to a Delhi ground, and the fair-play award went to a five-time champion side that finished last. Name all three.
+
+**Answer:** 
+- Catch of the season: Kamindu Mendis
+- His franchise: Sunrisers Hyderabad
+- Best pitch: Arun Jaitley Cricket Stadium
+- Fair play team: Chennai Super Kings
+
+**Why:** 
+Kamindu Mendis of Sunrisers Hyderabad won the 2025 catch-of-the-season award. Arun Jaitley Cricket Stadium in Delhi won the best-pitch prize of ₹50 lakh, the largest single award of the night. Chennai Super Kings took the team fair-play award despite finishing tenth on the table.
+
+**Additional fact check:** 
+The highest strike-rate award, worth ₹10 lakh, a trophy and a car, went to Rajasthan's Vaibhav Sooryavanshi, while the Fantasy Player of the Season award went to Sai Sudharsan. Fair-play awards are decided on umpire assessments of conduct throughout the tournament, not on results.
+
+---
+
+### Q274. Level 3 — Award: Both Caps, No Trophy
+
+Only one franchise in 2025 could boast both the Orange Cap and Purple Cap winners in its squad, yet that same team was knocked out in the Eliminator by Mumbai Indians. Which franchise had the leading run-scorer and leading wicket-taker but did not reach the final?
+
+**Answer:** 
+Gujarat Titans.
+
+**Why:** 
+Gujarat Titans' Sai Sudharsan won the Orange Cap with 759 runs and Prasidh Krishna claimed the Purple Cap with 25 wickets. Gujarat finished third with 18 points but lost the Eliminator to Mumbai Indians, who put up 228/5 at Mullanpur. The best-pitch award that season went to Delhi's Arun Jaitley Stadium, not to Gujarat's home ground.
+
+**Additional fact check:** 
+Gujarat's season is a rare example of a side dominating the individual awards without converting them into a final berth. Their captain Shubman Gill made 84 in the Eliminator chase, but it was not enough against Mumbai's 228.
+
+**Accepted:** 
+gujarat titans
+gt
+
+---
+
+### Q275. Level 3 — Award: The Best Pitch of 2025
+
+While the players chase the Orange and Purple Caps, the groundstaff have their own prize at the IPL awards ceremony. In 2025 it went to the home venue of a franchise that finished fifth and missed the playoffs. The award carried a prize of ₹150 lakh, considerably more than the ₹10 lakh that went to the individual category winners. Identify the venue.
+
+**Answer:** 
+Arun Jaitley Cricket Stadium, Delhi.
+
+**Why:** 
+The 2025 end-of-season awards table lists the Arun Jaitley Cricket Stadium in Delhi as the recipient of the best pitch award, with a prize of ₹150 lakh against ₹10 lakh for most of the player awards. It is the home ground of the Delhi Capitals, who ended the league stage fifth on 15 points and missed the playoffs.
+
+**Additional fact check:** 
+The best-pitch prize is not a player award: it goes to the venue, and it is worth more than the individual honours. In 2026 the same award went to Eden Gardens in Kolkata.
+
+**Accepted:** 
+arun jaitley stadium
+delhi
+
+---
+
+### Q276. Level 2 — Auction: The ₹27 Crore Ceiling Shattered
+
+Earlier in the same auction, an Indian wicketkeeper-batter became the costliest player in IPL history at ₹26.75 crore. Later, another Indian batter went for ₹27 crore to a franchise based in Lucknow, rewriting the record within hours. Who was the second record-breaker?
+
+**Answer:** 
+Rishabh Pant.
+
+**Why:** 
+Punjab Kings bought Shreyas Iyer for ₹26.75 crore earlier in the Jeddah auction, a fee that was then the highest in IPL history. Lucknow Super Giants subsequently paid ₹27 crore for Rishabh Pant, surpassing Iyer. The previous overall record was ₹24.75 crore paid by Kolkata Knight Riders for Mitchell Starc at the 2024 auction.
+
+**Additional fact check:** 
+Pant's ₹27 crore made him the most expensive player in IPL history at that point, and he was named Lucknow's captain for 2025. Iyer's ₹26.75 crore price was the second-highest in the same auction, and he captained Punjab to a table-top finish.
+
+**Accepted:** 
+rishabh pant
+pant
+
+---
+
+### Q277. Level 2 — Auction: The Thirteen-Year-Old Crorepati
+
+A school-aged left-hander from Bihar was picked up at the Jeddah mega auction for ₹1.1 crore, becoming the youngest player ever sold in the IPL. He later made his debut and scored a century in the same 2025 season. Which franchise signed him?
+
+**Answer:** 
+Rajasthan Royals.
+
+**Why:** 
+Vaibhav Sooryavanshi was bought by Rajasthan Royals for ₹1.1 crore at the age of 13 in the November 2024 auction, making him the youngest player ever sold in the IPL. He debuted against Lucknow Super Giants on 19 April 2025 and scored 101 against Gujarat Titans nine days later.
+
+**Additional fact check:** 
+Several other teenagers were signed in 2025, but none broke Sooryavanshi's age record. His ₹1.1 crore fee was a small fraction of the ₹27 crore spent on Rishabh Pant in the same auction.
+
+**Accepted:** 
+rajasthan royals
+rr
+
+---
+
+### Q278. Level 4 — Auction: The Gavel, the Retentions and the Squad Sizes (Multi-Part)
+
+The 2025 mega auction had a familiar auctioneer conducting proceedings for the second year running, while the ten franchises had submitted a combined list of retained players a month earlier. At the end, one team had the biggest squad and another the smallest in terms of auction selections. Fill in the four details.
+
+**Answer:** 
+- Auctioneer: Mallika Sagar
+- Players retained overall: 46
+- Most selections at auction: Punjab Kings
+- Fewest selections at auction: Rajasthan Royals
+
+**Why:** 
+Mallika Sagar conducted the Jeddah auction for the second consecutive year after the 2024 edition. Franchises submitted retention lists by 31 October 2024, and 46 players were retained in total. Punjab Kings bought 23 players, the most of any franchise, while Rajasthan Royals bought 14, the fewest.
+
+**Additional fact check:** 
+Punjab had retained only two players, so their 23 auction selections gave them a 25-man squad, the joint-largest alongside Chennai and Gujarat. Rajasthan retained six players — the maximum — and added 14, giving them 20 players in all.
+
+---
+
+### Q279. Level 3 — Retention: Six Slots and the RTM Card
+
+Ahead of the 2025 mega auction, franchises had to submit their protected lists by a 31 October 2024 deadline. They could keep no more than six players, with a cap on how many of them could be capped internationals, and teams that used fewer than the maximum received a special bidding tool at the auction. What was the maximum number of players a franchise could retain?
+
+**Answer:** 
+Six players, of whom no more than five could be capped and no more than two uncapped.
+
+**Why:** 
+The 2025 retention rules allowed a maximum of six players per franchise, the highest number permitted before any mega auction. The six could include at most five capped players and at most two uncapped players. Franchises that retained fewer than six received Right-to-Match cards at the auction.
+
+**Additional fact check:** 
+The deadline was 31 October 2024, and 46 players were retained in total across the ten teams. Mumbai Indians retained five capped players and no uncapped ones, while Punjab Kings retained just two players, both uncapped.
+
+**Accepted:** 
+six
+6
+maximum six players
+
+---
+
+### Q280. Level 3 — Player: A Debut at Thirteen With a First-Ball Six
+
+A schoolboy opener walked out for Rajasthan Royals against Lucknow Super Giants in Jaipur on 19 April 2025 and immediately dispatched the first ball he faced over the boundary. He finished with 34 from 20 deliveries and became the youngest player to appear in the IPL. Who was he?
+
+**Answer:** 
+Vaibhav Sooryavanshi.
+
+**Why:** 
+Vaibhav Sooryavanshi made his IPL debut against Lucknow Super Giants at Sawai Mansingh Stadium, Jaipur, on 19 April 2025, scoring 34 off 20 balls with a six off the first delivery he faced. At 13 years old he became the youngest debutant in IPL history. Lucknow won the match by two runs despite his cameo.
+
+**Additional fact check:** 
+The six off the first ball made him one of the youngest players to hit a boundary on debut in any professional T20 league. He had been bought for ₹1.1 crore at the previous November's mega auction and was 14 by the time he scored his maiden IPL century.
+
+**Accepted:** 
+vaibhav sooryavanshi
+vaibhav suryavanshi
+
+---
+
+### Q281. Level 4 — Century: 101 Off 38 at Fourteen (Multi-Part)
+
+Nine days after his IPL debut, the same teenage opener hammered a century against Gujarat Titans at Jaipur, reaching three figures in only 35 balls. At 14 years and 32 days he became the youngest centurion in the competition's history, and his eleven sixes equalled an Indian record. Reconstruct the innings.
+
+**Answer:** 
+- Century-maker: Vaibhav Sooryavanshi
+- Opponent: Gujarat Titans
+- Balls faced: 38
+- Sixes hit: 11
+
+**Why:** 
+On 28 April 2025, Vaibhav Sooryavanshi scored 101 off 38 balls against Gujarat Titans at Sawai Mansingh Stadium, reaching his hundred in 35 balls. That was the second-fastest IPL century by balls faced, behind Chris Gayle's 30-ball effort, and the fastest by an Indian. His 11 sixes equalled Murali Vijay's record for most sixes in an IPL innings by an Indian, and he was Player of the Match in Rajasthan's eight-wicket win.
+
+**Additional fact check:** 
+Shubman Gill made 84 in Gujarat's 209/4, but Rajasthan chased it down in just 15.5 overs. Sooryavanshi's century came a day after his 14th birthday, and he finished the 2025 season with the award for the highest batting strike rate.
+
+---
+
+### Q282. Level 2 — Award: The Super Striker's Car
+
+The 2025 award for the highest batting strike rate was richer than most: it came with ₹10 lakh, a trophy and a car. It was won by a teenager whose 101 off 38 balls against Gujarat was the fastest IPL century by an Indian that year. Who won it?
+
+**Answer:** 
+Vaibhav Sooryavanshi.
+
+**Why:** 
+Vaibhav Sooryavanshi of Rajasthan Royals won the highest-strike-rate award in 2025, collecting ₹10 lakh, a trophy and a car. His standout innings was the 101 off 38 against Gujarat Titans, and his aggressive strokeplay made him one of the season's most talked-about players.
+
+**Additional fact check:** 
+The same award in 2026 also went to Sooryavanshi, making him a back-to-back winner of the Super Striker prize. In 2025 he did not win the Emerging Player award — that went to Sai Sudharsan.
+
+**Accepted:** 
+vaibhav sooryavanshi
+vaibhav suryavanshi
+
+---
+
+### Q283. Level 3 — Regulatory: The Rulebook Changes Hands
+
+Until 2024 the IPL operated under its own disciplinary framework, with its own list of offences and penalties. From the 2025 season onward the league instead applied a globally used set of regulations, the same one that governs Twenty20 internationals. Which code did the IPL adopt?
+
+**Answer:** 
+The ICC Code of Conduct for Twenty20 Internationals.
+
+**Why:** 
+The IPL announced that from 2025 it would follow the ICC's Code of Conduct as used for T20I matches, replacing the league's own Code of Conduct. The change standardised offences, penalty bands and hearing procedures with international cricket. It applied to all ten franchises throughout the 2025 season.
+
+**Additional fact check:** 
+This was a governance change rather than an on-field playing rule, so it did not affect regulations such as the Impact Player or the number of playoff teams. The IPL had used its own code since the league began in 2008.
+
+**Accepted:** 
+icc code of conduct
+icc code of conduct for t20is
+icc code
+
+---
+
+### Q284. Level 4 — Match/Super Over: Delhi's One-Over Finish (Multi-Part)
+
+Match 32 of the 2025 season ended with both teams on exactly 188 runs after twenty overs, at a venue that later won the best-pitch award. The visiting side then lost two wickets in a five-ball Super Over, while the home side reached the target in four deliveries. Reconstruct the key details of this tie.
+
+**Answer:** 
+- Date: 16 April 2025
+- Venue: Arun Jaitley Cricket Stadium
+- Winning team: Delhi Capitals
+- Player of the match: Mitchell Starc
+
+**Why:** 
+Delhi Capitals and Rajasthan Royals both finished on 188 after 20 overs at Arun Jaitley Stadium on 16 April 2025, with Abhishek Porel making 49 and Nitish Rana 51. In the Super Over, Rajasthan managed 11/2 from five balls, but Delhi reached 13/0 from four balls to win. Mitchell Starc was Player of the Match for his death-over bowling.
+
+**Additional fact check:** 
+Rajasthan won the toss and chose to field, which meant Delhi batted first in the tie and second in the Super Over. It was one of the few close finishes of a league stage that otherwise featured several one-sided chases.
+
+---
+
+### Q285. Level 3 — Match: The Qualifier 1 Collapse at Mullanpur
+
+The table-toppers were skittled for 101 in 14.1 overs in a playoff match at Mohali, with a young leg-spinner taking 3/17 and being named Player of the Match. The winners then knocked off the target in just ten overs, with their opener remaining unbeaten on 56. Which team suffered the collapse?
+
+**Answer:** 
+Punjab Kings.
+
+**Why:** 
+In Qualifier 1 on 29 May 2025 at Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur, Punjab Kings were bowled out for 101 in 14.1 overs, with Marcus Stoinis top-scoring with 26. Suyash Sharma's 3/17 earned him Player of the Match, and RCB reached 106/2 in ten overs thanks to Phil Salt's unbeaten 56. Bengaluru went on to win the final.
+
+**Additional fact check:** 
+Punjab had topped the league table with 19 points and beaten RCB in one of their two league meetings, but lost both playoff encounters against the same side. Suyash Sharma was an Impact Player in the final as well, though Krunal Pandya took the Player of the Match award there.
+
+**Accepted:** 
+punjab kings
+pbks
+punjab
+
+---
+
+# Batch 2 — Q286 to Q320 (IPL 2026)
+
+---
+
+### Q286. Level 2 — Season 2026: The Nineteenth Edition's Calendar
+
+A much-televised domestic Twenty20 competition began in late March with the defending champions hosting the side that had finished sixth the previous year, and concluded on the last day of May with the same two franchises contesting the title decider. The edition carried a familiar three-letter corporate prefix in its branding, used ten sides and thirty-eight league matches plus four playoff games, and spread those fixtures across thirteen Indian grounds. Name the edition number, the exact opening and closing dates, the tournament's branded title, and the total number of matches and venues.
+
+**Answer:** 
+It was the 19th IPL edition, branded TATA IPL 2026, played from 28 March to 31 May 2026, with 74 matches at 13 venues.
+
+**Why:** 
+The 2026 Indian Premier League was the nineteenth season since 2008, administered by the BCCI. It opened on 28 March at the M. Chinnaswamy Stadium in Bengaluru with Royal Challengers Bengaluru against Sunrisers Hyderabad and closed with the final at the Narendra Modi Stadium in Ahmedabad on 31 May. Ten franchises competed, as in the previous season, and the schedule comprised 70 league matches and four playoff matches, making 74 in all at 13 stadiums.
+
+**Additional fact check:** 
+The 74-match count was the fifth consecutive season with that many games; the number had also been 74 in each season from 2022 through 2025, despite an announcement that 2026 would be expanded.
+
+**Accepted:** 
+19th edition
+28 march to 31 may 2026
+tata ipl 2026
+74 matches
+13 venues
+
+---
+
+### Q287. Level 3 — Season 2026: Groups Seeded by Trophy Counts
+
+For this edition the ten franchises were split into two five-team pools, and the published table stated explicitly that the allocation was based on how many championships each side had won rather than on the previous season's finishing positions. Within the structure, every club faced its four pool rivals only once but met each of the five teams in the other pool twice. The top four on the combined table, not the pool winners as such, advanced to the playoffs. What was the seeding criterion for the pools, and how many times did each team play a pool opponent and a cross-pool opponent?
+
+**Answer:** 
+Teams were seeded into groups by the number of IPL titles they had won; each side played once against its own group and twice against the other group.
+
+**Why:** 
+The 2026 format placed Chennai Super Kings, Kolkata Knight Riders, Rajasthan Royals, Royal Challengers Bengaluru and Punjab Kings in Group A, and Mumbai Indians, Sunrisers Hyderabad, Gujarat Titans, Delhi Capitals and Lucknow Super Giants in Group B. With four single games and ten double games, each franchise played fourteen league matches. Qualification for the playoffs was determined by the aggregate points table, so three teams on 18 points filled the first three slots.
+
+**Additional fact check:** 
+The seeding was by historical title count, not by 2025 standings: defending champions RCB were in Group A while 2025 runners-up Punjab Kings were also in that group, but 2025 third-placed Mumbai Indians were placed in Group B.
+
+**Accepted:** 
+by number of titles won
+once against own group
+twice against other group
+14 league matches each
+
+---
+
+### Q288. Level 3 — Expansion: The Postponed Eighty-Four-Match Plan
+
+The IPL Governing Council had publicly indicated that the tournament would grow from 74 matches to a larger figure in both 2026 and 2027, with a further increase to 94 games from 2028 once the old full double round-robin returned. When the 2026 fixtures were finally released in March, however, the league stage still contained the same number of games as the previous four editions. State the originally announced match count for 2026 and 2027, the figure actually retained for 2026, and the season from which 94 matches and the complete double round-robin were expected.
+
+**Answer:** 
+84 matches had been announced for 2026 and 2027, but 74 were retained in 2026; 94 matches with a full double round-robin were expected from 2028.
+
+**Why:** 
+The expansion plan was reported well before the 2025 auction, with 2026 and 2027 earmarked for 84 matches. The complete double round-robin, in which every side plays each other twice, had been used until 2021 before the tournament adopted a group-based structure. In the event, the 2026 schedule released on 26 March kept 70 league games and four playoff games, the same as in 2022–2025.
+
+**Additional fact check:** 
+Under the 2026 group system each team played fourteen league matches; a full double round-robin across ten teams would require eighteen apiece, which is how the 90 league games plus four playoffs produce the projected 94-match figure for 2028.
+
+**Accepted:** 
+84 matches
+74 matches retained
+94 matches from 2028
+full double round robin
+
+---
+
+### Q289. Level 3 — Franchise: Back-to-Back Champions at Last
+
+A franchise that had waited seventeen years for its first trophy arrived at the 2026 final as the defending champion and left with a second ring after beating the side that had won the very first IPL title at the same stadium. The victory made it only the third club in league history to win consecutive finals, following two much older dynasties, and gave this franchise its fifth appearance in a final overall after three earlier runner-up finishes. Identify the champion, the beaten finalist, the winning margin, and the count of its total titles after the match.
+
+**Answer:** 
+Royal Challengers Bengaluru beat Gujarat Titans by 5 wickets for their second consecutive and second overall IPL title.
+
+**Why:** 
+RCB had won their maiden trophy in 2025 by beating Punjab Kings by six runs at the Narendra Modi Stadium. On 31 May 2026 they returned to the same venue and chased down Gujarat Titans' 155/8, reaching 161/5 in 18 overs to win by five wickets. It was RCB's fifth final, having previously lost in 2009, 2011 and 2016, and made them the third franchise to win back-to-back IPL finals after Chennai Super Kings and Mumbai Indians.
+
+**Additional fact check:** 
+Both finalists had won their maiden IPL titles at the Narendra Modi Stadium — RCB in 2025 and Gujarat in 2022 — and both were seeking their second championship in the 2026 decider.
+
+**Accepted:** 
+royal challengers bengaluru
+gujarat titans
+won by 5 wickets
+second title
+
+---
+
+### Q290. Level 4 — Final: The Ahmedabad Scorecard
+
+The 2026 title decider was a low-scoring affair in which the side batting first lost both openers inside four overs and needed a half-century from a versatile all-rounder batting at number five to reach a respectable total. Although a seamer took three wickets to keep that total in check, the chase was guided by an unbeaten 42-ball knock containing nine fours and three sixes, and it was the batsman, not the bowler, who collected the player-of-the-match award. Supply the two innings totals, the top scorer for the team batting first, and the player of the match.
+
+**Answer:** 
+- Gujarat Titans innings: 155/8 (20 overs)
+- RCB innings: 161/5 (18 overs)
+- Top GT score: Washington Sundar 50 not out
+- Player of the match: Virat Kohli
+
+**Why:** 
+Gujarat Titans, put in to bat, lost Shubman Gill and Sai Sudharsan in the third and fourth overs to Josh Hazlewood and Bhuvneshwar Kumar. Washington Sundar top-scored with an unbeaten 50 from 37 balls and Rasikh Salam took 3/27 for Bengaluru. Virat Kohli then made 75 not out from 42 deliveries with a strike rate of 178.57 as RCB reached the target with twelve balls to spare; he was named player of the match.
+
+**Additional fact check:** 
+Only one Gujarat batter other than Sundar reached twenty — Nishant Sindhu with exactly 20 — while Jos Buttler made 19 and the chase included a 62-run opening stand between Kohli and the impact batter Venkatesh Iyer.
+
+---
+
+### Q291. Level 2 — Final: The Toss, the Impact Sub and the Opening Stand
+
+The captain who had led the 2025 title win won the toss in the 2026 decider and chose to bowl, announcing that his eleven was unchanged; the opposing skipper made one alteration, bringing an all-rounder in for a left-arm spinner. A New Zealand fast bowler who had debuted in the season opener was named as the substitute, and it was the man who came in as the impact player who shared a 62-run opening partnership before falling for 32 off 16 balls. Who won the toss, who made the 32, how large was the opening stand, and which bowler was the listed substitute?
+
+**Answer:** 
+Rajat Patidar won the toss and elected to field; Venkatesh Iyer scored 32; the opening stand was 62 runs; Jacob Duffy was the substitute.
+
+**Why:** 
+Patidar electing to field meant Gujarat batted first. Shubman Gill confirmed that Arshad Khan replaced Sai Kishore in the Titans' eleven. Jacob Duffy was RCB's listed substitute, and Venkatesh Iyer came on as the impact player in his place. Iyer struck four fours and two sixes in his 16-ball 32, adding 62 with Virat Kohli before Mohammed Siraj had him caught by Kagiso Rabada at 4.3 overs.
+
+**Additional fact check:** 
+RCB were 91/4 after 8.5 overs in the chase, with Kohli still at the crease, before Tim David and Jitesh Sharma added useful runs to take them to 161/5.
+
+**Accepted:** 
+rajat patidar
+venkatesh iyer
+62 runs
+jacob duffy
+
+---
+
+### Q292. Level 3 — Final: An All-Indian Officials' Room
+
+For the 2026 decider the governing body named two Indian on-field umpires, an Indian third umpire, an Indian reserve umpire and an Indian match referee — the first time in the competition's final history that every one of the five officials belonged to the host country. One of the on-field pair had also stood in the league match in which a fifteen-year-old scored 103 at Jaipur; the match referee was a former India fast bowler. Name the two on-field umpires, the match referee, and the historical first associated with the panel.
+
+**Answer:** 
+K. N. Ananthapadmanabhan and Nitin Menon were the on-field umpires, Javagal Srinath the match referee, and it was the first IPL final with all five officials Indian.
+
+**Why:** 
+Ananthapadmanabhan and Nitin Menon controlled the final at the Narendra Modi Stadium. Jayaraman Madanagopal was the third umpire, Virender Sharma the reserve umpire and Javagal Srinath the match referee. Contemporaneous reporting noted that this was the first time an IPL final had an entirely Indian officiating group of five.
+
+**Additional fact check:** 
+Nitin Menon had also officiated the 25 April match at Jaipur in which Vaibhav Sooryavanshi scored 103 from 37 balls, while Ananthapadmanabhan stood in the Chennai match between CSK and Gujarat that was relocated because of local elections.
+
+**Accepted:** 
+k n ananthapadmanabhan
+nitin menon
+javagal srinath
+all five officials indian
+
+---
+
+### Q293. Level 2 — Final: A Fourth Visit to the Same Stadium
+
+The 2026 championship match was staged at a venue that had already hosted three previous IPL finals, in 2022, 2023 and 2025, making it the most frequently used final ground in the competition's recent history. The closing ceremony was held during the innings break rather than after the match, featuring a live musical performance, a laser show and fireworks. Identify the stadium and city, the number of IPL finals it had hosted by 2026, and the three earlier final years.
+
+**Answer:** 
+The final was at the Narendra Modi Stadium in Ahmedabad, the fourth IPL final there after 2022, 2023 and 2025.
+
+**Why:** 
+The playoff schedule confirmed on 6 May placed the decider at the Narendra Modi Stadium on 31 May 2026. Previous finals at the ground were the 2022, 2023 and 2025 editions, making 2026 the fourth. Reports noted that the venue had been chosen over Bengaluru's M. Chinnaswamy Stadium. The closing ceremony took place at the innings break with Kailash Kher performing alongside a laser and fireworks display.
+
+**Additional fact check:** 
+The stadium's capacity of roughly 132,000 makes it the largest ground used in the 2026 season; it also hosted one of the two RCB–Gujarat league meetings and the Mumbai Indians versus Gujarat Titans match in which Tilak Varma scored an unbeaten century.
+
+**Accepted:** 
+narendra modi stadium
+ahmedabad
+fourth final
+2022 2023 2025
+
+---
+
+### Q294. Level 3 — Franchise: The IPL–WPL Double
+
+When the men's title was settled in Ahmedabad on 31 May 2026, an achievement was recorded that no other franchise had managed since the launch of the women's counterpart league in 2023: the same organisation had won both its men's and women's championships within a single calendar year. The women's title had been secured earlier in the season by the same red-and-black brand. Which franchise achieved the double, in which year, and what was the historical distinction?
+
+**Answer:** 
+Royal Challengers Bengaluru became the first franchise to win both the IPL and the Women's Premier League in the same year, 2026.
+
+**Why:** 
+RCB's women's side won the 2026 Women's Premier League earlier in the year, and the men's side completed the double by beating Gujarat Titans in the IPL final on 31 May 2026. The IPL final report explicitly records that they were the first franchise to win both competitions in the same calendar year.
+
+**Additional fact check:** 
+The WPL began only in 2023, so the window for such a double was always narrow; RCB's men had to wait until their second IPL trophy, in 2026, to complete it after winning their first in 2025.
+
+**Accepted:** 
+royal challengers bengaluru
+2026
+ipl and wpl same year
+first franchise
+
+---
+
+### Q295. Level 4 — Final: The Highest Playoff Total
+
+In the first playoff match of the 2026 season, played at a hill station ground in late May, the table-toppers posted the largest innings total ever seen in an IPL playoff, powered by an unbeaten 93 from just 33 deliveries by their captain. The opposing side, despite a 68 from a finishing specialist, were bowled out for 162 and lost by 92 runs. Name the winning team, its total, the margin, the captain's score and the venue.
+
+**Answer:** 
+Royal Challengers Bengaluru made 254/5 at HPCA Cricket Stadium, Dharamshala, and beat Gujarat Titans by 92 runs; Rajat Patidar scored 93 not out.
+
+**Why:** 
+Qualifier 1 was played on 26 May 2026 at the Himachal Pradesh Cricket Association Stadium in Dharamshala. Gujarat won the toss and fielded, but RCB's 254/5 — driven by Patidar's 93 off 33 balls, for which he was player of the match — was the highest playoff total in IPL history. Jacob Duffy took 3/39 for Gujarat, whose Rahul Tewatia made 68 before they were dismissed for 162 in 19.3 overs.
+
+**Additional fact check:** 
+The defeat did not eliminate Gujarat: as the losing team in Qualifier 1 they dropped into Qualifier 2, from which they still reached the final.
+
+**Accepted:** 
+royal challengers bengaluru
+254/5
+won by 92 runs
+rajat patidar 93 not out
+dharamshala
+
+---
+
+### Q296. Level 3 — Match: The Eliminator and the Sixes Record
+
+The fourth-placed side, which had won eight league games to the third-placed side's nine, produced the highest total of the 2026 playoffs in the Eliminator at Mullanpur, with a young opener scoring 97 from 29 balls. The third-placed side could only reach 196 and lost by 47 runs. In the same match the opener broke a fourteen-year-old record for the most sixes in a single IPL season, previously held by a West Indian legend with 59. Identify the winner, the loser, the margin and the record-holder whose mark was broken.
+
+**Answer:** 
+Rajasthan Royals beat Sunrisers Hyderabad by 47 runs in the Eliminator, and Vaibhav Sooryavanshi broke Chris Gayle's record of 59 sixes in an IPL season.
+
+**Why:** 
+At the Maharaja Yadavindra Singh Stadium in Mullanpur on 27 May, Rajasthan Royals posted 243/8 thanks to Sooryavanshi's 97 off 29 deliveries, with Praful Hinge taking 3/54. Sunrisers Hyderabad won the toss and fielded but were bowled out for 196 in 19.2 overs, with Jofra Archer taking 3/58 and Nitish Kumar Reddy making 38. Sooryavanshi was player of the match and passed Chris Gayle's season mark of 59 sixes.
+
+**Additional fact check:** 
+Sunrisers had finished third on 18 points, above Rajasthan on 16, but the higher league seeding did not carry a playoff advantage in the 2026 bracket beyond deciding which qualifying match they entered.
+
+**Accepted:** 
+rajasthan royals
+sunrisers hyderabad
+won by 47 runs
+chris gayle
+
+---
+
+### Q297. Level 3 — Match: Qualifier Two and the Return of Gujarat
+
+The losing finalist from Qualifier 1 got a second chance at Mullanpur two days after the Eliminator and chased 215 with more than a ball an over to spare, thanks to a captain's century off 53 balls. The opposition's teenager made 96 off 47 and during the match became the fastest Indian, by number of innings, to reach 1,000 IPL runs. Name the winning team, the losing team, the margin, the century-maker and the number of innings in which the milestone was reached.
+
+**Answer:** 
+Gujarat Titans beat Rajasthan Royals by 7 wickets in Qualifier 2; Shubman Gill made 104, and Vaibhav Sooryavanshi reached 1,000 IPL runs in 23 innings.
+
+**Why:** 
+On 29 May 2026 at Mullanpur, Rajasthan won the toss and batted, making 214/6 with Sooryavanshi's 96 off 47. Gujarat chased the target of 215 in 18.4 overs, with Gill making 104 from 53 balls and Nandre Burger taking 1/35. Gill was player of the match, and Gujarat reached their third IPL final.
+
+**Additional fact check:** 
+Sooryavanshi's 1,000-run landmark was the fastest by an Indian in terms of innings, taking 23 innings; in a separate T20-wide list he had already become the fastest to 1,000 T20 runs by balls faced, at 473, during the Jaipur match in April.
+
+**Accepted:** 
+gujarat titans
+rajasthan royals
+won by 7 wickets
+shubman gill 104
+23 innings
+
+---
+
+### Q298. Level 3 — Award: Sooryavanshi's Five-Terminal Sweep
+
+At the 2026 presentation ceremony a fifteen-year-old from Rajasthan collected the trophy for the season's leading run-scorer, the most valuable player award, the emerging player award, the prize for the most sixes and the award for the highest batting strike rate — a sweep without precedent in a single IPL season. Give the player's name, his run aggregate, his MVP points total, and the three other awards he won.
+
+**Answer:** 
+- Orange Cap runs: 776
+- MVP points: 436.5
+- Emerging player: Vaibhav Sooryavanshi
+- Most sixes: Vaibhav Sooryavanshi
+- Highest strike rate: Vaibhav Sooryavanshi
+
+**Why:** 
+Vaibhav Sooryavanshi scored 776 runs for Rajasthan Royals, the most in the 2026 season, and topped the MVP points table with 436.5 ahead of Kagiso Rabada's 427.0. He was also named emerging player of the season, won the most-sixes prize and took the highest-strike-rate award, which carried a trophy and a car in addition to the ₹10 lakh cash prize.
+
+**Additional fact check:** 
+His five honours went beyond the more familiar Orange Cap, MVP and Emerging Player triple; most sixes and highest strike rate made it a five-award night for the same player.
+
+---
+
+### Q299. Level 2 — Orange Cap: The Chasing Pack
+
+The 2026 Orange Cap winner scored 776 runs, but the next four names in the season's run chart included two batsmen from the runner-up franchise and the eventual player of the match in the final. One of those two Gujarat batsmen outscored his team-mate by exactly ten runs over the league and playoffs combined, while the final's player of the match finished fourth with 675. Name the second-, third-, fourth- and fifth-placed run-scorers with their totals.
+
+**Answer:** 
+Shubman Gill (732), Sai Sudharsan (722), Virat Kohli (675) and Heinrich Klaasen (624) followed Sooryavanshi in the 2026 run chart.
+
+**Why:** 
+The official most-runs table listed Vaibhav Sooryavanshi first on 776, ahead of Gujarat's Shubman Gill on 732 and Sai Sudharsan on 722, then RCB's Virat Kohli on 675 and Sunrisers Hyderabad's Heinrich Klaasen on 624. Gill's 732 included his 104 in Qualifier 2, while Sudharsan's 722 included his 87 in the relocated Chennai match.
+
+**Additional fact check:** 
+The four chasers came from only four franchises — two from Gujarat, one from RCB and one from Sunrisers — and none of them overtook the 776 runs scored by Rajasthan's teenage opener.
+
+**Accepted:** 
+shubman gill 732
+sai sudharsan 722
+virat kohli 675
+heinrich klaasen 624
+
+---
+
+### Q300. Level 3 — Purple Cap: Rabada's Twenty-Nine
+
+The 2026 Purple Cap went to a South African pace bowler whose twenty-nine wickets were four more than those of the Rajasthan Royals' English strike bowler and one more than those of the RCB seamer who finished second on the list. He also featured in the final, where his four overs cost 44 runs, and his 427 MVP points placed him second behind the Orange Cap winner. Name the Purple Cap winner, his franchise, his wicket tally and the two bowlers immediately behind him.
+
+**Answer:** 
+Kagiso Rabada of Gujarat Titans took 29 wickets to win the Purple Cap, ahead of RCB's Bhuvneshwar Kumar (28) and Rajasthan's Jofra Archer (25).
+
+**Why:** 
+Rabada's 29 wickets led the 2026 season, one clear of Bhuvneshwar Kumar's 28 for the champions and four ahead of Jofra Archer's 25 for Rajasthan. Rashid Khan and Chennai's Anshul Kamboj tied on 21 further down. Rabada also accumulated 427.0 MVP points, second only to Vaibhav Sooryavanshi's 436.5.
+
+**Additional fact check:** 
+In the final Rabada bowled three overs without a maiden and conceded 44 runs while taking one wicket — an expensive spell that contrasts starkly with his season-leading wicket tally.
+
+**Accepted:** 
+kagiso rabada
+gujarat titans
+29 wickets
+bhuvneshwar kumar 28
+jofra archer 25
+
+---
+
+### Q301. Level 4 — Award: The Supporting Prize List
+
+Beyond the headline caps and MVP honours, the 2026 awards night distributed several specialised prizes. One Gujarat batsman won the most-fours award, another Gujarat bowler won the prize for the most dot balls, a Kolkata fielder took catch of the season, Kolkata's home ground was named best pitch and a franchise that finished fifth in the table collected the fair play award. Supply the five winners and the associated franchise or venue.
+
+**Answer:** 
+- Most fours: Sai Sudharsan (Gujarat Titans)
+- Most dot balls: Mohammed Siraj (Gujarat Titans)
+- Catch of the season: Manish Pandey (Kolkata Knight Riders)
+- Best pitch: Eden Gardens, Kolkata
+- Fair play team: Punjab Kings
+
+**Why:** 
+The end-of-season awards table lists Sai Sudharsan for most fours and Mohammed Siraj for most dot balls, both from Gujarat Titans, Manish Pandey of Kolkata Knight Riders for catch of the season, Eden Gardens as the best pitch with a ₹50 lakh prize, and Punjab Kings as the fair play winners. Most of the individual prizes carried ₹10 lakh.
+
+**Additional fact check:** 
+Punjab Kings won the fair play award despite finishing only fifth with 15 points from fourteen games and one no-result; Eden Gardens also hosted Kolkata's twenty-nine-run win over Gujarat in May.
+
+---
+
+### Q302. Level 3 — Season 2026: Three Teams on Eighteen Points
+
+The 2026 league table produced an unusual top three: three sides finished with nine wins, five losses and eighteen points, and were separated only by net run rate. The eventual champions had the best rate, the runners-up the second best, and the third-placed side — despite matching the top two on points and wins — had to enter the Eliminator. Two places below them sat a team on sixteen points, and two places further down a side on thirteen with a no-result. Identify the three eighteen-point teams with their net run rates and the two lower-placed sides mentioned.
+
+**Answer:** 
+RCB (NRR 0.783), Gujarat Titans (0.695) and Sunrisers Hyderabad (0.524) all had 18 points; Rajasthan Royals had 16 and Kolkata Knight Riders 13.
+
+**Why:** 
+The classification rules were points first, then wins, then net run rate. RCB, Gujarat and Sunrisers each won nine of fourteen, so NRR ordered them 1–2–3 at 0.783, 0.695 and 0.524. Rajasthan Royals were fourth on 16 points, Punjab Kings fifth on 15, and Kolkata Knight Riders seventh on 13 with one abandoned match.
+
+**Additional fact check:** 
+Mumbai Indians and Lucknow Super Giants both finished on eight points, but Mumbai took ninth place on a net run rate of −0.584 against Lucknow's −0.740, so the bottom two were separated by the same tiebreaker as the top three.
+
+**Accepted:** 
+royal challengers bengaluru 0.783
+gujarat titans 0.695
+sunrisers hyderabad 0.524
+rajasthan royals 16 points
+kolkata knight riders 13 points
+
+---
+
+### Q303. Level 4 — Match: A Hundred in a Losing Cause at Jaipur
+
+At the Sawai Mansingh Stadium in April, a fifteen-year-old opener struck a century from 37 balls and his team still lost, because the visiting side chased the resulting 229 with more than an over to spare thanks to a 31-ball 74 from its captain-for-the-first-half-of-the-season. The same innings made the opener the fastest player in T20 history to 1,000 runs by balls faced, at 473. Name the two teams, the result, the centurion's score and the match-winning batsman.
+
+**Answer:** 
+Sunrisers Hyderabad beat Rajasthan Royals by 5 wickets at Jaipur; Vaibhav Sooryavanshi scored 103 from 37 balls and Ishan Kishan made 74 from 31.
+
+**Why:** 
+On 25 April 2026 Rajasthan Royals made 228/6 at home, with Sooryavanshi's 103 off 37 and two wickets for Eshan Malinga. Sunrisers Hyderabad won the toss and elected to field, then reached 229/5 in 18.3 overs, led by stand-in captain Ishan Kishan's 74 off 31 with Jofra Archer taking 2/34. Kishan was player of the match. Sooryavanshi's century took him to 1,000 T20 runs in 473 deliveries, the fastest by balls faced.
+
+**Additional fact check:** 
+The century came in a defeat, unlike Sooryavanshi's 97 in the Eliminator and his 96 in Qualifier 2, both of which came in winning causes or a close chase; he ended the tournament as Orange Cap winner despite this loss.
+
+**Accepted:** 
+sunrisers hyderabad won by 5 wickets
+vaibhav sooryavanshi 103 off 37
+ishan kishan 74
+473 deliveries
+
+---
+
+### Q304. Level 3 — Match: The Highest Indian IPL Score
+
+In a Delhi afternoon game in April, the home side's former captain-in-waiting remained not out on 152 from 67 balls, the highest individual score ever made by an Indian in the IPL, and his team still lost because the visitors overhauled a 265 target with six wickets and five balls in hand. A Punjab opener contributed 76 from 26 in the reply. Name the batsman, his team, the result, and the record his innings broke.
+
+**Answer:** 
+KL Rahul scored 152 not out for Delhi Capitals, but Punjab Kings won by 6 wickets; it was the highest individual score by an Indian in IPL history.
+
+**Why:** 
+On 25 April 2026 at the Arun Jaitley Stadium, Delhi Capitals won the toss and batted, making 264/2 with Rahul unbeaten on 152 off 67 and Arshdeep Singh conceding 49. Punjab Kings chased 265, reaching 265/4 in 18.5 overs thanks to Prabhsimran Singh's 76 from 26 balls, with Kuldeep Yadav taking 2/46. Rahul was player of the match despite being on the losing side.
+
+**Additional fact check:** 
+The innings bettered the previous highest Indian score of 132 not out, also made by Rahul, in the 2020 season against Royal Challengers Bengaluru.
+
+**Accepted:** 
+kl rahul 152 not out
+delhi capitals 264/2
+punjab kings won by 6 wickets
+highest indian score in ipl
+
+---
+
+### Q305. Level 3 — Match: A Maiden Century and a Ninety-Nine-Run Margin
+
+At the stadium that later staged the 2026 final, a Mumbai batsman scored his first IPL hundred, finishing unbeaten on 101 from 45 balls, while a young seam bowler claimed four wickets as the same opponents were skittled for 100. The winning margin was exactly ninety-nine runs. Name the centurion, his team, the bowler with the four-wicket haul and the losing side.
+
+**Answer:** 
+Tilak Varma scored 101 not out for Mumbai Indians, Ashwani Kumar took 4/24, and Mumbai beat Gujarat Titans by 99 runs.
+
+**Why:** 
+On 20 April 2026 at the Narendra Modi Stadium, Mumbai Indians made 199/5 with Tilak Varma's unbeaten 101 from 45 deliveries — his maiden IPL century — and Gujarat won the toss and elected to field. Ashwani Kumar's 4/24 and useful lower-order hits restricted Gujarat to 100 all out in 15.5 overs, giving Mumbai a 99-run victory. Tilak was player of the match.
+
+**Additional fact check:** 
+The match also saw Hardik Pandya become the seventh player to score 2,000 runs for Mumbai Indians in the IPL, and it was one of three 2026 games in which a batsman reached a hundred in a score above 190.
+
+**Accepted:** 
+tilak varma 101 not out
+mumbai indians
+ashwani kumar 4/24
+gujarat titans
+won by 99 runs
+
+---
+
+### Q306. Level 2 — Match: The Season Opener in Bengaluru
+
+The defending champions opened the 2026 tournament at their home ground against a Hyderabad side that had changed captain midway through the previous season. The visitors made 201/9, with their stand-in skipper from 2025 scoring 80, but the hosts reached 203/4 inside sixteen overs, with their own great finishing unbeaten on 69. The player of the match was a New Zealand quick taking three wickets on his IPL debut. Give the result, the two leading batsmen and the debutant.
+
+**Answer:** 
+Royal Challengers Bengaluru won by 6 wickets; Ishan Kishan made 80 for Sunrisers Hyderabad, Virat Kohli made 69 not out for RCB, and debutant Jacob Duffy took 3/22 and was player of the match.
+
+**Why:** 
+Match 1 was played on 28 March 2026 at the M. Chinnaswamy Stadium. RCB won the toss and fielded; Sunrisers made 201/9 with Ishan Kishan's 80 off 38, while Jacob Duffy took 3/22 and fellow debutant David Payne 2/35. Kohli's unbeaten 69 off 38 guided RCB to 203/4 in 15.4 overs. Duffy, playing his first IPL match, was named player of the match.
+
+**Additional fact check:** 
+Abhinandan Singh made his T20 debut for RCB in the same game, and Duffy appeared as a substitute in the final — a rare opening-night-to-final arc for a player who was making his IPL debut in the first match of the season.
+
+**Accepted:** 
+royal challengers bengaluru won by 6 wickets
+ishan kishan 80
+virat kohli 69 not out
+jacob duffy 3/22
+
+---
+
+### Q307. Level 3 — Match: Mumbai's Record Chase on Night Two
+
+On the second evening of the season at Wankhede Stadium, a Kolkata side captained by a veteran opener posted 220/4, but the hosts overhauled the target with 224/4 in 19.1 overs for their highest successful IPL chase. The player of the match was a pace all-rounder who had been traded to Mumbai only weeks earlier, and the result ended a waiting period stretching back to 2012 for a win in the season's opening fixture. Name the winner, the player of the match, the record achieved by the franchise and the length of the opener drought.
+
+**Answer:** 
+Mumbai Indians won by 6 wickets; Shardul Thakur was player of the match with 3/39; Mumbai became the first franchise to play 300 T20 matches and won their opening fixture for the first time since 2012.
+
+**Why:** 
+On 29 March 2026, Kolkata Knight Riders made 220/4 at Wankhede with Ajinkya Rahane scoring 67, his 200th IPL match. Mumbai won the toss and fielded, then chased 221 with Ryan Rickelton's 81 and Shardul Thakur's 3/39, reaching 224/4 in 19.1 overs. Thakur had joined Mumbai in a pre-auction trade from Lucknow. The win was Mumbai's first in a season opener since 2012 and their highest successful chase in the IPL.
+
+**Additional fact check:** 
+The match also marked the IPL debuts of Allah Ghazanfar, Finn Allen and Blessing Muzarabani, and it set up a season in which Mumbai nevertheless finished ninth with only four wins.
+
+**Accepted:** 
+mumbai indians won by 6 wickets
+shardul thakur 3/39
+300 t20 matches
+first opener win since 2012
+
+---
+
+### Q308. Level 3 — Auction: The Twenty-Five-Crore Australian
+
+At the December 2025 auction in Abu Dhabi, an Australian all-rounder became the most expensive overseas player in IPL history when a Kolkata franchise paid ₹25.20 crore for him, making him also the third-most expensive player overall. That franchise made the most selections of any team at the auction, while a Punjab side made the fewest. Name the player, his franchise, his price and the franchises with the most and fewest picks.
+
+**Answer:** 
+Cameron Green went to Kolkata Knight Riders for ₹25.20 crore; Kolkata made 13 selections, the most, and Punjab Kings made 4, the fewest.
+
+**Why:** 
+The 2026 auction was held on 16 December 2025 in Abu Dhabi. Cameron Green's ₹25.20 crore price made him the costliest overseas signing ever and third overall, behind the two ₹27 crore-class Indian buys of the 2025 auction. Kolkata Knight Riders used 13 of the 77 selections, the most of any franchise, while Punjab Kings used only four.
+
+**Additional fact check:** 
+Green contributed with both bat and ball during the season, scoring 79 against Gujarat in a league match and reaching his 1,000th IPL run in May; his 13-man haul did not, however, take Kolkata into the 2026 playoffs.
+
+**Accepted:** 
+cameron green
+kolkata knight riders
+25.20 crore
+13 selections by kkr
+4 selections by punjab kings
+
+---
+
+### Q309. Level 3 — Auction: The Uncapped Fourteen-Crore Pair
+
+Two uncapped Indian players were each bought for ₹14.20 crore by the same franchise at the Abu Dhabi auction, a price that made them the joint-most expensive uncapped signings in IPL history. One of them made his IPL debut in a March match at Guwahati, where the same franchise was playing Rajasthan Royals. Identify the two players, their franchise, the price, and the debutant.
+
+**Answer:** 
+Prashant Veer and Kartik Sharma were bought by Chennai Super Kings for ₹14.20 crore each; Kartik Sharma made his IPL debut in the Guwahati match against Rajasthan Royals.
+
+**Why:** 
+At the 2026 auction, Chennai Super Kings paid ₹14.20 crore apiece for uncapped pair Prashant Veer and Kartik Sharma, the highest price ever for uncapped players and a joint record. Kartik Sharma made his IPL debut on 30 March 2026 at the ACA Stadium in Guwahati, when Rajasthan Royals beat Chennai by eight wickets.
+
+**Additional fact check:** 
+The buys came in the same off-season in which Sanju Samson was traded to Chennai and Ravindra Jadeja moved the other way to Rajasthan, so Chennai's squad was reshaped around new wicketkeeping and uncapped batting options.
+
+**Accepted:** 
+prashant veer
+kartik sharma
+14.20 crore each
+chennai super kings
+kartik sharma debut at guwahati
+
+---
+
+### Q310. Level 4 — Auction: The Abu Dhabi Ledger
+
+The 2026 mini auction was a one-day event held outside India, with a per-franchise purse of ₹125 crore and a long registration list that was progressively reduced before the bidding began. Seventy-seven players were sold across eleven rounds, while 173 men had been retained by the ten franchises before the retention deadline in mid-November 2025. Supply the auction date and city, the purse, the number of players sold and the number retained.
+
+**Answer:** 
+- Auction date: 16 December 2025
+- Venue: Abu Dhabi
+- Purse per franchise: ₹125 crore
+- Players sold: 77
+- Players retained: 173
+
+**Why:** 
+The auction took place on 16 December 2025 in Abu Dhabi, starting at 2:30 pm IST. Each franchise had a ₹125 crore purse and had submitted retention lists by 15 November 2025, retaining 173 players in total. Of 1,355 registered players, 369 were shortlisted and 156 featured in the auction; 77 were sold in eleven rounds and 79 went unsold, including Jonny Bairstow, Devon Conway, Jake Fraser-McGurk and Karn Sharma.
+
+**Additional fact check:** 
+The retention rules excluded temporary replacements signed during the 2025 season, so those short-term signings could not be carried into 2026 through the retention list.
+
+---
+
+### Q311. Level 4 — Trade: The Pre-Auction Exchange Web
+
+Before the 2026 auction, several high-profile players changed franchises through trades rather than the bidding table: a wicketkeeper-batsman and a decorated all-rounder moved in opposite directions between Rajasthan and Chennai, a seamer went from Lucknow to Mumbai, and a veteran fast bowler moved from Hyderabad to Lucknow. Map each player to his new franchise and his previous one.
+
+**Answer:** 
+- Sanju Samson: RR to CSK
+- Ravindra Jadeja: CSK to RR
+- Shardul Thakur: LSG to MI
+- Mohammed Shami: SRH to LSG
+
+**Why:** 
+On 13 November 2025, Sanju Samson was traded from Rajasthan Royals to Chennai Super Kings for ₹18 crore, while Ravindra Jadeja moved from Chennai to Rajasthan for ₹14 crore; Sam Curran also went from Chennai to Rajasthan for ₹2.4 crore. Shardul Thakur moved from Lucknow Super Giants to Mumbai Indians for ₹2 crore on the same date. On 15 November, Mohammed Shami was traded from Sunrisers Hyderabad to Lucknow Super Giants for ₹10 crore.
+
+**Additional fact check:** 
+Thakur's move paid off immediately: he took 3/39 and was player of the match for Mumbai in the season-opening win over Kolkata, while his former franchise Lucknow finished bottom of the 2026 table on net run rate.
+
+---
+
+### Q312. Level 3 — Franchise: Three New Secondary Homes
+
+The 2026 league stage used thirteen grounds, with two franchises adding fresh secondary home venues and a third continuing to host a few games in the north-east. One one-time Delhi home ground from the 2008–2016 era returned for two Bengaluru matches, while Visakhapatnam was dropped from Delhi's roster. Name the new or returning secondary cities for RCB, Punjab Kings and Rajasthan Royals, and the city dropped for Delhi.
+
+**Answer:** 
+Raipur hosted two RCB matches, Mullanpur hosted Punjab Kings matches and Guwahati hosted Rajasthan Royals matches; Visakhapatnam was dropped for Delhi Capitals.
+
+**Why:** 
+The Shaheed Veer Narayan Singh Stadium at Raipur, which had been a secondary home of the Delhi Daredevils until 2016, was added for two Royal Challengers Bengaluru matches in 2026. Punjab Kings used the Maharaja Yadavindra Singh Stadium at Mullanpur and also played at Dharamshala, while Rajasthan Royals used the ACA Stadium at Guwahati. Visakhapatnam's ACA–VDCA Stadium, previously a Delhi Capitals secondary venue, was dropped from the 2026 list.
+
+**Additional fact check:** 
+Mullanpur went on to stage both the Eliminator and Qualifier 2, while Raipur's two RCB matches formed part of a season in which the champions won the title away from their primary Chinnaswamy base.
+
+**Accepted:** 
+raipur for rcb
+mullanpur for punjab kings
+guwahati for rajasthan royals
+visakhapatnam dropped
+
+---
+
+### Q313. Level 2 — Season 2026: A Four-City Playoff Trail
+
+The 2026 playoff schedule, confirmed in early May, sent the four qualifying teams to three different cities in six days. The top two met in the hills, the third and fourth played in Punjab, and the same Punjab venue hosted the second-chance match two days later before the tournament moved to Ahmedabad for the decider. Give the dates and venues of Qualifier 1, the Eliminator, Qualifier 2 and the final.
+
+**Answer:** 
+Qualifier 1 was at Dharamshala on 26 May, the Eliminator at Mullanpur on 27 May, Qualifier 2 at Mullanpur on 29 May and the final at Ahmedabad on 31 May 2026.
+
+**Why:** 
+The playoff fixtures were confirmed on 6 May 2026. Qualifier 1 went to the HPCA Cricket Stadium in Dharamshala on 26 May. The Eliminator and Qualifier 2 were both played at the Maharaja Yadavindra Singh International Cricket Stadium in Mullanpur on 27 and 29 May respectively, and the final was staged at the Narendra Modi Stadium in Ahmedabad on 31 May.
+
+**Additional fact check:** 
+The back-to-back Mullanpur games produced contrasting results: Rajasthan beat Hyderabad in the Eliminator before Gujarat beat Rajasthan in Qualifier 2, so the same ground sent two different teams through on consecutive evenings.
+
+**Accepted:** 
+qualifier 1 dharamshala 26 may
+eliminator mullanpur 27 may
+qualifier 2 mullanpur 29 may
+final ahmedabad 31 may
+
+---
+
+### Q314. Level 4 — Season 2026: A Schedule Published in Two Halves
+
+The 2026 calendar was announced in stages because assembly elections in three states had not yet been dated, so only the first twenty matches were published in March and the full league programme followed later that month. The opening date had already shifted twice: originally mid-March in an early draft, then late March to allow a three-week gap after the men's T20 World Cup final, and finally two days later still. It also clashed for a second year with a neighbouring country's domestic league. Trace the original, intermediate and final start dates and the reason for the two-part release.
+
+**Answer:** 
+The opener moved from 15 March to 26 March and finally to 28 March 2026; fixtures were released in two parts because state assembly elections in Assam, Tamil Nadu and West Bengal had undated schedules.
+
+**Why:** 
+Tentative dates circulated in November 2024 gave a 15 March start. In December 2025 the start was moved to 26 March to allow three weeks after the 2026 Men's T20 World Cup final on 8 March, and in February 2026 it was pushed two more days to 28 March. In March, the BCCI announced fixtures in two parts because dates for assembly elections in Assam, Tamil Nadu and West Bengal were not finalised until 15 March; the first twenty matches appeared on 11 March and the full league schedule on 26 March.
+
+**Additional fact check:** 
+The 28 March–3 May window of the 2026 Pakistan Super League overlapped with the IPL for the second year running, because that league had also been moved from its customary February–March slot.
+
+**Accepted:** 
+15 march
+26 march
+28 march 2026
+two parts due to state elections
+
+---
+
+### Q315. Level 3 — Match: The Swapped Chennai Game
+
+A league match between Chennai and Gujarat scheduled for Ahmedabad in late April was instead played at Chepauk because of local elections in Gujarat, with the two venues exchanging fixtures. Gujarat won the rearranged game by eight wickets, their captain's opposite number top-scored with an unbeaten 74, and the visiting South African seamer who took three wickets was named player of the match. Describe the swap and give the result and key performers.
+
+**Answer:** 
+The CSK–GT match was swapped with the Ahmedabad fixture because of the 2026 Gujarat local elections; Gujarat won by 8 wickets at Chepauk, Ruturaj Gaikwad made 74 not out and Kagiso Rabada took 3/25 and was player of the match.
+
+**Why:** 
+On 26 April 2026 at the M. A. Chidambaram Stadium, Chennai Super Kings made 158/7 with Gaikwad's 74 off 60 balls and Rabada's 3/25. Gujarat Titans reached 162/2 in 16.4 overs, led by Sai Sudharsan's 87 off 46, to win by eight wickets. The match had originally been listed at the Narendra Modi Stadium and was exchanged with match 66 because of the Gujarat local elections.
+
+**Additional fact check:** 
+The return fixture in Ahmedabad on 21 May went the other way to the format of the Chepauk game: Gujarat beat Chennai by 89 runs, completing a season double over the five-time champions.
+
+**Accepted:** 
+gujarat titans won by 8 wickets
+ruturaj gaikwad 74 not out
+kagiso rabada 3/25
+chepauk instead of ahmedabad
+
+---
+
+### Q316. Level 4 — Captain: Five Stand-In Skippers
+
+The 2026 season saw five different deputies take the captaincy, including two at the same franchise in different matches. One led RCB when its regular captain was unavailable against Punjab, another led Rajasthan against Gujarat, a third led Mumbai in matches against Lucknow and Bengaluru, a fourth led Mumbai against Punjab when both senior choices were missing, and a fifth led Hyderabad for the first seven games while the Australian captain was unavailable. Identify all five stand-in captains with their teams.
+
+**Answer:** 
+- RCB stand-in: Jitesh Sharma
+- RR stand-in: Yashasvi Jaiswal
+- MI stand-in vs LSG and RCB: Suryakumar Yadav
+- MI stand-in vs PBKS: Jasprit Bumrah
+- SRH stand-in for first seven matches: Ishan Kishan
+
+**Why:** 
+Jitesh Sharma captained Royal Challengers Bengaluru against Punjab Kings when Rajat Patidar was unavailable. Yashasvi Jaiswal led Rajasthan Royals against Gujarat Titans in Riyan Parag's absence. At Mumbai, Suryakumar Yadav stood in for Hardik Pandya against Lucknow and Bengaluru, and Jasprit Bumrah took the armband against Punjab when both Hardik and Suryakumar were unavailable. Ishan Kishan captained Sunrisers Hyderabad for the first seven matches while Pat Cummins was away.
+
+**Additional fact check:** 
+Mumbai were the only franchise to use two different stand-ins in the season, and Kishan's seven-match stint was the longest of the five; he later made 74 in the Jaipur match where Vaibhav Sooryavanshi scored 103.
+
+---
+
+### Q317. Level 3 — Captain: Patidar's Consecutive Finals
+
+When the 2026 final was reached, the man leading the defending champions became the first captain in that franchise's history to guide it to successive IPL finals, and only the fifth skipper overall to do so across the league's history. He had also led the side to the 2025 trophy, and in 2026 he scored an unbeaten 93 in Qualifier 1 and captained the five-wicket win in the final. Name the captain and the distinction, and state how many other captains had achieved back-to-back finals before him.
+
+**Answer:** 
+Rajat Patidar was the first RCB captain to qualify for back-to-back IPL finals and the fifth captain overall to do so, meaning four others had achieved it before him.
+
+**Why:** 
+Patidar captained RCB to the 2025 title and retained the role in 2026. His 93 not out off 33 balls in Qualifier 1 against Gujarat powered the 254/5 that sent RCB to the final, and he won the toss and elected to field in the title match, which RCB won by five wickets. Contemporary reports described him as the fifth captain overall, and first for RCB, to reach consecutive IPL finals.
+
+**Additional fact check:** 
+The feat is distinct from winning consecutive titles as a captain: Patidar's 2025 and 2026 successes came in his first two seasons as RCB skipper, after the franchise had lost each of its first three finals between 2009 and 2016.
+
+**Accepted:** 
+rajat patidar
+first rcb captain to reach back to back finals
+fifth captain overall
+four others before him
+
+---
+
+### Q318. Level 3 — Career: Six Hundred, Four Times Running
+
+The player of the match in the 2026 final finished the season with 675 runs, which placed him fourth in the run chart but completed a run of four successive editions with at least 600 runs — a first in the competition's history. He had also made 69 not out in the opening match and 75 not out in the final. Name the batsman, his 2026 aggregate and the record.
+
+**Answer:** 
+Virat Kohli scored 675 runs in 2026 and became the first player to score more than 600 runs in four consecutive IPL seasons.
+
+**Why:** 
+Kohli's 675 runs placed him behind Vaibhav Sooryavanshi, Shubman Gill and Sai Sudharsan in the 2026 run chart. His unbeaten 69 came in the season opener against Sunrisers Hyderabad and his unbeaten 75 off 42 balls earned player-of-the-match honours in the final. During Qualifier 1, it was noted that he had become the first batter to pass 600 runs in four successive IPL seasons.
+
+**Additional fact check:** 
+Kohli's 2026 tally came entirely for Royal Challengers Bengaluru, the only franchise he has represented, and his fourth consecutive 600-plus season followed campaigns in 2023, 2024 and 2025.
+
+**Accepted:** 
+virat kohli
+675 runs
+600 runs in four consecutive seasons
+first player
+
+---
+
+### Q319. Level 4 — Match: Eden Gardens' Night of Milestones
+
+At Eden Gardens in mid-May, a Kolkata side put up 247/2 and won by 29 runs, with a New Zealand opener making 93 from just 35 balls. The player of the match was a West Indian spinner who took 2/29 and in the same game became the first overseas cricketer to appear in 200 IPL matches. A high-profile Australian all-rounder also reached his 1,000th IPL run during the contest. Identify the winner, the margin, the 93, the spinner and the other milestone.
+
+**Answer:** 
+Kolkata Knight Riders beat Gujarat Titans by 29 runs; Finn Allen scored 93, Sunil Narine took 2/29 and became the first overseas player to play 200 IPL matches, and Cameron Green reached 1,000 IPL runs.
+
+**Why:** 
+On 16 May 2026 at Eden Gardens, Kolkata made 247/2 with Allen's 93 off 35, and Gujarat replied with 218/4. Narine's 2/29 and his batting support earned him player of the match. The game also marked his 200th IPL appearance, the first by an overseas player, and Green's 1,000th IPL run; Kolkata also became the second team to play 100 matches at a home venue.
+
+**Additional fact check:** 
+Gujarat's Shubman Gill made 85 in the chase, but the defeat left the Titans needing their final league win to secure second place on the table; Kolkata finished seventh with 13 points.
+
+**Accepted:** 
+kolkata knight riders won by 29 runs
+finn allen 93
+sunil narine first overseas 200 ipl matches
+cameron green 1000 ipl runs
+
+---
+
+### Q320. Level 3 — Auction: The Three Retirements Before the Sale
+
+In the months leading up to the December 2025 Abu Dhabi auction, three players from three different franchises announced their retirement from the IPL: an Indian spin great from Chennai in late August, a long-serving West Indian all-rounder from Kolkata in late November and a Delhi seam bowler in early December. None therefore entered the auction or the retention lists. Name all three and the months in which they retired.
+
+**Answer:** 
+- CSK retirement: Ravichandran Ashwin
+- KKR retirement: Andre Russell
+- DC retirement: Mohit Sharma
+- First retirement month: August 2025
+
+**Why:** 
+Ravichandran Ashwin, then 38, announced his retirement on 27 August 2025 having last played for Chennai Super Kings. Andre Russell, 37, retired on 30 November 2025 after a long Kolkata Knight Riders career, and Mohit Sharma, 37, retired on 3 December 2025, having last represented Delhi Capitals. All three announcements preceded the 16 December 2025 auction.
+
+**Additional fact check:** 
+Ashwin's retirement came before the 15 November retention deadline, while Russell and Mohit Sharma announced after it; their absence helped reshape Kolkata's auction strategy, which saw the franchise make thirteen selections including the record buy Cameron Green.
+
+---
+
+### Q321. Level 3 — Career: The Chennai-Born Left-Hander Who Turned 2025 into a Record Season
+
+He came through the Chennai Super Kings youth academy but never played a competitive match for the senior side, instead being bought by the franchise that had just won the 2022 title as a like-for-like replacement for an injured Vijay Shankar. Three seasons later, he became the youngest player ever to win a coveted season-long batting award, amassing 759 runs at an average of 54.21, and he also collected the Emerging Player prize and the most-fours honour in the same campaign. His 96 in the 2023 final had already hinted at the big stage, though that night ended in defeat. Identify this Gujarat Titans opener.
+
+**Answer:** 
+Sai Sudharsan (Gujarat Titans).
+
+**Why:** 
+Sudharsan's 2025 Orange Cap haul of 759 runs made him the youngest winner of the award and the youngest batter to cross 700 runs in a single IPL season. His six fifties and one century were built almost entirely from the top of the order, and his 88 fours led the tournament.
+
+**Additional fact check:** 
+Sudharsan's 96 in the 2023 final against Chennai Super Kings came in a losing cause at Ahmedabad. The following year he became the first uncapped player to score a IPL century at Chepauk, striking 103 off 59 balls against the same opponents.
+
+**Accepted:** 
+sai sudharsan
+sudharsan
+
+---
+
+### Q322. Level 3 — MVP: The "Mr. 360" Whose Patience Finally Paid Off in 2025
+
+A Mumbai-born right-hander spent two seasons at one franchise, four at another where he won a championship in his first year, and then returned to his original home for a second spell that delivered two more titles. He was named vice-captain in 2023 and led the side in a match against his former team when the regular captain was injured. After years of spectacular but largely individual brilliance, he finally topped the tournament's points-based all-round ranking in 2025 with 320.5 points. Name this batsman.
+
+**Answer:** 
+Suryakumar Yadav (Mumbai Indians).
+
+**Why:** 
+Suryakumar played for Mumbai Indians in 2012–2013, moved to Kolkata Knight Riders for 2014–2017 (winning the 2014 title in his debut season), and returned to Mumbai in 2018, adding championships in 2019 and 2020. His 2025 MVP award came 13 seasons after his IPL debut, making it one of the longest waits for the honour.
+
+**Additional fact check:** 
+He captained Mumbai in the 2025 season opener because Hardik Pandya was serving a slow-over-rate ban from the previous year. His best batting season by aggregate was 2023, when he scored 605 runs including his maiden IPL century.
+
+**Accepted:** 
+suryakumar yadav
+suryakumar
+sky yadav
+
+---
+
+### Q323. Level 4 — Century: The Fourteen-Year-Old Who Rewrote the IPL Record Book
+
+On 28 April 2025, a teenager walked out at Jaipur and turned a largely uneventful chase into a national talking point. He reached three figures in 35 balls and finished with 101 from 38 deliveries, becoming the youngest player to score a hundred in the competition's history. In the same innings he equalled an Indian record for sixes in a single IPL knock, and only one batter in the league had ever reached a century faster. Identify the prodigy and name the bowler's team he dismantled.
+
+**Answer:** 
+Vaibhav Sooryavanshi, against Gujarat Titans.
+
+**Why:** 
+Sooryavanshi, aged 14 years and 32 days, struck 101 off 38 balls, with eleven sixes equalling Murali Vijay's record for an Indian in an IPL innings. His century consumed just 35 balls, second only to Chris Gayle's 30-ball effort against Pune Warriors in 2013. Rajasthan Royals posted 213 and won by 40 runs.
+
+**Additional fact check:** 
+He had made his IPL debut only nine days earlier against Lucknow Super Giants, scoring 34 off 20 balls including a first-ball six. He was bought at the 2024 auction for ₹1.1 crore after being identified as the youngest player ever signed in the league.
+
+**Accepted:** 
+vaibhav sooryavanshi
+vaibhav suryavanshi
+gujarat titans
+
+---
+
+### Q324. Level 3 — Orange Cap: The Teenager's Unprecedented Five-Award Season
+
+One season after announcing himself with the youngest century in tournament history, the same teenager produced a campaign that no player had ever assembled: he topped the run charts with 776 runs, led the sixes tally by a distance, won the Emerging Player prize, claimed the Most Valuable Player award on 436.5 points, and took the highest-strike-rate honour with a rate above 237. His franchise finished fourth in the table but he finished first in almost every batting column. Supply the four missing details.
+
+**Answer:** 
+- Player: Vaibhav Sooryavanshi
+- Franchise: Rajasthan Royals
+- Runs: 776
+- Sixes: 72
+
+**Why:** 
+Sooryavanshi's 2026 campaign is the only season in IPL history in which one player won Orange Cap, MVP, Emerging Player, Super Sixes and Super Striker awards simultaneously. His 72 sixes broke Chris Gayle's long-standing season record of 59, a mark he passed during a 97 off 29 balls against Sunrisers Hyderabad on 27 May 2026.
+
+**Additional fact check:** 
+His strike rate of 237.30 was the highest in the season by a considerable margin. Despite his individual dominance, Rajasthan Royals finished fourth on 16 points and did not reach the final.
+
+---
+
+### Q325. Level 3 — Purple Cap: The Pacer Who Won the Wicket Chart Six Years Apart
+
+A Johannesburg-born right-arm fast bowler first led the tournament wicket charts in the pandemic season in the UAE, claiming 30 wickets in 17 matches. Six years later, playing for a different franchise, he topped them again with 29 wickets and collected a second Purple Cap. Between those two peaks he became the fastest bowler, in terms of matches, to reach both 50 and 100 IPL wickets. Who is he?
+
+**Answer:** 
+Kagiso Rabada (Delhi Capitals in 2020, Gujarat Titans in 2026).
+
+**Why:** 
+Rabada's 30 wickets for Delhi Capitals in 2020 made him the leading wicket-taker of that season, and his 29 for Gujarat Titans in 2026 earned him a second Purple Cap. He reached his 100th IPL wicket in his 64th match in April 2023, the quickest in tournament history.
+
+**Additional fact check:** 
+Between his two Purple Cap seasons Rabada had a frustrating 2025 with Gujarat: a ban limited him to four matches and just two wickets. He had initially joined Delhi Daredevils in 2017 and was bought by Punjab Kings for ₹9.25 crore at the 2022 mega-auction.
+
+**Accepted:** 
+kagiso rabada
+rabada
+
+---
+
+### Q326. Level 3 — Purple Cap: The Karnataka Seamer Who Outshone His More Famous Teammate
+
+In 2025, the headlines belonged to a Bengaluru fast bowler for his dot-ball record, but the actual Purple Cap went to a different member of the same Gujarat Titans attack. This bowler, previously with Kolkata Knight Riders and Rajasthan Royals, finished with 25 wickets — one more than the required benchmark — and was the tournament's most economical strike weapon in the middle overs. Identify him.
+
+**Answer:** 
+Prasidh Krishna (Gujarat Titans).
+
+**Why:** 
+Krishna claimed 25 wickets in the 2025 season to win the Purple Cap, edging the field in a tournament where no bowler reached 30. His spells were central to Gujarat's third-place finish on 18 points, although the side lost in the Eliminator.
+
+**Additional fact check:** 
+It was a case of two awards from one attack: teammate Mohammed Siraj led the dot-ball charts in both 2025 and 2026, but never won the Purple Cap in either season. Krishna had been bought by Gujarat for ₹10 crore at the 2025 auction.
+
+**Accepted:** 
+prasidh krishna
+prasidh
+
+---
+
+### Q327. Level 3 — Career: The Pacer Who Left the Chinnaswamy for the Motera
+
+A Hyderabad-born right-armer began his IPL life with the 2016 Sunrisers side, spent seven seasons as the new-ball spearhead for Royal Challengers Bangalore, and then moved to Gujarat Titans for ₹12.25 crore after not being retained. He has since led the tournament's dot-ball count in successive seasons. He also holds a peculiar 2020 record from Abu Dhabi involving two wicket-maidens in one spell. Name the bowler.
+
+**Answer:** 
+Mohammed Siraj.
+
+**Why:** 
+Siraj played for Sunrisers Hyderabad in 2017, joined Royal Challengers Bangalore in 2018 and stayed through 2024, then was bought by Gujarat Titans for ₹12.25 crore at the 2025 auction. He topped the dot-ball charts in both 2025 and 2026, a rare distinction for a fast bowler in a high-scoring era.
+
+**Additional fact check:** 
+His two consecutive wicket-maidens against Kolkata Knight Riders in Abu Dhabi in October 2020 (3 wickets for 8 runs from four overs) remain unique in IPL history. Note that Q207 in this bank already examines that spell; this entry concerns his later career move and dot-ball records.
+
+**Accepted:** 
+mohammed siraj
+siraj
+
+---
+
+### Q328. Level 3 — Award: The Trinidadian Who Hit More Sixes Than Anyone in 2025
+
+A left-handed wicketkeeper-batter from Couva played for Mumbai Indians without getting a game, went unsold the following year, and then became a regular for Kings XI Punjab and Lucknow Super Giants. He also captained the West Indies limited-overs side before retiring from international cricket in June 2025 at the age of 29. In his final full IPL season he cleared the ropes 40 times, more than any other player. Who is he?
+
+**Answer:** 
+Nicholas Pooran (Lucknow Super Giants).
+
+**Why:** 
+Pooran's 40 sixes in 2025 won the Maximum Sixes award, his 525 runs leading Lucknow's batting charts. His IPL journey ran through Mumbai Indians (2017, no appearances), Kings XI Punjab (2019–2021), Sunrisers Hyderabad (2022) and Lucknow Super Giants (2023 onwards).
+
+**Additional fact check:** 
+Pooran was auctioned to Mumbai for ₹30 lakh in 2017 but was unsold in 2018 after setting a ₹50 lakh base price. He had earlier scored 137 off 55 balls in the 2023 Major League Cricket final for MI New York.
+
+**Accepted:** 
+nicholas pooran
+pooran
+
+---
+
+### Q329. Level 4 — Journey: The Captain Who Reached Three Different IPL Finals
+
+A Mumbai middle-order batter won the Emerging Player award in his debut season with Delhi Daredevils, became the youngest captain in that franchise's history three years later, and led the rebranded Delhi Capitals to their first final in 2020. Released after an injury-hit year, he was bought by Kolkata Knight Riders for ₹12.25 crore, missed a whole season with a back problem, and returned to win the 2024 title. A record ₹26.75 crore move then took him to Punjab, where he reached another final in 2025. Identify him.
+
+**Answer:** 
+Shreyas Iyer.
+
+**Why:** 
+Iyer is the only captain in IPL history to have led three different franchises to a final: Delhi Capitals in 2020, Kolkata Knight Riders in 2024 (a title win), and Punjab Kings in 2025. His ₹26.75 crore price tag at the 2025 auction briefly made him the most expensive player in the league before Rishabh Pant's record bid later the same day.
+
+**Additional fact check:** 
+His 604 runs at a strike rate of 175.10 in 2025 were his best return since his 519-run 2020 campaign. In June 2026 he was appointed India's T20I captain, replacing Suryakumar Yadav.
+
+**Accepted:** 
+shreyas iyer
+s iyer
+
+---
+
+### Q330. Level 4 — Journey: The Record-Breaking Keeper Who Came Home
+
+A wicketkeeper-batter from Uttarakhand debuted for Delhi Daredevils in 2016 and once scored 128 not off 63 balls against Sunrisers Hyderabad, then the highest IPL score by an Indian. He led Delhi Capitals in 2021 and 2022, then became the most expensive player in auction history when Lucknow Super Giants paid ₹27 crore for him in late 2024 and named him captain. After two seasons, he was traded back to his original franchise in a straight swap for a left-arm wrist-spinner, taking a significant pay cut. Who is he, and who was the bowler in the swap?
+
+**Answer:** 
+Rishabh Pant; traded for Kuldeep Yadav.
+
+**Why:** 
+Pant's ₹27 crore sale to Lucknow in November 2024 broke Shreyas Iyer's ₹26.75 crore record set hours earlier in the same Jeddah auction. On 23 June 2026 he was traded from Lucknow Super Giants back to Delhi Capitals in exchange for Kuldeep Yadav, with his salary reduced from ₹27 crore to ₹15 crore.
+
+**Additional fact check:** 
+Pant scored his second IPL century against Royal Challengers Bengaluru at the Ekana Stadium in 2025. His 128 not out in 2018 had made him the second-youngest IPL centurion at the time and accounted for 68.4 per cent of Delhi's total.
+
+**Accepted:** 
+rishabh pant
+kuldeep yadav
+
+---
+
+### Q331. Level 3 — Career: The Tall All-Rounder Who Became the Costliest Overseas Player
+
+A 198 cm Australian all-rounder was bought for ₹17.5 crore by one Mumbai franchise in 2023, was traded to Bengaluru before the next auction, and then, at the December 2025 auction in Abu Dhabi, was purchased by Kolkata for ₹25.20 crore — the highest price ever paid for an overseas player and the third-highest overall. Trace the three franchises.
+
+**Answer:** 
+Cameron Green — Mumbai Indians (2023), Royal Challengers Bengaluru (2024), Kolkata Knight Riders (2026).
+
+**Why:** 
+Green's ₹17.5 crore sale in 2023 made him the most expensive Australian in IPL history at the time. He was traded to RCB in November 2023, spent 2024 there, and then fetched ₹25.20 crore from Kolkata Knight Riders at the 2025 auction, overtaking all previous overseas price tags.
+
+**Additional fact check:** 
+The same auction saw Prashant Veer and Kartik Sharma go to Chennai Super Kings for ₹14.20 crore each, the joint-highest price ever for uncapped players. Green had scored 174 not out against New Zealand at Wellington in 2024 in Test cricket.
+
+**Accepted:** 
+cameron green
+mumbai indians
+royal challengers bengaluru
+kolkata knight riders
+
+---
+
+### Q332. Level 3 — Final: The Eighteen-Year Wait That Ended on a Rescheduled Night
+
+This batsman was drafted by Bengaluru from the 2008 Under-19 World Cup winning squad and never wore another IPL jersey. He lost three finals as a player — in Johannesburg in 2009, Chennai in 2011 and Bengaluru in 2016 — before finally lifting the trophy when the 2025 final was moved from 25 May to 3 June and staged at the Narendra Modi Stadium. A year later he was named Player of the Match in another title-winning final at the same venue. Who is he?
+
+**Answer:** 
+Virat Kohli.
+
+**Why:** 
+Kohli's maiden IPL title came in 2025 when Royal Challengers Bengaluru beat Punjab Kings by six runs. He scored 43 in that final. In 2026, with RCB defending the title against Gujarat Titans, his contribution with the bat earned him Player of the Match as the side won by five wickets.
+
+**Additional fact check:** 
+Kohli's three previous final defeats are catalogued in Q211: Deccan Chargers (2009), Chennai Super Kings (2011) and Sunrisers Hyderabad (2016). The 2025 final was staged a week before the World Test Championship final, having been rescheduled after the league's mid-season suspension.
+
+**Accepted:** 
+virat kohli
+kohli
+
+---
+
+### Q333. Level 3 — Partnership: The Pair Who Made a Hundred Together Eleven Times
+
+Two opening batters, one the captain of the 2023 champion side and the other the youngest Orange Cap winner, have formed the most prolific century-partnership machine in the shortest format. In 2026 they became the first pair in men's T20 history to record eleven stands of 100 or more runs together. name both players and their franchise.
+
+**Answer:** 
+Shubman Gill and Sai Sudharsan (Gujarat Titans).
+
+**Why:** 
+Gill and Sudharsan shared their eleventh T20 century stand during the 2026 season, surpassing all previous pairs in the format. Sudharsan finished that season with 75 fours, the most in the tournament, while Gill captained the side to a runners-up finish.
+
+**Additional fact check:** 
+The pair's 2025 chemistry was built around Sudharsan's 759-run Orange Cap campaign and Gill's leadership. In the 2023 final Sudharsan scored 96, then the highest score by an uncapped player in an IPL final.
+
+**Accepted:** 
+shubman gill
+sai sudharsan
+
+---
+
+### Q334. Level 4 — Award: The Rare Double of Orange Cap and Emerging Player
+
+Only three players in the league's history have topped the run charts and been named Emerging Player in the very same season. The first did it for Chennai Super Kings in 2021, the second for Gujarat Titans in 2025, and the third for Rajasthan Royals in 2026. Identify all three and their seasons.
+
+**Answer:** 
+- 2021: Ruturaj Gaikwad
+- 2025: Sai Sudharsan
+- 2026: Vaibhav Sooryavanshi
+
+**Why:** 
+Ruturaj Gaikwad's 635 runs for Chennai Super Kings in 2021 carried both awards, a distinction catalogued in Q164. Sai Sudharsan repeated the feat with 759 runs in 2025, and Vaibhav Sooryavanshi completed a remarkable quadruple in 2026 with 776 runs, the Orange Cap, Emerging Player and MVP.
+
+**Additional fact check:** 
+The award's eligibility rules state a player can win Emerging Player only once and must have played fewer than five Tests, 20 ODIs and 25 IPL matches at the start of the season. That is why a player like Shubman Gill, who won Emerging in 2019, could not win it again with his 2023 Orange Cap.
+
+---
+
+### Q335. Level 3 — Career: The Captain Cool Who Returned Mid-Season at Forty-Three
+
+The most successful captain in the tournament's history, with five titles, was sidelined for two seasons when his franchise was suspended, turning out for Rising Pune Supergiant instead. He returned to lead Chennai Super Kings to three more championships. In 2025, with the designated captain withdrawing after five games, he took the armband again at the age of 43 and guided a struggling side to the end of the season. He finally retired from the IPL in 2026 after nineteen seasons. Name him.
+
+**Answer:** 
+MS Dhoni (Chennai Super Kings; Rising Pune Supergiant in 2016–2017).
+
+**Why:** 
+Dhoni captained Chennai Super Kings to titles in 2010, 2011, 2018, 2021 and 2023, sharing the record for most IPL championships as captain with Rohit Sharma. During CSK's two-season suspension he played for Rising Pune Supergiant. In 2025 he replaced Ruturaj Gaikwad, who withdrew after five matches.
+
+**Additional fact check:** 
+Dhoni's 84 not out against Royal Challengers Bangalore in 2019 remains his highest IPL score — he never made a century in the competition, as explored in Q203. He was the first wicketkeeper to pass 5,000 IPL runs and was inducted into the ICC Hall of Fame in June 2025.
+
+**Accepted:** 
+ms dhoni
+dhoni
+
+---
+
+### Q336. Level 4 — Identification: The Three Records Broken in One Auction
+
+At the November 2024 auction in Jeddah, a wicketkeeper-batter became the most expensive player in league history, a Mumbai middle-order batter had earlier that same day become the costliest player ever with a bid of ₹26.75 crore, and a thirteen-year-old Bihar prodigy became the youngest player ever sold. Identify all three and state the price paid for the youngest.
+
+**Answer:** 
+- Most expensive: Rishabh Pant (₹27 crore, Lucknow Super Giants)
+- Earlier record holder: Shreyas Iyer (₹26.75 crore, Punjab Kings)
+- Youngest ever sold: Vaibhav Sooryavanshi (₹1.1 crore, Rajasthan Royals)
+
+**Why:** 
+Pant's ₹27 crore bid overtook Iyer's ₹26.75 crore within hours of the same auction, which itself had eclipsed the ₹24.75 crore paid for Mitchell Starc in 2024. Sooryavanshi, aged thirteen, was bought by Rajasthan Royals for ₹1.1 crore, becoming the youngest player ever signed in the IPL.
+
+**Additional fact check:** 
+The 2024 auction purse was ₹120 crore — the highest in tournament history at the time — with 1,574 registered players and 182 sold. The following year's auction in Abu Dhabi raised the purse to ₹125 crore.
+
+---
+
+### Q337. Level 4 — Nomad: The Wicketkeeper Who Captained a Franchise That No Longer Exists
+
+A left-handed wicketkeeper-batter from Ahmedabad was bought by Chennai Super Kings in the inaugural auction, opened with Matthew Hayden, and did not keep wicket because the captain was the specialist gloveman. He later captained a short-lived Kerala-based franchise, played for a Hyderabad side that was terminated and reborn, and had two separate spells with Bengaluru and one with Mumbai. He retired in 2020 and later became a batting coach at Gujarat Titans. Identify him.
+
+**Answer:** 
+Parthiv Patel.
+
+**Why:** 
+Parthiv's franchise path reads: Chennai Super Kings (2008–2010), Kochi Tuskers Kerala (2011, captain for part of the season), Deccan Chargers (2012), Sunrisers Hyderabad (2013), Royal Challengers Bangalore (2014, 2018–2020) and Mumbai Indians (2015–2017). He also made his Test debut at 17, becoming the youngest wicketkeeper in Test history.
+
+**Additional fact check:** 
+He was named Kochi Tuskers captain midway through 2011 after Mahela Jayawardene stepped aside. The franchise was terminated within months. Parthiv lost a finger in a childhood accident, yet went on to keep wickets at the highest level.
+
+**Accepted:** 
+parthiv patel
+parthiv
+
+---
+
+### Q338. Level 3 — Nomad: "The Monk" Who Captained Punjab and Returned to Chennai
+
+A Tamil Nadu opening batsman known for his unflappable temperament was signed by his home franchise in 2009, scored 458 runs in the title-winning 2010 season and topped the Champions League Twenty20 run charts that year. He spent a single season at Delhi, then moved to Punjab where he took over the captaincy midway through 2016 and scored 453 runs that year. He returned to Chennai in the 2018 auction but played only six matches across the next three seasons. Who is he?
+
+**Answer:** 
+Murali Vijay.
+
+**Why:** 
+Vijay's IPL journey comprised Chennai Super Kings (2009–2013 and 2018–2020), Delhi Daredevils (2014) and Kings XI Punjab (2015–2017), where he captained the side in 2016 after replacing David Miller. He scored 2,619 runs in 106 IPL matches with two centuries.
+
+**Additional fact check:** 
+In the 2011 final he scored 95 off 52 balls and shared a 159-run opening stand with Michael Hussey, a record for an IPL final examined in Q66. His 294 runs in the 2010 Champions League Twenty20 made him the tournament's leading scorer as Chennai won the title.
+
+**Accepted:** 
+murali vijay
+vijay
+
+---
+
+### Q339. Level 4 — Nomad: The Gloveman Who Scored the First Final Hundred
+
+A Bengal wicketkeeper-batsman played for three different franchises in the IPL's first six seasons, including Chennai during their back-to-back title years and a Punjab side in 2014. In that 2014 final he became the first player to score a hundred in an IPL final, making 115 not out — only to finish on the losing side. He later played for Hyderabad and was part of Gujarat's inaugural 2022 squad before retiring in 2025. Name him.
+
+**Answer:** 
+Wriddhiman Saha.
+
+**Why:** 
+Saha's teams were Kolkata Knight Riders (2008–2010), Chennai Super Kings (2011–2013), Kings XI Punjab (2014–2017), Sunrisers Hyderabad (2018–2021) and Gujarat Titans (2022–2024). His 115 not off 55 balls against Kolkata in the 2014 final is the first century in an IPL final, though Kings XI lost by eight wickets.
+
+**Additional fact check:** 
+Saha made his first-class debut for Bengal with 111 not out and once scored a 20-ball century in a club game in 2018. That 2014 final hundred was eventually surpassed as the highest final score, but remains the first. Q217 covers the record itself; this entry reconstructs his five-franchise path.
+
+**Accepted:** 
+wriddhiman saha
+saha
+
+---
+
+### Q340. Level 3 — Journey: From Mumbai Bench to Rajasthan Opener to Kolkata Captain
+
+A Maharashtra right-hander was in the Mumbai Indians squad in 2008–2009 but barely played. A future Rajasthan Royals captain spotted him batting in a session and pushed for his signing; under Rahul Dravid he opened the innings and scored a century in each of his first two seasons. He later turned out for Rising Pune Supergiant, Delhi Capitals and Chennai Super Kings, before returning to Kolkata Knight Riders, where he was named captain for 2025 and 2026. He retired from all cricket in July 2026. Identify him.
+
+**Answer:** 
+Ajinkya Rahane.
+
+**Why:** 
+Rahane's franchise list reads Mumbai Indians (2008–2009), Rajasthan Royals (2011–2015, 2018–2019), Rising Pune Supergiant (2016–2017), Delhi Capitals (2020–2021), Chennai Super Kings (2023–2024) and Kolkata Knight Riders (2022, 2025–2026). Shane Watson, then at Rajasthan, was impressed by a hundred he scored against Australia A and lobbied for his purchase.
+
+**Additional fact check:** 
+His 98 on debut against Kings XI Punjab in 2012 was followed by an unbeaten 103 against Royal Challengers Bangalore, making him the first batsman to score a century in that IPL season. He led India to a famous Test series win in Australia in 2020–21, as captain for the final three Tests.
+
+**Accepted:** 
+ajinkya rahane
+rahane
+
+---
+
+### Q341. Level 4 — Award: The 2026 Catch of the Season
+
+The IPL's catch of the season award is decided from nominations across the entire tournament, not from the final. In 2026 it was won by a player whose side finished seventh, and who was player of the match in a four-wicket win at Eden Gardens against Mumbai Indians. He scored 45 in that game. Name the player and his franchise.
+
+**Answer:** 
+- Player: Manish Pandey
+- Franchise: Kolkata Knight Riders
+
+**Why:** 
+The 2026 awards table names Manish Pandey of Kolkata Knight Riders as the catch-of-the-season winner. Pandey's 45 against Mumbai Indians at Eden Gardens earned him the player-of-the-match award in a four-wicket chase, one of Kolkata's six wins in a campaign that left them seventh on 13 points.
+
+**Additional fact check:** 
+Kolkata finished below Delhi Capitals on net run rate despite both sides winning six matches. The catch award went to a player from a team that did not make the playoffs; in 2025 it had gone to Kamindu Mendis of Sunrisers Hyderabad.
+
+**Accepted:** 
+manish pandey
+kkr
+
+---
+
+### Q342. Level 3 — Award: The Future Five-Time Champion's First Prize
+
+Long before he became the only captain to win five IPL titles, this batsman won a season award as the best young player in the 2009 edition while playing for Deccan Chargers, the team that went on to lift the trophy in South Africa that year. He was bought by Mumbai Indians for $2 million in 2011 and took over as captain midway through the 2013 season. Identify the player and the award.
+
+**Answer:** 
+Rohit Sharma; the 2009 Emerging Player award (then called Under-23 Success of the Tournament).
+
+**Why:** 
+Rohit's 2009 Emerging Player prize came in the same season as Deccan Chargers' only IPL title. He was purchased by Mumbai Indians for $2 million at the 2011 auction and replaced Ricky Ponting as captain during the 2013 campaign, going on to win five championships as skipper.
+
+**Additional fact check:** 
+Rohit's six IPL medals — one with Deccan and five with Mumbai — are addressed in Q208. He never captained Deccan Chargers, a trap covered in Q213.
+
+**Accepted:** 
+rohit sharma
+rohit
+
+---
+
+### Q343. Level 3 — Award: The Kerala Wicketkeeper Who Became Rajasthan's Long-Term Captain
+
+A wicketkeeper-batter from Kerala won the Emerging Player award in 2013 and went on to lead the same franchise for several seasons, becoming one of the longest-serving captains in the league. He was signed as a teenager and played his early IPL cricket at the Sawai Mansingh Stadium. Name the player and the franchise.
+
+**Answer:** 
+Sanju Samson (Rajasthan Royals).
+
+**Why:** 
+Samson won the 2013 Emerging Player award and later captained Rajasthan Royals through the 2021–2025 seasons, becoming the franchise's most recognisable leader. A wicketkeeper-batter from Thiruvananthapuram, he was bought by Rajasthan as a youngster and spent the bulk of his career at Jaipur.
+
+**Additional fact check:** 
+In 2025, Samson was unavailable for part of the season and Riyan Parag captained Rajasthan for the first three games and in later matches when needed. Samson's home ground, the Sawai Mansingh Stadium, also hosted several of the Royals' matches in the suspended-and-resumed 2025 schedule.
+
+**Accepted:** 
+sanju samson
+samson
+rajasthan royals
+
+---
+
+### Q344. Level 3 — Career: The Orange Cap Winner Who Captained Three Different Sides
+
+A Karnataka wicketkeeper-batter won the 2020 Orange Cap with 670 runs in the UAE, scored 676 runs in a single season the following year, and led three separate franchises as captain during his IPL career. He began at Rajasthan, captained Punjab, then moved to Lucknow and later Delhi. Identify him.
+
+**Answer:** 
+KL Rahul.
+
+**Why:** 
+Rahul's 670 runs for Kings XI Punjab in 2020 won him the Orange Cap. He captained Rajasthan Royals in 2018, Punjab Kings from 2019 to 2021 and Lucknow Super Giants from 2022 onward. He was the second-highest run-scorer in the 2022 season and was bought at a reported ₹17 crore in the pre-auction retention draft of that year, a figure examined in Q151.
+
+**Additional fact check:** 
+His 2020 tally was struck at a strike rate near 136 with five half-centuries. Rahul was also named among the captains who led India in T20I cricket, and is a wicketkeeper-batter like the subject of Q343.
+
+**Accepted:** 
+kl rahul
+rahul
+
+---
+
+### Q345. Level 3 — Career: The Quiet Captain Who Delivered Back-to-Back Titles
+
+A Madhya Pradesh right-hander took over as captain of Royal Challengers Bengaluru in 2024, having appeared in only a handful of prior seasons. He led the side to the 2025 championship — their first — and then retained the trophy in 2026, becoming the first captain in the league's history to win consecutive titles with Bengaluru. He also captained India at the Under-19 World Cup. Name him.
+
+**Answer:** 
+Rajat Patidar.
+
+**Why:** 
+Patidar was appointed RCB captain for the 2024 season and led the franchise to its maiden IPL title in 2025, beating Punjab Kings by six runs in the rescheduled final. He repeated the feat in 2026 against Gujarat Titans, winning by five wickets. He had earlier captained India's Under-19 side.
+
+**Additional fact check:** 
+Patidar was unavailable for one match in 2025, when Jitesh Sharma stood in as captain against Punjab Kings — the change reconstructed in Q341. He is the first RCB captain to lift the IPL trophy, ending a wait that stretched back to 2008.
+
+**Accepted:** 
+rajat patidar
+patidar
+
+---
+
+### Q346. Level 4 — Identification: The Captaincy Handover at Chepauk
+
+The 2025 Chennai Super Kings season began with a new captain but ended with a famous old one back in charge. After five matches the appointed leader withdrew from the tournament, and a veteran who had won five titles with the franchise took over for the rest of the campaign. Chennai finished level on points with Rajasthan but placed last on net run rate. Supply the three missing identities.
+
+**Answer:** 
+- Captain who withdrew: Ruturaj Gaikwad
+- Replacement captain: MS Dhoni
+- Final league position: 10th
+
+**Why:** 
+Ruturaj Gaikwad withdrew after five games of the 2025 season, and MS Dhoni resumed the captaincy at 43. Chennai and Rajasthan both ended on eight points from 14 matches, but CSK's net run rate of −0.647 placed them tenth and RR's −0.549 ninth — the distinction noted in the guide's verified 2025 facts.
+
+**Additional fact check:** 
+Dhoni also captained Chennai in 2026, when Gaikwad was the appointed skipper again. The decision to revert to Dhoni in 2025 was one of the season's most discussed leadership changes.
+
+---
+
+### Q347. Level 3 — Award: The Keeper Who Won Two Batting Awards in One Year
+
+In 2018, a young Delhi wicketkeeper-batter scored 684 runs in a single season, including an unbeaten 128 against Sunrisers Hyderabad, and finished as both the Emerging Player of the Year and the Maximum Sixes winner with 37 sixes. He later captained Delhi Capitals and in 2025 became the most expensive player in the history of the auction. Identify him.
+
+**Answer:** 
+Rishabh Pant.
+
+**Why:** 
+Pant's 2018 breakthrough — 684 runs, one century, 37 sixes — earned him both Emerging Player and the Super Sixes award in the same season. His unbeaten 128 off 63 balls at the Arun Jaitley Stadium was then the highest IPL score by an Indian. He was bought for ₹27 crore by Lucknow Super Giants in 2024, a record covered in Q330 and Q336.
+
+**Additional fact check:** 
+Pant also captained India in a T20I series against South Africa in 2022 at 24 years and 248 days, the second-youngest Indian captain in that format. He holds the record for most sixes by an Indian in Test cricket.
+
+**Accepted:** 
+rishabh pant
+pant
+
+---
+
+### Q348. Level 3 — Journey: The South African Who Went from Chennai to Bengaluru to Delhi
+
+A right-handed opening batter from Pretoria was signed by Chennai Super Kings as a replacement player midway through a season, became a title-winning mainstay, and was named Player of the Match in the 2021 final. He later captained Royal Challengers Bangalore for two seasons and finished his IPL career with Delhi Capitals, where he stood in as captain for one match in 2025. Trace the three franchises.
+
+**Answer:** 
+Faf du Plessis — Chennai Super Kings, Royal Challengers Bengaluru, Delhi Capitals.
+
+**Why:** 
+Faf joined Chennai as an injury replacement, played 119 matches for the franchise and won titles in 2018 and 2021, taking Player of the Match in the 2021 final. He captained RCB from 2022 to 2024, then joined Delhi Capitals, where he stood in for Axar Patel against Mumbai Indians in 2025.
+
+**Additional fact check:** 
+Faf hit 36 sixes in the 2023 season to win the Maximum Sixes award while playing for RCB. His 2021 final Player of the Match came in the Dubai-based leg of the pandemic-delayed season.
+
+**Accepted:** 
+faf du plessis
+faf
+
+---
+
+### Q349. Level 3 — Award: The Wicketkeeper Who Won the First "Man of the Tournament"
+
+A left-handed Australian wicketkeeper-batter captained Deccan Chargers to the 2009 title in South Africa and also won that season's Player of the Tournament award, scoring 471 runs in the campaign. He had previously been a mainstay of the Australian Test side and is one of only a few players to win an IPL individual honour while leading a title-winning team. Who is he?
+
+**Answer:** 
+Adam Gilchrist (Deccan Chargers).
+
+**Why:** 
+Gilchrist won the inaugural-decade "Man of the Tournament" award in 2009 with 471 runs, the second such award in IPL history after Shane Watson's 2008 win (Q16). As captain he guided Deccan Chargers from wooden spoonists in 2008 to champions in 2009.
+
+**Additional fact check:** 
+The award was renamed Most Valuable Player in 2013 with a cumulative points system. Gilchrist's 2009 tally included a memorable unbeaten 109 in the semi-final.
+
+**Accepted:** 
+adam gilchrist
+gilchrist
+
+---
+
+### Q350. Level 3 — Award: The Only Player to Win Orange Cap and MVP in the Same Season as a Mumbai Man
+
+In 2010, a Mumbai legend topped both the run charts with 618 runs and the tournament's Man of the Tournament ranking. He was the first Indian to win the Orange Cap, and his season included a famous unbeaten hundred at the Wankhede. He never won another IPL individual award, and his franchise lost the final that year. Name the player.
+
+**Answer:** 
+Sachin Tendulkar (Mumbai Indians).
+
+**Why:** 
+Tendulkar's 618 runs in 2010 made him the first Indian Orange Cap winner, and he also took that season's Man of the Tournament award. Mumbai Indians reached the 2010 final but lost to Chennai Super Kings at the DY Patil Stadium in Navi Mumbai. It remains his only IPL season award.
+
+**Additional fact check:** 
+Tendulkar's 100 not out against Kochi Tuskers Kerala in 2011 was the first IPL century by an Indian at the Wankhede. The 2010 Orange Cap tally of 618 is the lowest winning total by a full-season winner in the award's history.
+
+**Accepted:** 
+sachin tendulkar
+tendulkar
+
+---
+
+### Q351. Level 3 — Award: The Australian Who Won the Maximum Sixes Trophy Twice in Four Years
+
+An Australian left-handed all-rounder topped the IPL six-hitting charts in 2014 with 36 maximums and repeated the feat in 2017 with 26, both times for the same Punjab franchise. In 2014 he also became the first player to score four hundreds in a single IPL season and won the tournament MVP award. Identify him.
+
+**Answer:** 
+Glenn Maxwell (Kings XI Punjab).
+
+**Why:** 
+Maxwell's 2014 campaign produced 552 runs at a strike rate of 187.75, four centuries (an IPL record at the time) and the MVP prize, alongside the Maximum Sixes award. He won the sixes award again in 2017 with 26, for a Punjab side that finished last.
+
+**Additional fact check:** 
+Maxwell's four centuries in 2014 came in a season where Kings XI reached their first final, losing to Kolkata Knight Riders. His 2014 MVP points total of 286 is the lowest winning total since the points system was introduced in 2013.
+
+**Accepted:** 
+glenn maxwell
+maxwell
+
+---
+
+### Q352. Level 3 — Award: The Jamaican Who Topped the MVP Table Twice
+
+A Jamaican seam-bowling all-rounder won the Player of the Tournament / MVP award twice — in 2015 with 312 points and again in 2019 with 369 points — both times playing for the same Kolkata franchise. In 2019 he struck 52 sixes at a strike rate of 204.8 and also won the Super Striker award. Name him.
+
+**Answer:** 
+Andre Russell (Kolkata Knight Riders).
+
+**Why:** 
+Russell's 2015 MVP came in a title-winning campaign; his 2019 award was built on 510 runs at a strike rate exceeding 200 and 52 sixes, the most in that season. He is one of only three players to win the tournament's top individual award twice, alongside Shane Watson and Sunil Narine.
+
+**Additional fact check:** 
+Russell's 2019 strike rate of 204.8 is the highest by any MVP winner. Narine's three MVP titles and Watson's 2008 and 2013 wins are covered elsewhere in the bank (Q38, Q39, Q161).
+
+**Accepted:** 
+andre russell
+russell
+
+---
+
+### Q353. Level 3 — Award: The English All-Rounder Who Won MVP for a Two-Year Franchise
+
+In 2017, a English Test all-rounder scored 316 runs and took 20 wickets for a Pune-based side that finished sixth and was about to be terminated from the league. He beat very accomplished contemporaries to win that season's Most Valuable Player award with 279 points. Identify the player and the franchise.
+
+**Answer:** 
+Ben Stokes (Rising Pune Supergiant).
+
+**Why:** 
+Stokes' 2017 MVP award with 279 points was the only individual season prize of his IPL career. He scored 316 runs and took 20 wickets in 14 matches, often batting at No. 4 and bowling at the death, in the final season of Rising Pune Supergiant before the franchise was disbanded.
+
+**Additional fact check:** 
+Rising Pune Supergiant replaced the suspended Chennai Super Kings in 2016 and 2017 — a mechanism covered in Q19 and Q48. Stokes later became a World Cup final Player of the Match in 2019.
+
+**Accepted:** 
+ben stokes
+stokes
+rising pune supergiant
+
+---
+
+### Q354. Level 3 — Award: The Barbadian Quick Who Won MVP Without a Playoff Berth
+
+A West Indian fast bowler claimed 20 wickets at an economy rate under 8 in 2020 and was named the tournament's Most Valuable Player with 307 points, even though his Rajasthan side finished last in the table. He had taken a five-wicket haul on his ODI debut the previous year and is known for his express pace and yorkers. Who is he?
+
+**Answer:** 
+Jofra Archer (Rajasthan Royals).
+
+**Why:** 
+Archer's 2020 MVP award is one of the most unusual in the league's history because Rajasthan Royals won only three of fourteen matches that season. Despite the team's struggles he took 20 wickets and was the standout bowler of the UAE leg, adding 17 wickets in the following season before a back injury ended his involvement.
+
+**Additional fact check:** 
+Archer made his ODI debut for England against Ireland in 2019 and took a five-for on his World Cup debut. His MVP total of 307 points was the second-lowest winning total of the points era, behind only Harshal Patel's 264.5 in 2021.
+
+**Accepted:** 
+jofra archer
+archer
+
+---
+
+### Q355. Level 3 — Award: The Double Century Chaser's Complete Season
+
+An English wicketkeeper-batter scored 863 runs in 2022 — the second-highest season aggregate in tournament history at the time — including four centuries, and swept both the Orange Cap and the MVP award with 387 points. He also led the fours and sixes charts that year. Identify him and his franchise.
+
+**Answer:** 
+Jos Buttler (Rajasthan Royals).
+
+**Why:** 
+Buttler's 2022 campaign of 863 runs included four hundreds, equalling the record examined in Q176. He won the Orange Cap with 863, the MVP award with 387 points, the most-fours award with 83 boundaries and the Super Sixes award with 45 maximums — a season-level quartet matched only by later winners such as Sooryavanshi in 2026.
+
+**Additional fact check:** 
+Only Virat Kohli's 973 in 2016 and Shubman Gill's 890 in 2023 have exceeded Buttler's 2022 tally. Rajasthan Royals finished fifth that season and missed the playoffs despite his dominance.
+
+**Accepted:** 
+jos buttler
+buttler
+rajasthan royals
+
+---
+
+### Q356. Level 3 — Award: The Young Turk Who Swept 2023
+
+A right-handed opener from Punjab scored 890 runs in the 2023 season, the highest aggregate in the tournament that year, and became the youngest player to win the Orange Cap at the time. He also collected the MVP trophy with 343 points and the most-fours award with 85 boundaries. His franchise reached the final but lost by five wickets. Name the player.
+
+**Answer:** 
+Shubman Gill (Gujarat Titans).
+
+**Why:** 
+Gill's 890 runs in 2023 made him the leading run-scorer and MVP, and his 85 fours was the most in the season. Gujarat Titans finished top of the table but lost the final to Chennai Super Kings at Ahmedabad by five wickets, chasing 197.
+
+**Additional fact check:** 
+Gill had won the Emerging Player award in 2019 with Kolkata Knight Riders, making him one of the few players to win both Emerging and Orange Cap/MVP. He was passed as the youngest Orange Cap winner by Sai Sudharsan in 2025.
+
+**Accepted:** 
+shubman gill
+gill
+
+---
+
+### Q357. Level 4 — Award: The Same-Season Double Winners Outside Bengaluru
+
+Four players have won both the Orange Cap and the tournament MVP award in the same season while wearing a jersey other than Royal Challengers Bengaluru's: one for Mumbai in 2010, one for Rajasthan in 2022, one for Gujarat in 2023 and one for Rajasthan again in 2026. Give the four names with their years.
+
+**Answer:** 
+- 2010: Sachin Tendulkar (Mumbai Indians)
+- 2022: Jos Buttler (Rajasthan Royals)
+- 2023: Shubman Gill (Gujarat Titans)
+- 2026: Vaibhav Sooryavanshi (Rajasthan Royals)
+
+**Why:** 
+The Orange Cap and MVP are decided by different methods — runs versus a cumulative points system — so winning both is uncommon. Tendulkar (618 runs), Buttler (863), Gill (890) and Sooryavanshi (776) are the four non-RCB players to achieve it. Virat Kohli did so for RCB in 2016.
+
+**Additional fact check:** 
+The points system introduced in 2013 awards 3.5 points per six and per wicket, 2.5 per four, catch or stumping, and one per dot ball. Narine's 450 points in 2024 remain the record, a number studied in Q161.
+
+---
+
+### Q358. Level 4 — Final: The Two Finals of Krunal
+
+One all-rounder was named Player of the Match in the 2017 final for Mumbai Indians and again in the 2025 final, this time for Royal Challengers Bengaluru, becoming the only player in tournament history to win that award in two different finals. Identify him and give the margins of both final victories.
+
+**Answer:** 
+- Player: Krunal Pandya
+- 2017 final margin: 1 run
+- 2025 final margin: 6 runs
+
+**Why:** 
+Krunal's 2017 Player of the Match award came in Mumbai's one-run defeat of Rising Pune Supergiant in Hyderabad, where his 14 not out and economical spell proved decisive. In 2025 he took 3 wickets and scored 18 for RCB in the six-run win over Punjab Kings at the Narendra Modi Stadium.
+
+**Additional fact check:** 
+No other player has won Player of the Match in two IPL finals. The 2017 one-run victory and the 2019 one-run loss are covered in Q90 and Q103 respectively; this entry focuses solely on the double award and the two margins.
+
+---
+
+### Q359. Level 4 — Identification: The Auction Records of December 2025
+
+The Abu Dhabi auction for 2026 created three distinct records: the costliest overseas player in league history, and two uncapped Indian players sold for the same record price to the same Chennai franchise. Identify all four names.
+
+**Answer:** 
+- Costliest overseas player: Cameron Green (₹25.20 crore, Kolkata Knight Riders)
+- Record uncapped pair: Prashant Veer and Kartik Sharma (₹14.20 crore each, Chennai Super Kings)
+- Franchise that bought both: Chennai Super Kings
+
+**Why:** 
+Green's ₹25.20 crore made him the third-most expensive player overall and the most expensive overseas signing ever, surpassing Mitchell Starc's ₹24.75 crore. Prashant Veer and Kartik Sharma became the joint-most expensive uncapped players at ₹14.20 crore apiece, both going to Chennai Super Kings.
+
+**Additional fact check:** 
+The 2026 auction featured 1,355 registered players, 369 shortlisted and 77 sold from a ₹125 crore purse per franchise. A total of 173 players had been retained beforehand.
+
+---
+
+### Q360. Level 3 — Award: The Greengrocer Who Wore the Purple Cap in 2019
+
+A leg-spinner from South Africa finished the 2019 season with 26 wickets and the Purple Cap, playing for the defending champions. He had earlier been a regular in the Delhi Daredevils and Rising Pune Supergiant setups before moving to Chennai. Who is he and how many wickets did he take?
+
+**Answer:** 
+Imran Tahir — 26 wickets (Chennai Super Kings, 2019).
+
+**Why:** 
+Tahir's 26 wickets in 2019 made him the leading wicket-taker of the season and the oldest player to win the Purple Cap at that point. He played for Delhi Daredevils from 2015 to 2016 and for Rising Pune Supergiant in 2017 before joining Chennai in 2018.
+
+**Additional fact check:** 
+Tahir's 2019 tally included four four-wicket hauls in a season in which Chennai reached the final but lost by seven wickets to Mumbai Indians. His boundary celebration and "Go, Daddy, Go" catchphrase became one of the tournament's most recognisable images that year.
+
+**Accepted:** 
+imran tahir
+tahir
+
+---
+
+### Q361. Level 4 — Identification: Mumbai's Three Captains in One Season
+
+The 2026 Mumbai Indians season used three different captains. The regular leader missed two matches; a former KKR batter stood in for two matches; and when both were unavailable, the team's premier fast bowler took the armband for a match against Punjab Kings. Identify the three captains and state the number of matches the second stand-in led.
+
+**Answer:** 
+- Regular captain: Hardik Pandya
+- First stand-in: Suryakumar Yadav
+- Second stand-in: Jasprit Bumrah
+- Matches led by Bumrah: 1
+
+**Why:** 
+Suryakumar Yadav captained Mumbai against Lucknow Super Giants and Royal Challengers Bengaluru when Hardik Pandya was unavailable. With both Hardik and Suryakumar out, Jasprit Bumrah led the side in the match against Punjab Kings — his first IPL captaincy assignment.
+
+**Additional fact check:** 
+This continued a pattern: Suryakumar had also captained Mumbai in the 2025 opener because Hardik was serving a slow-over-rate ban. The 2026 leadership carousel is documented among the verified captain changes in the guide.
+
+---
+
+### Q362. Level 4 — Award: The 2025 Boundary and Dot-Ball Trio
+
+Three different players won the 2025 season awards for most fours, most sixes and most dot balls. One was a Gujarat opener who also won the Orange Cap, one was a Trinidadian wicketkeeper for Lucknow, and one was a Hyderabad-born pacer who joined Gujarat that year. Name all three with their categories.
+
+**Answer:** 
+- Most fours: Sai Sudharsan (88)
+- Most sixes: Nicholas Pooran (40)
+- Most dot balls: Mohammed Siraj
+
+**Why:** 
+Sudharsan's 88 fours accompanied his 759-run Orange Cap campaign, Pooran's 40 sixes led the tournament and earned the Super Sixes award, and Siraj's dot-ball count was the best in the competition for the second of two consecutive seasons. None of the three played for the eventual champions.
+
+**Additional fact check:** 
+The most-fours award was introduced only in 2022. Sudharsan repeated the feat in 2026 with 75 fours, making him the only Multiple winner of that specific prize in the award's short history to date.
+
+---
+
+### Q363. Level 3 — Award: The Punjab Opener Who Won 2024's Sixes Prize
+
+An Indian opener was bought by Sunrisers Hyderabad at the 2024 auction for ₹20 lakh and responded with 436 runs at a strike rate above 190, including a half-century off 16 balls on debut. He finished the season as the leading six-hitter with 42 maximums. Identify him.
+
+**Answer:** 
+Abhishek Sharma (Sunrisers Hyderabad).
+
+**Why:** 
+Abhishek's 42 sixes in 2024 won the Maximum Sixes award, and his strike rate of 191.18 placed him among the season's most destructive batters. His 16-ball fifty against Mumbai Indians at Hyderabad was the fastest by an Indian in that season, and he shared several blistering powerplay stands with Travis Head.
+
+**Additional fact check:** 
+Abhishek had earlier been part of the three-player trade that sent Shikhar Dhawan from Sunrisers to Delhi Capitals in 2019, as described in Q146. His 2024 breakthrough came five seasons after his IPL debut.
+
+**Accepted:** 
+abhishek sharma
+abhishek
+
+---
+
+### Q364. Level 3 — Journey: The Wicketkeeper Who Captained Hyderabad in 2026
+
+A young wicketkeeper-batter from Jharkhand was bought by Mumbai Indians as a replacement in 2016, later became their regular opener, and won the Maximum Sixes award in 2020 with 30 maximums. In 2026 he led Sunrisers Hyderabad for the first seven matches while the appointed captain was unavailable, before handing the armband back. Name the player.
+
+**Answer:** 
+Ishan Kishan.
+
+**Why:** 
+Kishan's 30 sixes for Mumbai Indians in 2020 won the season's Maximum Sixes award. He joined Sunrisers Hyderabad ahead of 2025 and was named stand-in captain for the first seven matches of the 2026 season while Pat Cummins was sidelined.
+
+**Additional fact check:** 
+Kishan was run out for 99 off 51 balls in a 2020 tied match against Bangalore, an innings chronicled in Q240. His seven-match captaincy stint in 2026 is one of the longest stand-in spells in recent IPL history.
+
+**Accepted:** 
+ishan kishan
+kishan
+
+---
+
+### Q365. Level 3 — Award: The Purple Cap Winner Who Bowled for the 2022 Champions
+
+A right-arm fast bowler from Amroha took 28 wickets in 2023 — the most in the tournament — while playing for the defending champions, and won the Purple Cap. He is also the leading wicket-taker in the IPL for his state and has taken a hat-trick in the league. Identify him and give his franchise that season.
+
+**Answer:** 
+Mohammed Shami (Gujarat Titans, 28 wickets).
+
+**Why:** 
+Shami's 28 wickets in 2023 made him the leading wicket-taker of the season as Gujarat Titans finished top of the table before losing the final. His tally included several early breakthroughs with the new ball, and he was the recognised spearhead of a title-winning attack in 2022.
+
+**Additional fact check:** 
+Shami's 28-wicket haul is the second-highest in a season since 2020, behind Rabada's 30. He had earlier played for Kolkata Knight Riders and Delhi Capitals before joining Gujarat in 2022.
+
+**Accepted:** 
+mohammed shami
+shami
+gujarat titans
+
+---
+
+### Q366. Level 3 — Award: The Leg-Spinner Who Broke a 24-Year Purple Cap Drought for Rajasthan
+
+A Haryana leg-spinner took 27 wickets in 2022 to win the Purple Cap, the first time a bowler from his franchise had claimed the award in a decade. He had earlier been a consistent performer for Royal Challengers Bangalore, where he formed a famous spin partnership with another wrist-spinner. Who is he?
+
+**Answer:** 
+Yuzvendra Chahal (Rajasthan Royals).
+
+**Why:** 
+Chahal's 27 wickets in 2022 made him the leading wicket-taker of the season and Rajasthan Royals' first Purple Cap winner in a decade. At RCB from 2013 to 2021 he was the franchise's frontline leg-spinner through the middle overs.
+
+**Additional fact check:** 
+Chahal was traded from Royal Challengers Bangalore to Rajasthan Royals ahead of the 2022 season in a deal involving three players, a move in the same family as the trades catalogued in Q146 and Q147. His 2022 tally included a four-wicket haul against Lucknow.
+
+**Accepted:** 
+yuzvendra chahal
+chahal
+
+---
+
+### Q367. Level 3 — Award: The Young Pacer Who Won the 2018 Purple Cap
+
+An Australian right-arm pace bowler known for his off-cutters and slower balls took 24 wickets in 2018 to win the Purple Cap for Kings XI Punjab. He had earlier played for Gujarat Lions and was originally signed as a replacement for a injured overseas quick. Identify him.
+
+**Answer:** 
+Andrew Tye (Kings XI Punjab).
+
+**Why:** 
+Tye's 24 wickets in 2018 made him the season's leading wicket-taker, with 18 of them coming in the first six matches. His knuckleball and off-cutter variations made him particularly effective at the death, and he played a key role in Punjab's early surge to the top of the table.
+
+**Additional fact check:** 
+The 2018 Purple Cap was Tye's only season award. Kings XI Punjab finished fourth that year, losing Qualifier 2 to Chennai Super Kings, the season examined in Q86.
+
+**Accepted:** 
+andrew tye
+tye
+
+---
+
+### Q368. Level 4 — Identification: Three Captains of 2025
+
+The 2025 season began with three franchises under new or returning leadership: Chennai, Mumbai and Bengaluru. One team handed the armband back to a five-time winning captain after five games; one retained an all-cash trade acquisition as captain despite fan protests; and one appointed a Madhya Pradesh batter who had joined the side the previous year. Name the three captains who led those teams for most of the season.
+
+**Answer:** 
+- Chennai Super Kings: MS Dhoni
+- Mumbai Indians: Hardik Pandya
+- Royal Challengers Bengaluru: Rajat Patidar
+
+**Why:** 
+Chennai began with Ruturaj Gaikwad but reverted to Dhoni after five matches. Mumbai kept Hardik Pandya as captain following his ₹15 crore all-cash trade from Gujarat Titans in late 2023, the move reconstructed in Q27. Bengaluru appointed Rajat Patidar for 2024 and retained him for 2025, when he delivered the franchise's first title.
+
+**Additional fact check:** 
+The three captains between them held twelve IPL championship rings at the start of 2025 — five for Dhoni, four for Hardik (with Mumbai and Gujarat) and none for Patidar, who won his first as a player in that very season.
+
+---
+
+### Q369. Level 3 — Career: The Yorker King Who Captained Mumbai Once
+
+A Mumbai fast bowler was named Player of the Match in the 2019 final for his 5 wickets, including the final-ball yorker that dismissed Shardul Thakur to secure a one-run victory. He later captained the same franchise for one match in 2026 when both the regular captain and the first stand-in were unavailable. Identify him.
+
+**Answer:** 
+Jasprit Bumrah.
+
+**Why:** 
+Bumrah's 5/14 in the 2019 final at Hyderabad earned him Player of the Match in Mumbai's one-run defeat of Chennai Super Kings, a match covered in Q92 and Q103. In 2026 he captained Mumbai Indians against Punjab Kings when Hardik Pandya and Suryakumar Yadav were both unavailable.
+
+**Additional fact check:** 
+Bumrah has won five IPL titles, all with Mumbai Indians (2013, 2015, 2017, 2019, 2020), placing him behind only Rohit Sharma and Ambati Rayudu in the all-time championship list per Q208.
+
+**Accepted:** 
+jasprit bumrah
+bumrah
+
+---
+
+### Q370. Level 3 — Award: The Left-Armer Who Won the 2009 Purple Cap for Deccan
+
+A Uttar Pradesh left-arm fast bowler took 23 wickets in the 2009 season in South Africa and claimed the Purple Cap, helping Deccan Chargers win their only championship. He was signed by Deccan for a modest price after impressing in domestic cricket and also represented Delhi Daredevils later in his career. Who is he?
+
+**Answer:** 
+R. P. Singh (Deccan Chargers, 23 wickets).
+
+**Why:** 
+R. P. Singh's 23 wickets in 2009 were the most in the tournament and earned him the Purple Cap, a key contribution to Deccan Chargers' title win in Johannesburg. The left-armer used the new ball and the Durban and Centurion surfaces to move the ball away from right-handers throughout the UAE-and-South-Africa season.
+
+**Additional fact check:** 
+Some older quiz compilations credit Irfan Pathan, then with Deccan, with the 2009 Purple Cap; the official awards record names R. P. Singh as that season's 23-wicket leader. That discrepancy is the trap this question is built around.
+
+**Accepted:** 
+r. p. singh
+rp singh
+r p singh
+
+---
+
+### Q371. Level 3 — Career: The Fastest Bowler to 100 IPL Wickets
+
+A South African quick reached 50 and 100 IPL wickets in fewer matches than any other bowler in the competition's history, claiming his hundredth in his 64th appearance in April 2023. He had earlier taken 30 wickets in a single season for Delhi Capitals and later won a second Purple Cap in 2026. Identify him.
+
+**Answer:** 
+Kagiso Rabada.
+
+**Why:** 
+Rabada reached 100 IPL wickets in 64 matches during the 2023 season, breaking the previous fastest-mark record. He had taken 25 wickets for Delhi in 2019 and 30 in 2020, and added a second Purple Cap with 29 wickets for Gujarat Titans in 2026.
+
+**Additional fact check:** 
+Rabada's 100th wicket came while he was playing for Punjab Kings, the franchise he joined for ₹9.25 crore at the 2022 mega-auction. His 2020 tally of 30 remains one of only four 30-wicket seasons in the league's history.
+
+**Accepted:** 
+kagiso rabada
+rabada
+
+---
+
+### Q372. Level 3 — Career: The First Wicketkeeper to Cross 5,000 IPL Runs
+
+A wicketkeeper-batter became the first gloveman in tournament history to score 5,000 runs, finishing his IPL career with more than 5,200 and 24 half-centuries but no century. He led his main franchise to five championships and retired from the IPL in 2026 after nineteen seasons. Who is he?
+
+**Answer:** 
+MS Dhoni.
+
+**Why:** 
+Dhoni's 5,000-run milestone came during his long tenure with Chennai Super Kings, where he played 200-plus matches and won titles in 2010, 2011, 2018, 2021 and 2023. His career-best 84 not out against Bangalore in 2019 came in a one-run defeat, as noted in Q203.
+
+**Additional fact check:** 
+Dhoni's two-season spell with Rising Pune Supergiant during Chennai's suspension interrupted what would otherwise have been a one-franchise career — a distinction that belongs to Virat Kohli alone, as covered in Q26. He was named in the ICC Hall of Fame in June 2025.
+
+**Accepted:** 
+ms dhoni
+dhoni
+
+---
+
+### Q373. Level 4 — Career: The Prodigy's Records Before His IPL Debut
+
+Before he ever played an IPL match, the youngest player ever signed in the league had already made his first-class debut at twelve, scored a 58-ball hundred in a youth Test against Australia, and won the 2026 Under-19 World Cup final with a 175 off 80 balls against England. In November 2026 he broke the List A records for fastest century and fastest double century in the same innings. Identify him and state how many sixes he hit in that 204.
+
+**Answer:** 
+- Player: Vaibhav Sooryavanshi
+- Sixes in the 204: 28
+
+**Why:** 
+Sooryavanshi's 204 off 53 balls for India A against the UAE at Doha in November 2026 included 28 sixes and seven fours, setting world List A records for the fastest hundred (28 balls), fastest 150 (40) and fastest double century.
+
+**Additional fact check:** 
+His IPL records — youngest debutant, youngest centurion, 2026 Orange Cap and MVP — are covered in Q323 and Q324. He made his Bihar first-class debut at 12 years and 284 days in January 2024.
+
+---
+
+### Q374. Level 3 — Career: From KKR Bench to India's T20 Captain
+
+A Mumbai right-hander played just one match in his first IPL spell, was bought by Kolkata for ₹70 lakh in 2014 and won a title in his first season there, then returned to Mumbai in 2018 for ₹3.2 crore. He captained India to the 2026 T20 World Cup, becoming the third Indian captain to lift that trophy, before being replaced later that year. Who is he?
+
+**Answer:** 
+Suryakumar Yadav.
+
+**Why:** 
+Suryakumar's international career saw him win the ICC T20I Cricketer of the Year award in 2022 and 2023, hold the No. 1 T20I batting ranking and lead India to the 2025 Asia Cup and the 2026 T20 World Cup. He was replaced as India's T20I captain by Shreyas Iyer in June 2026 after a lean run.
+
+**Additional fact check:** 
+His IPL MVP award in 2025 is covered in Q322. His four T20I centuries and the famous boundary catch in the 2024 World Cup final are among the most celebrated moments in modern Indian cricket.
+
+**Accepted:** 
+suryakumar yadav
+sky
+
+---
+
+### Q375. Level 3 — Career: The Captain Who Replaced Suryakumar as India's T20I Leader
+
+On 6 June 2026, the BCCI named a new captain for India's T20I team, replacing the man who had led the side to the 2026 World Cup. The new captain had earlier led three different IPL franchises to finals and had scored an unbeaten 102 on his T20I hundred debut against the West Indies later that year. Identify him.
+
+**Answer:** 
+Shreyas Iyer.
+
+**Why:** 
+Iyer took over India's T20I captaincy in June 2026. He had become the only IPL captain to lead three different franchises to a final, as reconstructed in Q329. In October 2026 he scored an unbeaten 102 off 43 balls against the West Indies at Lucknow for his maiden T20I century.
+
+**Additional fact check:** 
+His start as India captain was difficult: the team lost six of his first seven completed matches, the worst start by an Indian captain in the format. He also led India to gold at the 2026 Asian Games.
+
+**Accepted:** 
+shreyas iyer
+shreyas
+
+---
+
+### Q376. Level 3 — Career: The Six-Hitter Who Won Two T20 World Cups in Different Decades
+
+A Trinidadian left-hander retired from international cricket at 29 in June 2025, having been the West Indies' leading T20I run-scorer at the time. He then produced a 31-ball century in Major League Cricket in July 2026 and had earlier scored 137 off 55 balls in the 2023 MLC final to win the title for MI New York. Name him.
+
+**Answer:** 
+Nicholas Pooran.
+
+**Why:** 
+Pooran's 137 in the 2023 MLC final remains one of the great franchise-T20 innings, and his 2026 hundred off 31 balls against Washington Freedom was the second-fastest in franchise T20 history behind Chris Gayle's 30-ball IPL effort. His 1,914 T20I runs overtook Gayle's West Indian record in 2024.
+
+**Additional fact check:** 
+Pooran's IPL sixes award in 2025 is covered in Q328. He captained the West Indies limited-overs side in 2022 before stepping down in November of that year.
+
+**Accepted:** 
+nicholas pooran
+pooran
+
+---
+
+### Q377. Level 4 — Final: Reconstruct the 2025 Title Night
+
+The 2025 final was relocated from Kolkata to Ahmedabad and pushed back from 25 May to 3 June because of the mid-season suspension. Identify the two finalists, the winning margin and the Player of the Match.
+
+**Answer:** 
+- Champions: Royal Challengers Bengaluru
+- Runners-up: Punjab Kings
+- Margin: 6 runs
+- Player of the Match: Krunal Pandya
+
+**Why:** 
+RCB beat Punjab Kings by six runs at the Narendra Modi Stadium to win their first IPL title after eighteen seasons. Krunal Pandya's all-round showing — 18 with the bat and three wickets — earned Player of the Match, his second such award in a final after 2017.
+
+**Additional fact check:** 
+The final was played a week before the 2025 World Test Championship final at the same venue, and Punjab Kings had topped the league table with 19 points to RCB's 19, with a superior net run rate. The relocation is recorded in the guide's verified 2025 facts.
+
+---
+
+### Q378. Level 4 — Final: Reconstruct the 2026 Title Night
+
+The 2026 final was staged at the Narendra Modi Stadium for the fourth time, pitting the defending champions against a side seeking its first title in nine years. Identify the two finalists, the winning margin and the Player of the Match.
+
+**Answer:** 
+- Champions: Royal Challengers Bengaluru
+- Runners-up: Gujarat Titans
+- Margin: 5 wickets
+- Player of the Match: Virat Kohli
+
+**Why:** 
+RCB defeated Gujarat Titans by five wickets to secure back-to-back titles, their second in two years. Virat Kohli's decisive contribution with the bat in the chase earned him Player of the Match, his first such award in an IPL final.
+
+**Additional fact check:** 
+RCB became the first franchise to win both the men's IPL and the Women's Premier League in the same calendar year. The 2026 final was the fourth at Ahmedabad after 2022, 2023 and 2025, and was played on 31 May.
+
+---
+
+### Q379. Level 3 — Award: The 2019 Emerging Player Who Later Captained Gujarat
+
+A right-handed opener from Fazilka won the Emerging Player award in 2019 while playing for Kolkata Knight Riders, then moved to Gujarat Titans where he became captain in 2024 and led the side to the 2026 final. He won the Orange Cap and MVP in 2023. Identify him.
+
+**Answer:** 
+Shubman Gill.
+
+**Why:** 
+Gill's 2019 Emerging Player award came in his second IPL season with Kolkata Knight Riders. He was bought by Gujarat Titans ahead of their inaugural 2022 campaign, scored 890 runs in 2023 to win the Orange Cap and MVP, and took over as captain from Hardik Pandya in 2024.
+
+**Additional fact check:** 
+Gill's 2023 Orange Cap of 890 runs remains the second-highest single-season total behind Kohli's 973. He captained India in Test cricket as well, and his 2026 final defeat to RCB is reconstructed in Q378.
+
+**Accepted:** 
+shubman gill
+gill
+
+---
+
+### Q380. Level 3 — Award: The Jammu Pacer Who Won Emerging Player in 2022
+
+A right-arm fast bowler from Jammu and Kashmir regularly touched 150 km/h and won the Emerging Player award in 2022 while playing for Sunrisers Hyderabad, taking 8 wickets in a season where his side finished eighth. He was signed as a replacement and had played only a handful of domestic matches before his IPL breakthrough. Identify him.
+
+**Answer:** 
+Umran Malik.
+
+**Why:** 
+Umran Malik's raw pace made him one of the most talked-about young bowlers of the 2022 season. He took 8 wickets in 14 matches and claimed the Emerging Player award, becoming the first player from Jammu and Kashmir to win a major IPL individual honour.
+
+**Additional fact check:** 
+Malik's 2022 award is listed immediately after Ruturaj Gaikwad's 2021 win and Yashasvi Jaiswal's 2023 win in the award chronology. His breakthrough came in Jammu and Kashmir's domestic T20 cricket, where his express speed drew national attention.
+
+**Accepted:** 
+umran malik
+umran
+
+---
+
+### Q381. Level 3 — Franchise Histories: The Eighteen-Year Wait Ended in Ahmedabad
+
+A franchise that had lost three championship deciders in 2009, 2011 and 2016 finally broke its duck in the eighteenth edition, though not at the venue originally reserved for the title match: a mid-season suspension forced the May 25 Kolkata finale to be moved to June 3. The champions-elect posted 190/9 after batting first, survived a late assault from an uncapped middle-order hitter who made 61 not out, and won by six runs. The Player of the Match took two wickets for 17 runs in four overs, the second time he had earned that award in an IPL final. Identify the champion, the defeated finalist, the rescheduled venue and the Player of the Match.
+
+**Answer:** 
+Royal Challengers Bengaluru; Punjab Kings; Narendra Modi Stadium, Ahmedabad; Krunal Pandya.
+
+**Why:** 
+The 2025 final was shifted from Eden Gardens to the Narendra Modi Stadium after the league was suspended on 9 May and resumed on 17 May. Punjab Kings won the toss and fielded; RCB's 190/9 was built around Virat Kohli's 43, while Shashank Singh's unbeaten 61 off 30 kept Punjab to 184/7. Krunal Pandya's 4-over spell of 2/17 earned him Player of the Match, and Rajat Patidar's side claimed their maiden trophy in their eighteenth season.
+
+**Additional fact check:** 
+Krunal Pandya became the first player to win Player of the Match in two IPL finals — his earlier award came for Mumbai Indians in the 2017 decider. The 2025 final was staged just a week before the World Test Championship final at the same ground.
+
+**Accepted:** 
+royal challengers bengaluru
+punjab kings
+narendra modi stadium
+krunal pandya
+
+---
+
+### Q382. Level 3 — Championship Histories: Back-to-Back Titles Under the Same Lights
+
+The defending champions returned to the same stadium twelve months after their first crown, elected to field again, and chased 156 with two overs to spare in the nineteenth edition. Their captain won the toss, an all-rounder who had joined them from a rival franchise opened the innings, and the man who had top-scored in the previous year's final made an unbeaten 75 to win Player of the Match. The victory made them only the third team to retain the IPL trophy and the first to win both the men's IPL and the Women's Premier League in one calendar year. Name the champion, the runner-up, the Player of the Match and the venue.
+
+**Answer:** 
+Royal Challengers Bengaluru; Gujarat Titans; Virat Kohli; Narendra Modi Stadium, Ahmedabad.
+
+**Why:** 
+In the 2026 final on 31 May, Gujarat Titans made 155/8, with Washington Sundar's 50 the only half-century. RCB reached 161/5 in 18 overs; Kohli's 75 not out off 42 balls and a 62-run opening stand with Venkatesh Iyer sealed a five-wicket win. It was RCB's second title and Kohli's second final Player of the Match award.
+
+**Additional fact check:** 
+Both finalists had won their maiden IPL title at this same venue — RCB in 2025 and Gujarat in 2022. The officials were all Indian, a first for an IPL final.
+
+**Accepted:** 
+royal challengers bengaluru
+gujarat titans
+virat kohli
+narendra modi stadium
+
+---
+
+### Q383. Level 4 — Franchise Histories: The Captain, the Coach and the Stand-In
+
+Across the two seasons that delivered a franchise its first two championships, one player wore the armband throughout, a former Zimbabwe captain turned English coach was in charge of the dressing room, and a wicketkeeper-batter led the side for one match in each campaign when the skipper was unavailable. The 2025 stand-in came against the 2016 champions, while the 2026 stand-in came against the team that had finished as runners-up the previous year. Identify the captain, the head coach and the stand-in.
+
+**Answer:** 
+- Captain: Rajat Patidar
+- Head coach: Andy Flower
+- Stand-in captain: Jitesh Sharma
+
+**Why:** 
+Patidar was appointed RCB captain for 2025 and led the side to both titles. Andy Flower took over as head coach in 2024 and remained in charge through 2026. Jitesh Sharma captained against Sunrisers Hyderabad in 2025 and against Punjab Kings in 2026 whenever Patidar was unavailable.
+
+**Additional fact check:** 
+Dinesh Karthik, an RCB wicketkeeper-batter until 2024, joined the support staff as batting coach in 2025 — so the club had two former keepers in its set-up during the title years.
+
+---
+
+### Q384. Level 2 — Rebranding Histories: Two Letters and a New Crest
+
+Founded in 2008 as one of the league's eight original city franchises, this side was bought by a flamboyant Indian businessman for US$111.6 million, marginally less than the bid for the Mumbai franchise. Sixteen years later, the club altered the English rendering of its home city's name, unveiled a fresh crest and dropped the old spelling from its official identity. The change came just before the side ended its long trophy drought. What were the old and new names, and in which season did the renaming take effect?
+
+**Answer:** 
+Royal Challengers Bangalore became Royal Challengers Bengaluru, with the change and new logo taking effect in 2024.
+
+**Why:** 
+Vijay Mallya bought the Bangalore franchise in January 2008 for $111.6 million. The official name was changed from Bangalore to Bengaluru ahead of the 2024 season, accompanied by a redesigned crest that retained the lion and crown.
+
+**Additional fact check:** 
+Rahul Dravid was the franchise's designated icon player in 2008, paid 15 per cent more than its highest auction purchase.
+
+**Accepted:** 
+royal challengers bangalore
+royal challengers bengaluru
+2024
+
+---
+
+### Q385. Level 3 — Ownership Histories: The Record Billion-Dollar Handover (Multi-Part)
+
+After nearly two decades under a spirits conglomerate, the two-time champions were sold in 2026 for a sum that set a new benchmark for any IPL franchise. The buyers were a three-way consortium combining an Indian textiles-to-telecom giant, a media house and an American private-equity major. The previous owner had taken control when a British drinks multinational gained a controlling stake in the Indian company in 2013 and assumed full management after the founder's resignation in 2016. Name the three consortium members and the outgoing corporate owner.
+
+**Answer:** 
+- Consortium member 1: Aditya Birla Group
+- Consortium member 2: The Times Group
+- Consortium member 3: Blackstone
+- Previous owner: United Spirits (controlled by Diageo)
+
+**Why:** 
+RCB was acquired in 2026 for a record $1.78 billion by Aditya Birla Group, The Times Group and Blackstone. That closed the Diageo era, which began with its 2013 controlling stake in United Spirits and full control after Vijay Mallya stepped down as chairman in February 2016.
+
+**Additional fact check:** 
+Separately, in 2023 the franchise had paid ₹901 crore for its Women's Premier League team, expanding the brand before the record men's-team sale.
+
+---
+
+### Q386. Level 3 — Retention Histories: The Three-Player Core That Finally Delivered
+
+Ahead of the 2025 mega auction, franchises could protect up to six players, yet the eventual champions kept only three: a record-breaking Indian batter at ₹21 crore, a Madhya Pradesh middle-order batsman at ₹11 crore and a young left-arm seamer at ₹5 crore. Those three formed the spine of a squad that ended an eighteen-year wait. Identify the franchise and its three retained players.
+
+**Answer:** 
+Royal Challengers Bengaluru — Virat Kohli (₹21 crore), Rajat Patidar (₹11 crore) and Yash Dayal (₹5 crore).
+
+**Why:** 
+RCB's lean retention list left a large purse for the Jeddah auction, where the club bought 19 more players to assemble a 22-man squad. Patidar, one of the three retainees, was appointed captain and led the side to the title.
+
+**Additional fact check:** 
+Kohli's ₹21 crore was the highest retention figure at RCB, while the other two remainders cost a combined ₹16 crore — a fraction of the ₹120 crore auction purse.
+
+**Accepted:** 
+virat kohli
+rajat patidar
+yash dayal
+royal challengers bengaluru
+
+---
+
+### Q387. Level 4 — Championship Histories: Two Finals, Two Awards, Two Shirts
+
+An all-rounder played in two IPL finals separated by eight years and was named Player of the Match in both. The first came in a five-time champion's victory over a temporary Pune side; the second came while defending a total for a franchise making its fourth final appearance. In the later decider he returned figures of two for seventeen. Identify the player, his two franchises and the two final years.
+
+**Answer:** 
+Krunal Pandya — Mumbai Indians (2017) and Royal Challengers Bengaluru (2025).
+
+**Why:** 
+Krunal was Player of the Match in the 2017 final for Mumbai against Rising Pune Supergiant, and again in the 2025 final for Bengaluru against Punjab, where his 2/17 restricted the chase to 184/7.
+
+**Additional fact check:** 
+No other player has won Player of the Match in two different IPL finals. His brother Hardik was simultaneously Mumbai's captain in 2025, meaning the two Pandya brothers were on opposite sides of the award record.
+
+**Accepted:** 
+krunal pandya
+mumbai indians
+royal challengers bengaluru
+2017 and 2025
+
+---
+
+### Q388. Level 3 — Franchise Histories: The Wooden Spoon After Five Rings
+
+A five-time champion from Chennai slipped to the bottom of the table in the eighteenth edition with four wins and eight points, finishing last on net run rate behind another struggling side. Its captain withdrew after only five matches, handing the armband back to the legendary wicketkeeper who had led the club to all five titles, while the New Zealand coach remained in charge throughout. Name the franchise, its coach, the captain who stepped away and his replacement.
+
+**Answer:** 
+Chennai Super Kings; Stephen Fleming; Ruturaj Gaikwad; MS Dhoni.
+
+**Why:** 
+Gaikwad withdrew from the 2025 season after five games, and Dhoni, retained for ₹4 crore, took over for the remainder. Fleming continued as head coach. CSK finished tenth with a net run rate of −0.647, below Rajasthan Royals' −0.549, despite both sides ending on eight points.
+
+**Additional fact check:** 
+The finish was a sharp fall from 2023, when the same side lifted the trophy, and 2024, when they placed fifth. It was their first league-stage bottom finish in over a decade.
+
+**Accepted:** 
+chennai super kings
+stephen fleming
+ruturaj gaikwad
+ms dhoni
+
+---
+
+### Q389. Level 3 — Auction Histories: The Twin Fourteen-Crore Uncapped Buys
+
+At the Abu Dhabi auction held ahead of the nineteenth edition, a franchise coming off a last-place finish made headlines by spending ₹14.20 crore apiece on two uncapped Indian players — a joint record for an uncapped cricketer in IPL auction history. One was a Uttar Pradesh all-rounder, the other a wicketkeeper-batter from Rajasthan. Identify the buying franchise and the two players.
+
+**Answer:** 
+Chennai Super Kings bought Prashant Veer and Kartik Sharma, each for ₹14.20 crore.
+
+**Why:** 
+The 16 December 2025 auction saw CSK invest heavily in youth during their rebuild, with Veer and Kartik Sharma sharing the distinction of being the joint-most expensive uncapped players ever sold at an IPL auction.
+
+**Additional fact check:** 
+The previous high for an uncapped player was Pawan Negi's ₹8.5 crore at the 2016 auction; the CSK pair's price was nearly ₹6 crore higher.
+
+**Accepted:** 
+chennai super kings
+prashant veer
+kartik sharma
+14.20 crore
+
+---
+
+### Q390. Level 4 — Transfer Histories: The Five-Player Chennai–Jaipur Exchange (Multi-Part)
+
+In a pre-auction trade window that closed just two days before retention lists were due, two founding franchises reshaped their wicketkeeping and all-rounder stocks. A Kerala wicketkeeper-batter left Jaipur for Chennai for ₹18 crore, while a left-arm spinning all-rounder valued at ₹14 crore and an England all-rounder valued at ₹2.4 crore moved in the opposite direction. Name the three players and their destinations.
+
+**Answer:** 
+- To Chennai: Sanju Samson
+- To Jaipur: Ravindra Jadeja
+- To Jaipur: Sam Curran
+
+**Why:** 
+The 13 November 2025 trades sent Samson from Rajasthan Royals to Chennai Super Kings, with Jadeja and Curran travelling from Chennai to Rajasthan. It was among the biggest single-window reshuffles in league history, completed ahead of the 15 November retention deadline.
+
+**Additional fact check:** 
+Samson had been Rajasthan's leading run-scorer and captain; Curran had been part of Chennai's 2023 title squad, making both moves emotionally charged for supporters of the two clubs.
+
+---
+
+### Q391. Level 4 — Retention Histories: The Four-Crore Captain Kept Twice
+
+A wicketkeeper who led his side to five IPL titles was retained for a modest ₹4 crore in two successive retention cycles, even after formally handing the armband to a younger top-order batsman. That younger leader then withdrew mid-season in 2025, prompting the veteran to resume charge for the rest of the campaign. Identify the wicketkeeper, his franchise, the retention amount and the younger captain.
+
+**Answer:** 
+MS Dhoni; Chennai Super Kings; ₹4 crore; Ruturaj Gaikwad.
+
+**Why:** 
+CSK listed Dhoni at ₹4 crore before both the 2025 and 2026 seasons. Gaikwad was captain from 2024, but withdrew after five matches in 2025 and Dhoni resumed leadership for the remainder of that campaign.
+
+**Additional fact check:** 
+Dhoni's ₹4 crore was the smallest of the marquee retentions at CSK, dwarfed by Gaikwad's ₹18 crore and Jadeja's ₹18 crore before the 2025 mega auction.
+
+**Accepted:** 
+ms dhoni
+chennai super kings
+4 crore
+ruturaj gaikwad
+
+---
+
+### Q392. Level 2 — Franchise Histories: The 2026 Yellow Rebuild
+
+After finishing bottom in 2025, a southern franchise rebuilt around a new wicketkeeping signing, an Afghan left-arm spinner and a South African power-hitter, while restoring its younger captain and retaining its legendary finisher at ₹4 crore. The same coach who had won five titles with the club stayed on. Name the franchise, its 2026 captain and coach, and the wicketkeeper acquired by trade.
+
+**Answer:** 
+Chennai Super Kings; captain Ruturaj Gaikwad; coach Stephen Fleming; traded wicketkeeper Sanju Samson.
+
+**Why:** 
+CSK's 2026 retention list included Samson (₹18 crore), Shivam Dube (₹12 crore), Noor Ahmad (₹10 crore), Dewald Brevis (₹2.2 crore) and MS Dhoni (₹4 crore), giving Fleming a substantially rebuilt squad after the 2025 wooden spoon.
+
+**Additional fact check:** 
+The retention list ran to sixteen named players, showing that the 2026 event was a mini-auction rather than a full reset of the squad.
+
+**Accepted:** 
+chennai super kings
+ruturaj gaikwad
+stephen fleming
+sanju samson
+
+---
+
+### Q393. Level 3 — Franchise Histories: Three Farewells Before Abu Dhabi
+
+In the run-up to the 2026 auction, three veteran IPL campaigners announced their retirements within a span of about three months: an Indian off-spinner who had just played for Chennai, a Caribbean all-rounder who had won two titles with Kolkata, and a Haryana fast bowler whose last franchise was Delhi. Name the three cricketers.
+
+**Answer:** 
+Ravichandran Ashwin, Andre Russell and Mohit Sharma.
+
+**Why:** 
+Ashwin retired on 27 August 2025, Russell on 30 November 2025 and Mohit Sharma on 3 December 2025. All three had been associated with franchises that were among the biggest names in the league, and their exits reshaped squad planning before the Abu Dhabi auction.
+
+**Additional fact check:** 
+Russell's retirement ended a nine-season association with Kolkata Knight Riders; Ashwin's came after a final stint with Chennai Super Kings, the franchise where he had won the 2023 title.
+
+**Accepted:** 
+ravichandran ashwin
+andre russell
+mohit sharma
+
+---
+
+### Q394. Level 3 — Championship Histories: Punjab's First Final in Eleven Seasons
+
+A northern franchise that had reached only one previous final, back in 2014, topped the 2025 league table on nineteen points and a superior net run rate, only to lose its Qualifier and then beat the same opponent that had eliminated it in a previous campaign to reach the decider. It fell short by six runs against a side ending an eighteen-year drought. Name the finalist, the two playoff opponents it faced and the margin of the final defeat.
+
+**Answer:** 
+Punjab Kings; they lost Qualifier 1 to Royal Challengers Bengaluru, beat Mumbai Indians in Qualifier 2, and lost the final by six runs to Royal Challengers Bengaluru.
+
+**Why:** 
+Punjab finished first on 19 points (NRR 0.372), ahead of RCB on 0.301. After losing Qualifier 1 at Mullanpur, they defeated Mumbai by four wickets in Qualifier 2 and faced RCB again in the final at Ahmedabad, where Shashank Singh's 61 not out was not enough.
+
+**Additional fact check:** 
+It was Punjab's second final overall and their first since the 2014 loss to Kolkata Knight Riders — an eleven-season gap under two different franchise names.
+
+**Accepted:** 
+punjab kings
+royal challengers bengaluru
+mumbai indians
+6 runs
+
+---
+
+### Q395. Level 3 — Auction Histories: The Twenty-Six-Point-Seventy-Five Crore Captain from Jeddah
+
+The opening marquee set at the 2025 mega auction in Saudi Arabia featured a former Delhi and Kolkata captain who had just been released by the defending champions. He was bought by a franchise that had not qualified for the playoffs since 2014, for a sum that was eclipsed later the very same afternoon by another Delhi wicketkeeper. Name the batsman, his new franchise and the price he fetched.
+
+**Answer:** 
+Shreyas Iyer; Punjab Kings; ₹26.75 crore.
+
+**Why:** 
+Iyer, Lot 2 in the marquee set, was purchased by Punjab for ₹26.75 crore — then the second-highest price in IPL history. He repaid the faith by leading PBKS to the top of the 2025 table and their second final.
+
+**Additional fact check:** 
+Rishabh Pant's ₹27 crore bid later that day beat Iyer's mark by just ₹25 lakh, making the two the only players above ₹26 crore at that auction.
+
+**Accepted:** 
+shreyas iyer
+punjab kings
+26.75 crore
+jeddah
+
+---
+
+### Q396. Level 4 — Franchise Histories: One Captain, Three Finals, Three Shirts (Multi-Part)
+
+One Indian batsman holds a unique leadership record: he has guided three different franchises to IPL finals in three different calendar years. His first final ended in defeat in Dubai, the second brought a trophy at Chennai, and the third was a six-run loss at Ahmedabad. Identify the captain and each of the three franchises with its year.
+
+**Answer:** 
+- Captain: Shreyas Iyer
+- 2020 finalist: Delhi Capitals
+- 2024 finalist: Kolkata Knight Riders
+- 2025 finalist: Punjab Kings
+
+**Why:** 
+Iyer led Delhi to the 2020 final in Dubai, Kolkata to the 2024 title at Chepauk, and Punjab to the 2025 final at the Narendra Modi Stadium. No other captain has reached IPL finals with three different teams.
+
+**Additional fact check:** 
+With Kolkata in 2024 he became the first skipper to lead two different sides to a final; the 2025 campaign with Punjab extended that record to three.
+
+---
+
+### Q397. Level 3 — Franchise Histories: Mullanpur Becomes a Playoff Headquarters
+
+A stadium in New Chandigarh, opened as a secondary home for a Punjab franchise in 2024, was elevated in 2025 when it hosted both Qualifier 1 and the Eliminator. It retained that postseason role in 2026, staging the Eliminator and Qualifier 2 while the higher qualifier moved to the hills. Identify the venue and the franchise whose playoffs it hosted in both seasons.
+
+**Answer:** 
+Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur; Punjab Kings.
+
+**Why:** 
+Mullanpur hosted the 2025 Qualifier 1 (Punjab v RCB) and Eliminator (Gujarat v Mumbai) on 29–30 May, then the 2026 Eliminator and Qualifier 2 on 27–29 May. The venue is about 15 km from Mohali's traditional PCA ground.
+
+**Additional fact check:** 
+In 2026, Qualifier 1 was staged at the HPCA Stadium in Dharamshala, leaving Mullanpur with the two knockout matches that decide the second finalist.
+
+**Accepted:** 
+mullanpur
+maharaja yadavindra singh stadium
+punjab kings
+
+---
+
+### Q398. Level 2 — Auction Histories: The Lightest Shopping List in Abu Dhabi
+
+At the 2026 mini-auction, one franchise used just four of the available picks — the fewest of all ten teams — while another filled its squad with thirteen selections, the most in the room. The contrast was almost the exact reverse of the previous mega auction, where the same low-spending side had made the highest number of buys. Name the franchise with four picks and the one with thirteen.
+
+**Answer:** 
+Punjab Kings made four selections; Kolkata Knight Riders made thirteen.
+
+**Why:** 
+The 16 December 2025 auction in Abu Dhabi saw only 77 players sold across eleven rounds. Punjab, having retained a large core after their 2025 final run, added just four names, while Kolkata rebuilt aggressively with thirteen picks.
+
+**Additional fact check:** 
+At the 2025 Jeddah mega auction, Punjab had made the most selections (23) and Rajasthan the fewest (14) — a complete reversal of the 2026 pattern.
+
+**Accepted:** 
+punjab kings
+4 selections
+kolkata knight riders
+13 selections
+
+---
+
+### Q399. Level 3 — Championship Histories: The Titans' Second Runner-Up Finish
+
+A Gujarat-based franchise finished the 2026 league stage on eighteen points and the second-best net run rate, beat the fourth-placed side from Jaipur in Qualifier 2, and then lost the final by five wickets in Ahmedabad. Its South African pace spearhead claimed 29 wickets to win the Purple Cap, while its captain and former Indian fast bowler coach remained in place from the previous season. Name the franchise, the champion that beat it, the final margin and the Purple Cap winner.
+
+**Answer:** 
+Gujarat Titans; Royal Challengers Bengaluru; five wickets; Kagiso Rabada.
+
+**Why:** 
+Gujarat finished second on 18 points (NRR 0.695) behind RCB on 0.783, beat Rajasthan Royals in Qualifier 2, and made 155/8 in the final before RCB chased it down. Rabada's 29 wickets led the tournament.
+
+**Additional fact check:** 
+Shubman Gill captained the side and Ashish Nehra coached it in both 2025 and 2026 — the same leadership pairing that won the franchise's debut title in 2022.
+
+**Accepted:** 
+gujarat titans
+royal challengers bengaluru
+5 wickets
+kagiso rabada
+
+---
+
+### Q400. Level 3 — Franchise Histories: The 2025 Eliminator Heartbreak in Ahmedabad
+
+A team that finished third on eighteen points in 2025 was knocked out on the same ground that later hosted the final, losing to a side batting second that put up 228/5. The defeated team had won six of its last seven league games to secure a playoff berth, and its captain had taken over the armband in 2024 after a high-profile all-rounder was traded away. Identify the two franchises and the venue.
+
+**Answer:** 
+Gujarat Titans were eliminated by Mumbai Indians at Narendra Modi Stadium, Ahmedabad.
+
+**Why:** 
+In the 2025 Eliminator on 1 June, Mumbai chased Gujarat's 208/6 with 228/5, thanks to a late assault, and advanced to Qualifier 2. Mumbai then lost to Punjab Kings, while Gujarat's season ended in Ahmedabad.
+
+**Additional fact check:** 
+Gujarat had beaten Mumbai earlier in the league stage, making the Eliminator reversal a notable mid-season swing. Shubman Gill was in his second season as captain.
+
+**Accepted:** 
+gujarat titans
+mumbai indians
+narendra modi stadium
+228/5
+
+---
+
+### Q401. Level 4 — Auction Histories: The Fifteen-Point-Seventy-Five Crore Keeper from Jeddah
+
+The very first lot of the 2025 marquee auction was an England wicketkeeper-batter who had spent the previous season with a franchise he had helped to two consecutive finals. He was bought for ₹15.75 crore by a team that had finished eighth in 2024 and would go on to claim the Orange Cap through another retained batsman. Name the player, his new franchise and the auction venue.
+
+**Answer:** 
+Jos Buttler; Gujarat Titans; Jeddah, Saudi Arabia.
+
+**Why:** 
+Buttler, Lot 1 of the marquee set with a base price of ₹2 crore, was sold to Gujarat for ₹15.75 crore — the highest price paid for a wicketkeeper at that auction. He had previously been Rajasthan Royals' leading run-scorer.
+
+**Additional fact check:** 
+Gujarat's retained Sai Sudharsan won the 2025 Orange Cap with 759 runs, meaning the franchise's marquee auction buy and its home-grown retention both delivered at the top of the charts.
+
+**Accepted:** 
+jos buttler
+gujarat titans
+15.75 crore
+jeddah
+
+---
+
+### Q402. Level 3 — Retention Histories: The Eighteen-Crore Afghan and the Sixteen-Point-Five Crore Captain
+
+Before the 2025 mega auction, one franchise protected an Afghan mystery leg-spinner and its young captain at the top two retention slots, then added a Tamil Nadu left-hander who would win that season's Orange Cap. All three were retained at a combined price well under ₹45 crore, leaving room for a heavy auction spend. Name the franchise and the three retained players.
+
+**Answer:** 
+Gujarat Titans — Rashid Khan (₹18 crore), Shubman Gill (₹16.5 crore) and Sai Sudharsan (₹8.5 crore).
+
+**Why:** 
+Gujarat used five retention slots in total, with Rahul Tewatia and Shahrukh Khan at ₹4 crore each. Rashid and Gill were the two costliest protections, and Sudharsan's ₹8.5 crore proved a bargain after his 759-run season.
+
+**Additional fact check:** 
+Gill was appointed captain in 2024 after Hardik Pandya's trade back to Mumbai, and he has led Gujarat in every season since, including the 2026 runners-up campaign.
+
+**Accepted:** 
+gujarat titans
+rashid khan
+shubman gill
+sai sudharsan
+
+---
+
+### Q403. Level 3 — Championship Histories: Three Finals in Five Seasons (Multi-Part)
+
+A five-year-old franchise reached its third IPL final in 2026, having won the first of them in its debut season and lost the second off the final ball of a rain-affected reserve-day decider. The 2026 loss was by five wickets to a side chasing a modest total. Name the franchise, the year of its title, the year of its first runner-up finish and the opponent in its most recent final.
+
+**Answer:** 
+- Franchise: Gujarat Titans
+- Title year: 2022
+- First runners-up year: 2023
+- 2026 final opponent: Royal Challengers Bengaluru
+
+**Why:** 
+Gujarat beat Rajasthan Royals in the 2022 final, lost to Chennai Super Kings in the 2023 reserve-day thriller, and lost to RCB in 2026. All three finals were played at the Narendra Modi Stadium.
+
+**Additional fact check:** 
+Gujarat is one of only two franchises to win the title in its debut season, the other being Rajasthan Royals in 2008.
+
+---
+
+### Q404. Level 4 — Franchise Histories: Mumbai's Captaincy Carousel (Multi-Part)
+
+A five-time champion franchise replaced its long-serving captain in 2024 with an all-rounder returning from a two-season loan spell as a different team's leader. That all-rounder missed the first match of 2025 through suspension, and in 2026 two different deputies led the side in his absence — one a specialist top-order batter, the other the spearhead of the pace attack. Identify the displaced captain, the 2024 replacement and the various stand-ins.
+
+**Answer:** 
+- Displaced captain: Rohit Sharma
+- 2024 replacement: Hardik Pandya
+- 2025 stand-in: Suryakumar Yadav
+- 2026 stand-ins: Suryakumar Yadav, Jasprit Bumrah
+
+**Why:** 
+Hardik Pandya was traded back from Gujarat to Mumbai in November 2023 and named captain for 2024. He missed the 2025 opener against Chennai because of a one-match slow-over-rate ban from 2024, so Suryakumar led that game. In 2026, Suryakumar captained against Lucknow and Bengaluru, and Bumrah against Punjab when both senior leaders were unavailable.
+
+**Additional fact check:** 
+Mahela Jayawardene remained head coach throughout the transition, giving Mumbai continuity in the dugout despite the changing armband.
+
+---
+
+### Q405. Level 3 — Retention Histories: The Twenty-One-Crore West Indian Before the Purse Crunch
+
+Ahead of the 2025 mega auction, one franchise set aside ₹21 crore for a Trinidadian wicketkeeper-batter — its single largest deduction — while also protecting two all-rounders and a former captain at roughly ₹16 crore apiece. The move was surprising because the player had captained a different team for two seasons. Identify the wicketkeeper and his new franchise.
+
+**Answer:** 
+Nicholas Pooran; Mumbai Indians.
+
+**Why:** 
+Mumbai retained Pooran at ₹21 crore, the top slot in their five-player list, alongside Jasprit Bumrah (₹18 crore), Suryakumar Yadav and Hardik Pandya (₹16.35 crore each) and Rohit Sharma (₹16.3 crore). Pooran had previously led Lucknow Super Giants.
+
+**Additional fact check:** 
+Mumbai entered the Jeddah auction with the highest profile retained core but still had to rebuild its pace-bowling and middle-order depth through the auction room.
+
+**Accepted:** 
+nicholas pooran
+mumbai indians
+21 crore
+
+---
+
+### Q406. Level 3 — Trade Histories: Mumbai's Three-Player Influx (Multi-Part)
+
+In the November 2025 trade window, a Mumbai franchise added a seam-bowling all-rounder from Lucknow, a West Indian power-hitter from Ahmedabad and a leg-spinner from Kolkata, while sending a young left-arm seamer — the son of a famous batsman — to Lucknow. Name the three incoming players, their former teams and the outgoing player.
+
+**Answer:** 
+- From Lucknow: Shardul Thakur
+- From Ahmedabad: Sherfane Rutherford
+- From Kolkata: Mayank Markande
+- To Lucknow: Arjun Tendulkar
+
+**Why:** 
+Shardul Thakur moved for ₹2 crore, Rutherford for ₹2.6 crore and Markande for ₹30 lakh, while Arjun Tendulkar moved the other way for ₹30 lakh. All deals were completed on 13 November 2025, ahead of the retention deadline.
+
+**Additional fact check:** 
+Rutherford had been part of Gujarat's 2025 squad, while Shardul had played for Mumbai earlier in his career, making the move a familiar homecoming.
+
+---
+
+### Q407. Level 3 — Franchise Histories: The Opener Captained Under a Ban Shadow
+
+The 2025 season-opener for a five-time champion side was led not by its appointed captain but by its Mumbai-born batting star, because the skipper was serving a one-match suspension carried over from the previous season's final league game. The ban was for a slow over-rate, and the opposition that day was the team that would finish bottom of the table. Name the stand-in, the suspended captain, the franchise and the opponent.
+
+**Answer:** 
+Suryakumar Yadav; Hardik Pandya; Mumbai Indians; Chennai Super Kings.
+
+**Why:** 
+Hardik Pandya was banned for one match after Mumbai's slow over-rate in their last 2024 league fixture, so Suryakumar captained the 2025 opener against Chennai. Hardik returned for the remainder of the campaign.
+
+**Additional fact check:** 
+This was Suryakumar's first IPL captaincy assignment in a competitive match for Mumbai, though he would stand in again twice in 2026.
+
+**Accepted:** 
+suryakumar yadav
+hardik pandya
+mumbai indians
+chennai super kings
+
+---
+
+### Q408. Level 4 — Franchise Histories: The 2008 Bid That Set the Benchmark
+
+At the inaugural franchise auction in January 2008, an Indian conglomerate paid US$111.9 million for the rights to a Mumbai team, edging out the US$111.6 million bid for a Bengaluru franchise by a slender margin. A third bidder secured the Jaipur franchise for just US$67 million — the cheapest entry in the league — and promptly won the first tournament. Name the Mumbai owner, the amount and the difference from the Bangalore price.
+
+**Answer:** 
+Reliance Industries; US$111.9 million; US$0.3 million more than Vijay Mallya's US$111.6 million for Bangalore.
+
+**Why:** 
+Reliance's bid was the highest of the eight founding franchises. Mumbai went on to win five IPL titles, the most by any club, while the $67 million Jaipur franchise — Emerging Media's Rajasthan Royals — won the inaugural season under Shane Warne.
+
+**Additional fact check:** 
+The $0.3 million gap between the top two bids works out to less than three-hundredths of the total outlay for the two franchises, yet it purchased the league's most successful owners.
+
+**Accepted:** 
+reliance industries
+111.9 million
+0.3 million
+mumbai indians
+
+---
+
+### Q409. Level 3 — Retention Histories: Bumrah Tops the 2026 Mumbai List
+
+For the 2026 mini-auction, a five-time champion franchise retained a quartet that included a speed merchant at ₹18 crore, two all-rounders at ₹16.35 crore each and a former long-serving captain at ₹16.3 crore. Those four alone consumed more than half the ₹125 crore auction purse, leaving little room for marquee additions. Name the franchise, the ₹18 crore player and the former captain retained at ₹16.3 crore.
+
+**Answer:** 
+Mumbai Indians; Jasprit Bumrah (₹18 crore); Rohit Sharma (₹16.3 crore).
+
+**Why:** 
+Mumbai's 2026 retention list was headed by Bumrah, with Suryakumar Yadav and Hardik Pandya at ₹16.35 crore each and Rohit at ₹16.3 crore. The four combined cost exactly ₹67 crore of the ₹125 crore purse.
+
+**Additional fact check:** 
+Despite retaining such an expensive core, Mumbai used only the mini-auction and trades — including Shardul Thakur and Sherfane Rutherford — to add depth rather than marquee stars.
+
+**Accepted:** 
+jasprit bumrah
+rohit sharma
+mumbai indians
+67 crore
+
+---
+
+### Q410. Level 3 — Award: Fair Play in 2026
+
+The IPL's team fair play award is decided across the whole season and carries ₹10 lakh. In 2026 it went to a franchise that had finished fifth in the league table with 15 points, one point behind the fourth-placed side, and had been runners-up the previous year. Their head coach was a former Australian captain. Identify the franchise.
+
+**Answer:** 
+Punjab Kings.
+
+**Why:** 
+The 2026 end-of-season awards list Punjab Kings as the fair play award winners. Punjab ended the league stage fifth with seven wins from fourteen, one point behind Rajasthan Royals in fourth. Ricky Ponting, a former Australia captain, was their head coach, and Shreyas Iyer led the side.
+
+**Additional fact check:** 
+Punjab had been runners-up in 2025, their first final since 2014, but in 2026 they missed the playoffs. Fair play is a team award; the individual awards in the same ceremony were worth ₹10 lakh each.
+
+**Accepted:** 
+punjab kings
+pbks
+
+---
+
+### Q411. Level 3 — Franchise Histories: The Coach Who Replaced a Champion Mentor
+
+A Kolkata franchise won the 2024 title under a coach who had joined from Mumbai, with a former captain serving as mentor. The coach was retained for the 2025 campaign, but a former Indian all-rounder took over the dugout for 2026 while the same batsman continued as captain in both years. Name the franchise, the 2024–25 coach, the 2026 coach and the captain.
+
+**Answer:** 
+Kolkata Knight Riders; Chandrakant Pandit (2024–25); Abhishek Nayar (2026); Ajinkya Rahane.
+
+**Why:** 
+Chandrakant Pandit guided KKR to the 2024 trophy and stayed for 2025. Abhishek Nayar replaced him ahead of 2026, with Ajinkya Rahane continuing as captain after taking over from Shreyas Iyer.
+
+**Additional fact check:** 
+Gautam Gambhir was the 2024 mentor, not the head coach — a distinction often blurred when discussing that title win.
+
+**Accepted:** 
+kolkata knight riders
+chandrakant pandit
+abhishek nayar
+ajinkya rahane
+
+---
+
+### Q412. Level 4 — Auction Histories: The Thirteen-Pick Auction Haul
+
+At the 2026 Abu Dhabi auction, one franchise used the maximum number of selections available to any team, buying thirteen players across eleven rounds. Another franchise, by contrast, bought just four. Identify the big spender and the team with the smallest haul.
+
+**Answer:** 
+Kolkata Knight Riders made thirteen selections; Punjab Kings made four.
+
+**Why:** 
+Kolkata's thirteen buys led all ten franchises at the 16 December 2025 auction, where 77 players were sold in total. Punjab's four picks were the fewest, reflecting a settled core after their 2025 final appearance.
+
+**Additional fact check:** 
+At the 2025 Jeddah mega auction, the same two franchises swapped roles: Punjab made the most purchases (23) and Kolkata bought fifteen.
+
+**Accepted:** 
+kolkata knight riders
+13 selections
+punjab kings
+4 selections
+
+---
+
+### Q413. Level 3 — Retention Histories: The Six-Player Maximum at Kolkata
+
+Before the 2025 mega auction, a defending champion used all six permitted retention slots, keeping a West Indian all-rounder and a young Indian fast bowler at the bottom of the list while protecting three other players at twelve crore or more. Name the two players at the lower end of that six-man list and their franchise.
+
+**Answer:** 
+Andre Russell and Harshit Rana; Kolkata Knight Riders.
+
+**Why:** 
+Kolkata retained Rinku Singh (₹13 crore), Varun Chakravarthy, Sunil Narine and Andre Russell (₹12 crore each), plus Ramandeep Singh and Harshit Rana (₹4 crore each) — the full quota of six.
+
+**Additional fact check:** 
+Russell announced his IPL retirement in November 2025, so only five of the six retentions were available to the franchise for 2026.
+
+**Accepted:** 
+andre russell
+harshit rana
+kolkata knight riders
+
+---
+
+### Q414. Level 3 — Auction Histories: Jeddah by the Numbers (Multi-Part)
+
+The sixth mega auction in league history was staged in a new country over two afternoon sessions in November 2024. More than fifteen hundred players registered, under six hundred were shortlisted, and just over one hundred and eighty were sold across eighteen rounds. Name the host city, the exact dates, the franchise purse and the number of players sold.
+
+**Answer:** 
+- Host city: Jeddah
+- Dates: 24–25 November 2024
+- Purse per franchise: ₹120 crore
+- Players sold: 182
+
+**Why:** 
+The 2025 auction was held in Jeddah, Saudi Arabia, with a record ₹120 crore purse for each of the ten teams. Of 1,574 registrations, 574 were shortlisted and 182 were sold in eighteen rounds.
+
+**Additional fact check:** 
+It was the first IPL auction held in Saudi Arabia and the first mega auction since 2022.
+
+---
+
+### Q415. Level 3 — Auction Histories: Two Records Set in One Afternoon
+
+In the marquee set at Jeddah, a Delhi wicketkeeper-batter who had led his franchise for six seasons was bought by Lucknow for ₹27 crore, overtaking a Mumbai-born batsman who had been sold to Punjab for ₹26.75 crore earlier that same day. The previous overall record had been set the previous winter when Kolkata paid ₹24.75 crore for an Australian left-arm quick. Name the two Indian record-breakers in the order their bids fell.
+
+**Answer:** 
+Shreyas Iyer (₹26.75 crore, Punjab Kings) first, then Rishabh Pant (₹27 crore, Lucknow Super Giants).
+
+**Why:** 
+Iyer's ₹26.75 crore was the first record of the day, but Pant's ₹27 crore bid later in the marquee round surpassed it by ₹25 lakh. Both prices dwarfed the previous high of ₹24.75 crore for Mitchell Starc in 2024.
+
+**Additional fact check:** 
+Pant had never been bought for more than ₹16 crore before 2025; the ₹27 crore tag made him the first Indian wicketkeeper to top the IPL price charts.
+
+**Accepted:** 
+shreyas iyer
+rishabh pant
+27 crore
+26.75 crore
+
+---
+
+### Q416. Level 3 — Auction Histories: The Thirteen-Year-Old at One Point One Crore
+
+The youngest player ever sold at an IPL auction was a Bihar-born batter bought by Rajasthan for ₹1.1 crore at the 2025 mega auction, aged just thirteen. Twelve months later he won both the Orange Cap and the Most Valuable Player award with 776 runs, becoming the leading light of a new generation. Name the player and his franchise.
+
+**Answer:** 
+Vaibhav Sooryavanshi; Rajasthan Royals.
+
+**Why:** 
+Sooryavanshi was purchased at Jeddah in November 2024 and became the youngest player in auction history. In the 2026 season he scored 776 runs, took the Orange Cap and was named tournament MVP.
+
+**Additional fact check:** 
+His 2026 Orange Cap followed Sai Sudharsan's 759-run winning campaign in 2025 — both teenagers from the same state, and both products of the Rajasthan and Gujarat systems respectively.
+
+**Accepted:** 
+vaibhav sooryavanshi
+rajasthan royals
+1.1 crore
+13 years old
+
+---
+
+### Q417. Level 4 — Auction Histories: The Right-to-Match That Cost Eighteen Crore
+
+A Punjab franchise entered the 2025 auction with only two retained players, which entitled it to Right-to-Match cards. When its home-grown left-arm fast bowler came up in the first marquee set, the franchise used a card to reclaim him for ₹18 crore — far above his previous salary. Name the bowler, the franchise and the mechanism used.
+
+**Answer:** 
+Arshdeep Singh; Punjab Kings; Right-to-Match (RTM) card.
+
+**Why:** 
+Punjab had retained only Shashank Singh (₹5.5 crore) and Prabhsimran Singh (₹4 crore), leaving them with RTM options. They deployed one to bring back Arshdeep for ₹18 crore, making him the highest-paid bowler at the Jeddah auction.
+
+**Additional fact check:** 
+The RTM rule lets a franchise match the highest bid made by another team at the auction; it does not allow them to bid first, which distinguishes it from a simple retention.
+
+**Accepted:** 
+arshdeep singh
+punjab kings
+right to match
+18 crore
+
+---
+
+### Q418. Level 3 — Auction Histories: Abu Dhabi by the Numbers (Multi-Part)
+
+The mini-auction ahead of the 2026 season was held in the United Arab Emirates in mid-December 2025, with a purse slightly larger than the one used at the previous year's Saudi extravaganza. Fewer than four hundred players were shortlisted, only 156 were actually presented, and seventy-seven found buyers across eleven rounds. Name the host city, the exact date, the purse and the number sold.
+
+**Answer:** 
+- Host city: Abu Dhabi
+- Date: 16 December 2025
+- Purse per franchise: ₹125 crore
+- Players sold: 77
+
+**Why:** 
+The auction was held at Abu Dhabi with a ₹125 crore purse per team. Of 1,355 registrants, 369 were shortlisted and 156 featured; 77 were sold in eleven rounds while 79 went unsold.
+
+**Additional fact check:** 
+More players were left unsold (79) than sold (77), a striking contrast with the 2025 mega auction where 182 were sold.
+
+---
+
+### Q419. Level 4 — Auction Histories: The Unsold Roll at Abu Dhabi
+
+Among the seventy-nine names that failed to attract a bid at the 2026 auction were several former IPL regulars: an England wicketkeeper who had opened for two different franchises, a New Zealand left-hander who had scored a century in Chennai, and a New Zealand all-rounder who had once been bought for ₹14 crore. Name these three unsold players.
+
+**Answer:** 
+Jonny Bairstow, Devon Conway and Daryl Mitchell.
+
+**Why:** 
+Bairstow, Conway and Mitchell were all left unsold at the 16 December 2025 auction in Abu Dhabi. Their profile made their absence from any squad one of the talking points of the mini-auction.
+
+**Additional fact check:** 
+Jake Fraser-McGurk, Alzarri Joseph, Gus Atkinson, Deepak Hooda and Karn Sharma were also unsold — the latter having been part of a title-winning Kolkata side in 2024.
+
+**Accepted:** 
+jonny bairstow
+devon conway
+daryl mitchell
+
+---
+
+### Q420. Level 3 — Retention Histories: From Forty-Six to One Hundred Seventy-Three
+
+The 2025 mega auction saw just forty-six players protected by all ten franchises combined, while the following year's mini-auction was preceded by a retention list more than three times as long. The difference in scale came from a change in policy: the first event capped retentions at six per team, while the second removed the ceiling entirely. Give the two totals and the seasons they belong to.
+
+**Answer:** 
+46 retained before the 2025 season; 173 retained before the 2026 season.
+
+**Why:** 
+Ahead of the 2025 mega auction, each franchise could keep at most six players, producing a league-wide total of 46. For the 2026 mini-auction, any number of players could be retained, taking the total to 173.
+
+**Additional fact check:** 
+The 2026 rule allowed traded players to be retained as well, but specifically excluded cricketers signed as temporary replacements during the previous season.
+
+**Accepted:** 
+46 players
+173 players
+2025 season
+2026 season
+
+---
+
+### Q421. Level 4 — Retention Histories: The Five-Plus-Two Ceiling
+
+Before the sixth mega auction, the IPL governing council fixed a precise composition for the maximum retention list: a team could protect no more than six players, but no more than five of them could be capped, and at most two could be uncapped. Teams that did not use all six slots received a mechanism to reclaim players later. State the composition limits and the name of that mechanism.
+
+**Answer:** 
+Maximum six players, of whom at most five capped and at most two uncapped; teams retaining fewer received Right-to-Match (RTM) cards.
+
+**Why:** 
+The 2025 rules let franchises hold up to six names with a five-capped/two-uncapped split. Those that left slots unused were granted RTM cards, allowing them to match the highest bid for a former player during the auction.
+
+**Additional fact check:** 
+In 2026 the ceiling was removed, enabling 173 retentions league-wide — a complete reversal of the previous year's restrictive policy.
+
+**Accepted:** 
+six players maximum
+five capped
+two uncapped
+right to match
+
+---
+
+### Q422. Level 4 — Transfer Histories: The Replacement Who Could Not Be Kept
+
+When the 2025 season was halted in May and restarted later that month, several franchises signed short-term players to cover clashes with the international calendar, including West Indies tours and the World Test Championship final. A specific regulation declared that this class of signing would be unavailable for protection ahead of the following season's auction. Which category of player was barred from retention in 2026?
+
+**Answer:** 
+Temporary replacement players signed after the 2025 suspension and rescheduling.
+
+**Why:** 
+The IPL allowed temporary signings once play resumed on 17 May 2025, but stated explicitly that those players would not be eligible for retention at the 2026 auction.
+
+**Additional fact check:** 
+The restriction existed because the replacements were short-term contracts outside the normal registered squad, unlike players acquired through trade or the auction.
+
+**Accepted:** 
+temporary replacement players
+
+---
+
+### Q423. Level 4 — Auction Histories: The Uncapped Definition and the Match Fee (Multi-Part)
+
+The 2025 auction regulations contained two technical provisions: one defined when an Indian player who had played international cricket would still be treated as uncapped, and the other fixed a per-match payment for every member of the playing eleven plus the Impact Player. State both criteria and the fee.
+
+**Answer:** 
+- Criterion 1: No international starting XI appearance in the preceding five calendar years
+- Criterion 2: No current BCCI central contract
+- Match fee: ₹7.5 lakh per playing member, including the Impact Player
+
+**Why:** 
+Under the 2025 rules, a capped Indian cricketer was classed as uncapped if he had not been named in India's starting XI in Tests, ODIs or T20Is in the prior five calendar years, or did not hold a BCCI central contract. Every player in the matchday eleven, including the Impact Player, earned ₹7.5 lakh per game on top of their auctioned salary.
+
+**Additional fact check:** 
+The five-year look-back was designed to prevent veterans who had long since fallen out of the national side from occupying a capped slot in the auction matrix.
+
+---
+
+### Q424. Level 3 — Transfer Histories: Shami to Lucknow, Ferreira to Jaipur (Multi-Part)
+
+The 15 November 2025 trade window moved a veteran Indian fast bowler from Hyderabad to Lucknow for ₹10 crore and a South African wicketkeeper-batter from Delhi to Jaipur for ₹1 crore. Name the two players and the franchises they left and joined.
+
+**Answer:** 
+- To Lucknow: Mohammed Shami (from Sunrisers Hyderabad)
+- To Jaipur: Donovan Ferreira (from Delhi Capitals)
+
+**Why:** 
+Mohammed Shami moved for ₹10 crore, the larger of the two deals, while Donovan Ferreira went for ₹1 crore. Both trades were completed just before the retention deadline for the 2026 season.
+
+**Additional fact check:** 
+The same trade window also sent Nitish Rana from Jaipur back to Delhi for ₹4.2 crore, illustrating how active the pre-auction market had become.
+
+---
+
+### Q425. Level 3 — Transfer Histories: Nitish Rana's Return to Delhi
+
+A former Kolkata captain was traded in November 2025 from Rajasthan to Delhi for ₹4.2 crore, then retained by his new franchise at exactly the same price for the 2026 season. The move reunited him with a head coach who had previously worked with him at another franchise. Name the player, his old and new teams and the trade value.
+
+**Answer:** 
+Nitish Rana; Rajasthan Royals to Delhi Capitals; ₹4.2 crore.
+
+**Why:** 
+Rana was part of the cluster of trades announced on 13 November 2025 and was listed on Delhi's 2026 retention list at ₹4.2 crore, confirming the franchise's commitment to him.
+
+**Additional fact check:** 
+Rana had earlier captained Kolkata Knight Riders, making him one of several players in the 2026 trade cycle with prior leadership experience at a third franchise.
+
+**Accepted:** 
+nitish rana
+rajasthan royals
+delhi capitals
+4.2 crore
+
+---
+
+### Q426. Level 3 — Auction Histories: The Auctioneer's Return to the Podium
+
+The same professional auctioneer who had conducted the 2024 auction in Dubai was brought back to preside over the 2025 mega auction in Saudi Arabia. She returned again for the 2026 mini-auction, becoming the first woman to helm three consecutive IPL auctions. Name her and the two venues of her first two assignments in this sequence.
+
+**Answer:** 
+Mallika Sagar; Dubai (2024) and Jeddah (2025).
+
+**Why:** 
+Mallika Sagar oversaw the 2024 auction at Dubai's Coca-Cola Arena, then the two-day 2025 mega auction in Jeddah, and the 2026 auction in Abu Dhabi.
+
+**Additional fact check:** 
+The inaugural 2008 auction had been conducted by Richard Madley in New Delhi, making Sagar's run a departure from the league's early tradition.
+
+**Accepted:** 
+mallika sagar
+dubai
+jeddah
+abu dhabi
+
+---
+
+### Q427. Level 3 — Ownership Histories: The Cheapest Franchise Becomes a Unicorn
+
+The least expensive of the eight franchises sold in 2008 — bought by an emerging-media company for US$67 million — won the inaugural tournament that same year. Eighteen seasons later, in May 2026, it was sold to a consortium led by an Indian steel magnate and a vaccine businessman for US$1.65 billion, with the original owner retaining a small stake. Name the franchise, the two lead buyers and the sale price.
+
+**Answer:** 
+Rajasthan Royals; Lakshmi Mittal and Adar Poonawalla; US$1.65 billion.
+
+**Why:** 
+Emerging Media bought the Jaipur franchise for $67 million in 2008, the lowest of the eight bids, and Shane Warne led it to the first IPL title. In May 2026 a consortium gave Lakshmi Mittal 75 per cent and Adar Poonawalla 18 per cent, with Manoj Badale retaining 7 per cent.
+
+**Additional fact check:** 
+The $1.65 billion valuation was roughly 25 times the franchise's original 2008 purchase price — one of the largest appreciations in global sport.
+
+**Accepted:** 
+rajasthan royals
+lakshmi mittal
+adar poonawalla
+1.65 billion
+
+---
+
+### Q428. Level 4 — Ownership Histories: The Deal That Fell Through
+
+In March 2026, reports emerged that an American consortium featuring a billionaire investor, a retail heir and a prominent American sports family had agreed to buy a founding IPL franchise for US$1.63 billion. The transaction collapsed, and two months later a different consortium completed the purchase at a slightly higher price. Name the three members of the failed consortium and the franchise they hoped to buy.
+
+**Answer:** 
+Kal Somani, Rob Walton and the Hamp family; Rajasthan Royals.
+
+**Why:** 
+The $1.63 billion bid led by Kal Somani, with Rob Walton and the Hamp family, was reported in March 2026 but did not complete. In May 2026, the Lakshmi Mittal–Adar Poonawalla group bought Rajasthan Royals for $1.65 billion.
+
+**Additional fact check:** 
+Rob Walton is a member of the Walmart-owning family and had previously been involved in American sports ownership, making the proposed deal one of the most high-profile cross-continental approaches to an IPL franchise.
+
+**Accepted:** 
+kal somani
+rob walton
+hamp family
+rajasthan royals
+
+---
+
+### Q429. Level 4 — Award: The Dot-Ball Specialist's Repeat
+
+One bowler won the IPL's most-dot-balls award in consecutive seasons, and in both years he played for the same franchise. His side finished third in the first of those seasons and fourth in the second, and in each year a different teammate of his won the Purple Cap. Name the bowler and the franchise.
+
+**Answer:** 
+- Bowler: Mohammed Siraj
+- Franchise: Gujarat Titans
+
+**Why:** 
+The 2025 and 2026 awards tables both list Mohammed Siraj of Gujarat Titans as the winner of the most-dot-balls award. Gujarat finished third in 2025 and fourth in 2026, and Siraj was a key part of a bowling unit that also supplied the 2025 Purple Cap winner Prasidh Krishna and the 2026 Purple Cap winner Kagiso Rabada.
+
+**Additional fact check:** 
+Siraj's repeat is unusual because the award has often changed hands. The Purple Cap, by contrast, went to a different Gujarat bowler in each of the two seasons: Prasidh Krishna in 2025 and Rabada in 2026.
+
+**Accepted:** 
+mohammed siraj
+siraj
+
+---
+
+### Q430. Level 4 — Expansion Histories: Groups Seeded by Trophy Cabinets
+
+The 2026 league stage introduced a grouping principle that had not been used in the immediately preceding season: teams were allocated to two groups according to how many championships they had won. This placed the two five-time winners in opposite groups and reversed the 2025 pattern of playing group rivals twice and cross-group opponents once. What was the seeding criterion, and which two clubs were the five-time champions?
+
+**Answer:** 
+Seeding was by number of IPL titles won; the two five-time champions were Chennai Super Kings and Mumbai Indians.
+
+**Why:** 
+Chennai, with five titles, was placed in Group A and Mumbai, also with five, in Group B. In 2026 each side played its group opponents once and teams in the other group twice — the opposite of the 2025 scheduling formula.
+
+**Additional fact check:** 
+The seeding meant the two most decorated franchises could meet twice in the league stage, as happened when Mumbai faced Chennai twice in 2026.
+
+**Accepted:** 
+number of titles won
+chennai super kings
+mumbai indians
+
+---
+
+### Q431. Level 3 — Franchise Histories: The Fourth Final at the World's Largest Stadium
+
+The venue with the largest seating capacity in world cricket staged its fourth IPL decider in 2026. Three of its earlier finals came in consecutive even-numbered years at the start of the previous decade and in the middle of it, while the fourth was moved there after a suspension disrupted the original plan. Name the stadium and the three years of its previous finals.
+
+**Answer:** 
+Narendra Modi Stadium, Ahmedabad; previous finals in 2022, 2023 and 2025.
+
+**Why:** 
+The stadium hosted the 2022 and 2023 finals, then the rescheduled 2025 decider after the original Eden Gardens date was abandoned, and finally the 2026 decider — its fourth in five seasons.
+
+**Additional fact check:** 
+The 2025 final had been slated for Kolkata's Eden Gardens on 25 May before the league was suspended on 9 May and moved to Ahmedabad.
+
+**Accepted:** 
+narendra modi stadium
+2022
+2023
+2025
+
+---
+
+### Q432. Level 3 — Franchise Histories: Three New Secondary Homes, One Dropped (Multi-Part)
+
+The 2026 season reshuffled the map of secondary home venues: a central Indian city became the occasional home of the defending champions, an already established Punjab venue gained additional matches, and an Assam stadium continued to host a Rajasthan franchise. Meanwhile, a coastal Andhra city lost its status as Delhi's second home. Name the three secondary venues and the city that was dropped.
+
+**Answer:** 
+- RCB's new venue: Raipur
+- Punjab's secondary venue: Mullanpur
+- Rajasthan's secondary venue: Guwahati
+- Dropped venue: Visakhapatnam
+
+**Why:** 
+Raipur's Shaheed Veer Narayan Singh Stadium hosted two Bengaluru home games in 2026, Mullanpur and Guwahati continued as Punjab and Rajasthan outposts, and Visakhapatnam was removed from Delhi's itinerary.
+
+**Additional fact check:** 
+Raipur had earlier served as a secondary home for Delhi Daredevils until 2016, so the 2026 move returned the venue to the IPL after a long gap.
+
+---
+
+### Q433. Level 3 — Franchise Histories: The Nine-Hundred-Crore Women's Expansion
+
+In 2023 a Bengaluru franchise paid ₹901 crore for a team in the fledgling women's league, a sum that was then the highest bid for a Women's Premier League franchise. Three years later, the same organisation achieved a unique double: its men's and women's sides both won their respective titles in the same calendar year. Name the franchise, the fee, the year of the women's-team purchase and the women's competition.
+
+**Answer:** 
+Royal Challengers Bengaluru; ₹901 crore; 2023; Women's Premier League.
+
+**Why:** 
+RCB acquired its WPL franchise in the 2023 auction for ₹901 crore (about US$110 million). In 2026, after the men won the IPL, the women's side also lifted the WPL trophy, making RCB the first organisation to win both in one year.
+
+**Additional fact check:** 
+The men's team had won its first IPL title only in 2025, meaning the double came in the very season the men successfully defended that title.
+
+**Accepted:** 
+royal challengers bengaluru
+901 crore
+2023
+women's premier league
+
+---
+
+### Q434. Level 3 — Franchise Histories: Lucknow's Twenty-Seven-Crore Captain
+
+A wicketkeeper who had captained Delhi for six seasons became the most expensive player in IPL history when a Lucknow franchise bought him at the 2025 mega auction. He was immediately appointed captain, a role he retained for the following season even as the franchise struggled in the middle of the table. Name the player and the franchise, and state the price.
+
+**Answer:** 
+Rishabh Pant; Lucknow Super Giants; ₹27 crore.
+
+**Why:** 
+Pant was bought for ₹27 crore at Jeddah in November 2024, breaking Shreyas Iyer's ₹26.75 crore record from the same auction. He led Lucknow in both 2025 and 2026.
+
+**Additional fact check:** 
+Lucknow had finished seventh in 2024 and remained in the lower half in 2025, making Pant's record salary a focal point of debate about value in the mega-auction era.
+
+**Accepted:** 
+rishabh pant
+lucknow super giants
+27 crore
+
+---
+
+### Q435. Level 4 — Franchise Histories: Hyderabad's Captaincy Gap
+
+A defending champion from 2016 appointed an Australian Test captain as its leader, but he was unavailable for the opening seven matches of the 2026 season, forcing a young wicketkeeper to stand in. The franchise's New Zealand head coach stayed in charge across both 2025 and 2026, and the team finished third on the table in the latter year. Name the captain, the stand-in and the coach.
+
+**Answer:** 
+Pat Cummins; Ishan Kishan; Daniel Vettori.
+
+**Why:** 
+Cummins led Sunrisers Hyderabad in 2025 and was named captain for 2026, but Kishan filled in for the first seven matches. Vettori was head coach in both campaigns; SRH ended 2026 third with 18 points before losing the Eliminator.
+
+**Additional fact check:** 
+Kishan had been bought by Mumbai for ₹15.25 crore in 2022, making his temporary captaincy of a rival franchise a notable subplot of the 2026 season.
+
+**Accepted:** 
+pat cummins
+ishan kishan
+daniel vettori
+sunrisers hyderabad
+
+---
+
+### Q436. Level 3 — Retention Histories: Delhi's Sixteen-Point-Five Crore All-Rounder
+
+Before the 2026 mini-auction, a franchise that had rebranded from Daredevils to Capitals in 2018 retained its all-rounder captain at ₹16.5 crore, a wrist-spinner at ₹13.25 crore and an Australian left-arm paceman at ₹11.75 crore. The Australian had cost another franchise ₹24.75 crore two years earlier. Name the franchise, the all-rounder and the Australian bowler.
+
+**Answer:** 
+Delhi Capitals; Axar Patel; Mitchell Starc.
+
+**Why:** 
+Axar Patel, Kuldeep Yadav and Mitchell Starc were three of Delhi's seventeen 2026 retentions, with the captain costing ₹16.5 crore and Starc ₹11.75 crore. Starc had been bought by Kolkata for ₹24.75 crore at the 2024 auction.
+
+**Additional fact check:** 
+The ₹11.75 crore retention was less than half Starc's original record price, showing how quickly auction valuations can shift for an overseas fast bowler.
+
+**Accepted:** 
+delhi capitals
+axar patel
+mitchell starc
+11.75 crore
+
+---
+
+### Q437. Level 3 — Retention Histories: Jaipur's Dual Eighteen-Crore Core
+
+Before the 2025 mega auction, the franchise that won the inaugural IPL retained two Indian players at ₹18 crore each, a wicketkeeper-batter and a young opening batsman, while also protecting a Rajasthan-born all-rounder at ₹14 crore. Name the two ₹18 crore retentions and the franchise.
+
+**Answer:** 
+Sanju Samson and Yashasvi Jaiswal; Rajasthan Royals.
+
+**Why:** 
+Rajasthan used the full quota of six retentions, with Samson and Jaiswal at ₹18 crore apiece, Dhruv Jurel and Riyan Parag at ₹14 crore, Shimron Hetmyer at ₹11 crore and Sandeep Sharma at ₹4 crore.
+
+**Additional fact check:** 
+Both retained stars were part of the 2022 finalist side; Samson captained that team while Jaiswal provided the bulk of the runs, and Parag eventually took the armband in 2026.
+
+**Accepted:** 
+sanju samson
+yashasvi jaiswal
+rajasthan royals
+18 crore
+
+---
+
+### Q438. Level 3 — Franchise Histories: Dravid Out, Sangakkara Back In
+
+The 2008 champions changed head coach between 2025 and 2026, replacing a former India captain and long-time mentor with a Sri Lankan who had previously guided the same franchise to a final in 2022. They also changed captain, moving from a Kerala wicketkeeper to an Assam-born all-rounder, with the Mumbai-born opener standing in for one match. Name the two coaches and the two captains in order.
+
+**Answer:** 
+Rahul Dravid then Kumar Sangakkara; Sanju Samson then Riyan Parag (with Yashasvi Jaiswal standing in).
+
+**Why:** 
+Dravid was Rajasthan's head coach in 2025, with Samson as captain. For 2026, Sangakkara returned as coach and Parag took the captaincy, leading the side to a third-place finish; Jaiswal captained once against Gujarat when Parag was unavailable.
+
+**Additional fact check:** 
+Sangakkara had already been head coach when Rajasthan reached the 2022 final, so the 2026 appointment was a comeback rather than a first stint.
+
+**Accepted:** 
+rahul dravid
+kumar sangakkara
+sanju samson
+riyan parag
+
+---
+
+### Q439. Level 4 — Championship Histories: The Two Hundred Fifty-Four at Dharamshala
+
+In the 2026 playoffs, the eventual champions posted the highest team total of the postseason in a qualifier staged in the foothills, then bowled out the eventual runners-up for 162. The same two sides met again in the final five days later, but that contest ended with a five-wicket chase in Ahmedabad. Name the two franchises, the venue and the qualifier score.
+
+**Answer:** 
+Royal Challengers Bengaluru 254/5 beat Gujarat Titans 162 at the HPCA Stadium, Dharamshala, in Qualifier 1.
+
+**Why:** 
+On 26 May 2026, RCB's 254/5 proved far too much for Gujarat in Dharamshala. Gujarat recovered to beat Rajasthan in Qualifier 2 and reach the final, where RCB won again.
+
+**Additional fact check:** 
+Dharamshala hosted Qualifier 1 while Mullanpur staged the Eliminator and Qualifier 2, splitting the 2026 playoffs across two Himalayan-region venues.
+
+**Accepted:** 
+royal challengers bengaluru
+gujarat titans
+dharamshala
+254/5
+
+---
+
+### Q440. Level 3 — Franchise Histories: Fair Play at the Bottom and the Middle
+
+In consecutive seasons, the Fair Play Award went to two franchises that had missed the title by very different routes: one finished bottom of the table in 2025 with only four wins, while the other placed fifth in 2026 and did not make the playoffs despite having a former finalist captain. Name the two franchises and the years.
+
+**Answer:** 
+Chennai Super Kings in 2025; Punjab Kings in 2026.
+
+**Why:** 
+CSK won the 2025 Fair Play Award despite finishing tenth with eight points. Punjab Kings earned the 2026 award after a fifth-place finish with fifteen points, one spot outside the playoffs.
+
+**Additional fact check:** 
+The contrast is striking: the 2025 recipient had the worst league record in the tournament, while the 2026 recipient had been a finalist the previous year and was captained by Shreyas Iyer.
+
+**Accepted:** 
+chennai super kings
+punjab kings
+2025
+2026
+
+---
+
+### Q441. Level 3 — Final: The Six-Run Finish That Ended an Eighteen-Year Wait
+
+The 2025 championship decider was moved from its original Kolkata date and stage to a venue that had already hosted two previous finals. The table-topping side won the toss and chose to field, then watched a six-run margin separate the sides after twenty overs apiece. The eventual champions had lost three earlier finals and were appearing in their fourth, while their opponents were chasing a maiden title for the second time. Name the winning franchise, the runner-up, and the venue.
+
+**Answer:** 
+Royal Challengers Bengaluru beat Punjab Kings by 6 runs at the Narendra Modi Stadium, Ahmedabad.
+
+**Why:** 
+Played on 3 June 2025, the final saw RCB post 190/9 (Virat Kohli 43; Arshdeep Singh 3/40) and then restrict Punjab Kings to 184/7. Shreyas Iyer's side had won the toss and fielded, but fell six runs short despite Shashank Singh's unbeaten 61 off 30 balls.
+
+**Additional fact check:** 
+The match was originally scheduled for 25 May at Eden Gardens; the mid-season suspension pushed it to 3 June in Ahmedabad, where RCB finally won a title after eighteen seasons.
+
+**Accepted:** 
+royal challengers bengaluru
+punjab kings
+rcb
+narendra modi stadium
+
+---
+
+### Q442. Level 3 — Moment: The Unbeaten Thirty-Ball Finish in a Losing Final
+
+In the 2025 final, the chasing side slipped to 145/7 in the seventeenth over and looked already beaten. A No. 6 batsman who had made only modest contributions earlier in the knockouts then produced 61 not out from just 30 deliveries, with three fours and six sixes, to take the chase to within six runs. His effort came against the bowler who was named Player of the Match for his 2/17. Identify this near-matchwinning batsman.
+
+**Answer:** 
+Shashank Singh (Punjab Kings).
+
+**Why:** 
+Shashank's unbeaten 61 came at a strike rate of 203.33 and lifted Punjab from 145/7 to 184/7. Krunal Pandya's tight 4-0-17-2, which included the wickets of Josh Inglis and Prabhsimran Singh, earned him the Player of the Match award and denied Punjab the title.
+
+**Additional fact check:** 
+Shashank had also been a key lower-order contributor in Punjab's 2024 record chase of 262; his 61 in the 2025 final is the highest individual score by a Punjab Kings batsman in an IPL final.
+
+**Accepted:** 
+shashank singh
+shashank singh punjab kings
+
+---
+
+### Q443. Level 4 — Trap Room: The Final Player-of-the-Match Record That Changed in 2025
+
+An older quiz database states confidently that no cricketer has ever won Player of the Match in two IPL finals, pointing to seventeen different winners from 2008 to 2024. That statement was true until the 2025 final, when a Mumbai Indians and RCB all-rounder collected his second such award — his first had come in the 2017 final. Who broke the supposed record, and in which two finals did he win it?
+
+**Answer:** 
+Krunal Pandya — 2017 final (Mumbai Indians) and 2025 final (Royal Challengers Bengaluru).
+
+**Why:** 
+In 2017, Krunal's 47 helped Mumbai defend 129 against Rising Pune Supergiant. In 2025, his 2/17 against Punjab Kings at Ahmedabad earned him the award a second time, making him the first player in IPL history to win Player of the Match in two different finals.
+
+**Additional fact check:** 
+Krunal is also one of the few players to have won Player of the Match in a final for two different franchises; every final from 2008 to 2024 had indeed produced a unique winner, with Anil Kumble in 2009 the only loser's-side recipient.
+
+**Accepted:** 
+krunal pandya
+2017 and 2025
+
+---
+
+### Q444. Level 3 — Match: The Forty-Ball Qualifier That Halted the Table-Toppers
+
+In the 2025 playoffs, the side that finished second on the league table faced the table-toppers in Qualifier 1 at Mullanpur. The favourites were skittled for 101 in 14.1 overs, with their top scorer making 26, and the opposition reached the target in exactly ten overs. A young leg-spinner claiming 3/17 was named Player of the Match, while an English opener remained unbeaten on 56 from 27 balls. Identify the two franchises and the Player of the Match.
+
+**Answer:** 
+- Match: Punjab Kings vs Royal Challengers Bengaluru
+- Player of the Match: Suyash Sharma
+
+**Why:** 
+RCB won the toss, elected to field, and Suyash Sharma's 3/17 reduced Punjab to 101 all out. Phil Salt's unbeaten 56 off 27 then guided RCB to 106/2 in ten overs, sending them straight to their fourth final.
+
+**Additional fact check:** 
+The match was originally allotted to Hyderabad's Rajiv Gandhi Stadium on 20 May; after the suspension it was replayed at Mullanpur on 29 May 2025.
+
+---
+
+### Q445. Level 3 — Match: The Eliminator Where Two Captains Made Eighties
+
+At the same rescheduled Punjab venue the following evening, the fourth-placed league side faced the third-placed side in the 2025 Eliminator. Both captains produced substantial innings — one made 81 from 50 balls, the other 80 from 49 — but only one team advanced. The challengers eventually won by twenty runs and their captain was Player of the Match. Identify the winner, the loser and the winning captain.
+
+**Answer:** 
+- Winner: Mumbai Indians
+- Loser: Gujarat Titans
+- Player of the Match: Rohit Sharma
+
+**Why:** 
+Mumbai Indians batted first and made 228/5, with Rohit Sharma's 81 off 50 balls anchoring the innings. Gujarat Titans replied with 208/6, Sai Sudharsan top-scoring with 80, and Mumbai won by 20 runs to reach Qualifier 2.
+
+**Additional fact check:** 
+Sudharsan's 80 was his fifth fifty of the season; he finished the tournament as both Orange Cap winner and Emerging Player, yet Gujarat could not reach the final.
+
+---
+
+### Q446. Level 3 — Match: Qualifier Two and the Unbeaten Eighty-Seven
+
+The 2025 Qualifier 2 was staged at the same Ahmedabad ground as the final, two days earlier. A four-time champion side posted 203/6, but the table-toppers chased the target with six balls to spare. Their captain, who had been dismissed for a single in Qualifier 1, redeemed himself with an unbeaten 87 from 41 balls and won Player of the Match. Which franchise reached the final, and who was its matchwinning captain?
+
+**Answer:** 
+Punjab Kings, captained by Shreyas Iyer.
+
+**Why:** 
+Punjab won the toss and fielded, restricted Mumbai Indians to 203/6, and then reached 207/5 in 19 overs. Shreyas Iyer's 87 not out was the decisive innings after his 1 in Qualifier 1.
+
+**Additional fact check:** 
+This was Punjab's second-ever IPL final, their first having been eleven years earlier in 2014; in both, they finished as runners-up.
+
+**Accepted:** 
+punjab kings
+shreyas iyer
+
+---
+
+### Q447. Level 3 — Season: The League That Stopped in May and Returned in Two Phases
+
+The 2025 edition was interrupted after about two-thirds of the league matches, with the remaining fixtures postponed and later compressed into a second window beginning on 17 May. Only six venues were used after the restart, and all four playoff matches were reassigned. The championship match ultimately took place on 3 June, just a week before another major ICC final. State the original and revised dates of the final, and the two venues that hosted the rescheduled playoffs.
+
+**Answer:** 
+The final was moved from 25 May 2025 to 3 June 2025, with the rescheduled playoffs split between Mullanpur and the Narendra Modi Stadium in Ahmedabad.
+
+**Why:** 
+The league was suspended on 9 May and resumed on 17 May at six grounds. Qualifier 1 and the Eliminator were moved to the Maharaja Yadavindra Singh Stadium at Mullanpur (29–30 May), while Qualifier 2 and the final went to Ahmedabad (1 and 3 June).
+
+**Additional fact check:** 
+Eden Gardens had been lined up for both Qualifier 2 and the final before the rescheduling; the 3 June date put the IPL final just seven days before the 2025 World Test Championship final.
+
+**Accepted:** 
+25 may
+3 june
+mullanpur
+ahmedabad
+
+---
+
+### Q448. Level 4 — Award: The Fantasy Trophy Hidden in the 2025 Awards List
+
+The 2025 awards ceremony handed out the usual Orange Cap, Purple Cap and Most Valuable Player honours, but also included a less-discussed "Fantasy player of the season" prize. The same Gujarat Titans batsman collected that award along with the Orange Cap, Emerging Player prize and the prize for most fours. Who was the double-award player, and who won the tournament MVP?
+
+**Answer:** 
+Sai Sudharsan won the 2025 Fantasy player of the season award, while Suryakumar Yadav was named tournament MVP.
+
+**Why:** 
+Sudharsan's 759 runs for Gujarat Titans won him the Orange Cap, Emerging Player award, most-fours prize and the fantasy-player trophy. Suryakumar Yadav of Mumbai Indians, who finished fourth in the league table, was named tournament MVP.
+
+**Additional fact check:** 
+It was the second consecutive season in which the MVP award went to a player from a team that did not reach the final, following Andre Russell's 2019-style outlier wins from earlier eras.
+
+**Accepted:** 
+sai sudharsan
+suryakumar yadav
+
+---
+
+### Q449. Level 3 — Orange Cap: The 759-Run Season That Came With Three Extra Prizes
+
+A Gujarat Titans opener topped the 2025 run charts with 759 runs, comfortably ahead of the league's other leading batsmen. Unusually, he also collected the Emerging Player award and the most-fours prize in the same season. His prolific campaign included an eighty in the Eliminator and a fighting knock in a losing cause against the table-toppers. Name the batsman and his franchise.
+
+**Answer:** 
+Sai Sudharsan of Gujarat Titans.
+
+**Why:** 
+Sudharsan's 759 runs were the most in IPL 2025, and he added the Emerging Player and most-fours honours to his Orange Cap. His 80 against Mumbai Indians in the Eliminator came in a 20-run defeat.
+
+**Additional fact check:** 
+His tally was 131 runs fewer than Shubman Gill's 890 in 2023, but it made him the first Gujarat Titans batsman to win the Orange Cap while the franchise failed to reach the final.
+
+**Accepted:** 
+sai sudharsan
+gujarat titans
+
+---
+
+### Q450. Level 3 — Purple Cap: The Twenty-Five Wickets Behind a Non-Finalist
+
+Gujarat Titans finished third in 2025 and missed the championship decider, yet their pace attack supplied the season's leading wicket-taker. The right-arm seamer claimed 25 wickets across the tournament, also topping the dot-ball chart through his fellow countryman at the same franchise. Identify the Purple Cap winner and the teammate who won the most-dot-balls prize.
+
+**Answer:** 
+Prasidh Krishna won the 2025 Purple Cap with 25 wickets, while teammate Mohammed Siraj took the most-dot-balls prize.
+
+**Why:** 
+Prasidh Krishna's 25 wickets for Gujarat Titans made him the 2025 Purple Cap winner, while teammate Mohammed Siraj was recognised for bowling the most dot balls in the tournament.
+
+**Additional fact check:** 
+Both players were Gujarat Titans teammates again in 2026, when the franchise reached the final but lost to Royal Challengers Bengaluru.
+
+**Accepted:** 
+prasidh krishna
+mohammed siraj
+
+---
+
+### Q451. Level 3 — Century: The Fourteen-Year-Old Who Rewrote the Record Book
+
+On 28 April 2025 at Jaipur, a teenager who had made his IPL debut only nine days earlier walked in against Gujarat Titans and reached a century in 35 deliveries. He finished on 101 from 38 balls as his side chased 209/4 with 25 balls to spare. Identify the centurion, his franchise and the opposing team.
+
+**Answer:** 
+Vaibhav Sooryavanshi of Rajasthan Royals scored 101 against Gujarat Titans at Jaipur on 28 April 2025.
+
+**Why:** 
+Sooryavanshi's 101 off 38 balls powered Rajasthan to 212/2 in 15.5 overs, breaking Manish Pandey's long-standing mark as the youngest IPL centurion. He had debuted against Lucknow Super Giants at the same ground on 19 April.
+
+**Additional fact check:** 
+His 35-ball hundred was the fastest in IPL history at the time, but the following year he himself would break another long-standing record — Chris Gayle's 59 sixes in a season.
+
+**Accepted:** 
+vaibhav sooryavanshi
+rajasthan royals
+gujarat titans
+
+---
+
+### Q452. Level 3 — Hat-Trick: The Fourth for a Wrist-Spinner in a New Jersey
+
+On 30 April 2025 at Chepauk, a leg-spinner who had already taken three IPL hat-tricks for three different franchises added another, this time wearing Punjab colours against the home side. He finished with 4/32 from three overs, and the result eliminated the hosts from the tournament. Identify the bowler and the team he dismissed.
+
+**Answer:** 
+Yuzvendra Chahal, bowling for Punjab Kings against Chennai Super Kings.
+
+**Why:** 
+Chahal's hat-trick was his fourth in IPL history and his second for Punjab Kings. His 4/32 helped restrict Chennai to 190, a target Punjab chased down with four wickets and two balls to spare, eliminating the five-time champions.
+
+**Additional fact check:** 
+Chahal's earlier hat-tricks came for Royal Challengers Bangalore, Sunrisers Hyderabad and Rajasthan Royals, making him the only bowler besides Amit Mishra with three or more IPL hat-tricks.
+
+**Accepted:** 
+yuzvendra chahal
+chennai super kings
+punjab kings
+
+---
+
+### Q453. Level 3 — Super Over: The Four-Ball Tie-Breaker in Delhi
+
+A 2025 league match at the Arun Jaitley Stadium ended with both teams on 188, forcing a Super Over. The visiting side's tie-breaker lasted just three legal balls and produced two wickets for eleven runs; the hosts needed only four deliveries to win. An Australian fast bowler who had also batted usefully in regulation was named Player of the Match. Identify the winning franchise, the losing franchise and the Player of the Match.
+
+**Answer:** 
+- Winner: Delhi Capitals
+- Loser: Rajasthan Royals
+- Player of the Match: Mitchell Starc
+
+**Why:** 
+In the Super Over, Rajasthan Royals were bowled out for 11/2 in 0.5 overs, and Delhi Capitals reached 13/0 in 0.4 overs to claim two points. Starc's all-round contribution earned him the award.
+
+**Additional fact check:** 
+The match was played on 16 April 2025; the tie-breaker's four-ball duration made it one of the shortest Super Overs in IPL history.
+
+---
+
+### Q454. Level 3 — Final: The Second Consecutive Crown and the Eighteen-Over Chase
+
+The 2026 final returned to the same Ahmedabad venue as the previous year's decider. The defending champions won the toss, elected to field, and kept their opponents to 155/8 before reaching the target for the loss of five wickets with two overs unused. Their captain's famous opener made 75 not out from 42 balls and collected Player of the Match. Name the champion, the runner-up and the matchwinning batsman.
+
+**Answer:** 
+Royal Challengers Bengaluru beat Gujarat Titans by five wickets in the 2026 final, with Virat Kohli named Player of the Match.
+
+**Why:** 
+Gujarat Titans were held to 155/8 (Washington Sundar 50*, Rasikh Salam 3/27), and RCB chased 156 in 18 overs, finishing on 161/5. Kohli's unbeaten 75 at a strike rate of 178.57 earned him the award and his first IPL final Player of the Match honour.
+
+**Additional fact check:** 
+RCB became the third franchise to win two successive IPL titles, after Chennai Super Kings and Mumbai Indians, and both of their maiden and second titles were won at this same venue.
+
+**Accepted:** 
+royal challengers bengaluru
+gujarat titans
+virat kohli
+
+---
+
+### Q455. Level 3 — Championship: The First Dual-IPL-and-WPL Double
+
+In 2026 a single franchise achieved a feat no other had managed: lifting both the men's Indian Premier League trophy and the Women's Premier League title in the same calendar year. The men's side sealed the double by beating Gujarat Titans by five wickets in the final at Ahmedabad. Which franchise achieved this, and which competition supplied the second trophy?
+
+**Answer:** 
+Royal Challengers Bengaluru; the Women's Premier League.
+
+**Why:** 
+RCB's women's team won the 2026 WPL earlier in the year, and the men's team completed the double with their five-wicket final win over Gujarat Titans on 31 May.
+
+**Additional fact check:** 
+RCB had lost three IPL finals before finally winning in 2025; the 2026 title made them back-to-back champions and the first IPL franchise with a same-year men's and women's double.
+
+**Accepted:** 
+royal challengers bengaluru
+wpl
+women's premier league
+
+---
+
+### Q456. Level 4 — Match: The 254 in Dharamshala that Broke a Playoff Record
+
+The 2026 Qualifier 1 produced the highest team total ever recorded in an IPL playoff. At Dharamshala, the league leaders piled up 254/5, with their captain remaining unbeaten on 93 from just 33 balls, and then bowled the opposition out for 162 in 19.3 overs. Identify the two teams, the winning captain and the margin.
+
+**Answer:** 
+Royal Challengers Bengaluru beat Gujarat Titans by 92 runs in the 2026 Qualifier 1 at Dharamshala, where captain Rajat Patidar made 93 not out.
+
+**Why:** 
+Patidar's 93 not out off 33 balls, supported by the rest of the RCB batting order, took the side to 254/5 — the highest innings total in IPL playoff history. Gujarat were held to 162, with Jacob Duffy taking 3/39, and RCB won by 92 runs.
+
+**Additional fact check:** 
+The same match saw Virat Kohli become the first player to score more than 600 runs in four consecutive IPL seasons.
+
+**Accepted:** 
+royal challengers bengaluru
+gujarat titans
+rajat patidar
+92 runs
+
+---
+
+### Q457. Level 3 — Match: The Ninety-Seven from Twenty-Nine in the Eliminator
+
+At Mullanpur in the 2026 Eliminator, the fourth-placed team batted first and posted 243/8, with the season's leading run-scorer racing to 97 from 29 deliveries. The lower-ranked opponents were then bowled out for 196 in 19.2 overs. Identify the winning franchise, the losing franchise and the Player of the Match.
+
+**Answer:** 
+Rajasthan Royals beat Sunrisers Hyderabad by 47 runs in the 2026 Eliminator, with Vaibhav Sooryavanshi named Player of the Match.
+
+**Why:** 
+Sooryavanshi's 97 off 29 balls powered Rajasthan to 243/8; Jofra Archer took 3/58, and Sunrisers were dismissed for 196, giving Rajasthan a 47-run victory and a place in Qualifier 2.
+
+**Additional fact check:** 
+During this innings Sooryavanshi went past Chris Gayle's long-standing record of 59 sixes in a single IPL season.
+
+**Accepted:** 
+rajasthan royals
+sunrisers hyderabad
+vaibhav sooryavanshi
+
+---
+
+### Q458. Level 3 — Match: Qualifier Two and the Captain's Hundred
+
+The 2026 Qualifier 2 at Mullanpur featured the same two franchises that had contested the Eliminator a day earlier. The Eliminator winners made 214/6, but their captain-opponent responded with 104 from 53 balls and reached the target in 18.4 overs. Who won the match, who scored the century, and who was the Player of the Match?
+
+**Answer:** 
+Gujarat Titans beat Rajasthan Royals in the 2026 Qualifier 2, with captain Shubman Gill scoring 104 and winning Player of the Match.
+
+**Why:** 
+Gujarat Titans chased down Rajasthan Royals' 214/6 with seven wickets and eight balls to spare, driven by Shubman Gill's 104 off 53 balls, which earned him the Player of the Match award and a place in the final.
+
+**Additional fact check:** 
+In the same match Sooryavanshi made 96 off 47 balls and became the fastest Indian to reach 1,000 IPL runs in terms of innings (23).
+
+**Accepted:** 
+gujarat titans
+shubman gill
+
+---
+
+### Q459. Level 3 — Orange Cap: A Fifteen-Year-Old's Four-Trophy Sweep
+
+The 2026 Orange Cap went to a Rajasthan Royals batsman who also won the MVP, Emerging Player and most-sixes awards in the same season. He amassed 776 runs, comfortably ahead of Shubman Gill's 732, and collected a car for the highest strike-rate prize. Name the player and the franchise.
+
+**Answer:** 
+Vaibhav Sooryavanshi of Rajasthan Royals.
+
+**Why:** 
+Sooryavanshi led all batsmen with 776 runs and swept the Orange Cap, Most Valuable Player, Emerging Player, most sixes and highest strike-rate honours in 2026.
+
+**Additional fact check:** 
+His 776 runs came in his second IPL season, and he had been the youngest player bought at auction in 2025 at thirteen years of age.
+
+**Accepted:** 
+vaibhav sooryavanshi
+rajasthan royals
+
+---
+
+### Q460. Level 3 — Century: The Hundred That Came in a Losing Cause
+
+A 2026 league match at Jaipur saw a teenager score 103 from 37 balls, yet his Rajasthan Royals side lost. The opponents made 229/5 in 18.3 overs to overhaul Rajasthan's 228/6, driven by a wicketkeeper-batsman's 74 from 31 balls. The century-maker became the fastest player to reach 1,000 T20 runs in terms of balls faced. Identify the centurion and the matchwinner.
+
+**Answer:** 
+Vaibhav Sooryavanshi scored 103 for Rajasthan Royals in a losing cause against Sunrisers Hyderabad, whose Player of the Match was Ishan Kishan.
+
+**Why:** 
+Sooryavanshi's 103 off 37 balls was in vain as Sunrisers Hyderabad chased 229 with five wickets and nine balls remaining. Kishan's 74 off 31 balls earned him Player of the Match; Sooryavanshi reached 1,000 T20 runs in 473 deliveries during the innings.
+
+**Additional fact check:** 
+This was the second high-profile "hundred in a losing cause" in IPL history alongside Rishabh Pant's 128* in 2018, though Pant remained not out and Sooryavanshi was dismissed.
+
+**Accepted:** 
+vaibhav sooryavanshi
+ishan kishan
+
+---
+
+### Q461. Level 3 — Purple Cap: Twenty-Nine Wickets and a Two-Wicket Gap
+
+The 2026 Purple Cap went to a South African pace bowler representing the franchise that finished runner-up. He took 29 wickets, edging a former two-time Purple Cap winner on 28 and a fellow overseas seamer on 25. Identify the three bowlers and their franchises.
+
+**Answer:** 
+- 29 wickets: Kagiso Rabada (Gujarat Titans)
+- 28 wickets: Bhuvneshwar Kumar (Royal Challengers Bengaluru)
+- 25 wickets: Jofra Archer (Rajasthan Royals)
+
+**Why:** 
+Rabada's 29 wickets for Gujarat Titans won him the Purple Cap, narrowly ahead of Bhuvneshwar Kumar's 28 for the champions and Jofra Archer's 25 for Rajasthan Royals.
+
+**Additional fact check:** 
+Rabada had also won the 2020 Purple Cap with Delhi Capitals, making the 2026 award his second; Bhuvneshwar's 28 came in his first season with RCB after leaving Sunrisers Hyderabad.
+
+---
+
+### Q462. Level 3 — Super Over: The Tie-Breaker Decided in One Legal Ball
+
+A 2026 league match in Lucknow ended with both sides on 155, and the Super Over that followed lasted only a matter of seconds. The visiting team's tie-breaker produced two wickets in three legal balls for a single run; the hosts needed just one legal delivery to reach four. Identify the two franchises, the bowler with five wickets in regulation and the Player of the Match.
+
+**Answer:** 
+- Teams: Kolkata Knight Riders vs Lucknow Super Giants
+- Five-wicket bowler: Mohsin Khan
+- Player of the Match: Rinku Singh
+
+**Why:** 
+Mohsin Khan's 5/23 helped Lucknow restrict KKR to 155/7, but the match was tied. In the Super Over, Lucknow slumped to 1/2 in 0.3 overs and KKR reached 4/0 in 0.1 overs to win. Rinku Singh's 83* in regulation earned him the award.
+
+**Additional fact check:** 
+The game was played on 26 April 2026; the three-ball and one-ball Super Over innings are among the shortest in the competition's history.
+
+---
+
+### Q463. Level 3 — Century: The Maiden Hundred That Rescued Mumbai
+
+A Mumbai Indians middle-order batsman scored his first IPL century in 2026 against Gujarat Titans at Ahmedabad. His unbeaten innings helped his side post 224/4 and win by 99 runs, and he was named Player of the Match. Identify the centurion and the opposition.
+
+**Answer:** 
+Tilak Varma, against Gujarat Titans.
+
+**Why:** 
+Tilak Varma's maiden IPL hundred anchored Mumbai's 224/4; Gujarat were bowled out or restricted well short, handing Mumbai a 99-run win at the Narendra Modi Stadium.
+
+**Additional fact check:** 
+The match also featured Hardik Pandya becoming the seventh player to score 2,000 runs for Mumbai Indians in the IPL.
+
+**Accepted:** 
+tilak varma
+gujarat titans
+
+---
+
+### Q464. Level 3 — Century: The Fastest Mumbai Hundred That Still Ended in Defeat
+
+At the Wankhede Stadium in 2026, a South African opener scored 123 not out from 55 balls — the fastest IPL century by a Mumbai Indians batsman. His side made 243/5, but the visitors reached 249/4 in 18.4 overs to win by six wickets, thanks to their wicketkeeper-batsman's Player of the Match knock. Name the centurion, the winning franchise and the Player of the Match.
+
+**Answer:** 
+Ryan Rickelton's 123 not out for Mumbai Indians was in vain as Sunrisers Hyderabad won, with Heinrich Klaasen named Player of the Match.
+
+**Why:** 
+Rickelton's 123* was the fastest hundred in Mumbai Indians history, but Sunrisers Hyderabad chased 244 with six wickets and eight balls to spare, with Klaasen named Player of the Match.
+
+**Additional fact check:** 
+Rickelton had also made 81 in Mumbai's record chase against Kolkata Knight Riders earlier in the same season.
+
+**Accepted:** 
+ryan rickelton
+sunrisers hyderabad
+heinrich klaasen
+
+---
+
+### Q465. Level 4 — Match: The 265 That Overhauled a 264
+
+In April 2026 at the Arun Jaitley Stadium, Delhi posted 264/2 — their captain and opener remaining unbeaten on 152 from 67 balls, the highest individual score by an Indian in IPL history. The visitors still chased the target down in 18.5 overs, reaching 265/4. Identify the two teams, the centurion and the winning franchise.
+
+**Answer:** 
+Punjab Kings chased Delhi Capitals' 264/2 to win by six wickets, despite KL Rahul's unbeaten 152 for Delhi.
+
+**Why:** 
+KL Rahul's 152* off 67 balls, which included a fifty reached in 47 deliveries, took Delhi to 264/2. Prabhsimran Singh's 76 off 26 then helped Punjab Kings chase 265 with seven balls to spare, despite Rahul earning Player of the Match.
+
+**Additional fact check:** 
+The 265-run chase is the highest successful run chase in IPL history, surpassing Punjab Kings' own 262 against Kolkata Knight Riders in 2024.
+
+**Accepted:** 
+delhi capitals
+punjab kings
+kl rahul
+
+---
+
+### Q466. Level 3 — Century: The Captain's Maiden IPL Hundred on His 7,000th T20 Run
+
+In May 2026 at Lucknow, a franchise captain reached his maiden IPL century while also passing 7,000 runs in Twenty20 cricket. He finished unbeaten on 101 from 51 balls and guided his team to an eight-wicket win in eighteen overs. Identify the captain and his team.
+
+**Answer:** 
+Shreyas Iyer, captain of Punjab Kings.
+
+**Why:** 
+Iyer's 101 not out off 51 balls helped Punjab chase 197 with two overs to spare at the Ekana Stadium, and it came in the same match as his 7,000th T20 run.
+
+**Additional fact check:** 
+Iyer had led Punjab to the 2025 final without scoring a century that season; his 87* in Qualifier 2 was his closest previous knockout effort.
+
+**Accepted:** 
+shreyas iyer
+punjab kings
+
+---
+
+### Q467. Level 3 — Century: Two Maiden Tons in One Week of 2026 Cricket
+
+Within a fortnight of the 2026 season, an Australian wicketkeeper for Punjab Kings and a New Zealand opener for Kolkata Knight Riders each scored their first IPL century. The Australian made 107 not out in a losing cause against Sunrisers Hyderabad; the New Zealander made 100 not out in an eight-wicket win over Delhi Capitals and won Player of the Match. Identify both batsmen.
+
+**Answer:** 
+- Punjab Kings centurion: Cooper Connolly
+- Kolkata Knight Riders centurion: Finn Allen
+
+**Why:** 
+Connolly's 107* off 59 came in Punjab's 202/7 against Sunrisers' 235/4, while Allen's 100* off 47 balls at Delhi powered KKR to an eight-wicket victory and earned him Player of the Match.
+
+**Additional fact check:** 
+Both hundreds came during the 2026 mid-season cluster of maiden centuries that also included Tilak Varma, Ryan Rickelton and Shreyas Iyer.
+
+---
+
+### Q468. Level 3 — Regulatory: The Code That Replaced the IPL's Own Rulebook
+
+From the 2025 season onwards, the IPL stopped policing player and team behaviour under its own in-house code and instead adopted the global governing body's regulations used for Twenty20 Internationals. This brought offences, penalties and demerit-point structures in line with the international game. Name the code and the governing body whose rules were adopted.
+
+**Answer:** 
+The ICC Cricket Code of Conduct, adopted from the International Cricket Council.
+
+**Why:** 
+The IPL Governing Council confirmed that from 2025 the tournament would follow the ICC's Code of Conduct for T20Is, ending the use of a separate IPL-specific code for on-field discipline.
+
+**Additional fact check:** 
+The change came a year after the league had already aligned other playing conditions, such as allowing reviews of wide and no-ball calls, with modern T20 practice.
+
+**Accepted:** 
+icc code of conduct
+icc
+international cricket council
+
+---
+
+### Q469. Level 3 — Regulatory: The Substitute Who Played in Both Title Deciders
+
+The Impact Player rule, introduced in 2023, was still in force in the 2025 and 2026 finals — and in both matches the champions used a substitute who later bowled or batted. In 2025, RCB brought on a young leg-spinner for a batsman; in 2026, they sent on an all-rounder who opened the batting alongside Virat Kohli. Identify both Impact Players and the players they replaced.
+
+**Answer:** 
+- 2025 final: Suyash Sharma replaced Mayank Agarwal
+- 2026 final: Venkatesh Iyer replaced Jacob Duffy
+
+**Why:** 
+In the 2025 final Suyash Sharma bowled two overs for RCB after coming in for Mayank Agarwal. In 2026, Venkatesh Iyer was the Impact Player who opened with Kohli and made 32 off 16 balls.
+
+**Additional fact check:** 
+Punjab Kings also used the rule in 2025 by bringing in Prabhsimran Singh, and Gujarat Titans used Prasidh Krishna as their Impact Player in the 2026 final.
+
+---
+
+### Q470. Level 4 — Match: Mohali's Double Playoff Assignment
+
+When the 2025 IPL resumed after its May suspension, the playoff schedule was redrawn. The first two playoff matches were staged at the same new venue in Punjab on consecutive days, while the last two moved to Ahmedabad. The second of the Punjab fixtures was the Eliminator, won by the team that had finished fourth. Identify the venue and the two playoff matches it hosted.
+
+**Answer:** 
+- Venue: Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur
+- Matches: Qualifier 1 and Eliminator
+
+**Why:** 
+After the resumption, the BCCI confirmed that Qualifier 1 and the Eliminator would be played at the Maharaja Yadavindra Singh International Cricket Stadium in Mullanpur on 29 and 30 May 2025. Qualifier 2 and the final were then played at the Narendra Modi Stadium in Ahmedabad on 1 and 3 June.
+
+**Additional fact check:** 
+Mullanpur is a secondary home venue for Punjab Kings, but the ground did not host Punjab in these playoffs: Punjab, the table-toppers, played Qualifier 1 there. The original plan had been to stage both matches in Hyderabad.
+
+**Accepted:** 
+mullanpur
+maharaja yadavindra singh stadium
+
+---
+
+### Q471. Level 4 — Regulatory: The Seeding System That Kept the League at Seventy-Four
+
+Plans had been floated to expand the IPL to 84 matches in 2026 and eventually to a full double round-robin of 94 games. Instead, the 2026 edition kept 74 matches and introduced a group structure in which teams were placed according to a simple honour-based criterion. Describe the 2026 group seeding basis and how many games each side played in the league stage.
+
+**Answer:** 
+Teams were seeded into two groups of five based on the number of IPL titles they had won, and each side played 14 league matches.
+
+**Why:** 
+Each team played once against the other four teams in its own group and twice against five of the ten members of the opposite group, producing 70 league games plus four playoffs. The 84-match expansion was postponed, with 94 expected only from 2028.
+
+**Additional fact check:** 
+The 2025 season had used a similar two-group format but without title-based seeding; 2026 made championship pedigree the explicit sorting key.
+
+**Accepted:** 
+seeded by number of titles
+14 league matches
+two groups of five
+
+---
+
+### Q472. Level 3 — Regulatory: The Three New Secondary Homes of 2026
+
+The 2026 season used thirteen venues, but the map of secondary home grounds changed from 2025. One western inland city was added for the defending champions, one northeastern city continued to host Rajasthan Royals, and a Punjab venue graduated to a full home base. Another coastal city, previously used by Delhi, was dropped. Identify the three secondary venues and the franchises they served.
+
+**Answer:** 
+- Raipur: Royal Challengers Bengaluru
+- Guwahati: Rajasthan Royals
+- Mullanpur: Punjab Kings
+
+**Why:** 
+Raipur's Shaheed Veer Narayan Singh Stadium hosted two RCB matches, Guwahati's ACA Stadium hosted three Rajasthan Royals games, and Mullanpur became Punjab Kings' home venue. Visakhapatnam was removed from the list after serving Delhi Capitals in 2025.
+
+**Additional fact check:** 
+HPCA Stadium in Dharamshala also hosted three Punjab Kings matches and the 2026 Qualifier 1, underlining how playoff and secondary-venue duties increasingly overlap.
+
+---
+
+### Q473. Level 3 — Final: The Stadium That Became the Modern Finals Capital
+
+By 2026, one ground had hosted four IPL finals in five seasons, more than any other venue in that span. Its list of title deciders includes two back-to-back championship wins by the same franchise and one reserve-day classic played into the early hours. Name the stadium and the four years in which it hosted the final.
+
+**Answer:** 
+Narendra Modi Stadium, Ahmedabad — 2022, 2023, 2025 and 2026.
+
+**Why:** 
+The venue staged the 2022 and 2023 finals, then took over the 2025 final after the schedule was reshuffled, and hosted the 2026 decider, giving it four finals in five editions.
+
+**Additional fact check:** 
+Eden Gardens, by contrast, was originally booked for the 2025 final but ended up hosting none of the four; its most recent final before 2026 was in 2015.
+
+**Accepted:** 
+narendra modi stadium
+2022
+2023
+2025
+2026
+
+---
+
+### Q474. Level 3 — Award: The Pitch and the Catch Across Two Seasons
+
+The IPL hands out a Best Pitch award and a Catch of the Season prize each year. In 2025 the best pitch was at a Delhi ground and the catch went to a Sri Lankan all-rounder playing for Sunrisers Hyderabad. In 2026 the best pitch was at Kolkata's famous venue and the catch was taken by a batsman fielding for Kolkata Knight Riders. Identify all four recipients.
+
+**Answer:** 
+- 2025 Best Pitch: Arun Jaitley Stadium, Delhi
+- 2025 Catch of the Season: Kamindu Mendis
+- 2026 Best Pitch: Eden Gardens, Kolkata
+- 2026 Catch of the Season: Manish Pandey
+
+**Why:** 
+Delhi's Arun Jaitley Stadium won the 2025 pitch award and Kamindu Mendis took the 2025 catch prize. Eden Gardens and Manish Pandey took the equivalent honours in 2026.
+
+**Additional fact check:** 
+Manish Pandey's award came in the same season in which he was a fringe player for KKR, while Kamindu Mendis was one of Sunrisers Hyderabad's few bright spots in a disappointing campaign.
+
+---
+
+### Q475. Level 3 — Trap Room: The Two Bottom Sides Who Both Won Four
+
+The 2025 league table contained a genuine trap for anyone reading only the win column: two teams finished level on eight points with four wins each, yet one place separated them at the bottom. The team placed ninth had the better net run rate, while the wooden spoon went to the side with the worse one. Name the two franchises.
+
+**Answer:** 
+Ninth: Rajasthan Royals; tenth (last): Chennai Super Kings.
+
+**Why:** 
+Rajasthan Royals and Chennai Super Kings both finished with four wins from fourteen matches in 2025. Rajasthan's net run rate of −0.549 placed them ninth, while CSK's −0.647 put them last.
+
+**Additional fact check:** 
+It was CSK's first-ever finish at the bottom of the IPL table, and the season included a mid-year captaincy change from Ruturaj Gaikwad to MS Dhoni after five games.
+
+**Accepted:** 
+rajasthan royals
+chennai super kings
+
+---
+
+### Q476. Level 3 — Trap Room: Three Teams on Eighteen Points, Only One Champion
+
+The 2026 table is a net-run-rate puzzle: three franchises ended the league stage on exactly 18 points from nine wins, yet only one of them lifted the trophy and another was eliminated at the Eliminator. The leaders had the best net run rate of the three, while the third-placed side had the lowest. Name the three teams in finishing order.
+
+**Answer:** 
+The three 18-point teams finished in the order Royal Challengers Bengaluru, Gujarat Titans and Sunrisers Hyderabad.
+
+**Why:** 
+All three sides won nine of fourteen matches in 2026. RCB topped the table with a net run rate of 0.783, Gujarat followed on 0.695, and Sunrisers Hyderabad came third on 0.524 before losing the Eliminator.
+
+**Additional fact check:** 
+Rajasthan Royals, with 16 points, finished fourth and beat Sunrisers in that Eliminator, proving that a lower league position did not guarantee a weaker playoff path.
+
+**Accepted:** 
+royal challengers bengaluru
+gujarat titans
+sunrisers hyderabad
+
+---
+
+### Q477. Level 3 — Trap Room: The Finals Tally That Doubled in Two Years
+
+A widely repeated statistic said a certain Indian batsman had appeared in three IPL finals and lost all three, with scores of 7, 35 and 54. That tally changed dramatically in 2025 and 2026 as his franchise won back-to-back titles. State his total number of final appearances through 2026 and how many he won.
+
+**Answer:** 
+Virat Kohli has played five IPL finals and won two of them (2025 and 2026).
+
+**Why:** 
+Kohli's earlier finals were 2009 and 2011 (both losses) and 2016 (a loss as captain). RCB's wins in 2025 and 2026 took his final tally to five, with two victories.
+
+**Additional fact check:** 
+In the 2026 final he scored 75 not out and won Player of the Match, a stark contrast to his combined 96 runs across the three losing finals.
+
+**Accepted:** 
+five finals
+two wins
+virat kohli
+
+---
+
+### Q478. Level 4 — Trap Room: The Indian Record That Broke in Forty-Seven Balls
+
+A 2020 innings of 132 not out in Dubai was long cited as the highest individual score by an Indian in IPL history. In 2026, the same batsman bettered it by twenty runs, reaching his century in 47 balls and finishing unbeaten after 67. He still ended up on the losing side. Identify the batsman, his new score and his franchise at the time.
+
+**Answer:** 
+KL Rahul — 152 not out for Delhi Capitals.
+
+**Why:** 
+Rahul's 152* off 67 balls against Punjab Kings in April 2026 surpassed his own 132* for Kings XI Punjab in 2020 as the highest score by an Indian in IPL history. Delhi still lost the match.
+
+**Additional fact check:** 
+Delhi made 264/2, but Punjab chased 265 with seven balls remaining, so Rahul was Player of the Match in a losing cause.
+
+**Accepted:** 
+kl rahul
+152 not out
+delhi capitals
+
+---
+
+### Q479. Level 4 — Trap Room: The Teenage Records That Replaced a Nineteen-Year-Old Mark
+
+For years, Manish Pandey's 114* in 2009 was cited as the youngest IPL century, struck at nineteen. Two 2025 milestones by the same teenager superseded records associated with young players: he became the youngest IPL debutant in April and the youngest centurion in April itself. Name the player and his age at debut.
+
+**Answer:** 
+Vaibhav Sooryavanshi, who debuted at fourteen years old.
+
+**Why:** 
+Sooryavanshi made his IPL debut for Rajasthan Royals against Lucknow Super Giants at Jaipur on 19 April 2025, aged fourteen, and nine days later became the youngest IPL centurion with 101 against Gujarat Titans.
+
+**Additional fact check:** 
+Pandey's 19-year-old mark from Centurion in 2009 had stood for sixteen years; the auction that had bought Sooryavanshi for ₹1.1 crore at thirteen was itself a record.
+
+**Accepted:** 
+vaibhav sooryavanshi
+14 years old
+
+---
+
+### Q480. Level 3 — Award: The Fair Play Flag That Changed Hands
+
+Chennai Super Kings had built a reputation as the IPL's most disciplined side, winning the Fair Play Award repeatedly under MS Dhoni. In 2025, they added another such award despite finishing last, while the 2026 honour went to a franchise that had just lost the final. Identify the two winners.
+
+**Answer:** 
+Chennai Super Kings won the 2025 Fair Play Award and Punjab Kings won it in 2026.
+
+**Why:** 
+CSK's discipline earned them the 2025 Fair Play prize even though they finished tenth. Punjab Kings won the equivalent award in 2026, the year they reached the final as runners-up.
+
+**Additional fact check:** 
+Sunrisers Hyderabad had won the 2024 Fair Play Award, meaning three different franchises took the prize in the three seasons from 2024 to 2026.
+
+**Accepted:** 
+chennai super kings
+punjab kings
+
+---
+
+### Q481. Level 3 — Award: The Dot-Ball King in Two Different Shirts
+
+The most-dot-balls prize was won in both 2025 and 2026 by the same fast bowler, though the franchises he represented in those seasons were listed differently in the awards tables. He was with Gujarat Titans in both years and also ranked second on the 2026 Purple Cap list through his Bengaluru teammate. Identify the bowler and the franchise named alongside him for the dot-ball award.
+
+**Answer:** 
+Mohammed Siraj; Gujarat Titans.
+
+**Why:** 
+Siraj won the most-dot-balls award in 2025 and again in 2026, both times credited to Gujarat Titans in the official awards list. His control at the death and in the powerplay underpinned both seasons.
+
+**Additional fact check:** 
+Despite the Gujarat tagging in the awards tables, Siraj was listed with Royal Challengers Bengaluru in the 2026 wickets chart with 28 wickets — the same tally that placed second behind Kagiso Rabada.
+
+**Accepted:** 
+mohammed siraj
+gujarat titans
+
+---
+
+### Q482. Level 3 — Award: From Sixty-Eight Maximums to a Broken Gayle Record
+
+A Caribbean power-hitter won the 2025 most-sixes award while playing for Lucknow Super Giants. The following year, a Rajasthan Royals teenager not only won the same prize but also broke Chris Gayle's fourteen-old record of 59 sixes in a single IPL season. Name both six-hitters.
+
+**Answer:** 
+Nicholas Pooran won the 2025 most-sixes award and Vaibhav Sooryavanshi won it in 2026 while breaking Chris Gayle's record.
+
+**Why:** 
+Pooran's huge hitting for Lucknow Super Giants earned him the 2025 most-sixes prize. In 2026, Sooryavanshi's boundary onslaught took him past Gayle's 59 sixes in a season during the playoffs.
+
+**Additional fact check:** 
+Gayle's 59 came in 2012; the record he lost in 2026 had survived for fourteen years.
+
+**Accepted:** 
+nicholas pooran
+vaibhav sooryavanshi
+
+---
+
+### Q483. Level 4 — Award: The Six-Hitting Prize of 2025
+
+The IPL's most-sixes award in 2025 went to a player from a franchise that finished seventh, well outside the playoff places. His side's campaign included a 33-run win at the Narendra Modi Stadium in which another overseas batsman was player of the match. Identify the six-hitter and his franchise.
+
+**Answer:** 
+- Player: Nicholas Pooran
+- Franchise: Lucknow Super Giants
+
+**Why:** 
+The 2025 awards table lists Nicholas Pooran of Lucknow Super Giants as the most-sixes winner. Lucknow finished seventh on 12 points. One of their wins was a 33-run defeat of Gujarat Titans at the Narendra Modi Stadium, where Mitchell Marsh was player of the match.
+
+**Additional fact check:** 
+Pooran's sixes came in a side that missed the playoffs, proving the category awards are independent of team success. In 2026 the same award was won by Vaibhav Sooryavanshi, who also took the Orange Cap and the MVP.
+
+**Accepted:** 
+nicholas pooran
+pooran
+
+---
+
+### Q484. Level 3 — Emerging: The Youngest Ever Emerging Player
+
+The 2026 Emerging Player award was won by the same teenager who took the Orange Cap and MVP, making him one of the youngest players ever to collect the prize. At fifteen during the season, he broke new ground for a player in his second IPL campaign. Name the player.
+
+**Answer:** 
+Vaibhav Sooryavanshi (Rajasthan Royals).
+
+**Why:** 
+Sooryavanshi's 776 runs, season sixes record and all-round impact won him the 2026 Emerging Player award alongside the Orange Cap and MVP.
+
+**Additional fact check:** 
+Mustafizur Rahman remains the only overseas winner of the Emerging Player award, from 2016, while Sooryavanshi's 2026 prize came two seasons after his record-breaking debut at fourteen.
+
+**Accepted:** 
+vaibhav sooryavanshi
+rajasthan royals
+
+---
+
+### Q485. Level 3 — Moment: Ninety-One Thousand in the Stands and 169 Million Screens
+
+The 2025 final produced two striking audience numbers: a stadium attendance figure just short of 91,500 and a television audience reportedly exceeding 169 million. It was the first title for one of the teams and a first final for the other in eleven years. State the attendance and the franchise whose maiden triumph drew the record broadcast number.
+
+**Answer:** 
+Attendance: 91,419; the champions were Royal Challengers Bengaluru.
+
+**Why:** 
+The final at the Narendra Modi Stadium was attended by 91,419 and drew a record 169 million viewers, the largest television audience for an IPL final. RCB's win was their first title after eighteen seasons.
+
+**Additional fact check:** 
+The 2026 season's opening weekend drew 515 million digital viewers, showing how quickly the broadcast audience continued to expand after 2025.
+
+**Accepted:** 
+91419
+169 million
+royal challengers bengaluru
+
+---
+
+### Q486. Level 3 — Match: The Wankhede Chase That Opened a Campaign
+
+In the 2026 season's second match, Mumbai Indians chased 221 at the Wankhede Stadium and won by six wickets with five balls to spare. The match gave them a first opening-match win since 2012 and made them the first franchise to appear in 300 T20 matches. An all-rounder who took 3/39 was Player of the Match. Identify the opposition and the Player of the Match.
+
+**Answer:** 
+Mumbai Indians beat Kolkata Knight Riders in the 2026 opener, with Shardul Thakur named Player of the Match.
+
+**Why:** 
+Kolkata made 220/4 (Ajinkya Rahane 67), but Mumbai reached 224/4 in 19.1 overs, with Ryan Rickelton's 81 and Shardul Thakur's 3/39 proving decisive.
+
+**Additional fact check:** 
+The match also saw three IPL debuts and Ajinkya Rahane's 200th IPL appearance.
+
+**Accepted:** 
+kolkata knight riders
+shardul thakur
+
+---
+
+### Q487. Level 4 — Award: The Boundary King of Both Seasons
+
+A Gujarat Titans batsman led the IPL's fours chart in back-to-back seasons, and in the second of them he fell just short of the Orange Cap despite another 700-run campaign. In the first of the two years he did win the Orange Cap and the Emerging Player award, taking 759 runs. Name the batsman and the two seasons.
+
+**Answer:** 
+- Batsman: Sai Sudharsan
+- Seasons: 2025 and 2026
+
+**Why:** 
+The 2025 and 2026 awards tables both name Sai Sudharsan of Gujarat Titans as the most-fours winner. In 2025 his 759 runs brought him both the Orange Cap and the Emerging Player award, while in 2026 Vaibhav Sooryavanshi's 776 runs edged him for the Orange Cap even though Sudharsan again hit the most boundaries.
+
+**Additional fact check:** 
+Sudharsan also won the fantasy player award in 2025. He is one of the few players to lead the fours chart in successive seasons, a run of form that continued through a franchise change of captain at Gujarat.
+
+**Accepted:** 
+sai sudharsan
+2025 and 2026
+
+---
+
+### Q488. Level 3 — Season: Three Venues for the 2026 Playoffs
+
+Unlike 2025, which split its rescheduled playoffs between two grounds, the 2026 playoffs used three different venues over six days. Qualifier 1 went to a hill station, the Eliminator and Qualifier 2 to a Punjab ground, and the final to Ahmedabad. Identify all three venues.
+
+**Answer:** 
+- Qualifier 1: HPCA Cricket Stadium, Dharamshala
+- Eliminator and Qualifier 2: Maharaja Yadavindra Singh Stadium, Mullanpur
+- Final: Narendra Modi Stadium, Ahmedabad
+
+**Why:** 
+The 2026 playoffs ran from 26 to 31 May: Qualifier 1 at Dharamshala, the Eliminator on 27 May and Qualifier 2 on 29 May at Mullanpur, and the final on 31 May at Ahmedabad.
+
+**Additional fact check:** 
+Dharamshala had never hosted an IPL playoff before 2026, while Mullanpur had staged both the 2025 Qualifier 1 and Eliminator.
+
+---
+
+### Q489. Level 3 — Match: The Hundred-Run Win in Jaipur
+
+A 2025 league match at the Sawai Mansingh Stadium saw Mumbai Indians post 217/2 and then bowl Rajasthan Royals out for 117. The margin was exactly 100 runs, and an opener's 61 off 38 balls earned Player of the Match. Name the two franchises and the Player of the Match.
+
+**Answer:** 
+Mumbai Indians beat Rajasthan Royals by 100 runs at Jaipur in 2025, with Ryan Rickelton named Player of the Match.
+
+**Why:** 
+Rickelton's 61 helped Mumbai reach 217/2, and a disciplined bowling display, led by Karn Sharma's 3/23, skittled Rajasthan for 117 on 1 May 2025.
+
+**Additional fact check:** 
+Rickelton would return in 2026 as Mumbai's fastest-ever IPL centurion with 123* against Sunrisers Hyderabad.
+
+**Accepted:** 
+mumbai indians
+rajasthan royals
+ryan rickelton
+
+---
+
+### Q490. Level 3 — Award: The Prize Money That Stayed Constant
+
+Both the 2025 and 2026 finals paid the same headline prize money to the winner and the runner-up — a variation on the old ₹15 crore and ₹10 crore figures from earlier eras. State the champion's prize and the runner-up's prize in each of the two seasons.
+
+**Answer:** 
+Champions: ₹20 crore; runners-up: ₹12.5 crore — in both 2025 and 2026.
+
+**Why:** 
+Royal Challengers Bengaluru received ₹20 crore as champions in each season, while Punjab Kings in 2025 and Gujarat Titans in 2026 each took ₹12.5 crore as runners-up.
+
+**Additional fact check:** 
+Individual end-of-season awards such as the Orange Cap, Purple Cap and MVP were worth ₹10 lakh each, while the Best Pitch prize carried ₹50 lakh.
+
+**Accepted:** 
+20 crore
+12.5 crore
+
+---
+
+### Q491. Level 2 — Opener: The Fifty-Six That Ended a Qualifier in Ten Overs
+
+In the 2025 Qualifier 1, after the favourites had been dismissed for 101, an English opener stayed unbeaten on 56 from just 27 balls as his side reached 106/2 in ten overs. He faced only a handful of deliveries but ended the contest with a strike rate above 200. Name the opener.
+
+**Answer:** 
+Phil Salt (Royal Challengers Bengaluru).
+
+**Why:** 
+Salt's 56* off 27 balls, with four fours and three sixes, took RCB past Punjab Kings' 101 with ten overs used in the 2025 Qualifier 1 at Mullanpur.
+
+**Additional fact check:** 
+Salt was also an Impact Player in the final three days later, but made only 16 before being dismissed in the second over.
+
+**Accepted:** 
+phil salt
+
+---
+
+### Q492. Level 3 — Century: The Captain's Hundred in a Qualifier Chase
+
+The 2026 Qualifier 2 saw a captain score 104 from 53 balls and lead his franchise to a seven-wicket win over the team that had won the Eliminator. His century came in a chase of 215 at Mullanpur. Name the centurion and his team.
+
+**Answer:** 
+Shubman Gill, captain of Gujarat Titans.
+
+**Why:** 
+Gill's 104 guided Gujarat to 219/3 in 18.4 overs, chasing Rajasthan Royals' 214/6 and earning him Player of the Match in the 2026 Qualifier 2.
+
+**Additional fact check:** 
+Gill had also made 84 in the 2025 league match where the youngest IPL centurion announced himself, and he finished 2026 with 732 runs, second only to Vaibhav Sooryavanshi.
+
+**Accepted:** 
+shubman gill
+gujarat titans
+
+---
+
+### Q493. Level 4 — Moment: The Century of Maximums
+
+A Rajasthan Royals opener who holds the IPL record for the fastest fifty reached a career landmark against Mumbai Indians in the 2026 season: his hundredth six in the competition. He had earlier become the fastest Indian to reach 1,000 IPL runs in terms of innings, a mark subsequently surpassed by a teammate. Name the batsman.
+
+**Answer:** 
+Yashasvi Jaiswal.
+
+**Why:** 
+Jaiswal's 100th IPL six came against Mumbai Indians in 2026, adding to a career that includes the competition's fastest fifty — reached in thirteen balls in 2023.
+
+**Additional fact check:** 
+The "fastest Indian to 1,000 IPL runs by innings" record he held was broken later in 2026 by Rajasthan teammate Vaibhav Sooryavanshi, who got there in 23 innings.
+
+**Accepted:** 
+yashasvi jaiswal
+
+---
+
+### Q494. Level 3 — Moment: The Debut Nine Days Before the Century
+
+Nine days before smashing the youngest IPL century on record, a fourteen-year-old made his tournament debut at the same Jaipur ground. He faced Lucknow Super Giants in a two-run defeat and was already the youngest player ever bought at auction. Identify the debutant and the opposition.
+
+**Answer:** 
+Vaibhav Sooryavanshi; Lucknow Super Giants.
+
+**Why:** 
+Sooryavanshi debuted for Rajasthan Royals against Lucknow Super Giants on 19 April 2025 at the Sawai Mansingh Stadium; Rajasthan lost by two runs despite Yashasvi Jaiswal's 74.
+
+**Additional fact check:** 
+The teenager had been bought for ₹1.1 crore at the 2024 auction in Jeddah when he was thirteen, making him the youngest player ever sold in an IPL auction.
+
+**Accepted:** 
+vaibhav sooryavanshi
+lucknow super giants
+
+---
+
+### Q495. Level 3 — Season: The Final Date That Moved by Nine Days and a City
+
+The 2025 final was originally advertised for 25 May at Eden Gardens, with Kolkata poised to host its third title decider. By the time the rescheduled calendar was published, the match had been shifted nine days later and to a different state. The new final took place just one week before the World Test Championship final. State the revised date, venue and the other major final that followed a week later.
+
+**Answer:** 
+The 2025 final was moved to 3 June at the Narendra Modi Stadium in Ahmedabad, a week before the World Test Championship final.
+
+**Why:** 
+The suspension in May forced the IPL to move Qualifier 2 and the final to Ahmedabad; the final was played on 3 June, exactly a week before the WTC final on 11 June.
+
+**Additional fact check:** 
+Eden Gardens instead had to wait until 2026 for its next IPL final honours, winning the Best Pitch award that year even though the final was staged in Ahmedabad.
+
+**Accepted:** 
+3 june 2025
+narendra modi stadium
+world test championship final
+
+---
+
+### Q496. Level 3 — Match: The Two-Ground Playoff Map of 2025
+
+After the 2025 suspension, the playoff fixtures were completely reassigned: the first two knockout games went to one Punjab venue and the last two to a stadium in Ahmedabad. The original plan had placed the first pair in Hyderabad and the second pair in Kolkata. Identify both reassignments.
+
+**Answer:** 
+The 2025 playoffs were reassigned from Hyderabad to Mullanpur for Qualifier 1 and the Eliminator, and from Kolkata to Ahmedabad for Qualifier 2 and the final.
+
+**Why:** 
+The revised schedule announced on 20 May 2025 moved Qualifier 1 and the Eliminator to Mullanpur on 29 and 30 May, and Qualifier 2 and the final to Ahmedabad on 1 and 3 June.
+
+**Additional fact check:** 
+Both Hyderabad's Rajiv Gandhi Stadium and Kolkata's Eden Gardens had been named in the original February 2025 fixture list before the reshuffle.
+
+**Accepted:** 
+mullanpur
+ahmedabad
+narendra modi stadium
+
+---
+
+### Q497. Level 4 — Trap Room: The Four-Season Benchmark Kohli Set in Dharamshala
+
+A note attached to the 2026 Qualifier 1 stated that a veteran batsman had become the first player to achieve a particular feat: more than 600 runs in four consecutive IPL seasons. The same match produced the highest playoff team total in tournament history. Identify the batsman and the feat.
+
+**Answer:** 
+Virat Kohli — first player to score more than 600 runs in four consecutive IPL seasons.
+
+**Why:** 
+The milestone was recorded during RCB's 254/5 against Gujarat Titans in the 2026 Qualifier 1 at Dharamshala, a match in which Rajat Patidar made 93* and RCB won by 92 runs.
+
+**Additional fact check:** 
+Kohli's 675 runs in 2026 came after seasons of consistent 600-plus returns, underlining longevity records that outlived the older narrative about his three losing finals.
+
+**Accepted:** 
+virat kohli
+600 runs in four consecutive seasons
+
+---
+
+### Q498. Level 4 — Trap Room: The Three Franchises That Won Consecutive Titles
+
+Back-to-back IPL champions are rare: only three franchises had achieved it by 2026. The first did it in 2010 and 2011, the second in 2019 and 2020, and the third in 2025 and 2026. Name all three and their title years.
+
+**Answer:** 
+- Chennai Super Kings: 2010 and 2011
+- Mumbai Indians: 2019 and 2020
+- Royal Challengers Bengaluru: 2025 and 2026
+
+**Why:** 
+CSK were the first team to defend a title, Mumbai won consecutive titles in 2019 and 2020, and RCB joined the list with their 2025 and 2026 triumphs.
+
+**Additional fact check:** 
+Chennai and Mumbai also each own multiple other title pairs separated by gaps, but only these three sequences were back-to-back through 2026.
+
+---
+
+### Q499. Level 4 — Moment: The Ceremony Held Between Innings
+
+The 2026 final broke with the usual tradition of staging the closing ceremony after the match. Instead, the music, laser display and fireworks were staged during the innings break, allowing the crowd to celebrate before the second innings began. Which franchise won the final in which this happened, and which singer performed live?
+
+**Answer:** 
+Royal Challengers Bengaluru won the final; Kailash Kher performed live.
+
+**Why:** 
+The 2026 final at the Narendra Modi Stadium featured Kailash Kher, a laser light show and fireworks during the innings break. RCB went on to beat Gujarat Titans by five wickets.
+
+**Additional fact check:** 
+By contrast, the 2025 final's closing ceremony was held before the match began, with a musical tribute that reflected the sombre mood following the season's suspension.
+
+**Accepted:** 
+royal challengers bengaluru
+kailash kher
+
+---
+
+### Q500. Level 3 — Season: The Captain Who Turned Eighteen Years Into Two Rings
+
+The same captain led his franchise to both its maiden championship in 2025 and its second title in 2026, becoming the first man to captain back-to-back IPL winners since Rohit Sharma. His side won nine league games in each of those seasons and both finals were played at the same stadium. Identify the captain and his franchise.
+
+**Answer:** 
+Rajat Patidar, captain of Royal Challengers Bengaluru.
+
+**Why:** 
+Patidar took over as RCB captain in 2025 and led them to their first title, beating Punjab Kings by six runs, then repeated the feat in 2026 with a five-wicket win over Gujarat Titans — both at the Narendra Modi Stadium.
+
+**Additional fact check:** 
+Patidar also scored 93* in the 2026 Qualifier 1, the match in which RCB set the highest playoff total, and dedicated the 2026 title to the victims of the previous year's victory-celebration tragedy.
+
+**Accepted:** 
+rajat patidar
+royal challengers bengaluru
