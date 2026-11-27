@@ -10,6 +10,21 @@ service cloud.firestore {
         get(/databases/$(database)/documents/rooms/$(roomId)).data.playerIds;
     }
 
+    function isHost(roomId) {
+      return signedIn() && request.auth.uid ==
+        get(/databases/$(database)/documents/rooms/$(roomId)).data.host;
+    }
+
+    // A round is published with an incremented round number, so the host can
+    // start the next innings but cannot rewrite the one in progress.
+    function validRoundNumber(before, after) {
+      return 'roundNumber' in after
+        && after.roundNumber is int
+        && after.roundNumber >= 1
+        && (('roundNumber' in before && after.roundNumber == before.roundNumber + 1)
+            || (!('roundNumber' in before) && after.roundNumber == 1));
+    }
+
     // The host publishes the round once, when the match starts. Every client
     // reads these questions, so the shape is checked here rather than trusted:
     // a malformed entry would throw while a client renders or scores it.
@@ -55,14 +70,16 @@ service cloud.firestore {
         || resource.data.status == 'waiting'
       );
       allow update: if signedIn() && (
+        // The host publishes a round: the first ball of a match, or the next
+        // innings after everybody has finished and the host plays again.
         (request.auth.uid == resource.data.host
-          && resource.data.status == 'waiting'
+          && resource.data.status in ['waiting', 'playing']
           && request.resource.data.status == 'playing'
           && request.resource.data.playerIds.size() >= 2
           && request.resource.data.playerIds.size() <= 8
-          && request.resource.data.playerIds == resource.data.playerIds
-          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'questions'])
-          && validQuestions(request.resource.data.questions))
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'questions', 'roundNumber'])
+          && validQuestions(request.resource.data.questions)
+          && validRoundNumber(resource.data, request.resource.data))
         || (resource.data.status == 'waiting'
           && resource.data.playerIds.size() < 8
           && request.resource.data.playerIds.size() == resource.data.playerIds.size() + 1
@@ -90,13 +107,26 @@ service cloud.firestore {
         && request.resource.data.index == 0
         && request.resource.data.finished == false;
       allow update: if isPlayer(roomId)
-        && request.auth.uid == playerId
-        && resource.data.keys().hasOnly(['name', 'score', 'index', 'finished'])
+        && request.resource.data.keys().hasOnly(['name', 'score', 'index', 'finished'])
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['score', 'index', 'finished'])
-        && request.resource.data.index == resource.data.index + 1
-        && request.resource.data.score in [resource.data.score, resource.data.score + 1]
-        && request.resource.data.score <= request.resource.data.index
-        && request.resource.data.finished == (request.resource.data.index == 15);
+        && (
+          // A score is earned by answering: one question at a time, at most
+          // one point per question, and never more points than questions
+          // answered. The name is fixed when the player joins.
+          (request.auth.uid == playerId
+            && request.resource.data.index == resource.data.index + 1
+            && request.resource.data.score in [resource.data.score, resource.data.score + 1]
+            && request.resource.data.score <= request.resource.data.index
+            && request.resource.data.finished == (request.resource.data.index == 15))
+          // Starting the next innings: only the host clears a score, and only
+          // once that player has finished the previous one, so nobody can wipe
+          // their own match halfway through to replay it.
+          || (isHost(roomId)
+            && resource.data.finished == true
+            && request.resource.data.score == 0
+            && request.resource.data.index == 0
+            && request.resource.data.finished == false)
+        );
       allow delete: if isPlayer(roomId) && request.auth.uid == playerId;
     }
   }
