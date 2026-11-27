@@ -2,6 +2,7 @@ import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.19.0/fireba
 import { getAuth, signInAnonymously } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js';
 import { getFirestore, collection, doc, getDoc, onSnapshot, runTransaction, serverTimestamp, setDoc, updateDoc, writeBatch } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
 import { checkAnswer } from './answer-match.js';
+import { playCue } from './sound.js';
 let firebaseConfig = {
   apiKey: "PASTE_YOUR_API_KEY_HERE",
   authDomain: "PASTE_YOUR_PROJECT_ID.firebaseapp.com",
@@ -28,7 +29,7 @@ const configReady = Boolean(
   !firebaseConfig.apiKey.includes('HASHED') &&
   !firebaseConfig.projectId.includes('PASTE_')
 );
-let auth, db, uid, roomId, myPlayer, roomData, playerData = [], unsubRoom, unsubPlayers, waitingForAdvance = false, multiInputsKey = '', advanceTimer = null, currentRoundNumber = 0, studyRenderedForRound = 0, multiRoundHistory = [];
+let auth, db, uid, roomId, myPlayer, roomData, playerData = [], unsubRoom, unsubPlayers, waitingForAdvance = false, multiInputsKey = '', advanceTimer = null, currentRoundNumber = 0, studyRenderedForRound = 0, multiRoundHistory = [], finishCued = false;
 
 function resetLocalRoundUI() {
   if (advanceTimer) {
@@ -38,6 +39,7 @@ function resetLocalRoundUI() {
   waitingForAdvance = false;
   multiInputsKey = '';
   multiRoundHistory = [];
+  finishCued = false;
   studyRenderedForRound = 0;
   $('multiAnswer').value = '';
   $('multiExtraAnswers')?.replaceChildren();
@@ -147,6 +149,7 @@ function refreshMultiplayer() {
   $('opponentStatus').textContent = allFinished ? 'MATCH CONCLUDED · FINAL STANDINGS ABOVE' : `${unfinished} PLAYER${unfinished === 1 ? '' : 'S'} STILL PLAYING`;
   if (roomData.status === 'waiting' || waitingForAdvance) return;
   if (allFinished) {
+    if (!finishCued) { playCue('finish'); finishCued = true; }
     $('multiCategory').textContent = 'INNINGS COMPLETE';
     $('multiQuestion').textContent = 'THE INNINGS CONCLUDES.';
     $('multiAnswer').value = '';
@@ -238,6 +241,7 @@ async function kickOff() {
     const questions = roundQuestions();
     if (questions.length !== 15) throw new Error('Could not build a full round of 15 questions. Reload the page and try again.');
     await updateDoc(doc(db, 'rooms', roomId), { status: 'playing', questions, roundNumber: 1 });
+    playCue('start');
   } catch (error) { lobbyMessage(error.message, true); }
 }
 async function playAgain() {
@@ -257,6 +261,7 @@ async function playAgain() {
       roundNumber: (roomData.roundNumber || 1) + 1
     });
     await batch.commit();
+    playCue('start');
   } catch (error) {
     $('multiFeedback').textContent = `Could not start next innings: ${error.message}`;
     $('multiFeedback').className = 'feedback wrong';
@@ -280,6 +285,7 @@ async function submitAnswer() {
     return;
   }
   const { correct, results } = checkAnswer(values, item);
+  playCue(correct ? 'correct' : 'wrong');
   waitingForAdvance = true;
   multiRoundHistory.push({
     item,

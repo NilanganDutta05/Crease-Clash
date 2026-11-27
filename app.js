@@ -2,6 +2,7 @@ import { iconicQuestions } from './iconic-moments.js';
 import { historyQuestions } from './history-questions.js';
 import { createRound as createQuestionRound } from './quiz-engine.js';
 import { checkAnswer } from './answer-match.js';
+import { isSoundOn, setSoundOn, playCue } from './sound.js';
 
 // Curated IPL Tournament Trivia and Franchise Chronicles
 const bank = [
@@ -3047,6 +3048,7 @@ window.makeFootballRound = makeRound;
 window.rememberFootballQuestions = rememberQuestions;
 
 async function begin() {
+  playCue('start');
   const button = $('startBtn');
   if (button) button.disabled = true;
   await window.questionBankReady;
@@ -3184,6 +3186,7 @@ function submit() {
     $('feedback').className = 'feedback wrong';
   }
 
+  playCue(ok ? 'correct' : 'wrong');
   $('score').textContent = String(score).padStart(2, '0');
   $('streak').textContent = `${streak} STREAK`;
   $('answer').disabled = true;
@@ -3276,6 +3279,7 @@ function renderStudyMode(container = $('studyReviewSection'), history = userRoun
 }
 
 function finish() {
+  playCue('finish');
   show('results');
   $('finalScore').textContent = String(score).padStart(2, '0');
   $('resultFill').style.width = `${(score / 15) * 100}%`;
@@ -3317,21 +3321,9 @@ $('extraAnswers')?.addEventListener('keydown', e => {
   if (e.key === 'Enter') submit();
 });
 
+const soundLabel = $('themeBtn')?.querySelector('span');
+if (soundLabel) soundLabel.textContent = isSoundOn() ? 'ON' : 'OFF';
 $('themeBtn')?.addEventListener('click', () => {
-  let el = $('themeBtn').querySelector('span');
-  el.textContent = el.textContent === 'OFF' ? 'ON' : 'OFF';
-  if (el.textContent === 'ON') {
-    try {
-      const C = window.AudioContext || window.webkitAudioContext;
-      if (C) {
-        const c = new C(), o = c.createOscillator(), g = c.createGain();
-        o.frequency.value = 240;
-        g.gain.value = .025;
-        o.connect(g);
-        g.connect(c.destination);
-        o.start();
-        o.stop(c.currentTime + .08);
-      }
-    } catch {}
-  }
+  const on = setSoundOn(!isSoundOn());
+  if (soundLabel) soundLabel.textContent = on ? 'ON' : 'OFF';
 });
