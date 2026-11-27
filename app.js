@@ -3315,10 +3315,17 @@ window.renderStudyMode = renderStudyMode;
 
 $('startBtn')?.addEventListener('click', begin);
 $('replayBtn')?.addEventListener('click', begin);
-$('quizBack')?.addEventListener('click', () => {
+function backToIntro() {
   if (advanceTimer) { clearTimeout(advanceTimer); advanceTimer = null; }
   locked = false;
   show('intro');
+}
+$('quizBack')?.addEventListener('click', backToIntro);
+$('resultsBack')?.addEventListener('click', backToIntro);
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && (
+    !$('quiz').classList.contains('hidden') || !$('results').classList.contains('hidden')
+  )) backToIntro();
 });
 $('submitBtn')?.addEventListener('click', submit);
 $('answer')?.addEventListener('keydown', e => {
