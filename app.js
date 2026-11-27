@@ -134,18 +134,18 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'In contemporary IPL broadcasts, the \"Strategic Timeout\" is an accepted structural feature of every innings, but its introduction in 2009 was met with severe backlash. When unveiled in South Africa in 2009 under the name \"Tactical Timeout,\" the rule mandated an extended mid-innings commercial pause that drew public criticism from players, coaches, and broadcasters for artificially disrupting batting momentum and prolonging match broadcast durations. In response to this universal discontent, the IPL Governing Council completely redesigned the rule for the 2010 season, introducing the current duration and allocation framework. Reconstruct the original 2009 timeout format (its duration and timing) and state the revised structure introduced in 2010 that remains in place today.',
-    a: ['- original 2009 format: a single mandatory 7', 'original', 'tactical timeout', 'revised', 'two', 'strategic timeouts', 'one'],
-    fact: '- Original 2009 format: A single mandatory 7.',
+    a: ['7.5 minutes at the end of the 10th over', 'two 2.5 minute timeouts', '7.5 minutes', '2.5 minutes'],
+    fact: 'Original 2009 format: 7.5-minute timeout after 10 overs; Revised 2010 format: two 2.5-minute timeouts per innings.',
     why: 'In 2009, the IPL introduced a 7.5-minute timeout at the conclusion of the 10th over of every innings to allow for tactical coach-captain discussions and television commercial inventory. It was widely panned by captains and commentators for breaking the rhythm of the game. Ahead of the 2010 edition, the IPL Governing Council split the time into two 2.5-minute windows per innings, giving fielding captains control over one window (overs 6 through 9) and batting teams control over the second (overs 13 through 16).',
     factCheck: 'Failure to take a Strategic Timeout within the designated mandatory over windows results in the on-field umpires automatically calling the timeout at the conclusion of the 9th and 16th overs respectively. ---',
     parts: [
       {
         label: 'Original 2009 format',
-        answers: ['a single mandatory 7']
+        answers: ['7.5 minutes', '7.5 min', '7.5', 'single 7.5 minute timeout', '7.5 minutes after 10 overs']
       },
       {
         label: 'Revised 2010 format',
-        answers: ['two 2']
+        answers: ['two 2.5 minute timeouts', '2.5 minutes', '2.5 min', '2.5', 'two 2.5 min timeouts', '2 timeouts of 2.5 minutes']
       }
     ]
   },
@@ -215,7 +215,7 @@ const bank = [
       },
       {
         label: 'Player of the Tournament / MVP',
-        answers: ['sunil narine (24 wickets at economy 5', 'sunil narine']
+        answers: ['sunil narine (24 wickets at economy 5.47)', 'sunil narine']
       }
     ]
   },
@@ -295,7 +295,7 @@ const bank = [
       },
       {
         label: 'Tournament MVP',
-        answers: ['jofra archer (rajasthan royals — 20 wickets at economy 6', 'jofra archer', 'rajasthan royals']
+        answers: ['jofra archer (rajasthan royals — 20 wickets at economy 6.55)', 'jofra archer', 'rajasthan royals']
       }
     ]
   },
@@ -420,7 +420,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'On March 25, 2019, during a league match between Rajasthan Royals and Kings XI Punjab at the Sawai Mansingh Stadium in Jaipur, Rajasthan were comfortably placed at 108/1 in the 13th over chasing 185, with Jos Buttler in imperious form on 69 off 43 balls. As Punjab captain Ravichandran Ashwin ran in to bowl the pen-ultimate ball of the 13th over, he paused in his delivery stride, noticed Buttler leaving his crease backing up, and removed the bails without releasing the ball, appealing for a run out. Buttler was given out by the third umpire, sparking a global storm regarding the \'Spirit of Cricket\' vs the Laws of the Game. In which year did the Marylebone Cricket Club (MCC) officially update the Laws of Cricket to reclassify this dismissal from Law 41 (\'Unfair Play\') to Law 38 (\'Run Out\'), validating the bowler\'s action as a legitimate dismissal?',
-    a: ['2022 (effective october 1, 2022)', 'october'],
+    a: ['2022', '2022 (effective october 1, 2022)', 'october 2022'],
     fact: '2022 (effective October 1, 2022).',
     why: 'The MCC updated the Laws in March 2022, shifting the non-striker run-out from the \'Unfair Play\' section to the standard \'Run Out\' law, stating that the non-striker is responsible for staying within the crease until the ball is released.',
     factCheck: 'Following Buttler\'s dismissal, Rajasthan Royals suffered a massive collapse, losing 7 wickets for 56 runs, and fell 14 runs short of Punjab\'s total. ## PART 7: BATTING, BOWLING, FIELDING, WICKETKEEPING, AND CAPTAINCY RECORD CASE STUDIES (Q121–Q140) ---'
@@ -508,8 +508,8 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'For six years, Sunrisers Hyderabad pacer Basil Thampi\'s bowling figures of 0/70 in four overs against Royal Challengers Bangalore at the M. Chinnaswamy Stadium in 2018 stood as the most expensive four-over spell in IPL history. On April 24, 2024, at the Arun Jaitley Stadium in Delhi, Gujarat Titans veteran seam bowler Mohit Sharma suffered a catastrophic day with the ball against Delhi Capitals. Facing an onslaught from Rishabh Pant and Tristan Stubbs, he leaked 31 runs in the 20th over alone, finishing with which bowling figures that established a new all-time worst record in IPL history?',
-    a: ['0 wickets for 73 runs in 4 overs (0/73, economy rate 18'],
-    fact: '0 wickets for 73 runs in 4 overs (0/73, economy rate 18.',
+    a: ['0/73', '0-73', '0 for 73', '0 wickets for 73 runs', '0/73 in 4 overs'],
+    fact: '0 wickets for 73 runs in 4 overs (0/73, economy rate 18.25).',
     why: 'Mohit conceded 12, 16, 14, and 31 runs across his four overs. Rishabh Pant smashed him for 3 sixes and 2 fours in the final over (scoring 31 runs) to push Delhi Capitals to 224/4.',
     factCheck: 'Just one season earlier in 2023, Mohit Sharma had been the joint second-highest wicket-taker in the IPL with 27 wickets at an economy rate of 8.17, highlighting the volatile nature of T20 death bowling. ---'
   },
@@ -732,7 +732,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'In the early morning hours of May 16, 2013, following an IPL match between Mumbai Indians and Rajasthan Royals at the Wankhede Stadium, the Special Cell of the Delhi Police, led by Commissioner Neeraj Kumar, raided the Hotel Trident in Mumbai. In a synchronized operation, police arrested three active Rajasthan Royals cricketers on criminal charges of spot-fixing and colluding with organized bookmakers to concede a pre-determined number of runs in designated overs. Name the three Rajasthan Royals players arrested in this raid that shook Indian cricket.',
-    a: ['s', 'sreesanth', 'ankeet chavan', 'ajit chandila'],
+    a: ['s. sreesanth, ankeet chavan, and ajit chandila', 'sreesanth', 'ankeet chavan', 'ajit chandila'],
     fact: 'S.',
     why: 'The police alleged that the players accepted bribes to spot-fix specific overs against Pune Warriors India, Kings XI Punjab, and Mumbai Indians. The BCCI life-banned all three players in September 2013 (Sreesanth\'s ban was later reduced by the Supreme Court of India in 2019, allowing him to return to domestic cricket in 2020).',
     factCheck: 'Former Rajasthan Royals domestic cricketer Amit Singh was also arrested as a key bookmaker intermediary who orchestrated the contacts between bookies and players. ---'
@@ -788,8 +788,8 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'In the 2009 edition in South Africa, the IPL Governing Council introduced the commercial concept of a \'Strategic Timeout\' to generate additional broadcast advertising revenue. However, the initial format was heavily criticized by players, coaches, and international broadcasters for completely destroying match momentum. What was the exact structure and duration of this timeout in 2009, and how was it reformed in 2010 into the format used today?',
-    a: ['in 2009, it was a single mandatory 7'],
-    fact: 'In 2009, it was a single mandatory 7.',
+    a: ['7.5 minutes in 2009, reformed to two 2.5 minute timeouts in 2010', '7.5 minutes', 'two 2.5 minute timeouts', '2.5 minutes', '7.5'],
+    fact: 'In 2009, it was a single mandatory 7.5-minute timeout; in 2010, it became two 2.5-minute timeouts per innings.',
     why: 'Captains complained that sitting idle for seven and a half minutes cooled down bowlers, broke batsmen\'s rhythm, and prolonged matches past four hours. The 2010 modification reduced the total stoppage time to 5 minutes per innings split across two tactical windows.',
     factCheck: 'During the 7.5-minute timeouts in South Africa in 2009, television networks used the extended window to conduct live on-pitch interviews with coaches and celebrity franchise owners. ---'
   },
@@ -820,8 +820,8 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'In April 2016, amidst one of the worst droughts in Maharashtra\'s history, non-governmental organizations filed a Public Interest Litigation (PIL) in the Bombay High Court arguing that over 60 lakh litres of potable water were being wasted on watering cricket grounds while farmers in Marathwada and Vidarbha suffered severe water shortages. On April 13, 2016, the High Court ordered the BCCI to shift all 13 IPL matches scheduled in Maharashtra after April 30 out of the state. Which Andhra Pradesh coastal city was chosen as the temporary adopted home ground for both Mumbai Indians and Rising Pune Supergiants?',
-    a: ['visakhapatnam (dr', 'visakhapatnam', 'rajasekhara reddy', 'cricket stadium'],
-    fact: 'Visakhapatnam (Dr.',
+    a: ['visakhapatnam', 'vizag', 'dr ys rajasekhara reddy stadium'],
+    fact: 'Visakhapatnam (Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium).',
     why: 'Rising Pune Supergiants shifted their remaining home games to Visakhapatnam, where MS Dhoni famously chased 23 runs in the 20th over against Axar Patel. Mumbai Indians played three home games in Visakhapatnam, while the final was shifted from Mumbai to Bengaluru.',
     factCheck: 'The BCCI and Maharashtra cricket associations argued in vain that treated sewage water, not potable drinking water, was being used to maintain the outfields, but the High Court prioritized public sentiment and state resources. ---'
   },
@@ -1028,7 +1028,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'Conceding 36 runs in a six-ball over (six consecutive sixes) is the traditional benchmark of bowling carnage. However, in IPL history, the record for the most expensive over ever bowled stands at 37 runs, achieved on two separate occasions due to extra deliveries. The first occurred in 2011 when Chris Gayle dismantled Kochi Tuskers Kerala pacer Prasanth Parameswaran; the second occurred in 2021 when Ravindra Jadeja decimated Royal Challengers Bangalore Purple Cap holder Harshal Patel. What was the exact sequence of scoring shots in Ravindra Jadeja\'s 37-run assault at the Wankhede Stadium in 2021?',
-    a: ['6, 6, 6 + no-ball, 6, 2, 6, 4 (37 runs)'],
+    a: ['6, 6, 6 + no-ball, 6, 2, 6, 4', '6 6 6 nb 6 2 6 4', '6 6 6 no ball 6 2 6 4', '6, 6, 6, nb, 6, 2, 6, 4', '37 runs'],
     fact: '6, 6, 6 + No-Ball, 6, 2, 6, 4 (37 runs).',
     why: 'In the 20th over of CSK\'s innings, Jadeja smashed five sixes (including one off a waist-high no-ball), scrambled a two, and struck a boundary off the final ball, single-handedly turning CSK\'s total from 154/4 to 191/4. CSK won by 69 runs as Jadeja also took 3/13 and effected a direct-hit run out.',
     factCheck: 'Prior to bowling that 20th over, Harshal Patel had figures of 3-0-14-3; his final figures ended at 4-0-51-3. ---'
@@ -1044,7 +1044,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'On April 20, 2024, at the Arun Jaitley Stadium in Delhi, Sunrisers Hyderabad opening pair Travis Head and Abhishek Sharma unleashed the most ferocious powerplay batting assault in the history of world cricket against Delhi Capitals. Capitalizing on short boundaries and true bounce, they raced to the team hundred in just 30 legal deliveries (5.0 overs)—the fastest team hundred in IPL history. How many runs did SRH accumulate at the end of the mandatory 6-over powerplay, setting an all-time men\'s T20 record?',
-    a: ['125 runs for 0 wickets in 6 overs (125/0)'],
+    a: ['125', '125/0', '125 runs'],
     fact: '125 runs for 0 wickets in 6 overs (125/0).',
     why: 'Travis Head scored 84 off 26 balls and Abhishek Sharma smashed 40 off 10 balls inside the first six overs. SRH hit 13 fours and 11 sixes in the powerplay, demolishing the previous T20 powerplay record of 106 runs held by Nottinghamshire.',
     factCheck: 'SRH finished their 20 overs on 266/7 and won comfortably by 67 runs, as Delhi Capitals were bowled out for 199. ---'
@@ -1052,7 +1052,7 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'On May 14, 2016, at the M. Chinnaswamy Stadium, Royal Challengers Bangalore fans witnessed what many consider the greatest batting partnership in Twenty20 history. Coming together in the fourth over after Chris Gayle fell for 6, Virat Kohli and AB de Villiers batted together until the final over against Gujarat Lions, amassing an astonishing 229 runs for the second wicket in just 96 deliveries. Both batsmen scored centuries in the same innings (de Villiers 129* off 52 balls, Kohli 109 off 55 balls). What record does this 229-run stand hold in IPL history?',
-    a: ['it is the highest partnership for any wicket in ipl history'],
+    a: ['highest partnership in ipl history', 'highest partnership', 'highest partnership for any wicket', 'highest stand'],
     fact: 'It is the highest partnership for any wicket in IPL history.',
     why: 'Kohli and de Villiers broke their own previous IPL partnership record of 215* (set against Mumbai Indians at the Wankhede Stadium in 2015). RCB posted 248/3 and bowled out Gujarat Lions for 104, winning by 144 runs—the second-largest margin of victory in IPL history.',
     factCheck: 'This match was also the designated annual \'Green Game\' for RCB, where the team wore special green jerseys to promote environmental sustainability. ---'
@@ -1092,8 +1092,8 @@ const bank = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'On April 24, 2018, at the Wankhede Stadium, Sunrisers Hyderabad were missing their premier seamer Bhuvneshwar Kumar and suffered a catastrophic batting collapse, bowled out for a pitiful 118 in 18.4 overs against Mumbai Indians (Mitchell McClenaghan, Hardik Pandya, and Mayank Markande taking two wickets each). Facing a star-studded Mumbai lineup featuring Rohit Sharma, Suryakumar Yadav, Evin Lewis, Kieron Pollard, and the Pandya brothers, SRH pulled off one of the greatest bowling defenses in IPL history. How did the match conclude?',
-    a: ['sunrisers hyderabad bowled mumbai indians out for just 87 in 18', 'mumbai indians', 'sunrisers hyderabad'],
-    fact: 'Sunrisers Hyderabad bowled Mumbai Indians out for just 87 in 18.',
+    a: ['srh won by 31 runs', 'mumbai indians bowled out for 87', '87 all out', '87', '31 runs'],
+    fact: 'Sunrisers Hyderabad bowled Mumbai Indians out for just 87 in 18.5 overs, winning by 31 runs.',
     why: 'SRH\'s bowling attack executed a masterclass squeeze: Siddarth Kaul took 3/23, Rashid Khan bowled four overs taking 2/11 (with 16 dot balls), Basil Thampi took 2/4 in 1.5 overs, and Sandeep Sharma took 1/9 in 3 overs. Only Suryakumar Yadav (34) and Krunal Pandya (24) reached double figures for Mumbai.',
     factCheck: '118 remains the joint-lowest first-innings score ever successfully defended by any team in an IPL match where the opposition was bowled out completely. ---'
   },
@@ -1150,10 +1150,24 @@ const bank = [
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'In March 2010, the BCCI conducted an expansion auction in Chennai to introduce two new teams for the 2011 season, expanding the league from eight to ten franchises and generating bids exceeding $300 million for each side. One franchise represented a coastal southern state and was purchased by a consortium called Rendezvous Sports World, while the other represented a western Indian city and was bought by the Sahara Adventure Sports group. Both franchises endured brief, turbulent lifespans: the southern team was terminated by the BCCI after just a single season due to internal shareholder disputes and bank guarantee defaults, while the western team withdrew and was officially terminated after three seasons. Identify both expansion franchises, their debut season, and their respective primary home cities.',
-    a: ['- kochi tuskers kerala (based in kochi, kerala)', 'kochi tuskers kerala', 'pune warriors india', 'kochi', 'kerala', 'pune', 'maharashtra'],
-    fact: '- Kochi Tuskers Kerala (based in Kochi, Kerala).',
+    a: ['kochi tuskers kerala and pune warriors india (2011)', 'kochi tuskers kerala', 'pune warriors india', '2011'],
+    fact: 'Kochi Tuskers Kerala (Kochi) and Pune Warriors India (Pune) — both debuted in 2011.',
     why: 'On March 21, 2010, Sahara Adventure Sports acquired the Pune franchise for $370 million (₹1,702 crore), naming them Pune Warriors India. Rendezvous Sports World led a consortium that won the Kochi franchise for $333.33 million (₹1,533 crore), naming them Kochi Tuskers Kerala (initially Indi Commandos). Both debuted in 2011. Kochi Tuskers Kerala played only the 2011 season (finishing eighth with 6 wins from 14 matches) before the BCCI terminated their contract in September 2011 over a failure to provide an annual bank guarantee. Pune Warriors India played three seasons (2011, 2012, and 2013) before terminating operations in 2013 due to financial disagreements with the BCCI regarding franchise fee reductions.',
-    factCheck: 'Kochi Tuskers Kerala successfully challenged their termination in arbitration and court litigation; in 2015, a court-appointed arbitrator ordered the BCCI to pay Kochi Tuskers an indemnity of over ₹850 crore (plus 18% annual interest) for wrongful termination. ---'
+    factCheck: 'Kochi Tuskers Kerala successfully challenged their termination in arbitration and court litigation; in 2015, a court-appointed arbitrator ordered the BCCI to pay Kochi Tuskers an indemnity of over ₹850 crore (plus 18% annual interest) for wrongful termination. ---',
+    parts: [
+      {
+        label: 'Southern franchise (Kochi)',
+        answers: ['kochi tuskers kerala', 'ktk', 'kochi']
+      },
+      {
+        label: 'Western franchise (Pune)',
+        answers: ['pune warriors india', 'pwi', 'pune warriors']
+      },
+      {
+        label: 'Debut season',
+        answers: ['2011']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -1594,8 +1608,8 @@ const bank = [
   {
     cat: 'FRANCHISE CHRONICLES',
     q: 'Scoring a century on an IPL debut is a moment of pure sporting theatre. On April 18, 2008, Brendon McCullum smashed 158* on his IPL debut for Kolkata Knight Riders. Incredibly, on the very next afternoon—April 19, 2008—at the PCA Stadium in Mohali, an Australian middle-order maestro playing for Chennai Super Kings against Kings XI Punjab became the second batsman in IPL history to score an unbeaten century on his IPL debut, blasting 116 not out off 54 balls with 8 fours and 9 sixes. Name him.',
-    a: ['michael hussey (nicknamed \'mr', 'michael hussey'],
-    fact: 'Michael Hussey (nicknamed \'Mr.',
+    a: ['michael hussey', 'hussey', 'mr cricket'],
+    fact: 'Michael Hussey (nicknamed \'Mr. Cricket\').',
     why: 'Hussey\'s 116* propelled CSK to 240/5 (the second-highest team total of the 2008 season), defeating Kings XI Punjab by 33 runs despite James Hopes\'s 71.',
     factCheck: 'Brendon McCullum and Michael Hussey remain the only two cricketers in tournament history to score a century in their very first IPL match. ---'
   }
@@ -1670,25 +1684,50 @@ function show(which) {
   ['intro', 'quiz', 'results'].forEach(id => $(id)?.classList.toggle('hidden', id !== which));
 }
 
+const MULTI_ANSWER_Q_RE = /\b(identify both|name both|identify the two|name the two|identify these two|identify these three|name these three|name all three|identify the three|both cricketers|both batsmen|both bowlers|both players|both teams|both franchises|which three)\b/i;
+
+function isMultiAnswerSingleBox(item) {
+  return Boolean(item && (!Array.isArray(item.parts) || !item.parts.length) && MULTI_ANSWER_Q_RE.test(item.q || ''));
+}
+
+function getAnswerPlaceholder(item, partIndex = 0) {
+  const parts = Array.isArray(item?.parts) ? item.parts : [];
+  if (parts.length) {
+    const part = parts[partIndex];
+    if (part?.placeholder) return part.placeholder;
+    const label = (part?.label || `ANSWER ${partIndex + 1}`).toUpperCase();
+    if (/\b(and|franchises|stadiums|seasons|years)\b/i.test(label)) {
+      return `${label} (MULTIPLE ACCEPTED)…`;
+    }
+    return label;
+  }
+  if (item?.placeholder) return item.placeholder;
+  if (isMultiAnswerSingleBox(item)) return 'MULTIPLE ANSWERS VALID (SEPARATE WITH , OR AND)…';
+  return 'TYPE IT HERE…';
+}
+
+window.isMultiAnswerSingleBox = isMultiAnswerSingleBox;
+window.getAnswerPlaceholder = getAnswerPlaceholder;
+
 function buildAnswerInputs(item) {
   const extra = $('extraAnswers');
   if (!extra) return;
   extra.replaceChildren();
 
   const parts = Array.isArray(item.parts) ? item.parts : [];
-  $('answer').placeholder = parts.length ? (parts[0].label || 'ANSWER 1') : 'TYPE IT HERE…';
+  $('answer').placeholder = getAnswerPlaceholder(item, 0);
   const prompt = document.querySelector('#quiz .answer-prompt');
-  if (prompt) prompt.textContent = parts.length ? 'YOUR ANSWERS' : 'YOUR ANSWER';
+  if (prompt) prompt.textContent = (parts.length || isMultiAnswerSingleBox(item)) ? 'YOUR ANSWERS' : 'YOUR ANSWER';
 
   for (let i = 1; i < parts.length; i += 1) {
     const input = document.createElement('input');
     input.type = 'text';
     input.autocomplete = 'off';
     input.spellcheck = false;
-    input.maxLength = 60;
+    input.maxLength = 120;
     input.className = 'extra-answer';
-    input.placeholder = parts[i].label || `ANSWER ${i + 1}`;
-    input.setAttribute('aria-label', input.placeholder);
+    input.placeholder = getAnswerPlaceholder(item, i);
+    input.setAttribute('aria-label', parts[i].label || `ANSWER ${i + 1}`);
     extra.appendChild(input);
   }
 }
@@ -1778,11 +1817,10 @@ function submit() {
     index++;
     if (index === 15) finish();
     else draw();
-  }, 1900);
+  }, ok ? 2000 : 3800);
 }
 
-function renderStudyMode() {
-  const container = $('studyReviewSection');
+function renderStudyMode(container = $('studyReviewSection'), history = userRoundHistory) {
   if (!container) return;
 
   // Built with textContent only: the typed answer is user-controlled and must
@@ -1819,7 +1857,7 @@ function renderStudyMode() {
     return block;
   };
 
-  userRoundHistory.forEach((record, idx) => {
+  history.forEach((record, idx) => {
     const card = document.createElement('div');
     card.className = `study-card ${record.isCorrect ? 'study-correct' : 'study-wrong'}`;
 
@@ -1888,6 +1926,8 @@ function finish() {
 
   renderStudyMode();
 }
+
+window.renderStudyMode = renderStudyMode;
 
 $('startBtn')?.addEventListener('click', begin);
 $('replayBtn')?.addEventListener('click', begin);

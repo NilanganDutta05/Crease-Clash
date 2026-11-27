@@ -33,8 +33,8 @@ const franchiseShortNames = {
   'deccan chargers': ['dec'],
   'kochi tuskers kerala': ['ktk'],
   'pune warriors india': ['pwi'],
-  'rising pune supergiant': ['rpsg'],
-  'rising pune supergiants': ['rpsg'],
+  'rising pune supergiant': ['rpsg', 'rps'],
+  'rising pune supergiants': ['rpsg', 'rps'],
   'gujarat lions': ['gl']
 };
 
@@ -114,11 +114,24 @@ export function matchesAnswer(value, acceptedAnswers) {
   const typed = normalize(value);
   if (!typed) return false;
 
+  const typedWords = typed.split(' ');
+  const typedMeaningful = typedWords.filter(w => !genericWords.has(w));
+
   const answers = Array.isArray(acceptedAnswers) ? acceptedAnswers : [];
+  const combinedAliases = new Set();
   for (const answer of answers) {
     if (typeof answer !== 'string') continue;
     if (normalize(answer) === typed) return true;
-    if (aliasesFor(answer).has(typed)) return true;
+    const aliases = aliasesFor(answer);
+    if (aliases.has(typed)) return true;
+    if (typedMeaningful.length >= 2) {
+      if (typedMeaningful.every(w => aliases.has(w))) return true;
+      aliases.forEach(a => combinedAliases.add(a));
+    }
+  }
+
+  if (typedMeaningful.length >= 2 && typedMeaningful.every(w => combinedAliases.has(w))) {
+    return true;
   }
 
   return false;

@@ -151,3 +151,7 @@
 .extra-answers{display:grid;gap:10px;margin-top:12px}
 .extra-answers input{background:transparent;border:0;border-bottom:1px solid #596256;border-radius:0;color:var(--green);outline:none;width:100%;padding:10px 4px;font:12px var(--mono);letter-spacing:.08em}
 .extra-answers input:focus{border-color:var(--green)}
+.multi{width:min(780px,100%)}
+.multi-question{font:500 clamp(16px,2.2vw,21px)/1.55 var(--sans);letter-spacing:.01em;margin:16px 0 28px;min-height:75px;color:#f7f6f0}
+.multi-post-actions{text-align:center;margin:8px 0 12px}
+.multi-post-actions .start-btn{margin:0 auto}
