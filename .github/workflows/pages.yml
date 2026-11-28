@@ -10,9 +10,12 @@ permissions:
   pages: write
   id-token: write
 
+# Queue deploys instead of cancelling a run in flight. Cancelling between the
+# artifact upload and deploy-pages can leave deploy-pages unable to find the
+# "github-pages" artifact for that run.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
