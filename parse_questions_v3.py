@@ -4,15 +4,22 @@ import json
 with open('IPL_MASTER_QUESTION_BANK.md', 'r', encoding='utf-8') as f:
     content = f.read()
 
-# Split by question headers
-header_pattern = r'### Q(\d+)\. Level (\d+) \u2014 ([^\n]+)'
-headers = list(re.finditer(header_pattern, content))
+# Split by question headers. The master bank may contain an older, bold-headed
+# draft followed by a newer plain-headed bank with the same Q numbers: when both
+# exist, the newer entries win so the quiz always plays the latest revision.
+header_pattern = r'^(?:###\s*)?Q(\d+)\. Level (\d+)\s*[\u2014\u2013-]\s*([^\n]+)'
+headers = list(re.finditer(header_pattern, content, re.M))
+new_numbers = {
+    int(m.group(1)) for m in headers if not m.group(0).startswith('###')
+}
 
 questions = []
 for i, header in enumerate(headers):
     q_num = header.group(1)
     level = header.group(2)
     title = header.group(3)
+    if header.group(0).startswith('###') and int(q_num) in new_numbers:
+        continue
     start = header.end()
     
     if i + 1 < len(headers):
@@ -22,12 +29,11 @@ for i, header in enumerate(headers):
     
     section = content[start:end].strip()
 
-    # Optional **Accepted:** block: hand-authored answers that are short enough
-    # for a player to type into the 60-character answer box. It replaces the
-    # generated answer keys so regenerating the bank never loses them.
+    # Optional Accepted block (bold in the old draft, plain in the new bank):
+    # hand-authored short answers replace the generated keys.
     accepted = []
     accepted_match = re.search(
-        r'\*\*Accepted:\*\*\s*(.*?)\s*(?=\*\*(?:Answer|Why|Additional fact check):\*\*|\Z)',
+        r'\*{0,2}Accepted:\*{0,2}\s*(.*?)\s*(?=\*{0,2}(?:Answer|Why|Additional fact check):\*{0,2}|\Z)',
         section,
         re.S,
     )
@@ -41,20 +47,25 @@ for i, header in enumerate(headers):
     # Every entry must carry **Answer:**, **Why:** and **Additional fact check:**
     # in that order. Fill in any missing heading instead of dropping the question,
     # so a single malformed entry can never silently vanish from the game bank.
-    if '**Answer:**' not in section:
-        print(f'SKIPPED Q{q_num}: no **Answer:** block')
+    has = lambda name: bool(re.search(r'\*{0,2}' + name + r':\*{0,2}', section, re.M))
+    if not has('Answer'):
+        print(f'SKIPPED Q{q_num}: no Answer block')
         continue
-    if '**Why:**' not in section:
-        derived = re.search(r'\*\*Answer:\*\*\s*(.*?)\s*(?=\*\*Additional fact check:\*\*|$)', section, re.S)
+    if not has('Why'):
+        derived = re.search(r'\*{0,2}Answer:\*{0,2}\s*(.*?)\s*(?=\*{0,2}Additional fact check:\*{0,2}|$)', section, re.S)
         derived_why = re.sub(r'\s+', ' ', derived.group(1)).strip() if derived else ''
-        section = section.replace('**Additional fact check:**', f'**Why:** \n{derived_why}\n\n**Additional fact check:**', 1)
-        print(f'Q{q_num}: missing **Why:** block, derived it from the answer')
-    if '**Additional fact check:**' not in section:
-        section = section.rstrip() + '\n\n**Additional fact check:** \n'
-        print(f'Q{q_num}: missing **Additional fact check:** block, left it blank')
+        section = re.sub(
+            r'(\*{0,2}Additional fact check:\*{0,2})',
+            lambda m: f'Why: \n{derived_why}\n\n{m.group(1)}',
+            section, count=1,
+        )
+        print(f'Q{q_num}: missing Why block, derived it from the answer')
+    if not has('Additional fact check'):
+        section = section.rstrip() + '\n\nAdditional fact check: \n'
+        print(f'Q{q_num}: missing Additional fact check block, left it blank')
 
     # Parse the section
-    parts = re.split(r'\*\*(Answer|Why|Additional fact check):\*\*', section)
+    parts = re.split(r'\*{0,2}(Answer|Why|Additional fact check):\*{0,2}', section)
     
     if len(parts) >= 7:
         question_text = parts[0].strip()
@@ -197,17 +208,20 @@ for i, header in enumerate(headers):
         parts = []
         labelled_lines = [
             line.strip() for line in answer_raw.split('\n')
-            if re.match(r'^[-–]\s*[A-Za-z0-9][^:]{0,60}:\s*\S', line.strip())
+            if re.match(r"^(?:[-–]\s*)?[A-Za-z][A-Za-z0-9 &().'-]{0,60}:\s*\S", line.strip())
         ]
         if len(labelled_lines) >= 2:
             for line in labelled_lines:
-                label, value = line.lstrip('-– ').split(':', 1)
+                label, value = re.sub(r'^[-–]\s*', '', line).split(':', 1)
+                label = label.strip()
                 value = value.strip()
                 keys = []
                 first = value.split('.')[0].strip()
-                if first:
+                # Skip count-style values such as "5 titles (2013, 2015)":
+                # there the label is the entity the player has to type.
+                if first and (first.isdigit() or not first[0].isdigit()):
                     keys.append(first.lower())
-                value_lower = value.lower()
+                value_lower = (value + ' ' + label).lower()
                 for player in known_players:
                     if re.search(r'\b' + re.escape(player) + r'\b', value_lower):
                         keys.append(player)
@@ -254,8 +268,10 @@ for i, header in enumerate(headers):
         })
 
 # Save
-if len(questions) != len(headers):
-    print(f'WARNING: parsed {len(questions)} of {len(headers)} question headers - check the entries above')
+superseded = sum(1 for m in headers if m.group(0).startswith('###') and int(m.group(1)) in new_numbers)
+expected = len(headers) - superseded
+if len(questions) != expected:
+    print(f'WARNING: parsed {len(questions)} of {expected} current question headers - check the entries above')
 
 with open('extracted_questions_v3.json', 'w', encoding='utf-8') as f:
     json.dump(questions, f, indent=2, ensure_ascii=False)

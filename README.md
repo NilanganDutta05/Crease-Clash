@@ -1,6 +1,6 @@
 # DEEP PLAY
 
-A no-options IPL trivia game built as a static website, with 500 curated questions covering 2008–2026: 188 tournament-trivia, 84 franchise-chronicles, 99 iconic-moment, 52 auction-and-transfer, and 77 iconic-player questions. Each 15-question round mixes all five topics. Answers are typed; accents, case and punctuation are normalized automatically, and a player's first name or surname or a franchise short name (such as `CSK`, `RCB` or `MI`) is accepted when it belongs to that question's answer. Spelling mistakes are not tolerated. Questions are remembered on each browser and will not repeat there until fewer than 15 unused questions remain. Play solo, or play a live, share-code group match with up to eight players.
+A no-options IPL trivia game built as a static website, with 500 curated questions covering 2008–2026: 235 tournament-trivia, 78 franchise-chronicles, 92 iconic-moment, 43 auction-and-transfer, and 52 iconic-player questions. Each 15-question round mixes all five topics. Answers are typed; accents, case and punctuation are normalized automatically, and a player's first name or surname or a franchise short name (such as `CSK`, `RCB` or `MI`) is accepted when it belongs to that question's answer. Spelling mistakes are not tolerated. Questions are remembered on each browser and will not repeat there until fewer than 15 unused questions remain. Play solo, or play a live, share-code group match with up to eight players.
 
 ## Run locally
 
@@ -45,7 +45,7 @@ If you keep **Deploy from a branch** instead, the workflow does not run: the com
 
 ## Add questions
 
-The source of truth is `IPL_MASTER_QUESTION_BANK.md`. Each entry needs a prose question, an `**Answer:**`, a `**Why:**`, and an `**Additional fact check:**` block; an optional `**Accepted:**` block lists the short answers a player can type (the answer box holds 60 characters). Answers written as labelled lines in the `**Answer:**` block become per-entity inputs in the game; a question scores only when every part is correct. Short keyword phrases from long answers, such as `wicket maiden` or `hat trick`, are also accepted. Prompts should hide the answer: never name the entity being asked for or state the exact answer value in the question text — use indirect clues instead. To rebuild the JavaScript bank from the markdown, run:
+The source of truth is `IPL_MASTER_QUESTION_BANK.md`. Each entry needs a prose question, an `Answer:`, a `Why:`, and an `Additional fact check:` block (the older bold `**Answer:**` style is still read); an optional `Accepted:` block lists the short answers a player can type. Answers written as labelled lines in the `Answer:` block become per-entity inputs in the game; a question scores only when every part is correct. Where an older bold-headed draft and a newer plain-headed bank share the same question numbers, the plain-headed entries win. Short keyword phrases from long answers, such as `wicket maiden` or `hat trick`, are also accepted. Prompts should hide the answer: never name the entity being asked for or state the exact answer value in the question text — use indirect clues instead. To rebuild the JavaScript bank from the markdown, run:
 
 ```powershell
 python parse_questions_v3.py
