@@ -9,10 +9,9 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
-# Queue deploys instead of cancelling a run in flight. Cancelling between the
-# artifact upload and deploy-pages can leave deploy-pages unable to find the
-# "github-pages" artifact for that run.
+# Queue deploys so one run cannot wipe out another run's artifact.
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -51,6 +50,30 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      # GitHub's artifact API is occasionally slower than the upload itself;
+      # deploy-pages then reports "No artifacts named github-pages were found".
+      # Poll until the artifact is visible before calling deploy-pages.
+      - name: Wait for Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          for attempt in $(seq 1 12); do
+            count=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}/artifacts?per_page=100" \
+              --jq '[.artifacts[] | select(.name == "github-pages")] | length')
+            echo "artifact lookup ${attempt}/12: ${count} found"
+            if [ "$count" -ge 1 ]; then exit 0; fi
+            sleep 10
+          done
+          echo "::warning::github-pages artifact still not visible after polling"
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Retry a transient Pages API failure
+        if: failure() && github.run_attempt < 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          echo "Deploy failed; retrying this workflow run once."
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}/retry"
