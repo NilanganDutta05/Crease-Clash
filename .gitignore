@@ -9,6 +9,10 @@ firebase-config.local.js
 .env.local
 .env.*.local
 
+# Optional local-only landing music (copyrighted audio must never be committed)
+intro-theme.local.mp3
+*.local.mp3
+
 # Logs and debug output
 firebase-debug.log
 *.log

@@ -2,7 +2,7 @@ import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.19.0/fireba
 import { getAuth, signInAnonymously } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js';
 import { getFirestore, collection, doc, getDoc, onSnapshot, runTransaction, serverTimestamp, setDoc, updateDoc, writeBatch } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
 import { checkAnswer } from './answer-match.js';
-import { playCue } from './sound.js';
+import { playCue, isSoundOn, startTheme, stopTheme, stopAllThemes } from './sound.js';
 let firebaseConfig = {
   apiKey: "PASTE_YOUR_API_KEY_HERE",
   authDomain: "PASTE_YOUR_PROJECT_ID.firebaseapp.com",
@@ -149,7 +149,12 @@ function refreshMultiplayer() {
   $('opponentStatus').textContent = allFinished ? 'MATCH CONCLUDED · FINAL STANDINGS ABOVE' : `${unfinished} PLAYER${unfinished === 1 ? '' : 'S'} STILL PLAYING`;
   if (roomData.status === 'waiting' || waitingForAdvance) return;
   if (allFinished) {
-    if (!finishCued) { playCue('finish'); finishCued = true; }
+    if (!finishCued) {
+      playCue('finish');
+      stopTheme('quiz');
+      startTheme('results');
+      finishCued = true;
+    }
     $('multiCategory').textContent = 'INNINGS COMPLETE';
     $('multiQuestion').textContent = 'THE INNINGS CONCLUDES.';
     $('multiAnswer').value = '';
@@ -242,6 +247,7 @@ async function kickOff() {
     if (questions.length !== 15) throw new Error('Could not build a full round of 15 questions. Reload the page and try again.');
     await updateDoc(doc(db, 'rooms', roomId), { status: 'playing', questions, roundNumber: 1 });
     playCue('start');
+    startTheme('quiz');
   } catch (error) { lobbyMessage(error.message, true); }
 }
 async function playAgain() {
@@ -262,6 +268,7 @@ async function playAgain() {
     });
     await batch.commit();
     playCue('start');
+    startTheme('quiz');
   } catch (error) {
     $('multiFeedback').textContent = `Could not start next innings: ${error.message}`;
     $('multiFeedback').className = 'feedback wrong';
@@ -320,7 +327,7 @@ async function submitAnswer() {
   }, correct ? 2000 : 3800);
 }
 $('onlineBtn').addEventListener('click', () => { showMultiPanel(); if (!configReady) lobbyMessage('Add Firebase config and follow the setup steps in README.md to enable online rooms.'); });
-$('multiBack').addEventListener('click', () => { clearListeners(); resetLocalRoundUI(); showMultiPanel(); section('multi', false); section('intro', true); roomId = undefined; roomData = undefined; myPlayer = undefined; playerData = []; currentRoundNumber = 0; });
+$('multiBack').addEventListener('click', () => { clearListeners(); resetLocalRoundUI(); stopAllThemes(); if (isSoundOn()) startTheme('landing'); showMultiPanel(); section('multi', false); section('intro', true); roomId = undefined; roomData = undefined; myPlayer = undefined; playerData = []; currentRoundNumber = 0; });
 $('createRoom').addEventListener('click', createRoom); $('joinRoom').addEventListener('click', joinRoom); $('beginMatch').addEventListener('click', kickOff);
 $('multiPlayAgain').addEventListener('click', playAgain);
 $('multiSubmit').addEventListener('click', submitAnswer); $('multiAnswer').addEventListener('keydown', event => { if (event.key === 'Enter') submitAnswer(); });

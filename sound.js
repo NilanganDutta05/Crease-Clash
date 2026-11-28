@@ -1,9 +1,23 @@
-// Original, synthesised "stadium radio" cues. No copyrighted audio is bundled:
-// the jingles are generated with the Web Audio API at play time.
+// Original, synthesised "stadium radio" cues plus optional local BGM tracks.
+// No copyrighted audio is bundled: local *.local.mp3 files are gitignored and
+// are only probed on localhost, so they can never be committed or deployed.
 const STORAGE_KEY = 'deep-play-cric-sound-v1';
+
+// Just two tracks. The same pair is used on the landing page, during the quiz
+// and on the results screen; each time music starts the other one is picked.
+const SONGS = ['intro-theme.local.mp3', 'intro-theme-2.local.mp3'];
+const THEMES = {
+  landing: { volume: 0.18 },
+  quiz: { volume: 0.10 },
+  results: { volume: 0.16 }
+};
 
 let ctx = null;
 let enabled = false;
+let songIndex = 0;
+const players = {};
+const availability = new Map();
+let landingCuePlayed = false;
 
 // Short motifs, in an AM-radio style: a filtered square/saw wave plus a touch
 // of static, like a station ident between overs.
@@ -37,8 +51,76 @@ export function setSoundOn(value) {
   enabled = Boolean(value);
   try { localStorage.setItem(STORAGE_KEY, enabled ? 'on' : 'off'); } catch {}
   if (enabled) playCue('toggle');
+  else stopAllThemes();
   return enabled;
 }
+
+async function themeFileExists(file) {
+  if (availability.has(file)) return availability.get(file);
+  let exists = false;
+  const localOnly = file.endsWith('.local.mp3');
+  const localHost = ['localhost', '127.0.0.1'].includes(location.hostname);
+  if (!localOnly || localHost) {
+    try { exists = (await fetch(file, { method: 'HEAD' })).ok; } catch {}
+  }
+  availability.set(file, exists);
+  return exists;
+}
+
+// Start the next available track for a moment of the game. Tracks rotate, so
+// successive rounds/visits play different files instead of the same loop.
+export async function startTheme(kind) {
+  if (!enabled || typeof Audio === 'undefined') return;
+  const theme = THEMES[kind];
+  if (!theme) return;
+
+  let chosen = null;
+  let chosenIndex = -1;
+  for (let offset = 0; offset < SONGS.length; offset += 1) {
+    const index = (songIndex + offset) % SONGS.length;
+    if (await themeFileExists(SONGS[index])) {
+      chosen = SONGS[index];
+      chosenIndex = index;
+      break;
+    }
+  }
+
+  if (!chosen) {
+    if (kind === 'landing' && !landingCuePlayed) {
+      landingCuePlayed = true;
+      playCue('toggle');
+    }
+    return;
+  }
+  songIndex = (chosenIndex + 1) % SONGS.length;
+
+  stopTheme(kind);
+  let player = players[kind];
+  if (!player || !player.src.endsWith(chosen)) {
+    if (player) player.pause();
+    player = new Audio(chosen);
+    player.loop = true;
+    player.volume = theme.volume;
+    players[kind] = player;
+  }
+  try { await player.play(); } catch {}
+}
+
+export function stopTheme(kind) {
+  const player = players[kind];
+  if (player) {
+    player.pause();
+    player.currentTime = 0;
+  }
+}
+
+export function stopAllThemes() {
+  Object.keys(THEMES).forEach(stopTheme);
+  landingCuePlayed = false;
+}
+
+export function startLandingTheme() { return startTheme('landing'); }
+export function stopLandingTheme() { stopTheme('landing'); }
 
 // A brief band-limited noise burst: vinyl crackle / radio static.
 function staticBurst(context, at, length) {

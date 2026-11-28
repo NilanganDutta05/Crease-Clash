@@ -2,7 +2,7 @@ import { iconicQuestions } from './iconic-moments.js';
 import { historyQuestions } from './history-questions.js';
 import { createRound as createQuestionRound } from './quiz-engine.js';
 import { checkAnswer } from './answer-match.js';
-import { isSoundOn, setSoundOn, playCue } from './sound.js';
+import { isSoundOn, setSoundOn, playCue, startTheme, stopTheme, stopAllThemes } from './sound.js';
 
 // Curated IPL Tournament Trivia and Franchise Chronicles
 const bank = [
@@ -3156,7 +3156,9 @@ window.makeFootballRound = makeRound;
 window.rememberFootballQuestions = rememberQuestions;
 
 async function begin() {
+  stopAllThemes();
   playCue('start');
+  startTheme('quiz');
   if (advanceTimer) { clearTimeout(advanceTimer); advanceTimer = null; }
   const button = $('startBtn');
   if (button) button.disabled = true;
@@ -3389,7 +3391,9 @@ function renderStudyMode(container = $('studyReviewSection'), history = userRoun
 }
 
 function finish() {
+  stopTheme('quiz');
   playCue('finish');
+  startTheme('results');
   show('results');
   $('finalScore').textContent = String(score).padStart(2, '0');
   $('resultFill').style.width = `${(score / 15) * 100}%`;
@@ -3427,6 +3431,8 @@ function backToIntro() {
   if (advanceTimer) { clearTimeout(advanceTimer); advanceTimer = null; }
   locked = false;
   show('intro');
+  stopAllThemes();
+  if (isSoundOn()) startTheme('landing');
 }
 $('quizBack')?.addEventListener('click', backToIntro);
 $('resultsBack')?.addEventListener('click', backToIntro);
@@ -3448,4 +3454,8 @@ if (soundLabel) soundLabel.textContent = isSoundOn() ? 'ON' : 'OFF';
 $('themeBtn')?.addEventListener('click', () => {
   const on = setSoundOn(!isSoundOn());
   if (soundLabel) soundLabel.textContent = on ? 'ON' : 'OFF';
+  if (on && !$('intro').classList.contains('hidden')) startTheme('landing');
 });
+$('intro')?.addEventListener('pointerdown', () => {
+  if (isSoundOn() && !$('intro').classList.contains('hidden')) startTheme('landing');
+}, { once: true });
