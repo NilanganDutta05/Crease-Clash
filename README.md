@@ -9,13 +9,13 @@ Serve the folder over HTTP (for example, in PowerShell run `py -m http.server 80
 ## Enable online multiplayer
 
 1. Create a project in the [Firebase Console](https://console.firebase.google.com/) and register a **Web app** in Project settings.
-2. In **Settings → Secrets and variables → Actions**, create a repository secret named `FIREBASE_WEB_CONFIG` whose value is the JSON object with your web app's `apiKey`, `authDomain`, `projectId`, and `appId`, for example `{"apiKey":"...","authDomain":"...","projectId":"...","appId":"..."}`. The deploy workflow writes it into `firebase-config.js`; the committed file intentionally holds only a placeholder key. For local play, put the same values in the gitignored `firebase-config.local.js`.
+2. In **Settings → Secrets and variables → Actions**, create a repository secret named `FIREBASE_WEB_CONFIG` whose value is the JSON object with your web app's `apiKey`, `authDomain`, `projectId`, and `appId`, for example `{"apiKey":"...","authDomain":"...","projectId":"...","appId":"..."}`. The deploy workflow writes it into `firebase-config.js`; the committed file holds the public web config as a fallback. For local play, put different values in the gitignored `firebase-config.local.js` if needed.
 3. In **Authentication → Sign-in method**, enable **Anonymous** sign-in. In **Authentication → Settings → Authorized domains**, add your GitHub Pages host, such as `your-name.github.io`.
 4. Create a **Cloud Firestore** database.
 5. Open the Firestore **Rules** tab, paste in the contents of `firestore.rules`, and publish. **Repeat this whenever `firestore.rules` changes**: the site is static, so the rules file only takes effect once it is pasted into the console. If the published rules are older than the site, the host's *FIRST BALL* write is rejected and a joined match never starts.
 6. Push the site and let the Pages workflow deploy it (see below). Open the deployed page; one player creates a room and shares the five-character code for 1–7 friends to join. The host can start once at least two players are present; rooms allow up to eight.
 
-The Firebase web config is public by design; the tracked `firebase-config.js` keeps a placeholder key, and the real config is injected from the `FIREBASE_WEB_CONFIG` secret during deployment. Restrict the key to your site's domain in Google Cloud API key settings. The included rules require anonymous authentication, limit rooms to eight players, let the host publish a round only by moving `roundNumber` forward, allow at most one point per answered question, and limit player documents to their owner (only the host clears a score, and only after that player has finished). This is a casual trivia game: question data and scoring run in the browser, so it is not designed for prize play or cheat-proof competition. Rooms are not automatically expired; the room creator can remove an old room from Firestore if desired.
+The Firebase web config is public by design; the tracked `firebase-config.js` holds it, and the `FIREBASE_WEB_CONFIG` secret can override it during deployment. Restrict the key to your site's domain in Google Cloud API key settings. The included rules require anonymous authentication, limit rooms to eight players, let the host publish a round only by moving `roundNumber` forward, allow at most one point per answered question, and limit player documents to their owner (only the host clears a score, and only after that player has finished). This is a casual trivia game: question data and scoring run in the browser, so it is not designed for prize play or cheat-proof competition. Rooms are not automatically expired; the room creator can remove an old room from Firestore if desired.
 
 ## Sounds
 
@@ -56,7 +56,7 @@ The suite skips itself when the emulators are not running, so `npm test` stays g
 3. Open **Settings → Pages** in the repository.
 4. Under **Build and deployment → Source**, choose **GitHub Actions**. The workflow at `.github/workflows/pages.yml` injects the Firebase config, uploads the site, and deploys it.
 
-If you keep **Deploy from a branch** instead, the workflow does not run: the committed `firebase-config.js` will contain only the placeholder and online multiplayer will be disabled.
+If you keep **Deploy from a branch** instead, the workflow does not run, so the committed `firebase-config.js` is deployed as-is and the secret is not applied.
 
 ## Add questions
 

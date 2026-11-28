@@ -1,13 +1,16 @@
-// Public / Tracked Firebase configuration.
-// This file deliberately contains a placeholder API key. The real web config
-// is injected at deploy time by .github/workflows/pages.yml from the
-// FIREBASE_WEB_CONFIG repository secret. For local development, put your
-// config in the gitignored firebase-config.local.js; it overrides this file.
+// Public Firebase web configuration. Firebase web config is public by design;
+// restrict the API key to your site's domain in Google Cloud API key settings.
+// On deployment .github/workflows/pages.yml can overwrite this file with the
+// FIREBASE_WEB_CONFIG repository secret; for local development the gitignored
+// firebase-config.local.js overrides the values below.
 let config = {
-  apiKey: "AIzaSy_HASHED_PLACEHOLDER_KEY_NOT_REAL",
+  apiKey: "AIzaSyCgcYOGPvsc8DtSEbCUpXxWVkwfkIkM-ys",
   authDomain: "deep-play-cric.firebaseapp.com",
   projectId: "deep-play-cric",
-  appId: "1:441163551160:web:24174576127e58cd88bf4d"
+  storageBucket: "deep-play-cric.firebasestorage.app",
+  messagingSenderId: "441163551160",
+  appId: "1:441163551160:web:24174576127e58cd88bf4d",
+  measurementId: "G-JJ4E0C8RLE"
 };
 
 try {
