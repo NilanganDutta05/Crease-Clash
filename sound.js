@@ -1,6 +1,5 @@
-// Original, synthesised "stadium radio" cues plus optional local BGM tracks.
-// No copyrighted audio is bundled: local *.local.mp3 files are gitignored and
-// are only probed on localhost, so they can never be committed or deployed.
+// Original, synthesised "stadium radio" cues plus the two BGM tracks that ship
+// with the site. Both MP3s are committed assets and are played on every host.
 const STORAGE_KEY = 'deep-play-cric-sound-v1';
 
 // Just two tracks. The same pair is used on the landing page, during the quiz
@@ -58,11 +57,7 @@ export function setSoundOn(value) {
 async function themeFileExists(file) {
   if (availability.has(file)) return availability.get(file);
   let exists = false;
-  const localOnly = file.endsWith('.local.mp3');
-  const localHost = ['localhost', '127.0.0.1'].includes(location.hostname);
-  if (!localOnly || localHost) {
-    try { exists = (await fetch(file, { method: 'HEAD' })).ok; } catch {}
-  }
+  try { exists = (await fetch(file, { method: 'HEAD' })).ok; } catch {}
   availability.set(file, exists);
   return exists;
 }
