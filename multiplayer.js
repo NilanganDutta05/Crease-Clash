@@ -2,6 +2,8 @@ import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.19.0/fireba
 import { getAuth, signInAnonymously } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js';
 import { getFirestore, collection, doc, getDoc, onSnapshot, runTransaction, serverTimestamp, setDoc, updateDoc, writeBatch } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
 import { checkAnswer } from './answer-match.js';
+import { answerFields } from './answer-ui.js';
+import { FCFS_MODE, fcfsQuestionClosed, scoreFcfsQuestion } from './fcfs.js';
 import { playCue, isSoundOn, startTheme, stopTheme, stopAllThemes } from './sound.js';
 let firebaseConfig = {
   apiKey: "PASTE_YOUR_API_KEY_HERE",
@@ -31,6 +33,46 @@ const configReady = Boolean(
 );
 let auth, db, uid, roomId, myPlayer, roomData, playerData = [], unsubRoom, unsubPlayers, waitingForAdvance = false, multiInputsKey = '', advanceTimer = null, currentRoundNumber = 0, studyRenderedForRound = 0, multiRoundHistory = [], finishCued = false;
 
+// --- FCFS mode -------------------------------------------------------------
+// Classic rooms keep per-player questions; FCFS rooms share one question index
+// and rank submissions with fcfs.js. The host chooses the mode at room create.
+let selectedMode = 'classic';
+let fcfsUnsub, fcfsSubmissions = [], fcfsSubmitted = false, fcfsClosed = false, fcfsAdvancing = false, fcfsLastIndex = -1, fcfsListeningKey = '';
+const FCFS_AWARDS_KEY = 'crease-clash-fcfs-awarded';
+const isFcfsRoom = () => roomData?.mode === FCFS_MODE;
+const fcfsIndex = () => (Number.isInteger(roomData?.questionIndex) ? roomData.questionIndex : 0);
+const fcfsQuestionKey = () => `${roomData?.roundNumber || 1}:${fcfsIndex()}`;
+const fcfsAwardKey = () => `${roomId}:${fcfsQuestionKey()}`;
+const fcfsPlayerCount = () => (Array.isArray(roomData?.playerIds) ? roomData.playerIds.length : playerData.length);
+const fcfsPlayerIds = () => (Array.isArray(roomData?.playerIds) ? [...roomData.playerIds] : playerData.map(player => player.id));
+
+function readFcfsAwards() {
+  try { return new Set(JSON.parse(localStorage.getItem(FCFS_AWARDS_KEY) || '[]')); }
+  catch { return new Set(); }
+}
+function writeFcfsAwards(awards) {
+  try { localStorage.setItem(FCFS_AWARDS_KEY, JSON.stringify([...awards])); } catch {}
+}
+function clearFcfsAwardsForRoom() {
+  if (!roomId) return;
+  writeFcfsAwards([...readFcfsAwards()].filter(key => !key.startsWith(`${roomId}:`)));
+}
+function setSelectedMode(mode) {
+  selectedMode = mode === FCFS_MODE ? FCFS_MODE : 'classic';
+  const classic = $('modeClassic');
+  const fcfs = $('modeFcfs');
+  if (classic) { classic.classList.toggle('is-selected', selectedMode === 'classic'); classic.setAttribute('aria-pressed', String(selectedMode === 'classic')); }
+  if (fcfs) { fcfs.classList.toggle('is-selected', selectedMode === FCFS_MODE); fcfs.setAttribute('aria-pressed', String(selectedMode === FCFS_MODE)); }
+  const hint = $('modeHint');
+  if (hint) hint.textContent = selectedMode === FCFS_MODE
+    ? 'FCFS · Everyone sees the same question. Correct answers score +3 / +2 / +1 by speed; starred questions double it.'
+    : 'CLASSIC · One point for every correct answer, at your own pace.';
+}
+const modeLabel = () => isFcfsRoom() ? 'FCFS · FIRST CORRECT WINS' : 'CLASSIC · ONE POINT PER CORRECT';
+const fcfsProgressText = () => fcfsClosed
+  ? 'QUESTION CLOSED · WAITING FOR THE ROOM TO ADVANCE'
+  : `${fcfsSubmissions.length}/${fcfsPlayerCount()} ANSWERED THIS BALL`;
+
 function resetLocalRoundUI() {
   if (advanceTimer) {
     clearTimeout(advanceTimer);
@@ -59,19 +101,19 @@ function buildMultiAnswerInputs(item, key) {
   multiInputsKey = key;
   extra.replaceChildren();
 
-  const parts = Array.isArray(item.parts) ? item.parts : [];
-  $('multiAnswer').placeholder = window.getAnswerPlaceholder ? window.getAnswerPlaceholder(item, 0) : (parts.length ? (parts[0].label || 'ANSWER 1') : 'TYPE IT HERE…');
+  const fields = answerFields(item);
+  $('multiAnswer').placeholder = fields[0].placeholder;
   const prompt = document.querySelector('#multi .answer-prompt');
-  if (prompt) prompt.textContent = (parts.length || window.isMultiAnswerSingleBox?.(item)) ? 'YOUR ANSWERS' : 'YOUR ANSWER';
+  if (prompt) prompt.textContent = (fields.length > 1 || window.isMultiAnswerSingleBox?.(item)) ? 'YOUR ANSWERS' : 'YOUR ANSWER';
 
-  for (let i = 1; i < parts.length; i += 1) {
+  for (let i = 1; i < fields.length; i += 1) {
     const input = document.createElement('input');
     input.type = 'text';
     input.autocomplete = 'off';
     input.spellcheck = false;
     input.maxLength = 120;
-    input.placeholder = window.getAnswerPlaceholder ? window.getAnswerPlaceholder(item, i) : (parts[i].label || `ANSWER ${i + 1}`);
-    input.setAttribute('aria-label', parts[i].label || `ANSWER ${i + 1}`);
+    input.placeholder = fields[i].placeholder;
+    input.setAttribute('aria-label', fields[i].label || `ANSWER ${i + 1}`);
     extra.appendChild(input);
   }
 }
@@ -86,7 +128,10 @@ function multiAnswerValues() {
 }
 
 const roundQuestions = () => {
-  const round = window.makeFootballRound?.();
+  const build = isFcfsRoom() && typeof window.makeFcfsRound === 'function'
+    ? window.makeFcfsRound
+    : window.makeFootballRound;
+  const round = typeof build === 'function' ? build() : [];
   return Array.isArray(round) ? round : [];
 };
 function section(id, visible) { $(id).classList.toggle('hidden', !visible); }
@@ -111,14 +156,34 @@ function listenToRoom() {
   unsubRoom = onSnapshot(doc(db, 'rooms', roomId), snap => {
     if (!snap.exists()) { lobbyMessage('This room has expired or was removed.', true); return; }
     roomData = snap.data();
+    const label = modeLabel();
+    if ($('multiModeDisplay')) $('multiModeDisplay').textContent = label;
+    if ($('multiMatchMode')) $('multiMatchMode').textContent = label;
     const incomingRound = roomData.roundNumber || 1;
     if (roomData.status === 'playing' && incomingRound !== currentRoundNumber) {
       currentRoundNumber = incomingRound;
       resetLocalRoundUI();
+      if (isFcfsRoom()) { clearFcfsAwardsForRoom(); fcfsLastIndex = -1; }
+    }
+    if (isFcfsRoom() && roomData.status === 'playing') {
+      if (fcfsIndex() !== fcfsLastIndex) {
+        fcfsLastIndex = fcfsIndex();
+        fcfsSubmissions = [];
+        resetFcfsQuestionUI();
+      }
     }
     if (roomData.status === 'playing' && Array.isArray(roomData.questions)) window.rememberFootballQuestions?.(roomData.questions);
-    if (roomData.status === 'waiting') { section('multiLobby', false); section('multiWaiting', true); section('multiMatch', false); $('roomCodeDisplay').textContent = roomId; }
-    else if (roomData.status === 'playing' || roomData.status === 'finished') { section('multiLobby', false); section('multiWaiting', false); section('multiMatch', true); }
+    if (roomData.status === 'waiting') {
+      stopFcfsSubmissions(); fcfsListeningKey = '';
+      section('multiLobby', false); section('multiWaiting', true); section('multiMatch', false); $('roomCodeDisplay').textContent = roomId;
+    } else if (roomData.status === 'playing' || roomData.status === 'finished') {
+      section('multiLobby', false); section('multiWaiting', false); section('multiMatch', true);
+      const key = `${incomingRound}:${fcfsIndex()}`;
+      if (isFcfsRoom() && roomData.status === 'playing' && key !== fcfsListeningKey) {
+        fcfsListeningKey = key;
+        listenToFcfsSubmissions();
+      }
+    }
     refreshMultiplayer();
   }, error => lobbyMessage(error.message, true));
   unsubPlayers = onSnapshot(collection(db, 'rooms', roomId, 'players'), snap => {
@@ -129,6 +194,80 @@ function listenToRoom() {
     refreshMultiplayer();
   }, error => lobbyMessage(error.message, true));
 }
+function resetFcfsQuestionUI() {
+  fcfsSubmitted = false;
+  fcfsClosed = false;
+  $('multiAnswer').value = '';
+  document.querySelectorAll('#multiExtraAnswers input').forEach(input => { input.value = ''; });
+  $('multiFeedback').textContent = '';
+  $('multiFeedback').className = 'feedback';
+  multiInputsKey = '';
+}
+function stopFcfsSubmissions() {
+  if (fcfsUnsub) { fcfsUnsub(); fcfsUnsub = undefined; }
+}
+function listenToFcfsSubmissions() {
+  stopFcfsSubmissions();
+  if (!roomId || !isFcfsRoom() || roomData?.status !== 'playing') return;
+  const round = roomData.roundNumber || 1;
+  const index = fcfsIndex();
+  const key = `${round}:${index}`;
+  fcfsUnsub = onSnapshot(collection(db, 'rooms', roomId, 'submissions', key, 'entries'), snap => {
+    if (!roomId || (roomData?.roundNumber || 1) !== round || fcfsIndex() !== index) return;
+    fcfsSubmissions = snap.docs.map(item => {
+      const data = item.data();
+      // Server timestamps arrive as Firestore Timestamps; fcfs.js ranks by a
+      // numeric `order`, so normalize before scoring.
+      const order = typeof data.order?.toMillis === 'function' ? data.order.toMillis() : (Number(data.order) || 0);
+      return { ...data, order };
+    });
+    fcfsClosed = fcfsQuestionClosed(fcfsSubmissions, fcfsPlayerCount());
+    if (fcfsClosed) {
+      settleFcfsQuestion(`${roomId}:${key}`, index);
+      maybeAdvanceFcfs(index);
+    }
+    refreshMultiplayer();
+  }, error => lobbyMessage(error.message, true));
+}
+async function settleFcfsQuestion(awardKey, index) {
+  if (!isFcfsRoom() || !myPlayer || fcfsPlayerCount() < 2) return;
+  const awarded = readFcfsAwards();
+  if (awarded.has(awardKey)) return;
+  const { points } = scoreFcfsQuestion(fcfsSubmissions, fcfsPlayerCount(), fcfsPlayerIds());
+  const gained = points[uid] || 0;
+  awarded.add(awardKey);
+  writeFcfsAwards(awarded);
+  try {
+    const ref = doc(db, 'rooms', roomId, 'players', uid);
+    await runTransaction(db, async tx => {
+      const snap = await tx.get(ref);
+      const latest = snap.data();
+      if (!latest) return;
+      tx.update(ref, { score: (latest.score || 0) + gained, finished: index >= 14 || !!latest.finished });
+    });
+  } catch (error) {
+    const retry = readFcfsAwards(); retry.delete(awardKey); writeFcfsAwards(retry);
+    lobbyMessage(`Could not save your FCFS score: ${error.message}`, true);
+  }
+}
+async function maybeAdvanceFcfs(index) {
+  if (!isFcfsRoom() || !fcfsClosed || fcfsAdvancing) return;
+  if (!Array.isArray(roomData?.questions) || index >= roomData.questions.length) return;
+  fcfsAdvancing = true;
+  try {
+    await runTransaction(db, async tx => {
+      const ref = doc(db, 'rooms', roomId);
+      const snap = await tx.get(ref);
+      const data = snap.data();
+      if (!data || data.status !== 'playing') return;
+      const current = Number.isInteger(data.questionIndex) ? data.questionIndex : 0;
+      if (current !== index) return;
+      tx.update(ref, { questionIndex: current + 1 });
+    });
+  } catch (error) { lobbyMessage(error.message, true); }
+  finally { fcfsAdvancing = false; }
+}
+
 function refreshMultiplayer() {
   if (!roomData || !myPlayer) return;
   const me = playerData.find(p => p.id === uid);
@@ -144,10 +283,14 @@ function refreshMultiplayer() {
     const points = document.createElement('strong'); points.textContent = String(player.score || 0);
     row.append(rank, name, points); list.append(row);
   });
-  const allFinished = playerData.length >= 2 && playerData.every(player => player.finished);
+  const allFinished = playerData.length >= 2 && (isFcfsRoom()
+    ? fcfsIndex() >= 15 || playerData.every(player => player.finished)
+    : playerData.every(player => player.finished));
   const unfinished = playerData.filter(player => !player.finished).length;
-  $('opponentStatus').textContent = allFinished ? 'MATCH CONCLUDED · FINAL STANDINGS ABOVE' : `${unfinished} PLAYER${unfinished === 1 ? '' : 'S'} STILL PLAYING`;
-  if (roomData.status === 'waiting' || waitingForAdvance) return;
+  $('opponentStatus').textContent = allFinished ? 'MATCH CONCLUDED · FINAL STANDINGS ABOVE'
+    : isFcfsRoom() ? fcfsProgressText()
+    : `${unfinished} PLAYER${unfinished === 1 ? '' : 'S'} STILL PLAYING`;
+  if (roomData.status === 'waiting' || (waitingForAdvance && !isFcfsRoom())) return;
   if (allFinished) {
     if (!finishCued) {
       playCue('finish');
@@ -183,24 +326,31 @@ function refreshMultiplayer() {
   $('multiFinal').classList.add('hidden');
   $('multiPostActions').classList.add('hidden');
   $('multiStudyReviewSection').classList.add('hidden');
-  if (me.finished) {
+  if (me.finished || (isFcfsRoom() && fcfsIndex() >= 15)) {
     $('multiQuestion').textContent = 'YOUR INNINGS IS COMPLETE.';
     $('multiAnswer').value = '';
     $('multiExtraAnswers')?.replaceChildren();
     multiInputsKey = '';
     $('multiAnswer').disabled = true; $('multiSubmit').disabled = true;
-    $('multiCounter').textContent = '15 / 15'; $('opponentStatus').textContent = `WAITING FOR ${unfinished} PLAYER${unfinished === 1 ? '' : 'S'} TO FINISH`;
+    $('multiCounter').textContent = '15 / 15';
+    $('opponentStatus').textContent = isFcfsRoom()
+      ? 'FINAL BALL PLAYED · TALLYING SCORES'
+      : `WAITING FOR ${unfinished} PLAYER${unfinished === 1 ? '' : 'S'} TO FINISH`;
     return;
   }
   if (!Array.isArray(roomData.questions)) return;
-  const item = roomData.questions[me.index];
+  const questionIndex = isFcfsRoom() ? fcfsIndex() : me.index;
+  const item = roomData.questions[questionIndex];
   if (!item) return;
-  $('multiCategory').textContent = item.cat; $('multiCounter').textContent = `${String(me.index + 1).padStart(2, '0')} / 15`;
+  const locked = isFcfsRoom() ? fcfsSubmitted || fcfsClosed : waitingForAdvance;
+  $('multiCategory').textContent = item.cat; $('multiCounter').textContent = `${String(questionIndex + 1).padStart(2, '0')} / 15`;
   $('multiQuestion').textContent = item.q;
-  buildMultiAnswerInputs(item, `${roomId}:${me.index}`);
-  $('multiAnswer').disabled = waitingForAdvance; $('multiSubmit').disabled = waitingForAdvance;
-  document.querySelectorAll('#multiExtraAnswers input').forEach(input => { input.disabled = waitingForAdvance; });
-  $('opponentStatus').textContent = `${playerData.filter(player => player.finished).length}/${playerData.length} PLAYERS FINISHED`;
+  buildMultiAnswerInputs(item, `${roomId}:${roomData.roundNumber || 1}:${questionIndex}`);
+  $('multiAnswer').disabled = locked; $('multiSubmit').disabled = locked;
+  document.querySelectorAll('#multiExtraAnswers input').forEach(input => { input.disabled = locked; });
+  $('opponentStatus').textContent = isFcfsRoom()
+    ? fcfsProgressText()
+    : `${playerData.filter(player => player.finished).length}/${playerData.length} PLAYERS FINISHED`;
 }
 async function createRoom() {
   try {
@@ -208,7 +358,9 @@ async function createRoom() {
     let code, ref, occupied = true;
     while (occupied) { code = Array.from(crypto.getRandomValues(new Uint8Array(5)), n => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n % 32]).join(''); ref = doc(db, 'rooms', code); occupied = (await getDoc(ref)).exists(); }
     const name = playerName();
-    await setDoc(ref, { host: uid, playerIds: [uid], status: 'waiting', questions: [], roundNumber: 0, createdAt: serverTimestamp() });
+    const room = { host: uid, playerIds: [uid], status: 'waiting', questions: [], roundNumber: 0, createdAt: serverTimestamp(), mode: selectedMode };
+    if (selectedMode === FCFS_MODE) room.questionIndex = 0;
+    await setDoc(ref, room);
     await setDoc(doc(db, 'rooms', code, 'players', uid), { name, score: 0, index: 0, finished: false });
     currentRoundNumber = 0; resetLocalRoundUI();
     roomId = code; myPlayer = { id: uid, name, score: 0, index: 0, finished: false }; $('roomCodeDisplay').textContent = code;
@@ -267,6 +419,11 @@ async function playAgain() {
       roundNumber: (roomData.roundNumber || 1) + 1
     });
     await batch.commit();
+    if (isFcfsRoom()) {
+      clearFcfsAwardsForRoom();
+      fcfsLastIndex = -1;
+      await updateDoc(doc(db, 'rooms', roomId), { questionIndex: 0 });
+    }
     playCue('start');
     startTheme('quiz');
   } catch (error) {
@@ -278,7 +435,9 @@ async function playAgain() {
 async function submitAnswer() {
   if (waitingForAdvance || !myPlayer || !roomData) return;
   if (!Array.isArray(roomData.questions)) return;
-  const item = roomData.questions[myPlayer.index]; if (!item) return;
+  const questionIndex = isFcfsRoom() ? fcfsIndex() : myPlayer.index;
+  const item = roomData.questions[questionIndex]; if (!item) return;
+  if (isFcfsRoom() && (fcfsSubmitted || fcfsClosed)) return;
   const values = multiAnswerValues();
   if (!values.some(value => value.trim())) {
     $('multiFeedback').textContent = 'Enter an answer first.';
@@ -293,7 +452,6 @@ async function submitAnswer() {
   }
   const { correct, results } = checkAnswer(values, item);
   playCue(correct ? 'correct' : 'wrong');
-  waitingForAdvance = true;
   multiRoundHistory.push({
     item,
     userAnswer: values.join(' / '),
@@ -307,6 +465,26 @@ async function submitAnswer() {
   $('multiFeedback').className = `feedback ${correct ? 'correct' : 'wrong'}`;
   $('multiAnswer').disabled = $('multiSubmit').disabled = true;
   document.querySelectorAll('#multiExtraAnswers input').forEach(input => { input.disabled = true; });
+
+  if (isFcfsRoom()) {
+    // Rules allow exactly these four keys. A server timestamp gives every
+    // player the same clock; scoreFcfsQuestion ranks correct answers by it.
+    try {
+      await setDoc(doc(db, 'rooms', roomId, 'submissions', fcfsQuestionKey(), 'entries', uid), {
+        playerId: uid, order: serverTimestamp(), correct, starred: !!item.starred
+      });
+      fcfsSubmitted = true;
+      refreshMultiplayer();
+    } catch (error) {
+      fcfsSubmitted = false;
+      $('multiFeedback').textContent = `Could not save your answer: ${error.message}`;
+      $('multiFeedback').className = 'feedback wrong';
+      refreshMultiplayer();
+    }
+    return;
+  }
+
+  waitingForAdvance = true;
   try {
     const ref = doc(db, 'rooms', roomId, 'players', uid); const next = myPlayer.index + 1;
     await runTransaction(db, async tx => {
@@ -327,9 +505,18 @@ async function submitAnswer() {
   }, correct ? 2000 : 3800);
 }
 $('onlineBtn').addEventListener('click', () => { showMultiPanel(); if (!configReady) lobbyMessage('Add Firebase config and follow the setup steps in README.md to enable online rooms.'); });
-$('multiBack').addEventListener('click', () => { clearListeners(); resetLocalRoundUI(); stopAllThemes(); if (isSoundOn()) startTheme('landing'); showMultiPanel(); section('multi', false); section('intro', true); roomId = undefined; roomData = undefined; myPlayer = undefined; playerData = []; currentRoundNumber = 0; });
+$('multiBack').addEventListener('click', () => {
+  clearListeners(); stopFcfsSubmissions(); resetLocalRoundUI(); clearFcfsAwardsForRoom();
+  fcfsListeningKey = ''; fcfsSubmissions = []; fcfsLastIndex = -1;
+  stopAllThemes(); if (isSoundOn()) startTheme('landing');
+  showMultiPanel(); section('multi', false); section('intro', true);
+  roomId = undefined; roomData = undefined; myPlayer = undefined; playerData = []; currentRoundNumber = 0;
+});
 $('createRoom').addEventListener('click', createRoom); $('joinRoom').addEventListener('click', joinRoom); $('beginMatch').addEventListener('click', kickOff);
 $('multiPlayAgain').addEventListener('click', playAgain);
 $('multiSubmit').addEventListener('click', submitAnswer); $('multiAnswer').addEventListener('keydown', event => { if (event.key === 'Enter') submitAnswer(); });
 $('multiExtraAnswers')?.addEventListener('keydown', event => { if (event.key === 'Enter') submitAnswer(); });
 $('copyCode').addEventListener('click', async () => { try { await navigator.clipboard.writeText(roomId); $('copyCode').textContent = 'COPIED'; setTimeout(() => $('copyCode').textContent = 'COPY CODE', 1600); } catch { $('copyCode').textContent = `CODE: ${roomId}`; } });
+$('modeClassic')?.addEventListener('click', () => setSelectedMode('classic'));
+$('modeFcfs')?.addEventListener('click', () => setSelectedMode(FCFS_MODE));
+setSelectedMode('classic');

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 
 import { checkAnswer } from '../answer-match.js';
 import {
-  FCFS_MODE, FCFS_FIRST_POINTS, FCFS_SECOND_POINTS,
+  FCFS_MODE, FCFS_FIRST_POINTS, FCFS_SECOND_POINTS, FCFS_THIRD_POINTS,
   fcfsQuestionClosed, scoreFcfsQuestion, FcfsGame, createFcfsRound
 } from '../fcfs.js';
 import { ROUND_SIZE } from '../quiz-engine.js';
@@ -12,17 +12,30 @@ import { ROUND_SIZE } from '../quiz-engine.js';
 test('fcfs constants', () => {
   assert.equal(FCFS_MODE, 'fcfs');
   assert.equal(FCFS_FIRST_POINTS, 3);
-  assert.equal(FCFS_SECOND_POINTS, 1);
+  assert.equal(FCFS_SECOND_POINTS, 2);
+  assert.equal(FCFS_THIRD_POINTS, 1);
 });
 
-// ---- scoring rule: first correct +3, second correct +1, else 0 ------------
-test('first correct gets 3, second gets 1, others 0', () => {
+// ---- scoring rule: first correct +3, second +2, third +1, else 0 ----------
+test('first correct gets 3, second gets 2, third gets 1', () => {
+  // A four-player room closes at three correct, so all three rewards are paid.
   const { points } = scoreFcfsQuestion([
     { playerId: 'a', order: 0, correct: true },
     { playerId: 'b', order: 1, correct: true },
     { playerId: 'c', order: 2, correct: true },
-  ], 3, ['a', 'b', 'c']);
-  assert.deepEqual(points, { a: 3, b: 1, c: 0 });
+  ], 4, ['a', 'b', 'c', 'd']);
+  assert.deepEqual(points, { a: 3, b: 2, c: 1, d: 0 });
+});
+
+test('rewards scale with player count: 2 players pay 3/2, 4+ pay 3/2/1', () => {
+  const subs = [
+    { playerId: 'a', order: 0, correct: true },
+    { playerId: 'b', order: 1, correct: true },
+    { playerId: 'c', order: 2, correct: true },
+    { playerId: 'd', order: 3, correct: true },
+  ];
+  assert.deepEqual(scoreFcfsQuestion(subs, 2, ['a', 'b', 'c', 'd']).points, { a: 3, b: 2, c: 0, d: 0 });
+  assert.deepEqual(scoreFcfsQuestion(subs, 4, ['a', 'b', 'c', 'd']).points, { a: 3, b: 2, c: 1, d: 0 });
 });
 
 test('wrong answers do not score; ordering among correct decides', () => {
@@ -34,7 +47,7 @@ test('wrong answers do not score; ordering among correct decides', () => {
   ], 3, ['a', 'b', 'c']);
   assert.equal(points.a, 0);
   assert.equal(points.b, 3);
-  assert.equal(points.c, 1);
+  assert.equal(points.c, 2);
   assert.deepEqual(correctOrdered.map(s => s.playerId), ['b', 'c']);
 });
 
@@ -43,10 +56,10 @@ test('submission order (not array order) determines first/second', () => {
     { playerId: 'c', order: 2, correct: true },
     { playerId: 'a', order: 0, correct: true },
     { playerId: 'b', order: 1, correct: true },
-  ], 3, ['a', 'b', 'c']);
+  ], 4, ['a', 'b', 'c', 'd']);
   assert.equal(points.a, 3); // order 0
-  assert.equal(points.b, 1); // order 1
-  assert.equal(points.c, 0);
+  assert.equal(points.b, 2); // order 1
+  assert.equal(points.c, 1); // order 2
 });
 
 test('no correct answers -> all zero', () => {
@@ -65,10 +78,10 @@ test('N=3: two correct close it early; last player cannot complete and gets 0; a
   ];
   assert.equal(fcfsQuestionClosed(subs, 3), true); // N-1 correct
   const { points } = scoreFcfsQuestion(subs, 3, ['a', 'b', 'c']);
-  assert.deepEqual(points, { a: 3, b: 1, c: 0 }); // c not answered -> 0
+  assert.deepEqual(points, { a: 3, b: 2, c: 0 }); // c not answered -> 0
 });
 
-test('N=3: if one or both first-two are wrong, third player can still score +3 or +1', () => {
+test('N=3: if one or both first-two are wrong, third player can still score +3 or +2', () => {
   // both first-two wrong; third correct -> +3 (no correct yet)
   let r = scoreFcfsQuestion([
     { playerId: 'a', order: 0, correct: false },
@@ -76,14 +89,14 @@ test('N=3: if one or both first-two are wrong, third player can still score +3 o
     { playerId: 'c', order: 2, correct: true },
   ], 3, ['a', 'b', 'c']);
   assert.equal(r.points.c, 3);
-  // one correct + one wrong; third correct -> +1 (second correct)
+  // one correct + one wrong; third correct -> +2 (second correct)
   r = scoreFcfsQuestion([
     { playerId: 'a', order: 0, correct: true },
     { playerId: 'b', order: 1, correct: false },
     { playerId: 'c', order: 2, correct: true },
   ], 3, ['a', 'b', 'c']);
   assert.equal(r.points.a, 3);
-  assert.equal(r.points.c, 1);
+  assert.equal(r.points.c, 2);
   // also if the wrong one came first
   r = scoreFcfsQuestion([
     { playerId: 'a', order: 0, correct: false },
@@ -91,7 +104,7 @@ test('N=3: if one or both first-two are wrong, third player can still score +3 o
     { playerId: 'c', order: 2, correct: true },
   ], 3, ['a', 'b', 'c']);
   assert.equal(r.points.b, 3);
-  assert.equal(r.points.c, 1);
+  assert.equal(r.points.c, 2);
 });
 
 test('N=3: not enough correct keeps it open until everyone has submitted', () => {
@@ -151,7 +164,7 @@ test('createFcfsRound builds one shared 15-question round', () => {
   assert.ok(round.every(q => typeof q.q === 'string'));
 });
 
-test('FcfsGame: synchronized, first +3 / second +1 / last 0, advances together', () => {
+test('FcfsGame: synchronized, first +3 / second +2 / last 0, advances together', () => {
   const game = new FcfsGame(FAKE, ['a', 'b', 'c'], () => 0.5);
   assert.equal(game.mode, 'fcfs');
   assert.equal(game.playerCount, 3);
@@ -169,9 +182,9 @@ test('FcfsGame: synchronized, first +3 / second +1 / last 0, advances together',
   // b answers second correct -> N-1=2 correct -> close + advance
   r = game.submit('b', [correctVal]);
   assert.equal(r.closed, true);
-  assert.deepEqual(r.awarded, { a: 3, b: 1, c: 0 });
+  assert.deepEqual(r.awarded, { a: 3, b: 2, c: 0 });
   assert.equal(game.index, 1); // everyone advanced together
-  assert.deepEqual(game.scoreboard, { a: 3, b: 1, c: 0 });
+  assert.deepEqual(game.scoreboard, { a: 3, b: 2, c: 0 });
   assert.equal(game.hasAnswered('c'), false); // c never answered; can't complete; 0
 });
 
@@ -214,12 +227,12 @@ test('FcfsGame: needs at least 2 players; standings sort', () => {
   assert.deepEqual(game.standings().map(s => s.id).sort(), ['a', 'b']);
 });
 
-test('FcfsGame: N=2 has no early close; second correct can earn +1', () => {
+test('FcfsGame: N=2 has no early close; second correct earns +2', () => {
   const game = new FcfsGame(FAKE, ['a', 'b'], () => 0.5);
   let r = game.submit('a', ['x']);
   assert.equal(r.closed, false); // not closed on first correct for N=2
   r = game.submit('b', ['x']);
   assert.equal(r.closed, true);
-  assert.deepEqual(r.awarded, { a: 3, b: 1 });
-  assert.deepEqual(game.scoreboard, { a: 3, b: 1 });
+  assert.deepEqual(r.awarded, { a: 3, b: 2 });
+  assert.deepEqual(game.scoreboard, { a: 3, b: 2 });
 });

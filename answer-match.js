@@ -1,5 +1,6 @@
 // Answer matching for solo and multiplayer play.
-//
+import { answerFields } from './answer-ui.js';
+
 // Answers are still exact matches after normalisation: punctuation, accents
 // and case are ignored, but spelling mistakes are NOT tolerated. On top of the
 // accepted answers stored in the bank, a player may answer with a first name,
@@ -137,21 +138,17 @@ export function matchesAnswer(value, acceptedAnswers) {
   return false;
 }
 
-// Checks all the input boxes for one question. When the question has labelled
-// parts, each box is checked against its own answers; a question scores only
-// when every part is right.
+// Checks all the input boxes for one question. Each box is checked against
+// its own answer set; a question scores only when every box is right. Labels
+// that ask for several things are expanded into one box per answer by
+// answer-ui.js, so the UI and the scorer always agree on the box count.
 export function checkAnswer(values, question) {
-  const parts = Array.isArray(question.parts) && question.parts.length ? question.parts : null;
+  const fields = answerFields(question);
 
-  if (!parts) {
-    const correct = matchesAnswer(values[0], question.a);
-    return { correct, results: [correct] };
+  if (!Array.isArray(values) || values.length !== fields.length) {
+    return { correct: false, results: fields.map(() => false) };
   }
 
-  if (!Array.isArray(values) || values.length !== parts.length) {
-    return { correct: false, results: parts.map(() => false) };
-  }
-
-  const results = parts.map((part, index) => matchesAnswer(values[index], part.answers));
+  const results = fields.map((field, index) => matchesAnswer(values[index], field.answers));
   return { correct: results.every(Boolean), results };
 }

@@ -45,14 +45,14 @@ test('createStarredRound: 15 Qs; starred at positions 5/10/15 from starred bank'
   round.forEach((q, i) => { if (!STARRED_POSITIONS.includes(i + 1)) assert.ok(!q.starred); });
 });
 
-test('FCFS + starred: first +3/second +1 doubled at starred question', () => {
+test('FCFS + starred: first +3/second +2 doubled at starred question', () => {
   // starred flag carried on submissions
   const r = scoreFcfsQuestion([
     { playerId: 'a', order: 0, correct: true, starred: true },
     { playerId: 'b', order: 1, correct: true, starred: true },
   ], 3, ['a', 'b', 'c']);
   assert.equal(r.points.a, FCFS_FIRST_POINTS * 2); // +6
-  assert.equal(r.points.b, FCFS_SECOND_POINTS * 2); // +2
+  assert.equal(r.points.b, FCFS_SECOND_POINTS * 2); // +4
   assert.equal(r.points.c, 0);
   assert.equal(r.starred, true);
 });

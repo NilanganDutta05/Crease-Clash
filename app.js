@@ -3,6 +3,7 @@ import { historyQuestions } from './history-questions.js';
 import { createRound as createQuestionRound, createStarredRound, pointsFor } from './quiz-engine.js';
 import { starredQuestions } from './starred-questions.js';
 import { checkAnswer } from './answer-match.js';
+import { answerFields, getAnswerPlaceholder, isMultiAnswerSingleBox } from './answer-ui.js';
 import { isSoundOn, setSoundOn, playCue, startTheme, stopTheme, stopAllThemes } from './sound.js';
 
 // Curated IPL Tournament Trivia and Franchise Chronicles
@@ -4419,7 +4420,16 @@ function makeRound() {
   return nextRound;
 }
 
+// FCFS rooms use the same 15-question starred round as solo, but scoring and
+// question advancement are shared across the room (see fcfs.js).
+function makeFcfsRound() {
+  const { round: nextRound, nextSeenQuestionIds } = createStarredRound(bank, starredQuestions, readSeen());
+  writeSeen(nextSeenQuestionIds);
+  return nextRound;
+}
+
 window.makeFootballRound = makeRound;
+window.makeFcfsRound = makeFcfsRound;
 window.rememberFootballQuestions = rememberQuestions;
 
 async function begin() {
@@ -4442,28 +4452,6 @@ function show(which) {
   ['intro', 'quiz', 'results'].forEach(id => $(id)?.classList.toggle('hidden', id !== which));
 }
 
-const MULTI_ANSWER_Q_RE = /\b(identify both|name both|identify the two|name the two|identify these two|identify these three|name these three|name all three|identify the three|both cricketers|both batsmen|both bowlers|both players|both teams|both franchises|which three)\b/i;
-
-function isMultiAnswerSingleBox(item) {
-  return Boolean(item && (!Array.isArray(item.parts) || !item.parts.length) && MULTI_ANSWER_Q_RE.test(item.q || ''));
-}
-
-function getAnswerPlaceholder(item, partIndex = 0) {
-  const parts = Array.isArray(item?.parts) ? item.parts : [];
-  if (parts.length) {
-    const part = parts[partIndex];
-    if (part?.placeholder) return part.placeholder;
-    const label = (part?.label || `ANSWER ${partIndex + 1}`).toUpperCase();
-    if (/\b(and|franchises|stadiums|seasons|years)\b/i.test(label)) {
-      return `${label} (MULTIPLE ACCEPTED)…`;
-    }
-    return label;
-  }
-  if (item?.placeholder) return item.placeholder;
-  if (isMultiAnswerSingleBox(item)) return 'MULTIPLE ANSWERS VALID (SEPARATE WITH , OR AND)…';
-  return 'TYPE IT HERE…';
-}
-
 window.isMultiAnswerSingleBox = isMultiAnswerSingleBox;
 window.getAnswerPlaceholder = getAnswerPlaceholder;
 
@@ -4472,20 +4460,20 @@ function buildAnswerInputs(item) {
   if (!extra) return;
   extra.replaceChildren();
 
-  const parts = Array.isArray(item.parts) ? item.parts : [];
-  $('answer').placeholder = getAnswerPlaceholder(item, 0);
+  const fields = answerFields(item);
+  $('answer').placeholder = fields[0].placeholder;
   const prompt = document.querySelector('#quiz .answer-prompt');
-  if (prompt) prompt.textContent = (parts.length || isMultiAnswerSingleBox(item)) ? 'YOUR ANSWERS' : 'YOUR ANSWER';
+  if (prompt) prompt.textContent = (fields.length > 1 || isMultiAnswerSingleBox(item)) ? 'YOUR ANSWERS' : 'YOUR ANSWER';
 
-  for (let i = 1; i < parts.length; i += 1) {
+  for (let i = 1; i < fields.length; i += 1) {
     const input = document.createElement('input');
     input.type = 'text';
     input.autocomplete = 'off';
     input.spellcheck = false;
     input.maxLength = 120;
     input.className = 'extra-answer';
-    input.placeholder = getAnswerPlaceholder(item, i);
-    input.setAttribute('aria-label', parts[i].label || `ANSWER ${i + 1}`);
+    input.placeholder = fields[i].placeholder;
+    input.setAttribute('aria-label', fields[i].label || `ANSWER ${i + 1}`);
     extra.appendChild(input);
   }
 }
