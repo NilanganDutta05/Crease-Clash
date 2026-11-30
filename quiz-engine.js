@@ -1,5 +1,20 @@
 export const ROUND_SIZE = 15;
 
+// Starred (harder) questions: drawn from a separate starred bank, placed at
+// round positions 5, 10 and 15 (1-indexed), and worth double points.
+export const STARRED_POSITIONS = [5, 10, 15];
+export const STARRED_MULTIPLIER = 2;
+
+/** Points multiplier for a question (2 for starred, else 1). */
+export function starredMultiplier(question) {
+  return question && question.starred ? STARRED_MULTIPLIER : 1;
+}
+
+/** Base points times starred multiplier. */
+export function pointsFor(question, basePoints) {
+  return basePoints * starredMultiplier(question);
+}
+
 export const categoryTargets = [
   ['IPL TOURNAMENT TRIVIA', 3],
   ['IPL ICONIC MOMENTS', 4],
@@ -46,4 +61,26 @@ export function createRound(questions, seenQuestionIds = new Set(), random = Mat
     : new Set([...seen, ...round.map(question => question.q)]);
 
   return { round, nextSeenQuestionIds };
+}
+
+/**
+ * Build a 15-question round with starred (harder) questions from a separate
+ * starred bank placed at positions 5, 10 and 15. Non-starred slots are filled
+ * from `questions`. Starred questions are flagged `starred: true`.
+ */
+export function createStarredRound(questions, starredQuestions = [], seenQuestionIds = new Set(), random = Math.random) {
+  const base = createRound(questions, seenQuestionIds, random).round; // 15
+  const starredPool = Array.isArray(starredQuestions) ? starredQuestions.filter(q => q && q.q) : [];
+  const round = [...base];
+  if (starredPool.length) {
+    const shuffled = shuffle(starredPool, random);
+    STARRED_POSITIONS.forEach((pos, k) => {
+      const idx = pos - 1;
+      const star = { ...shuffled[k % shuffled.length], starred: true };
+      round[idx] = star;
+    });
+  }
+  // starred positions stay starred; others non-starred
+  round.forEach((q, i) => { if (!STARRED_POSITIONS.includes(i + 1)) { if (q && q.starred && !starredPool.includes(q)) q.starred = false; } });
+  return { round, nextSeenQuestionIds: new Set([...seenQuestionIds, ...round.map(q => q.q)]) };
 }

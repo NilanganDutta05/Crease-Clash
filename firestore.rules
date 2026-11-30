@@ -15,6 +15,22 @@ service cloud.firestore {
         get(/databases/$(database)/documents/rooms/$(roomId)).data.host;
     }
 
+    // --- FCFS additions ----------------------------------------------------
+    // Optional room "mode": 'classic' (default, UNCHANGED) or 'fcfs'.
+    function roomMode(roomId) {
+      let data = get(/databases/$(database)/documents/rooms/$(roomId)).data;
+      return 'mode' in data ? data.mode : 'classic';
+    }
+
+    function isFcfs(roomId) {
+      return roomMode(roomId) == 'fcfs';
+    }
+
+    // NOTE (honest): Firestore rules cannot RANK submissions. FCFS scoring
+    // (first correct +3 / second +1, starred x2, all-parts, synchronized
+    // advance) is computed app-side (fcfs.js) and rules only PERMIT writes;
+    // ordering is not secured against a malicious client.
+
     // A round is published with an incremented round number, so the host can
     // start the next innings but cannot rewrite the one in progress.
     function validRoundNumber(before, after) {
@@ -42,6 +58,7 @@ service cloud.firestore {
         && 'fact' in question
         && question.fact is string;
     }
+    // Optional extra question fields are allowed: 'starred', 'parts', 'title'.
 
     // Firestore rules cap expression evaluations at 1000 per request and
     // cannot iterate a list. Checking the length plus a few sample positions
@@ -54,13 +71,23 @@ service cloud.firestore {
         && validQuestion(questions[14]);
     }
 
+    // 'mode' is optional; only 'classic' or 'fcfs'.
+    function validMode(mode) {
+      return mode == 'classic' || mode == 'fcfs';
+    }
+
     match /rooms/{roomId} {
       allow create: if signedIn()
         && request.resource.data.host == request.auth.uid
         && request.resource.data.playerIds == [request.auth.uid]
         && request.resource.data.status == 'waiting'
         && (!('questions' in request.resource.data)
-            || request.resource.data.questions == []);
+            || request.resource.data.questions == [])
+        && (!('mode' in request.resource.data)
+            || validMode(request.resource.data.mode))
+        && (!('questionIndex' in request.resource.data)
+            || (request.resource.data.questionIndex is int
+                && request.resource.data.questionIndex >= 0));
       // Room creation checks whether a randomly generated code is already in
       // use. Let signed-in players read a missing room, while keeping existing
       // rooms limited to their players (or joiners while waiting).
@@ -85,8 +112,22 @@ service cloud.firestore {
           && request.resource.data.playerIds.size() == resource.data.playerIds.size() + 1
           && request.resource.data.playerIds.hasAll(resource.data.playerIds)
           && request.auth.uid in request.resource.data.playerIds
-          && !(request.auth.uid in resource.data.playerIds)
+          && !(request.auth.uid in request.resource.data.playerIds)
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['playerIds']))
+        // FCFS synchronized advance: in an fcfs room a player may bump
+        // questionIndex by exactly 1 once the current question is closed;
+        // kept separate from roundNumber. Ranking is NOT enforced here.
+        || (isFcfs(roomId)
+          && resource.data.status == 'playing'
+          && request.auth.uid in resource.data.playerIds
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['questionIndex'])
+          && request.resource.data.questionIndex is int
+          && request.resource.data.questionIndex == (('questionIndex' in resource.data) ? resource.data.questionIndex : 0) + 1)
+        // FCFS play-again: host resets questionIndex to 0.
+        || (isFcfs(roomId)
+          && request.auth.uid == resource.data.host
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['questionIndex'])
+          && request.resource.data.questionIndex == 0)
       );
       allow delete: if signedIn() && resource.data.host == request.auth.uid;
     }
@@ -96,7 +137,7 @@ service cloud.firestore {
       // A score is earned by answering, so a player document may only ever
       // advance one question at a time and gain at most one point per
       // question, and never more points than questions answered. The name is
-      // fixed when the player joins.
+      // fixed when the player joins. (Classic keys unchanged.)
       allow create: if isPlayer(roomId)
         && request.auth.uid == playerId
         && request.resource.data.keys().hasOnly(['name', 'score', 'index', 'finished'])
@@ -110,14 +151,22 @@ service cloud.firestore {
         && request.resource.data.keys().hasOnly(['name', 'score', 'index', 'finished'])
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['score', 'index', 'finished'])
         && (
-          // A score is earned by answering: one question at a time, at most
-          // one point per question, and never more points than questions
-          // answered. The name is fixed when the player joins.
-          (request.auth.uid == playerId
+          // CLASSIC (unchanged): one question at a time, at most one point per
+          // question, and never more points than questions answered.
+          (!isFcfs(roomId)
+            && request.auth.uid == playerId
             && request.resource.data.index == resource.data.index + 1
             && request.resource.data.score in [resource.data.score, resource.data.score + 1]
             && request.resource.data.score <= request.resource.data.index
             && request.resource.data.finished == (request.resource.data.index == 15))
+          // FCFS (separate; scoring app-side, ranking NOT rule-enforced):
+          // a player may update own score (non-negative int, per-question
+          // gain <= 6 = starred +3 first / +2 second / +1; NOT a guarantee).
+          || (isFcfs(roomId)
+            && request.auth.uid == playerId
+            && request.resource.data.score is int
+            && request.resource.data.score >= resource.data.score
+            && request.resource.data.score - resource.data.score <= 6)
           // Starting the next innings: only the host clears a score, and only
           // once that player has finished the previous one, so nobody can wipe
           // their own match halfway through to replay it.
@@ -126,8 +175,30 @@ service cloud.firestore {
             && request.resource.data.score == 0
             && request.resource.data.index == 0
             && request.resource.data.finished == false)
+          // FCFS play-again: host clears score.
+          || (isFcfs(roomId)
+            && isHost(roomId)
+            && request.resource.data.score == 0
+            && request.resource.data.index == 0
+            && request.resource.data.finished == false)
         );
       allow delete: if isPlayer(roomId) && request.auth.uid == playerId;
+    }
+
+    // FCFS per-question submissions (append-only), used app-side to compute
+    // first/second correct. A player may add one entry; ranking NOT enforced.
+    // OPTIONAL collection; classic mode ignores it.
+    match /rooms/{roomId}/submissions/{questionKey}/entries/{playerId} {
+      allow read: if isPlayer(roomId);
+      allow create: if isFcfs(roomId)
+        && isPlayer(roomId)
+        && request.auth.uid == playerId
+        && request.resource.data.keys().hasOnly(['playerId', 'order', 'correct', 'starred'])
+        && request.resource.data.playerId == playerId
+        && request.resource.data.correct is bool
+        && request.resource.data.starred is bool;
+      allow update: if false;
+      allow delete: if false;
     }
   }
 }

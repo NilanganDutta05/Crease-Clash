@@ -1,6 +1,7 @@
 import { iconicQuestions } from './iconic-moments.js';
 import { historyQuestions } from './history-questions.js';
-import { createRound as createQuestionRound } from './quiz-engine.js';
+import { createRound as createQuestionRound, createStarredRound, pointsFor } from './quiz-engine.js';
+import { starredQuestions } from './starred-questions.js';
 import { checkAnswer } from './answer-match.js';
 import { isSoundOn, setSoundOn, playCue, startTheme, stopTheme, stopAllThemes } from './sound.js';
 
@@ -116,7 +117,21 @@ const bank = [
     a: ['2009 host nation: south africa', 'dubai', 'abu dhabi', 'sharjah', 'wanderers', 'johannesburg', 'dubai international', 'sheikh zayed', 'sharjah cricket', 'host'],
     fact: '2009 Host nation: South Africa.',
     why: 'In March 2009, Lalit Modi moved the entire 59-match season to South Africa across eight venues, culminating in Deccan Chargers defeating RCB by 6 runs at the Wanderers. In 2014, the first phase (20 matches) was staged across Abu Dhabi, Dubai, and Sharjah before returning to India on May 2, 2014.',
-    factCheck: 'The 2009 relocation was executed in roughly 21 days between the BCCI\'s official overseas announcement on March 24, 2009, and the opening match at Newlands on April 18.'
+    factCheck: 'The 2009 relocation was executed in roughly 21 days between the BCCI\'s official overseas announcement on March 24, 2009, and the opening match at Newlands on April 18.',
+    parts: [
+      {
+        label: '2009 Host nation',
+        answers: ['south africa']
+      },
+      {
+        label: '2009 Final venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      },
+      {
+        label: '2014 Host nation and three stadiums',
+        answers: ['united arab emirates (uae) — sheikh zayed stadium (abu dhabi), dubai international cricket stadium (dubai), and sharjah cricket stadium (sharjah)', 'dubai', 'abu dhabi', 'sharjah', 'dubai international', 'sheikh zayed', 'sharjah cricket']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -338,7 +353,17 @@ const bank = [
     a: ['shane warne and shane watson (rajasthan royals)', 'shane warne', 'shane watson', 'rajasthan royals'],
     fact: 'Shane Warne and Shane Watson (Rajasthan Royals).',
     why: 'Warne served as captain-coach, while Watson won Player of the Tournament. In the 2008 final against CSK, Watson scored 28 and took 3/29, while Warne marshaled the winning single off the final ball with Sohail Tanvir.',
-    factCheck: 'Warne famously nicknamed a teenage Ravindra Jadeja his \"Rockstar\" during this 2008 campaign.'
+    factCheck: 'Warne famously nicknamed a teenage Ravindra Jadeja his \"Rockstar\" during this 2008 campaign.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['shane warne']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['shane watson']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -346,7 +371,17 @@ const bank = [
     a: ['gautam gambhir and robin uthappa', 'gautam gambhir', 'robin uthappa'],
     fact: 'Gautam Gambhir and Robin Uthappa.',
     why: 'Gambhir and Uthappa shared 1,849 partnership runs for KKR across 53 innings. Uthappa\'s streak of ten consecutive 40+ scores propelled KKR on a nine-match winning streak to lift the 2014 trophy.',
-    factCheck: 'Uthappa\'s 2014 Orange Cap (660 runs) made him only the second Indian player in IPL history (after Sachin Tendulkar in 2010) to top the season run charts.'
+    factCheck: 'Uthappa\'s 2014 Orange Cap (660 runs) made him only the second Indian player in IPL history (after Sachin Tendulkar in 2010) to top the season run charts.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['gautam gambhir']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['robin uthappa']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -354,7 +389,21 @@ const bank = [
     a: ['virat kohli, ravindra jadeja, and manish pandey', 'virat kohli', 'ravindra jadeja', 'manish pandey'],
     fact: 'Virat Kohli, Ravindra Jadeja, and Manish Pandey.',
     why: 'Kohli captained the 2008 U-19 World Cup team and joined RCB; Jadeja was vice-captain and won the 2008 IPL with RR; Pandey opened in the U-19 World Cup, debuted for MI in 2008, and scored his historic century for RCB in 2009.',
-    factCheck: 'All three later appeared in IPL finals: Jadeja won titles with RR (2008) and CSK (2018, 2021, 2023); Pandey won with KKR (2014, 2024); Kohli captained RCB in the 2016 final.'
+    factCheck: 'All three later appeared in IPL finals: Jadeja won titles with RR (2008) and CSK (2018, 2021, 2023); Pandey won with KKR (2014, 2024); Kohli captained RCB in the 2016 final.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ravindra jadeja']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and manish pandey', 'manish pandey']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -362,7 +411,17 @@ const bank = [
     a: ['kieron pollard and lasith malinga', 'lasith malinga', 'kieron pollard'],
     fact: 'Kieron Pollard and Lasith Malinga.',
     why: 'Pollard (189 matches, 3,412 runs) and Malinga (122 matches, 170 wickets) won four IPL titles together on the field (2013, 2015, 2017, 2019).',
-    factCheck: 'In the 2019 final against CSK, Pollard top-scored for MI with 41* off 25 balls, and Malinga trapped Shardul Thakur LBW off the final ball of the match to seal a 1-run win.'
+    factCheck: 'In the 2019 final against CSK, Pollard top-scored for MI with 41* off 25 balls, and Malinga trapped Shardul Thakur LBW off the final ball of the match to seal a 1-run win.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kieron pollard']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['lasith malinga']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -370,7 +429,21 @@ const bank = [
     a: ['glenn maxwell, david miller, and virender sehwag', 'glenn maxwell', 'david miller', 'virender sehwag'],
     fact: 'Glenn Maxwell, David Miller, and Virender Sehwag.',
     why: 'Maxwell dominated the UAE leg with scores of 95, 89, and 95; Miller anchored middle-order chases; and Sehwag\'s 122 in Qualifier 2 dismantled CSK\'s bowling attack.',
-    factCheck: 'In 2014, Kings XI Punjab chased down totals exceeding 200 twice against Chennai Super Kings in the regular league stage before beating them a third time in Qualifier 2.'
+    factCheck: 'In 2014, Kings XI Punjab chased down totals exceeding 200 twice against Chennai Super Kings in the regular league stage before beating them a third time in Qualifier 2.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['glenn maxwell']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['david miller']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and virender sehwag']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -378,7 +451,17 @@ const bank = [
     a: ['chris gayle (rcb) and sunil narine (kkr)', 'chris gayle', 'sunil narine', 'rcb', 'kkr'],
     fact: 'Chris Gayle (RCB) and Sunil Narine (KKR).',
     why: 'Sunil Narine and Chris Lynn added 105 runs in the six powerplay overs for KKR—an all-time IPL powerplay scoring record—with Narine reaching fifty in 15 balls (equaling Yusuf Pathan\'s 2014 record), while Chris Gayle fell for a duck.',
-    factCheck: 'Narine\'s 15-ball fifty was later surpassed by KL Rahul (14 balls in 2018), Pat Cummins (14 balls in 2022), and Yashasvi Jaiswal (13 balls in 2023).'
+    factCheck: 'Narine\'s 15-ball fifty was later surpassed by KL Rahul (14 balls in 2018), Pat Cummins (14 balls in 2022), and Yashasvi Jaiswal (13 balls in 2023).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['chris gayle']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['sunil narine']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -386,7 +469,21 @@ const bank = [
     a: ['bhuvneshwar kumar, ashish nehra, and mustafizur rahman', 'bhuvneshwar kumar', 'ashish nehra', 'mustafizur rahman'],
     fact: 'Bhuvneshwar Kumar, Ashish Nehra, and Mustafizur Rahman.',
     why: 'Bhuvneshwar (Purple Cap) and Mustafizur (Emerging Player) formed the lethal death-bowling axis of David Warner\'s SRH attack alongside Ashish Nehra\'s new-ball control.',
-    factCheck: 'Bhuvneshwar Kumar defended his Purple Cap in 2017 with 26 wickets, becoming the only Indian bowler in IPL history to win back-to-back Purple Caps.'
+    factCheck: 'Bhuvneshwar Kumar defended his Purple Cap in 2017 with 26 wickets, becoming the only Indian bowler in IPL history to win back-to-back Purple Caps.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['bhuvneshwar kumar']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ashish nehra']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and mustafizur rahman']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -394,7 +491,17 @@ const bank = [
     a: ['ms dhoni and steve smith (rising pune supergiant)', 'ms dhoni', 'steve smith', 'rising pune supergiant', 'dhoni'],
     fact: 'MS Dhoni and Steve Smith (Rising Pune Supergiant).',
     why: 'Sanjiv Goenka\'s Rising Pune Supergiant replaced MS Dhoni with Steve Smith as captain ahead of 2017, with Dhoni playing purely as a wicketkeeper-batter and scoring a vital cameo in Qualifier 1 against MI.',
-    factCheck: 'The 2017 season was the only IPL campaign between 2008 and 2023 in which MS Dhoni played an entire edition without serving as captain of his franchise.'
+    factCheck: 'The 2017 season was the only IPL campaign between 2008 and 2023 in which MS Dhoni played an entire edition without serving as captain of his franchise.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['steve smith']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -402,7 +509,17 @@ const bank = [
     a: ['sunil narine and piyush chawla', 'sunil narine', 'piyush chawla'],
     fact: 'Sunil Narine and Piyush Chawla.',
     why: 'Gautam Gambhir deployed Narine and Chawla in tandem through the middle overs; in 2014, Narine took 21 wickets and Chawla took 14 to seal KKR\'s second title.',
-    factCheck: 'When KKR released Piyush Chawla ahead of the 2020 auction, Chennai Super Kings purchased him for ₹6.75 crore, making him the most expensive Indian player in that mini-auction.'
+    factCheck: 'When KKR released Piyush Chawla ahead of the 2020 auction, Chennai Super Kings purchased him for ₹6.75 crore, making him the most expensive Indian player in that mini-auction.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sunil narine']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['piyush chawla']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -410,7 +527,17 @@ const bank = [
     a: ['shane watson and ambati rayudu', 'shane watson', 'ambati rayudu'],
     fact: 'Shane Watson and Ambati Rayudu.',
     why: 'Rayudu reinvented himself as an opener (602 runs, 34 sixes), while Watson struck centuries against Rajasthan Royals in Pune and Sunrisers Hyderabad in the Mumbai final.',
-    factCheck: 'In the 2018 final, Shane Watson faced 10 consecutive dot balls without scoring before accelerating to reach his century in 51 deliveries.'
+    factCheck: 'In the 2018 final, Shane Watson faced 10 consecutive dot balls without scoring before accelerating to reach his century in 51 deliveries.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['shane watson']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ambati rayudu']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -418,7 +545,21 @@ const bank = [
     a: ['ms dhoni, dinesh karthik, and suresh raina', 'ms dhoni', 'suresh raina', 'dinesh karthik', 'dhoni'],
     fact: 'MS Dhoni, Dinesh Karthik, and Suresh Raina.',
     why: 'MS Dhoni leads all keepers with 190+ dismissals, Dinesh Karthik ranks second with 174, and Suresh Raina retired with 109 outfield catches in 205 matches.',
-    factCheck: 'Virat Kohli later joined Suresh Raina in the 100-outfield-catches club during the 2023 season and surpassed Raina\'s 109-catch record in 2024.'
+    factCheck: 'Virat Kohli later joined Suresh Raina in the 100-outfield-catches club during the 2023 season and surpassed Raina\'s 109-catch record in 2024.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['dinesh karthik']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and suresh raina', 'suresh raina']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -426,7 +567,17 @@ const bank = [
     a: ['ravichandran ashwin and jos buttler', 'ravichandran ashwin', 'jos buttler'],
     fact: 'Ravichandran Ashwin and Jos Buttler.',
     why: 'Ashwin\'s non-striker run-out of Buttler in 2019 became one of the tournament\'s defining flashpoints before the two became teammates at RR from 2022 to 2024, where Buttler won the 2022 Orange Cap (863 runs).',
-    factCheck: 'In 2022, the MCC formally relocated the non-striker run-out from Law 41 (Unfair Play) to Law 38 (Run Out).'
+    factCheck: 'In 2022, the MCC formally relocated the non-striker run-out from Law 41 (Unfair Play) to Law 38 (Run Out).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ravichandran ashwin']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['jos buttler']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -434,7 +585,17 @@ const bank = [
     a: ['manish pandey and rishabh pant', 'rishabh pant', 'manish pandey'],
     fact: 'Manish Pandey and Rishabh Pant.',
     why: 'Pandey (19y 253d) and Pant (20y 218d) held the youngest Indian centurion benchmarks until 14-year-old Vaibhav Sooryavanshi struck a 35-ball century for Rajasthan Royals in 2025.',
-    factCheck: 'Despite Pant\'s 128* against SRH in 2018 (taking 26 runs off Bhuvneshwar Kumar\'s final over), Delhi lost by 9 wickets after Shikhar Dhawan (92*) and Kane Williamson (83*) shared an unbroken 176-run stand.'
+    factCheck: 'Despite Pant\'s 128* against SRH in 2018 (taking 26 runs off Bhuvneshwar Kumar\'s final over), Delhi lost by 9 wickets after Shikhar Dhawan (92*) and Kane Williamson (83*) shared an unbroken 176-run stand.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['manish pandey']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rishabh pant']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -442,7 +603,17 @@ const bank = [
     a: ['mohammed shami and rashid khan', 'mohammed shami', 'rashid khan'],
     fact: 'Mohammed Shami and Rashid Khan.',
     why: 'Shami (28 wickets) and Rashid Khan (27 wickets) dominated both ends of the innings, finishing first and second on the Purple Cap leaderboard.',
-    factCheck: 'GT teammate Mohit Sharma also took 27 wickets in 2023, meaning the top three wicket-takers of IPL 2023 all belonged to Gujarat Titans (Shami 28, Rashid 27, Mohit 27).'
+    factCheck: 'GT teammate Mohit Sharma also took 27 wickets in 2023, meaning the top three wicket-takers of IPL 2023 all belonged to Gujarat Titans (Shami 28, Rashid 27, Mohit 27).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['mohammed shami']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rashid khan']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -450,7 +621,21 @@ const bank = [
     a: ['travis head, abhishek sharma, and heinrich klaasen', 'travis head', 'abhishek sharma', 'heinrich klaasen'],
     fact: 'Travis Head, Abhishek Sharma, and Heinrich Klaasen.',
     why: 'Head and Abhishek formed the most destructive opening partnership in IPL history, while Klaasen provided unmatched middle-order power to carry SRH to the 2024 final.',
-    factCheck: 'In Hyderabad in May 2024, Travis Head (89* off 30) and Abhishek Sharma (75* off 28) chased down Lucknow Super Giants\' 166 in just 58 deliveries (9.4 overs) without losing a wicket.'
+    factCheck: 'In Hyderabad in May 2024, Travis Head (89* off 30) and Abhishek Sharma (75* off 28) chased down Lucknow Super Giants\' 166 in just 58 deliveries (9.4 overs) without losing a wicket.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['travis head']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['abhishek sharma']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and heinrich klaasen']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -458,7 +643,17 @@ const bank = [
     a: ['david warner and kane williamson', 'david warner', 'kane williamson'],
     fact: 'David Warner and Kane Williamson.',
     why: 'Warner (2016 title-winning captain) and Williamson (2018 Orange Cap-winning captain) alternated leadership across SRH\'s golden era until Warner\'s acrimonious exit in 2021.',
-    factCheck: 'Williamson was retained by SRH ahead of the 2022 mega-auction for ₹14 crore as captain, while Warner was released and purchased by Delhi Capitals.'
+    factCheck: 'Williamson was retained by SRH ahead of the 2022 mega-auction for ₹14 crore as captain, while Warner was released and purchased by Delhi Capitals.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['david warner']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['kane williamson']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -660,7 +855,17 @@ const bank = [
     a: ['six-time record holder: chennai super kings', 'chennai super kings', 'sunrisers hyderabad', 'fair play'],
     fact: 'Six-time record holder: Chennai Super Kings.',
     why: 'CSK\'s composure under MS Dhoni earned them six Fair Play trophies, while Pat Cummins\'s Sunrisers Hyderabad topped the Fair Play table in 2024.',
-    factCheck: 'In 2024, Sunrisers Hyderabad achieved the rare double of reaching the championship final while simultaneously finishing first in the Fair Play standings.'
+    factCheck: 'In 2024, Sunrisers Hyderabad achieved the rare double of reaching the championship final while simultaneously finishing first in the Fair Play standings.',
+    parts: [
+      {
+        label: 'Six-time record holder',
+        answers: ['chennai super kings']
+      },
+      {
+        label: '2024 Fair Play winner',
+        answers: ['sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -668,7 +873,17 @@ const bank = [
     a: ['robin uthappa (2014 with kolkata knight riders — 660 runs) and ruturaj gaikwad (2021 with chennai super kings — 635 runs)', 'ruturaj gaikwad', 'robin uthappa', 'chennai super kings', 'kolkata knight riders'],
     fact: 'Robin Uthappa (2014 with Kolkata Knight Riders — 660 runs) and Ruturaj Gaikwad (2021 with Chennai Super Kings — 635 runs).',
     why: 'In 2013, Michael Hussey won the Orange Cap (733 runs) but CSK lost the final to Mumbai Indians. Thus, Uthappa (2014) and Gaikwad (2021) stand alone as the only two Orange Cap winners in the 2008–2024 period to lift the trophy in the same campaign.',
-    factCheck: 'Both Uthappa (2014) and Gaikwad (2021) are Indian top-order batters whose franchises defeated Kings XI Punjab and Kolkata Knight Riders respectively in their championship finals. PART 6: FAMOUS MATCHES, FINALS, SUPER OVERS, AND TURNING POINTS (Q101–Q120)'
+    factCheck: 'Both Uthappa (2014) and Gaikwad (2021) are Indian top-order batters whose franchises defeated Kings XI Punjab and Kolkata Knight Riders respectively in their championship finals. PART 6: FAMOUS MATCHES, FINALS, SUPER OVERS, AND TURNING POINTS (Q101–Q120)',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['robin uthappa']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ruturaj gaikwad']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -692,7 +907,17 @@ const bank = [
     a: ['rahul tewatia (batter — 53 off 31 balls) and sheldon cottrell (bowler)', 'rahul tewatia', 'sheldon cottrell'],
     fact: 'Rahul Tewatia (batter — 53 off 31 balls) and Sheldon Cottrell (bowler).',
     why: 'Tewatia struck Cottrell for sixes off the 1st, 2nd, 3rd, 4th, and 6th deliveries of the 18th over (30 runs off the over), propelling Rajasthan to what was then the highest successful chase in IPL history (226/6).',
-    factCheck: 'Jofra Archer sealed the win in the 19th over by hitting two consecutive sixes off Mohammed Shami.'
+    factCheck: 'Jofra Archer sealed the win in the 19th over by hitting two consecutive sixes off Mohammed Shami.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rahul tewatia']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['sheldon cottrell']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -700,7 +925,21 @@ const bank = [
     a: ['nathan coulter-nile (3/21), chris woakes (3/6), and colin de grandhomme (3/4)', 'nathan coulter-nile', 'chris woakes', 'nathan coulter', 'nile', 'colin', 'grandhomme', 'umesh yadav'],
     fact: 'Nathan Coulter-Nile (3/21), Chris Woakes (3/6), and Colin de Grandhomme (3/4).',
     why: 'Coulter-Nile removed Kohli (0), de Villiers (8), and Jadhav (9), while Woakes and de Grandhomme dismantled the middle and lower order as not a single RCB batter reached double figures.',
-    factCheck: 'Coincidentally, exactly four years earlier to the day (April 23, 2013), RCB had recorded the then-highest total in IPL history: 263/5 against Pune Warriors India.'
+    factCheck: 'Coincidentally, exactly four years earlier to the day (April 23, 2013), RCB had recorded the then-highest total in IPL history: 263/5 against Pune Warriors India.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['nathan coulter-nile']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['chris woakes']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and colin de grandhomme']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -804,7 +1043,21 @@ const bank = [
     a: ['rohit sharma, dinesh karthik, and glenn maxwell', 'rohit sharma', 'dinesh karthik', 'glenn maxwell'],
     fact: 'Rohit Sharma, Dinesh Karthik, and Glenn Maxwell.',
     why: 'Rohit Sharma (257 matches), Dinesh Karthik (257 matches), and Glenn Maxwell all reached 17 career IPL ducks by the conclusion of the 2024 season.',
-    factCheck: 'Despite his 17 ducks, Rohit Sharma accumulated over 6,600 runs and two centuries across the same span.'
+    factCheck: 'Despite his 17 ducks, Rohit Sharma accumulated over 6,600 runs and two centuries across the same span.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['dinesh karthik']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and glenn maxwell', 'glenn maxwell']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -836,7 +1089,17 @@ const bank = [
     a: ['the highest individual score by an indian batter in ipl history at the time, and the highest score by an ipl captain'],
     fact: 'The highest individual score by an Indian batter in IPL history at the time, and the highest score by an IPL captain.',
     why: 'Rahul\'s 132* surpassed Rishabh Pant\'s 128* (2018) and Murali Vijay\'s 127 (2010), standing as the Indian IPL benchmark until Rahul himself posted 152* against Punjab Kings in 2026.',
-    factCheck: 'While Rahul\'s 132* propelled KXIP to a 97-run victory over RCB in 2020, his 152* in 2026 came in a losing cause as Punjab Kings chased 265 in 18.5 overs.'
+    factCheck: 'While Rahul\'s 132* propelled KXIP to a 97-run victory over RCB in 2020, his 152* in 2026 came in a losing cause as Punjab Kings chased 265 in 18.5 overs.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['the highest individual score by an indian batter in ipl history at the time']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and the highest score by an ipl captain']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -852,7 +1115,21 @@ const bank = [
     a: ['manish pandey (aged 19 years and 253 days) — he became the first indian batter to score an ipl century and the youngest centurion in ipl history at the time', 'manish pandey', 'centurion'],
     fact: 'Manish Pandey (aged 19 years and 253 days) — he became the first Indian batter to score an IPL century and the youngest centurion in IPL history at the time.',
     why: 'After seven overseas centuries across 2008 and early 2009, Pandey broke the barrier for Indian domestic batters in RCB\'s must-win league finale.',
-    factCheck: 'Pandey\'s age record (19y 253d) stood for nearly sixteen years before 14-year-old Vaibhav Sooryavanshi struck a century for Rajasthan Royals in 2025.'
+    factCheck: 'Pandey\'s age record (19y 253d) stood for nearly sixteen years before 14-year-old Vaibhav Sooryavanshi struck a century for Rajasthan Royals in 2025.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['manish pandey (aged 19 years', 'manish pandey']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['253 days) — he became the first indian batter to score an ipl century']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['the youngest centurion in ipl history at the time', 'centurion']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -860,7 +1137,17 @@ const bank = [
     a: ['via a \"silent tie-breaker bid\" submitted in sealed envelopes; mumbai indians won pollard with the highest undisclosed bid, and the excess amount went directly to the bcci/ipl central pool rather than to the player', 'mumbai indians', 'via', 'pollard'],
     fact: 'Via a \"silent tie-breaker bid\" submitted in sealed envelopes; Mumbai Indians won Pollard with the highest undisclosed bid, and the excess amount went directly to the BCCI/IPL central pool rather than to the player.',
     why: 'Pollard received the capped $750,000 player salary, while Mumbai Indians\' undisclosed tie-breaker premium (reportedly exceeding $2 million) was paid directly to the league.',
-    factCheck: 'New Zealand fast bowler Shane Bond hit the exact same $750,000 ceiling in the 2010 auction, with KKR winning him in a silent tie-breaker over Deccan Chargers.'
+    factCheck: 'New Zealand fast bowler Shane Bond hit the exact same $750,000 ceiling in the 2010 auction, with KKR winning him in a silent tie-breaker over Deccan Chargers.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['via a \"silent tie-breaker bid\" submitted in sealed envelopes; mumbai indians won pollard with the highest undisclosed bid', 'mumbai indians']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and the excess amount went directly to the bcci/ipl central pool rather than to the player']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -892,7 +1179,17 @@ const bank = [
     a: ['deccan chargers and v', 'deccan chargers', 'laxman'],
     fact: 'Deccan Chargers and V.',
     why: 'Laxman stepped aside from Icon status so Deccan Chargers could afford Andrew Symonds ($1.35m) and Adam Gilchrist ($700,000), entering the normal pool where Deccan signed him for $375,000.',
-    factCheck: 'CSK used their Icon-free financial flexibility to win the bidding war for MS Dhoni at $1.5 million, while Rajasthan Royals signed Shane Warne for $450,000 and won the inaugural title.'
+    factCheck: 'CSK used their Icon-free financial flexibility to win the bidding war for MS Dhoni at $1.5 million, while Rajasthan Royals signed Shane Warne for $450,000 and won the inaugural title.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['v.v.s. laxman']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -900,7 +1197,17 @@ const bank = [
     a: ['ravindra jadeja attempted to negotiate a more lucrative contract directly with another franchise (mumbai indians) outside formal auction and renewal guidelines while still under contract with rajasthan royals', 'ravindra jadeja', 'mumbai indians', 'rajasthan royals'],
     fact: 'Ravindra Jadeja attempted to negotiate a more lucrative contract directly with another franchise (Mumbai Indians) outside formal auction and renewal guidelines while still under contract with Rajasthan Royals.',
     why: 'Jadeja refused to sign Rajasthan\'s renewal contract and held unauthorized negotiations with Mumbai Indians, violating IPL anti-tampering and player contract rules, resulting in his suspension for the 2010 edition.',
-    factCheck: 'Returning in the 2011 mega-auction, Jadeja was purchased by Kochi Tuskers Kerala for $950,000.'
+    factCheck: 'Returning in the 2011 mega-auction, Jadeja was purchased by Kochi Tuskers Kerala for $950,000.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ravindra jadeja attempted to negotiate a more lucrative contract directly with another franchise (mumbai indians) outside formal auction', 'ravindra jadeja', 'mumbai indians']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['renewal guidelines while still under contract with rajasthan royals', 'rajasthan royals']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -948,7 +1255,29 @@ const bank = [
     a: ['pragyan ojha (2010, deccan chargers), imran tahir (2019, chennai super kings), and yuzvendra chahal (2022, rajasthan royals)', 'yuzvendra chahal', 'chennai super kings', 'rajasthan royals', 'deccan chargers', 'pragyan ojha', 'imran tahir'],
     fact: 'Pragyan Ojha (2010, Deccan Chargers), Imran Tahir (2019, Chennai Super Kings), and Yuzvendra Chahal (2022, Rajasthan Royals).',
     why: 'No other spinners won the Purple Cap across the tournament\'s first seventeen editions.',
-    factCheck: 'Despite ranking among the highest all-time wicket-takers in T20 history, neither Sunil Narine nor Rashid Khan has ever won an IPL Purple Cap.'
+    factCheck: 'Despite ranking among the highest all-time wicket-takers in T20 history, neither Sunil Narine nor Rashid Khan has ever won an IPL Purple Cap.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['pragyan ojha (2010']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['deccan chargers)', 'deccan chargers']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['imran tahir (2019']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['chennai super kings)', 'chennai super kings']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['and yuzvendra chahal', 'yuzvendra chahal']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1052,7 +1381,17 @@ const bank = [
     a: ['harbhajan singh was banned for the remainder of the 2008 ipl season (11 matches) and forfeited his entire season salary/match fees', 'harbhajan singh'],
     fact: 'Harbhajan Singh was banned for the remainder of the 2008 IPL season (11 matches) and forfeited his entire season salary/match fees.',
     why: 'Found guilty of a Level 4.2 Code of Conduct breach, Harbhajan was suspended for the rest of the tournament, with Shaun Pollock taking over as Mumbai\'s interim captain.',
-    factCheck: 'A separate BCCI disciplinary committee subsequently banned Harbhajan from five One-Day Internationals for India.'
+    factCheck: 'A separate BCCI disciplinary committee subsequently banned Harbhajan from five One-Day Internationals for India.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['harbhajan singh was banned for the remainder of the 2008 ipl season', 'harbhajan singh']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['forfeited his entire season salary/match fees']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1060,7 +1399,21 @@ const bank = [
     a: ['s', 'sreesanth', 'ankeet chavan', 'ajit chandila'],
     fact: 'S.',
     why: 'The three players were accused of accepting bribes to concede pre-determined runs in specific overs against Pune Warriors India, Kings XI Punjab, and Mumbai Indians, resulting in life bans from the BCCI in September 2013 (Sreesanth\'s ban was later reduced to seven years by the Supreme Court in 2019).',
-    factCheck: 'Former Rajasthan Royals cricketer Amit Singh was also arrested as a bookmaker intermediary who facilitated contact between bookies and players.'
+    factCheck: 'Former Rajasthan Royals cricketer Amit Singh was also arrested as a bookmaker intermediary who facilitated contact between bookies and players.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['s. sreesanth', 'sreesanth']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ankeet chavan']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and ajit chandila']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1068,7 +1421,17 @@ const bank = [
     a: ['chennai super kings and rajasthan royals', 'chennai super kings', 'rajasthan royals'],
     fact: 'Chennai Super Kings and Rajasthan Royals.',
     why: 'Meiyappan (CSK team principal) and Raj Kundra (RR co-owner) were banned for life for betting on IPL matches, triggering a mandatory two-year suspension of both franchises under IPL operational rules.',
-    factCheck: 'Gujarat Lions and Rising Pune Supergiant were introduced as temporary two-year replacements for the 2016 and 2017 editions.'
+    factCheck: 'Gujarat Lions and Rising Pune Supergiant were introduced as temporary two-year replacements for the 2016 and 2017 editions.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rajasthan royals']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1108,7 +1471,25 @@ const bank = [
     a: ['he walked to the mumbai indians dugout, grabbed a roll of white medical strapping tape, taped his mouth completely shut, and returned to his fielding position', 'mumbai indians'],
     fact: 'He walked to the Mumbai Indians dugout, grabbed a roll of white medical strapping tape, taped his mouth completely shut, and returned to his fielding position.',
     why: 'Pollard fielded for several overs with white medical tape across his lips to signify that the umpire had silenced him, removing it only when called upon to bowl.',
-    factCheck: 'Gayle was dismissed for 10 off 24 balls as Mumbai Indians won by 18 runs.'
+    factCheck: 'Gayle was dismissed for 10 off 24 balls as Mumbai Indians won by 18 runs.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['he walked to the mumbai indians dugout', 'mumbai indians']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['grabbed a roll of white medical strapping tape']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['taped his mouth completely shut']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and returned to his fielding position']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1116,7 +1497,17 @@ const bank = [
     a: ['in 2009, it was a single mandatory 7', 'strategic timeouts'],
     fact: 'In 2009, it was a single mandatory 7.',
     why: 'Splitting the 7.5-minute stoppage into two 2.5-minute tactical windows reduced total stoppage time per innings from 7.5 to 5 minutes and restored rhythm to matches.',
-    factCheck: 'During the 7.5-minute timeouts in South Africa in 2009, television networks conducted live on-field interviews with coaches and franchise owners.'
+    factCheck: 'During the 7.5-minute timeouts in South Africa in 2009, television networks conducted live on-field interviews with coaches and franchise owners.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['in 2009, it was a single mandatory 7.5-minute timeout per innings taken after the 10th over']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['in 2010, it was reformed into two 2.5-minute strategic timeouts per innings']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1140,7 +1531,29 @@ const bank = [
     a: ['they chartered a 14-coach special train named the \'whistle podu express\' to transport over 1,000 fans from chennai to pune and back with complimentary match tickets, accommodation, and meals', 'they', 'whistle podu express', 'chennai', 'pune'],
     fact: 'They chartered a 14-coach special train named the \'Whistle Podu Express\' to transport over 1,000 fans from Chennai to Pune and back with complimentary match tickets, accommodation, and meals.',
     why: 'CSK covered the entire rail journey, hotel stay, food, and match passes so their core fanbase could attend their adopted home clash against Rajasthan Royals in Pune.',
-    factCheck: 'CSK won five of their six home fixtures in Pune on their way to lifting the 2018 trophy.'
+    factCheck: 'CSK won five of their six home fixtures in Pune on their way to lifting the 2018 trophy.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['they chartered a 14-coach special train named the \'whistle podu express\' to transport over 1']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['000 fans from chennai to pune']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['back with complimentary match tickets']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['accommodation']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['and meals']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1164,7 +1577,17 @@ const bank = [
     a: ['wides and waist-high full-toss no-balls', 'wides'],
     fact: 'Wides and waist-high full-toss no-balls.',
     why: 'Captains or batters could signal a \'T\' to review off-side/leg-side wides and above-waist full tosses using Hawk-Eye ball-tracking and waist-height calibration cameras.',
-    factCheck: 'The inaugural Women\'s Premier League (WPL) in March 2023 was the first BCCI tournament to trial wide and no-ball reviews before their rollout in the men\'s IPL.'
+    factCheck: 'The inaugural Women\'s Premier League (WPL) in March 2023 was the first BCCI tournament to trial wide and no-ball reviews before their rollout in the men\'s IPL.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['wides']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['waist-high full-toss no-balls']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1172,7 +1595,21 @@ const bank = [
     a: ['the termination was ruled illegal and wrongful because the bcci failed to provide the mandatory 30-day cure notice, ordering the bcci to pay kochi tuskers over ₹850 crore in damages plus 18% annual interest', 'kochi tuskers'],
     fact: 'The termination was ruled illegal and wrongful because the BCCI failed to provide the mandatory 30-day cure notice, ordering the BCCI to pay Kochi Tuskers over ₹850 crore in damages plus 18% annual interest.',
     why: 'Despite subsequent appeals, the Bombay High Court upheld the arbitral award against the BCCI.',
-    factCheck: 'Because the BCCI declined to reinstate the franchise into the league, legal disputes over the final payout dragged on for over a decade.'
+    factCheck: 'Because the BCCI declined to reinstate the franchise into the league, legal disputes over the final payout dragged on for over a decade.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['the termination was ruled illegal']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['wrongful because the bcci failed to provide the mandatory 30-day cure notice']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['ordering the bcci to pay kochi tuskers over ₹850 crore in damages plus 18% annual interest']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1220,7 +1657,17 @@ const bank = [
     a: ['the first run was recorded as an extra (a leg-bye off the first ball off ganguly\'s thigh pad); brendon mccullum scored the first run off the bat in the second over off zaheer khan', 'brendon mccullum', 'zaheer khan', 'ganguly', 'brendon'],
     fact: 'The first run was recorded as an extra (a leg-bye off the first ball off Ganguly\'s thigh pad); Brendon McCullum scored the first run off the bat in the second over off Zaheer Khan.',
     why: 'Praveen Kumar\'s opening delivery deflected off Ganguly\'s thigh pad for a leg-bye, and Ganguly did not score off the bat until the third over of the innings.',
-    factCheck: 'Brendon McCullum also struck the tournament\'s first boundary (delivery 1.2) and first six (delivery 1.4), both off Zaheer Khan.'
+    factCheck: 'Brendon McCullum also struck the tournament\'s first boundary (delivery 1.2) and first six (delivery 1.4), both off Zaheer Khan.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['the first run was recorded as an extra']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['brendon mccullum scored the first run off the bat in the second over off zaheer khan', 'brendon mccullum', 'zaheer khan']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1276,7 +1723,21 @@ const bank = [
     a: ['v', 'adam gilchrist', 'laxman', 'kumar sangakkara', 'cameron white'],
     fact: 'V.',
     why: 'Rohit Sharma\'s first match as an IPL captain came in April 2013 when he succeeded Ricky Ponting at Mumbai Indians.',
-    factCheck: 'Adam Gilchrist captained Deccan Chargers to the 2009 title in South Africa and the 2010 semi-finals.'
+    factCheck: 'Adam Gilchrist captained Deccan Chargers to the 2009 title in South Africa and the 2010 semi-finals.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['v.v.s. laxman']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['adam gilchrist']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and kumar sangakkara']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1284,7 +1745,17 @@ const bank = [
     a: ['anil kumble (2009 for rcb) and akash madhwal (2023 for mumbai indians)', 'anil kumble', 'akash madhwal', 'mumbai indians', 'rcb'],
     fact: 'Anil Kumble (2009 for RCB) and Akash Madhwal (2023 for Mumbai Indians).',
     why: 'Kumble bowled Rajasthan out for 58 in 2009, while Akash Madhwal recorded the best bowling figures in IPL playoff history (5/5) to bowl LSG out for 101 in 2023.',
-    factCheck: 'An engineer by qualification, Akash Madhwal played tennis-ball cricket in Uttarakhand before being scouted by Mumbai Indians.'
+    factCheck: 'An engineer by qualification, Akash Madhwal played tennis-ball cricket in Uttarakhand before being scouted by Mumbai Indians.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['anil kumble']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['akash madhwal']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1324,7 +1795,25 @@ const bank = [
     a: ['two groups of five', 'group based scheduling', '14 league matches'],
     fact: 'The ten teams were divided into two virtual groups of five; each team played the other four teams in its own group twice (8 matches), four teams in the opposite group once (4 matches), and the remaining team in the opposite group twice (2 matches), totaling 14 matches per team.',
     why: 'This mathematical structure preserved balanced 14-match schedules while capping the full season (including playoffs) at 74 matches.',
-    factCheck: 'In 2022, the virtual groups were seeded based on historical IPL championships and finals appearances.'
+    factCheck: 'In 2022, the virtual groups were seeded based on historical IPL championships and finals appearances.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['the ten teams were divided into two virtual groups of five; each team played the other four teams in its own group twice']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['four teams in the opposite group once']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and the remaining team in the opposite group twice']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['totaling 14 matches per team']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1348,7 +1837,17 @@ const bank = [
     a: ['they became the first and only franchise in ipl history to win the championship title in the very next edition immediately after finishing in last place (wooden spoon) the previous year', 'they'],
     fact: 'They became the first and only franchise in IPL history to win the championship title in the very next edition immediately after finishing in last place (wooden spoon) the previous year.',
     why: 'No other franchise in IPL history has climbed from last place on the points table to tournament champions in consecutive seasons.',
-    factCheck: 'Deccan Chargers also replaced their 2008 beige-and-black kit with a new blue-and-silver identity ahead of the 2009 season.'
+    factCheck: 'Deccan Chargers also replaced their 2008 beige-and-black kit with a new blue-and-silver identity ahead of the 2009 season.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['they became the first']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['only franchise in ipl history to win the championship title in the very next edition immediately after finishing in last place (wooden spoon) the previous year']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1404,7 +1903,17 @@ const bank = [
     a: ['stephen fleming (csk) and mahela jayawardene (mi)', 'csk', 'mi', 'stephen fleming', 'mahela jayawardene'],
     fact: 'Stephen Fleming (CSK) and Mahela Jayawardene (MI).',
     why: 'Fleming guided CSK to titles in 2010, 2011, 2018, 2021, and 2023 alongside MS Dhoni, while Jayawardene oversaw Mumbai\'s 2017, 2019, and 2020 triumphs alongside Rohit Sharma.',
-    factCheck: 'Trevor Bayliss is the only other head coach to win multiple IPL titles, guiding Kolkata Knight Riders to championships in 2012 and 2014.'
+    factCheck: 'Trevor Bayliss is the only other head coach to win multiple IPL titles, guiding Kolkata Knight Riders to championships in 2012 and 2014.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['stephen fleming']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['mahela jayawardene']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1412,7 +1921,17 @@ const bank = [
     a: ['jonny bairstow (114 off 56 balls) and david warner (100* off 55 balls)', 'david warner', 'jonny bairstow'],
     fact: 'Jonny Bairstow (114 off 56 balls) and David Warner (100* off 55 balls).',
     why: 'Bairstow (in his debut IPL season) and Warner powered SRH to 231/2 before Mohammad Nabi took 4/11 to bowl RCB out for 113.',
-    factCheck: 'Bairstow\'s 114 off 56 balls was the highest score by a Sunrisers Hyderabad batter at the time.'
+    factCheck: 'Bairstow\'s 114 off 56 balls was the highest score by a Sunrisers Hyderabad batter at the time.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['jonny bairstow']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['david warner']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1428,7 +1947,17 @@ const bank = [
     a: ['siddarth kaul (3/23); rashid khan bowled 4 overs for 11 runs with 2 wickets (4-0-11-2, including 16 dot balls)', 'rashid khan', 'siddarth kaul'],
     fact: 'Siddarth Kaul (3/23); Rashid Khan bowled 4 overs for 11 runs with 2 wickets (4-0-11-2, including 16 dot balls).',
     why: 'Backed by Basil Thampi (2/4) and Sandeep Sharma (1/9), Kaul and Rashid strangled Mumbai Indians to 87 all out—the lowest total ever defended by bowling the opposition out completely.',
-    factCheck: 'Only Suryakumar Yadav (34) and Krunal Pandya (24) reached double figures for Mumbai Indians.'
+    factCheck: 'Only Suryakumar Yadav (34) and Krunal Pandya (24) reached double figures for Mumbai Indians.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['siddarth kaul']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rashid khan bowled 4 overs for 11 runs with 2 wickets', 'rashid khan']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1473,6 +2002,10 @@ const bank = [
       {
         label: 'Revised Qualifier 1 & Eliminator venue',
         answers: ['maharaja yadavindra singh international cricket stadium, mullanpur']
+      },
+      {
+        label: 'Revised Final date',
+        answers: ['3 june 2025']
       }
     ]
   },
@@ -1522,7 +2055,17 @@ const bank = [
     a: ['one point mumbai indians', '1 point mi'],
     fact: 'One point; Mumbai Indians took fourth place with 16 points.',
     why: 'Delhi Capitals finished on 15 points under captain Axar Patel, one point behind Mumbai Indians (16) and ahead of sixth-placed Sunrisers Hyderabad (13).',
-    factCheck: 'Only three points separated fifth place (15) from seventh place (12) in one of the tightest mid-table finishes of the ten-team era.'
+    factCheck: 'Only three points separated fifth place (15) from seventh place (12) in one of the tightest mid-table finishes of the ten-team era.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['one point']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['mumbai indians took fourth place with 16 points', 'mumbai indians']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1618,7 +2161,17 @@ const bank = [
     a: ['19th edition', '28 march to 31 may 2026', 'tata ipl 2026', '74 matches', '13 venues'],
     fact: 'TATA IPL 2026; played from 28 March to 31 May 2026 across 74 matches and 13 venues.',
     why: 'Opening at M. Chinnaswamy Stadium on 28 March and concluding at Narendra Modi Stadium on 31 May, TATA IPL 2026 comprised 70 league matches and four playoff games across 13 Indian stadiums.',
-    factCheck: 'Despite earlier Governing Council announcements projecting an expansion to 84 matches in 2026, the 74-match format was retained for a fifth consecutive season (2022–2026).'
+    factCheck: 'Despite earlier Governing Council announcements projecting an expansion to 84 matches in 2026, the 74-match format was retained for a fifth consecutive season (2022–2026).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['tata ipl 2026; played from 28 march to 31 may 2026 across 74 matches']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['13 venues']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1626,7 +2179,17 @@ const bank = [
     a: ['by number of titles won', 'once against own group', 'twice against other group', '14 league matches each'],
     fact: 'Seeded by total IPL titles won; each team played its four intra-group rivals once and the five cross-group rivals twice (14 league matches total).',
     why: 'Group A comprised CSK (5 titles), KKR (3), RR (1), RCB (1), and PBKS (0), while Group B comprised MI (5), SRH (1), GT (1), DC (0), and LSG (0). Each team played 14 games, with the top four on the combined table advancing to the playoffs.',
-    factCheck: 'This reversed the 2025 pattern, where teams had played intra-group opponents twice and cross-group opponents once.'
+    factCheck: 'This reversed the 2025 pattern, where teams had played intra-group opponents twice and cross-group opponents once.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['seeded by total ipl titles won; each team played its four intra-group rivals once']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['the five cross-group rivals twice']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1642,7 +2205,25 @@ const bank = [
     a: ['shubman gill 732', 'sai sudharsan 722', 'virat kohli 675', 'heinrich klaasen 624'],
     fact: 'Shubman Gill (732), Sai Sudharsan (722), Virat Kohli (675), and Heinrich Klaasen (624).',
     why: 'Shubman Gill\'s 104 in Qualifier 2 pushed him to 732 runs—10 clear of opening partner Sai Sudharsan (722)—while Virat Kohli\'s 75* in the final took him to 675, ahead of SRH\'s Heinrich Klaasen (624).',
-    factCheck: 'Together, Gill and Sudharsan also became the first pair in men\'s T20 history to register 11 century partnerships during the 2026 season.'
+    factCheck: 'Together, Gill and Sudharsan also became the first pair in men\'s T20 history to register 11 century partnerships during the 2026 season.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['shubman gill']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['sai sudharsan']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and heinrich klaasen']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1703,6 +2284,14 @@ const bank = [
         answers: ['dharamshala', 'hpca']
       },
       {
+        label: 'Eliminator',
+        answers: ['27 may 2026 — maharaja yadavindra singh stadium, mullanpur']
+      },
+      {
+        label: 'Qualifier 2',
+        answers: ['29 may 2026 — maharaja yadavindra singh stadium, mullanpur']
+      },
+      {
         label: 'Final',
         answers: ['narendra modi stadium']
       }
@@ -1714,7 +2303,21 @@ const bank = [
     a: ['state assembly elections', 'assam tamil nadu west bengal elections'],
     fact: 'Undated state assembly elections in Assam, Tamil Nadu, and West Bengal.',
     why: 'Because polling dates for assembly elections in Assam, Tamil Nadu, and West Bengal were not finalised until 15 March 2026, the BCCI initially released only the first 20 matches on 11 March before issuing the complete 70-match league itinerary on 26 March.',
-    factCheck: 'For the second consecutive year, the IPL window (28 March–31 May) overlapped directly with the Pakistan Super League (28 March–3 May).'
+    factCheck: 'For the second consecutive year, the IPL window (28 March–31 May) overlapped directly with the Pakistan Super League (28 March–3 May).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['undated state assembly elections in assam']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['tamil nadu']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and west bengal']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1882,7 +2485,25 @@ const bank = [
     a: ['2010: sachin tendulkar (mumbai indians — 618 runs) 2022: jos buttler (rajasthan royals — 863 runs) 2023: shubman gill (gujarat titans — 890 runs) 2026: vaibhav sooryavanshi (rajasthan royals — 776 runs)', 'sachin tendulkar', 'shubman gill', 'jos buttler', 'mumbai indians', 'rajasthan royals', 'gujarat titans', 'vaibhav sooryavanshi'],
     fact: '2010: Sachin Tendulkar (Mumbai Indians — 618 runs) 2022: Jos Buttler (Rajasthan Royals — 863 runs) 2023: Shubman Gill (Gujarat Titans — 890 runs) 2026: Vaibhav Sooryavanshi (Rajasthan Royals — 776 runs).',
     why: 'Because the MVP award uses a cumulative points system (rewarding boundaries, wickets, dot balls, and fielding) rather than raw run totals, sweeping both honours remains an elite feat.',
-    factCheck: 'David Warner won three Orange Caps (2015, 2017, 2019) without ever winning the tournament MVP award.'
+    factCheck: 'David Warner won three Orange Caps (2015, 2017, 2019) without ever winning the tournament MVP award.',
+    parts: [
+      {
+        label: '2010',
+        answers: ['sachin tendulkar (mumbai indians — 618 runs)', 'sachin tendulkar', 'mumbai indians']
+      },
+      {
+        label: '2022',
+        answers: ['jos buttler (rajasthan royals — 863 runs)', 'jos buttler', 'rajasthan royals']
+      },
+      {
+        label: '2023',
+        answers: ['shubman gill (gujarat titans — 890 runs)', 'shubman gill', 'gujarat titans']
+      },
+      {
+        label: '2026',
+        answers: ['vaibhav sooryavanshi (rajasthan royals — 776 runs)', 'rajasthan royals']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1970,7 +2591,21 @@ const bank = [
     a: ['chennai super kings mumbai indians', 'csk mi'],
     fact: 'Chennai Super Kings (2010 and 2011) and Mumbai Indians (2019 and 2020).',
     why: 'Across 19 seasons of the IPL, only CSK, MI, and RCB have ever successfully defended the trophy—while Kolkata Knight Riders (2012, 2014, 2024) have won three non-consecutive titles.',
-    factCheck: 'Notably, all three back-to-back champions won their two consecutive titles under the exact same captain: MS Dhoni (2010–11), Rohit Sharma (2019–20), and Rajat Patidar (2025–26).'
+    factCheck: 'Notably, all three back-to-back champions won their two consecutive titles under the exact same captain: MS Dhoni (2010–11), Rohit Sharma (2019–20), and Rajat Patidar (2025–26).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['chennai super kings (2010', 'chennai super kings']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2011)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['mumbai indians']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -1978,7 +2613,65 @@ const bank = [
     a: ['rajasthan royals deccan chargers sunrisers hyderabad gujarat titans'],
     fact: 'Rajasthan Royals (2008), Deccan Chargers (2009), Sunrisers Hyderabad (2016), Gujarat Titans (2022), and Kolkata Knight Riders? (Correction: KKR have three titles—2012, 2014, 2024!) The four single-title champions are Rajasthan Royals (2008), Deccan Chargers (2009), Sunrisers Hyderabad (2016), and Gujarat Titans (2022), alongside multi-title winners CSK (5), MI (5), KKR (3), and RCB (2).',
     why: 'Counting CSK (5), MI (5), KKR (3), RCB (2), RR (1), DC/Deccan (1), SRH (1), and GT (1) accounts for all 19 championships from 2008 through 2026.',
-    factCheck: 'Among active franchises in 2026, only Punjab Kings, Delhi Capitals, and Lucknow Super Giants have yet to win an IPL title.'
+    factCheck: 'Among active franchises in 2026, only Punjab Kings, Delhi Capitals, and Lucknow Super Giants have yet to win an IPL title.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['and kolkata knight riders? (correction: kkr have three titles—2012', 'kolkata knight riders', 'kkr']
+      },
+      {
+        label: 'ANSWER 6',
+        answers: ['2014']
+      },
+      {
+        label: 'ANSWER 7',
+        answers: ['2024!) the four single-title champions are rajasthan royals', 'rajasthan royals']
+      },
+      {
+        label: 'ANSWER 8',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'ANSWER 9',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'ANSWER 10',
+        answers: ['and gujarat titans', 'gujarat titans']
+      },
+      {
+        label: 'ANSWER 11',
+        answers: ['alongside multi-title winners csk', 'csk']
+      },
+      {
+        label: 'ANSWER 12',
+        answers: ['mi']
+      },
+      {
+        label: 'ANSWER 13',
+        answers: ['kkr']
+      },
+      {
+        label: 'ANSWER 14',
+        answers: ['and rcb', 'rcb']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -2012,7 +2705,17 @@ const bank = [
     a: ['120 crore and 125 crore', '₹120 crore ₹125 crore'],
     fact: '₹120 crore for 2025, and ₹125 crore for 2026.',
     why: 'The ₹120 crore mega-auction purse in 2025 rose to ₹125 crore for 2026 as part of the three-year cycle (2025–2027), alongside the new ₹7.5 lakh per-match player fee pool.',
-    factCheck: 'Even after spending ₹75 crore on five retained players, Mumbai Indians still retained ₹45 crore for the 2025 auction—more than double an entire franchise\'s total budget in 2008.'
+    factCheck: 'Even after spending ₹75 crore on five retained players, Mumbai Indians still retained ₹45 crore for the 2025 auction—more than double an entire franchise\'s total budget in 2008.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['₹120 crore for 2025']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and ₹125 crore for 2026']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -2020,7 +2723,17 @@ const bank = [
     a: ['2009 (entire tournament): south africa 2014 (first 20 matches): united arab emirates (uae) 2020 (entire tournament) & 2021 (second half, 31 matches): united arab emirates (uae)', 'south africa', 'united arab emirates'],
     fact: '2009 (entire tournament): South Africa 2014 (first 20 matches): United Arab Emirates (UAE) 2020 (entire tournament) & 2021 (second half, 31 matches): United Arab Emirates (UAE).',
     why: '(Note: Two overseas nations/territories—South Africa and the United Arab Emirates—have hosted official IPL matches across those four affected seasons, in addition to the 2024 and 2025 auctions in Dubai, Jeddah, and Abu Dhabi).',
-    factCheck: 'Despite India holding general elections in April–May 2019 and April–May 2024, the entire IPL was successfully staged inside India during both election cycles.'
+    factCheck: 'Despite India holding general elections in April–May 2019 and April–May 2024, the entire IPL was successfully staged inside India during both election cycles.',
+    parts: [
+      {
+        label: '2009 (entire tournament)',
+        answers: ['south africa']
+      },
+      {
+        label: '2014 (first 20 matches)',
+        answers: ['united arab emirates (uae)']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -2106,7 +2819,17 @@ const bank = [
     a: ['previous playoff record (2014 qualifier 2): 226/6 by kings xi punjab 2026 record-breaker: rajat patidar (93* off 33 balls for rcb\'s 254/5)', 'rcb', 'kings xi punjab', 'previous', 'kings', 'punjab', 'rajat patidar'],
     fact: 'Previous playoff record (2014 Qualifier 2): 226/6 by Kings XI Punjab 2026 record-breaker: Rajat Patidar (93* off 33 balls for RCB\'s 254/5).',
     why: 'Before RCB\'s 254/5 in Dharamshala, no franchise had even reached 235 in an IPL playoff game—with Punjab\'s 226/6 (2014), Gujarat Titans\' 233/3 (2023 Qualifier 2), and Mumbai Indians\' 228/5 (2025 Eliminator) holding the top marks.',
-    factCheck: 'Rajat Patidar\'s 93* off 33 balls also set the highest strike rate (281.81) for any 75-plus innings in IPL playoff history.'
+    factCheck: 'Rajat Patidar\'s 93* off 33 balls also set the highest strike rate (281.81) for any 75-plus innings in IPL playoff history.',
+    parts: [
+      {
+        label: 'Previous playoff record (2014 Qualifier 2)',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: '2026 record-breaker',
+        answers: ['rajat patidar (93* off 33 balls for rcb\'s 254/5)', 'rcb']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -2122,7 +2845,17 @@ const bank = [
     a: ['south africa and australia', 'south africa', 'australia'],
     fact: 'South Africa and Australia.',
     why: 'Several Australian and South African players—including Josh Hazlewood, Kagiso Rabada, and Marco Jansen—had to navigate late May departures or special clearance ahead of the 11 June WTC final at Lord\'s, where South Africa defeated Australia.',
-    factCheck: 'To cover such international withdrawals, the BCCI allowed franchises to sign temporary replacement players who were barred from 2026 retention.'
+    factCheck: 'To cover such international withdrawals, the BCCI allowed franchises to sign temporary replacement players who were barred from 2026 retention.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['south africa']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['australia']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -2130,7 +2863,21 @@ const bank = [
     a: ['bhuvneshwar kumar and dwayne bravo'],
     fact: 'Bhuvneshwar Kumar (2016 and 2017) and Dwayne Bravo (2013 and 2015).',
     why: 'Bhuvneshwar Kumar remains the only bowler to win back-to-back Purple Caps (for Sunrisers Hyderabad), Dwayne Bravo won twice for CSK, and Kagiso Rabada joined them in 2026.',
-    factCheck: 'Remarkably, Bhuvneshwar Kumar also finished second on the 2026 Purple Cap chart with 28 wickets for Royal Challengers Bengaluru—just one behind Rabada\'s 29.'
+    factCheck: 'Remarkably, Bhuvneshwar Kumar also finished second on the 2026 Purple Cap chart with 28 wickets for Royal Challengers Bengaluru—just one behind Rabada\'s 29.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['bhuvneshwar kumar (2016', 'bhuvneshwar kumar']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2017)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['dwayne bravo']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -2324,7 +3071,17 @@ const bank = [
     a: ['kochi tuskers kerala (based in kochi, kerala)', 'kochi tuskers kerala', 'pune warriors india', 'kochi', 'kerala', 'pune', 'maharashtra'],
     fact: 'Kochi Tuskers Kerala (based in Kochi, Kerala).',
     why: 'Sahara Adventure Sports acquired the Pune franchise for $370 million (₹1,702 crore), while Rendezvous Sports World won the Kochi franchise for $333.33 million (₹1,533 crore). Kochi played only the 2011 season before BCCI termination in September 2011; Pune played from 2011 to 2013 before terminating operations over franchise fee disputes.',
-    factCheck: 'Kochi Tuskers Kerala successfully challenged their termination in arbitration; in 2015, a court-appointed arbitrator ordered the BCCI to pay over ₹850 crore (plus 18% annual interest) for wrongful termination.'
+    factCheck: 'Kochi Tuskers Kerala successfully challenged their termination in arbitration; in 2015, a court-appointed arbitrator ordered the BCCI to pay over ₹850 crore (plus 18% annual interest) for wrongful termination.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kochi tuskers kerala (based in kochi', 'kochi tuskers kerala']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['kerala). pune warriors india', 'pune warriors india']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2417,6 +3174,10 @@ const bank = [
         answers: ['kolkata knight riders']
       },
       {
+        label: '2024 Captain',
+        answers: ['shreyas iyer']
+      },
+      {
         label: 'Mentor',
         answers: ['gautam gambhir']
       }
@@ -2446,7 +3207,17 @@ const bank = [
     a: ['first franchise (2011–2013): pune warriors india', 'pune warriors india', 'rising pune supergiant', 'rising pune supergiants', 'first', 'second'],
     fact: 'First franchise (2011–2013): Pune Warriors India.',
     why: 'Pune Warriors India (Sahara Group) never qualified for the playoffs across 2011–2013, while Rising Pune Supergiant (RPSG Group) finished runners-up by 1 run to Mumbai Indians in the 2017 final.',
-    factCheck: 'Ahead of the 2017 season, Rising Pune Supergiants dropped the plural \"s\" from their name on the advice of an astrologer, becoming Rising Pune Supergiant, and replaced MS Dhoni with Steve Smith as captain.'
+    factCheck: 'Ahead of the 2017 season, Rising Pune Supergiants dropped the plural \"s\" from their name on the advice of an astrologer, becoming Rising Pune Supergiant, and replaced MS Dhoni with Steve Smith as captain.',
+    parts: [
+      {
+        label: 'First franchise (2011–2013)',
+        answers: ['pune warriors india']
+      },
+      {
+        label: 'Second franchise (2016–2017)',
+        answers: ['rising pune supergiant (initially rising pune supergiants)', 'rising pune supergiant', 'rising pune supergiants']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2486,7 +3257,17 @@ const bank = [
     a: ['morne morkel (bowler) and gautam gambhir (captain)', 'gautam gambhir', 'morne morkel'],
     fact: 'Morne Morkel (bowler) and Gautam Gambhir (captain).',
     why: 'Morne Morkel was Delhi\'s strike bowler in 2012 when they topped the table, before Gambhir brought him into KKR\'s setup from 2014 to 2016.',
-    factCheck: 'Morne Morkel\'s older brother, Albie Morkel, represented Chennai Super Kings, creating a recurring brother-versus-brother matchup in IPL fixtures between 2008 and 2014.'
+    factCheck: 'Morne Morkel\'s older brother, Albie Morkel, represented Chennai Super Kings, creating a recurring brother-versus-brother matchup in IPL fixtures between 2008 and 2014.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['morne morkel']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['gautam gambhir']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2592,7 +3373,21 @@ const bank = [
     a: ['deccan chargers chennai super kings sunrisers hyderabad', '2009 2011 2016'],
     fact: 'Deccan Chargers (2009), Chennai Super Kings (2011), and Sunrisers Hyderabad (2016).',
     why: 'Royal Challengers Bengaluru lost all three of their earlier finals—to Deccan Chargers in Johannesburg (2009), Chennai Super Kings in Chennai (2011), and Sunrisers Hyderabad in Bengaluru (2016)—before Rajat Patidar captained them to victory over Punjab Kings in 2025.',
-    factCheck: 'Virat Kohli had captained RCB in the 2016 defeat and featured as a player in 2009 and 2011, making him the sole survivor from all three prior finals.'
+    factCheck: 'Virat Kohli had captained RCB in the 2016 defeat and featured as a player in 2009 and 2011, making him the sole survivor from all three prior finals.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and sunrisers hyderabad', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2672,7 +3467,17 @@ const bank = [
     a: ['84 matches', '74 matches retained', '94 matches from 2028', 'full double round robin'],
     fact: '84 matches had been planned for 2026–2027, and 94 matches (90 league + 4 playoffs) are projected from 2028.',
     why: 'A full double round-robin across ten franchises requires 18 matches per team (90 league games plus four playoffs = 94 matches), a format last used in 2021 when the league had eight teams.',
-    factCheck: 'Tight international scheduling around the February–March 2026 Men\'s T20 World Cup contributed to keeping the 2026 IPL at 74 games.'
+    factCheck: 'Tight international scheduling around the February–March 2026 Men\'s T20 World Cup contributed to keeping the 2026 IPL at 74 games.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['84 matches had been planned for 2026–2027']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and 94 matches (90 league + 4 playoffs) are projected from 2028']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2838,7 +3643,25 @@ const bank = [
     a: ['chennai super kings stephen fleming ruturaj gaikwad ms dhoni'],
     fact: 'Chennai Super Kings; head coach Stephen Fleming; withdrawing captain Ruturaj Gaikwad; replacement captain MS Dhoni.',
     why: 'Despite MS Dhoni returning as skipper at age 43 and CSK winning the 2025 Fair Play Award, the franchise suffered its lowest league finish in 18 seasons.',
-    factCheck: 'Prior to 2025, CSK\'s lowest league finish had been ninth in the ten-team 2022 edition.'
+    factCheck: 'Prior to 2025, CSK\'s lowest league finish had been ninth in the ten-team 2022 edition.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['head coach stephen fleming']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['withdrawing captain ruturaj gaikwad', 'ruturaj gaikwad']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['replacement captain ms dhoni', 'ms dhoni']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2862,7 +3685,25 @@ const bank = [
     a: ['captain: shreyas iyer 2020 finalist: delhi capitals 2024 champion: kolkata knight riders 2025 finalist: punjab kings', 'shreyas iyer', 'kolkata knight riders', 'delhi capitals', 'punjab kings'],
     fact: 'Captain: Shreyas Iyer 2020 finalist: Delhi Capitals 2024 champion: Kolkata Knight Riders 2025 finalist: Punjab Kings.',
     why: 'Having become the first captain to lead two different teams to an IPL final in 2024, Shreyas Iyer extended his own record to three franchises in 2025.',
-    factCheck: 'No other captain in IPL history has even led two different franchises to a championship title; Iyer came within six runs of doing so in 2025.'
+    factCheck: 'No other captain in IPL history has even led two different franchises to a championship title; Iyer came within six runs of doing so in 2025.',
+    parts: [
+      {
+        label: 'Captain',
+        answers: ['shreyas iyer']
+      },
+      {
+        label: '2020 finalist',
+        answers: ['delhi capitals']
+      },
+      {
+        label: '2024 champion',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: '2025 finalist',
+        answers: ['punjab kings']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2894,7 +3735,17 @@ const bank = [
     a: ['sai sudharsan prasidh krishna'],
     fact: 'Sai Sudharsan (Orange Cap) and Prasidh Krishna (Purple Cap).',
     why: 'Retained for ₹8.5 crore, Sai Sudharsan topped the 2025 batting charts, while ₹10.75 crore auction acquisition Prasidh Krishna led all bowlers with 25 scalps before GT lost the Eliminator to Mumbai Indians.',
-    factCheck: 'Gujarat Titans\' 2025 squad also produced the season\'s Most Dot Balls winner in Mohammed Siraj.'
+    factCheck: 'Gujarat Titans\' 2025 squad also produced the season\'s Most Dot Balls winner in Mohammed Siraj.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sai sudharsan']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['prasidh krishna']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2926,7 +3777,17 @@ const bank = [
     a: ['tilak varma ashwani kumar'],
     fact: 'Tilak Varma and Ashwani Kumar.',
     why: 'The 99-run margin was one of Mumbai Indians\' largest away victories in IPL history and stood out as a high point in an otherwise difficult 2026 campaign.',
-    factCheck: 'In the same match, Hardik Pandya crossed 2,000 career IPL runs for Mumbai Indians.'
+    factCheck: 'In the same match, Hardik Pandya crossed 2,000 career IPL runs for Mumbai Indians.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['tilak varma']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ashwani kumar']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2934,7 +3795,17 @@ const bank = [
     a: ['head coach (2025): chandrakant pandit captain (2025–2026): ajinkya rahane ₹25', 'cameron green', 'head', 'chandrakant pandit captain', 'ajinkya rahane'],
     fact: 'Head coach (2025): Chandrakant Pandit Captain (2025–2026): Ajinkya Rahane ₹25.',
     why: 'With Gautam Gambhir departing to coach India and Shreyas Iyer bought by Punjab Kings for ₹26.75 crore, KKR appointed Ajinkya Rahane captain and spent a record ₹25.20 crore on Cameron Green in Abu Dhabi.',
-    factCheck: 'Despite missing the playoffs in 2026, KKR claimed both the Catch of the Season (Manish Pandey) and Best Pitch (Eden Gardens) awards.'
+    factCheck: 'Despite missing the playoffs in 2026, KKR claimed both the Catch of the Season (Manish Pandey) and Best Pitch (Eden Gardens) awards.',
+    parts: [
+      {
+        label: 'Head coach (2025)',
+        answers: ['chandrakant pandit']
+      },
+      {
+        label: 'Captain (2025–2026)',
+        answers: ['ajinkya rahane']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -2950,7 +3821,17 @@ const bank = [
     a: ['andre russell two', 'andre russell 2'],
     fact: 'Andre Russell; he won two IPL MVP trophies (2015 and 2019).',
     why: 'Andre Russell\'s retirement closed a 12-season association with KKR (2014–2025) in which he won two titles and became synonymous with death-overs power-hitting.',
-    factCheck: 'Russell\'s departure left KKR with the largest auction war chest entering the December 2025 Abu Dhabi mini-auction, which they used to sign Cameron Green for ₹25.20 crore.'
+    factCheck: 'Russell\'s departure left KKR with the largest auction war chest entering the December 2025 Abu Dhabi mini-auction, which they used to sign Cameron Green for ₹25.20 crore.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['andre russell']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['he won two ipl mvp trophies']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -3032,7 +3913,17 @@ const bank = [
     a: ['chennai super kings punjab kings', 'csk pbks'],
     fact: 'Chennai Super Kings (2025) and Punjab Kings (2026).',
     why: 'Chennai Super Kings won their seventh Fair Play Award in 2025 despite finishing 10th, while Punjab Kings claimed the 2026 Fair Play prize after finishing fifth on 15 points.',
-    factCheck: 'Sunrisers Hyderabad had won the Fair Play Award in 2024 before CSK and PBKS claimed the 2025 and 2026 editions.'
+    factCheck: 'Sunrisers Hyderabad had won the Fair Play Award in 2024 before CSK and PBKS claimed the 2025 and 2026 editions.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['punjab kings']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -3048,7 +3939,21 @@ const bank = [
     a: ['wpl 2024 2026 ipl 2025 2026'],
     fact: 'WPL titles in 2024 and 2026; IPL titles in 2025 and 2026.',
     why: 'After failing to win a trophy in their first 16 IPL seasons (2008–2023) and inaugural WPL campaign (2023), RCB won four titles in 26 months under Smriti Mandhana (WPL) and Rajat Patidar (IPL).',
-    factCheck: 'In 2026, RCB became the first franchise in Indian cricket to win both the WPL and IPL trophies in the same calendar year.'
+    factCheck: 'In 2026, RCB became the first franchise in Indian cricket to win both the WPL and IPL trophies in the same calendar year.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['wpl titles in 2024']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2026; ipl titles in 2025']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['2026']
+      }
+    ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -3098,7 +4003,369 @@ const bank = [
     a: ['2009 (runners-up vs deccan chargers): anil kumble 2011 (runners-up vs chennai super kings): daniel vettori 2016 (runners-up vs sunrisers hyderabad): virat kohli 2025 & 2026 (champions vs pbks and gt): rajat patidar', 'virat kohli', 'daniel vettori', 'anil kumble', 'chennai super kings', 'sunrisers hyderabad', 'pbks', 'gt', 'deccan chargers', 'rajat patidar'],
     fact: '2009 (runners-up vs Deccan Chargers): Anil Kumble 2011 (runners-up vs Chennai Super Kings): Daniel Vettori 2016 (runners-up vs Sunrisers Hyderabad): Virat Kohli 2025 & 2026 (champions vs PBKS and GT): Rajat Patidar.',
     why: 'After Kumble, Vettori, and Kohli fell short in 2009, 2011, and 2016, Rajat Patidar became the first captain to deliver an IPL trophy to Bengaluru in 2025 and defended it in 2026.',
-    factCheck: 'Virat Kohli is the only cricketer to have played in all five of RCB\'s IPL finals across 18 years.'
+    factCheck: 'Virat Kohli is the only cricketer to have played in all five of RCB\'s IPL finals across 18 years.',
+    parts: [
+      {
+        label: '2009 (runners-up vs Deccan Chargers)',
+        answers: ['anil kumble', 'deccan chargers']
+      },
+      {
+        label: '2011 (runners-up vs Chennai Super Kings)',
+        answers: ['daniel vettori', 'chennai super kings']
+      },
+      {
+        label: '2016 (runners-up vs Sunrisers Hyderabad)',
+        answers: ['virat kohli', 'sunrisers hyderabad']
+      },
+      {
+        label: '2025 & 2026 (champions vs PBKS and GT)',
+        answers: ['rajat patidar', 'pbks', 'gt']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Chennai Super Kings home ground; stadium and city.',
+    a: ['stadium: m', 'chepauk', 'chidambaram', 'stadium', 'chidambaram stadium', 'city', 'chennai'],
+    fact: 'Stadium: M.',
+    why: 'CSK home Chepauk.',
+    factCheck: 'Finals often neutral.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['m', 'chepauk', 'chidambaram']
+      },
+      {
+        label: 'City',
+        answers: ['chennai']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Mumbai Indians home ground; stadium and city.',
+    a: ['stadium: wankhede stadium city: mumbai', 'wankhede', 'stadium', 'wankhede stadium city', 'mumbai'],
+    fact: 'Stadium: Wankhede Stadium City: Mumbai.',
+    why: 'MI home Wankhede.',
+    factCheck: 'Finals often neutral.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['wankhede stadium', 'wankhede']
+      },
+      {
+        label: 'City',
+        answers: ['mumbai']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Kolkata Knight Riders home ground; stadium and city.',
+    a: ['stadium: eden gardens city: kolkata', 'eden gardens', 'stadium', 'eden gardens city', 'kolkata'],
+    fact: 'Stadium: Eden Gardens City: Kolkata.',
+    why: 'KKR home Eden.',
+    factCheck: 'Finals often neutral.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['eden gardens']
+      },
+      {
+        label: 'City',
+        answers: ['kolkata']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Royal Challengers Bengaluru home ground; stadium and city.',
+    a: ['stadium: m', 'chinnaswamy', 'stadium', 'chinnaswamy stadium city', 'bengaluru'],
+    fact: 'Stadium: M.',
+    why: 'RCB home Chinnaswamy.',
+    factCheck: 'Finals often neutral.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'City',
+        answers: ['bengaluru']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Sunrisers Hyderabad home ground; stadium and city.',
+    a: ['stadium: rajiv gandhi international cricket stadium city: hyderabad', 'rajiv gandhi', 'stadium', 'rajiv gandhi international cricket stadium city', 'hyderabad'],
+    fact: 'Stadium: Rajiv Gandhi International Cricket Stadium City: Hyderabad.',
+    why: 'SRH home RGI.',
+    factCheck: 'Finals often neutral.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['rajiv gandhi international cricket stadium', 'rajiv gandhi']
+      },
+      {
+        label: 'City',
+        answers: ['hyderabad']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Delhi Capitals home ground; stadium and city.',
+    a: ['stadium: arun jaitley stadium (feroz shah kotla) city: delhi', 'feroz shah kotla', 'arun jaitley', 'stadium', 'arun jaitley stadium', 'city', 'delhi'],
+    fact: 'Stadium: Arun Jaitley Stadium (Feroz Shah Kotla) City: Delhi.',
+    why: 'DC home Arun Jaitley.',
+    factCheck: 'Formerly Feroz Shah Kotla.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['arun jaitley stadium (feroz shah kotla)', 'feroz shah kotla', 'arun jaitley']
+      },
+      {
+        label: 'City',
+        answers: ['delhi']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Rajasthan Royals home ground; stadium and city.',
+    a: ['stadium: sawai mansingh stadium city: jaipur', 'sawai mansingh', 'jaipur', 'stadium', 'sawai mansingh stadium city'],
+    fact: 'Stadium: Sawai Mansingh Stadium City: Jaipur.',
+    why: 'RR home Sawai Mansingh.',
+    factCheck: 'Finals often neutral.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['sawai mansingh stadium', 'sawai mansingh']
+      },
+      {
+        label: 'City',
+        answers: ['jaipur']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Punjab Kings home ground; stadium and city.',
+    a: ['stadium: pca stadium city: mohali', 'pca stadium', 'mohali', 'stadium', 'stadium city'],
+    fact: 'Stadium: PCA Stadium City: Mohali.',
+    why: 'PBKS home PCA Mohali; also Dharamshala.',
+    factCheck: 'Renamed.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['pca stadium']
+      },
+      {
+        label: 'City',
+        answers: ['mohali']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Gujarat Titans home ground; stadium and city.',
+    a: ['stadium: narendra modi stadium city: ahmedabad', 'narendra modi stadium', 'stadium', 'narendra modi stadium city', 'ahmedabad'],
+    fact: 'Stadium: Narendra Modi Stadium City: Ahmedabad.',
+    why: 'GT home NMS.',
+    factCheck: 'Won title here 2022.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['narendra modi stadium']
+      },
+      {
+        label: 'City',
+        answers: ['ahmedabad']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Lucknow Super Giants home ground; stadium and city.',
+    a: ['stadium: ekana cricket stadium city: lucknow', 'stadium', 'ekana cricket stadium city', 'lucknow'],
+    fact: 'Stadium: Ekana Cricket Stadium City: Lucknow.',
+    why: 'LSG home Ekana.',
+    factCheck: 'Added 2022.',
+    parts: [
+      {
+        label: 'Stadium',
+        answers: ['ekana cricket stadium']
+      },
+      {
+        label: 'City',
+        answers: ['lucknow']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'The eight franchises in inaugural 2008.',
+    a: ['teams: chennai super kings, delhi daredevils, kolkata knight riders, kings xi punjab, mumbai indians, rajasthan royals, royal challengers bangalore, deccan chargers', 'chennai super kings', 'mumbai indians', 'royal challengers bangalore', 'kolkata knight riders', 'rajasthan royals', 'delhi daredevils', 'kings xi punjab', 'deccan chargers', 'teams'],
+    fact: 'Teams: Chennai Super Kings, Delhi Daredevils, Kolkata Knight Riders, Kings XI Punjab, Mumbai Indians, Rajasthan Royals, Royal Challengers Bangalore, Deccan Chargers.',
+    why: '2008 eight teams.',
+    factCheck: 'Names changed since.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Franchises no longer in IPL; list several.',
+    a: ['defunct: deccan chargers, kochi tuskers kerala, pune warriors india, rising pune supergiant, gujarat lions', 'deccan chargers', 'kochi tuskers kerala', 'pune warriors india', 'rising pune supergiant', 'gujarat lions', 'defunct'],
+    fact: 'Defunct: Deccan Chargers, Kochi Tuskers Kerala, Pune Warriors India, Rising Pune Supergiant, Gujarat Lions.',
+    why: 'Verified.',
+    factCheck: 'SRH replaced Deccan; Kochi terminated; Pune exited; RPS/GL 2016-17.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Franchise renamings; give old→new + year.',
+    a: ['change 1: delhi daredevils → delhi capitals (2018) change 2: kings xi punjab → punjab kings (2021) change 3: royal challengers bangalore → royal challengers bengaluru (2024)', 'royal challengers bangalore', 'royal challengers bengaluru', 'delhi capitals', 'delhi daredevils', 'kings xi punjab', 'punjab kings', 'change', 'kings', 'punjab'],
+    fact: 'Change 1: Delhi Daredevils → Delhi Capitals (2018) Change 2: Kings XI Punjab → Punjab Kings (2021) Change 3: Royal Challengers Bangalore → Royal Challengers Bengaluru (2024).',
+    why: 'Verified.',
+    factCheck: 'Identities retained.',
+    parts: [
+      {
+        label: 'Change 1',
+        answers: ['delhi daredevils → delhi capitals (2018)', 'delhi capitals', 'delhi daredevils']
+      },
+      {
+        label: 'Change 2',
+        answers: ['kings xi punjab → punjab kings (2021)', 'kings xi punjab', 'punjab kings']
+      },
+      {
+        label: 'Change 3',
+        answers: ['royal challengers bangalore → royal challengers bengaluru (2024)', 'royal challengers bangalore', 'royal challengers bengaluru']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Sunrisers Hyderabad succeeded Deccan Chargers.',
+    a: ['predecessor: deccan chargers replacement: sunrisers hyderabad year: 2013 title: srh won 2016', 'sunrisers hyderabad', 'srh', 'deccan chargers', 'predecessor', 'deccan chargers replacement', 'sunrisers hyderabad year', 'title'],
+    fact: 'Predecessor: Deccan Chargers Replacement: Sunrisers Hyderabad Year: 2013 Title: SRH won 2016.',
+    why: 'DC ceased 2012; SRH 2013; title 2016.',
+    factCheck: 'Rohit started with DC.',
+    parts: [
+      {
+        label: 'Predecessor',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Replacement',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Year',
+        answers: ['2013']
+      },
+      {
+        label: 'Title',
+        answers: ['srh won 2016', 'srh']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Kochi Tuskers Kerala, 2011.',
+    a: ['team: kochi tuskers kerala season: 2011 fate: terminated for contractual breach', 'kochi tuskers kerala', 'kochi tuskers kerala season', 'fate', 'terminated'],
+    fact: 'Team: Kochi Tuskers Kerala Season: 2011 Fate: Terminated for contractual breach.',
+    why: 'One season; BCCI terminated.',
+    factCheck: '10-team era.',
+    parts: [
+      {
+        label: 'Team',
+        answers: ['kochi tuskers kerala']
+      },
+      {
+        label: 'Season',
+        answers: ['2011']
+      },
+      {
+        label: 'Fate',
+        answers: ['terminated for contractual breach']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: '2016-2017 suspended pair + replacements.',
+    a: ['suspended 1: chennai super kings suspended 2: rajasthan royals replacement 1: gujarat lions replacement 2: rising pune supergiant', 'chennai super kings', 'rajasthan royals', 'rising pune supergiant', 'gujarat lions', 'suspended', 'chennai super kings suspended', 'rajasthan royals replacement', 'gujarat lions replacement'],
+    fact: 'Suspended 1: Chennai Super Kings Suspended 2: Rajasthan Royals Replacement 1: Gujarat Lions Replacement 2: Rising Pune Supergiant.',
+    why: '2013 betting case; two-year ban; returned 2018.',
+    factCheck: '2017 champion MI.',
+    parts: [
+      {
+        label: 'Suspended 1',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Suspended 2',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Replacement 1',
+        answers: ['gujarat lions']
+      },
+      {
+        label: 'Replacement 2',
+        answers: ['rising pune supergiant']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: '2022 expansion teams + cities.',
+    a: ['team 1: gujarat titans city 1: ahmedabad team 2: lucknow super giants city 2: lucknow', 'gujarat titans', 'lucknow super giants', 'gujarat titans city', 'ahmedabad team', 'lucknow super giants city', 'lucknow'],
+    fact: 'Team 1: Gujarat Titans City 1: Ahmedabad Team 2: Lucknow Super Giants City 2: Lucknow.',
+    why: 'Added 2022; 10 teams.',
+    factCheck: 'GT first champions among new.',
+    parts: [
+      {
+        label: 'Team 1',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'City 1',
+        answers: ['ahmedabad']
+      },
+      {
+        label: 'Team 2',
+        answers: ['lucknow super giants']
+      },
+      {
+        label: 'City 2',
+        answers: ['lucknow']
+      }
+    ]
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Most IPL titles.',
+    a: ['tied leaders: chennai super kings & mumbai indians titles: 5 each csk years: 2010, 2011, 2018, 2021, 2023 mi years: 2013, 2015, 2017, 2019, 2020', 'chennai super kings', 'csk', 'mumbai indians', 'mi', 'mumbai indians titles'],
+    fact: 'Tied leaders: Chennai Super Kings & Mumbai Indians Titles: 5 each CSK years: 2010, 2011, 2018, 2021, 2023 MI years: 2013, 2015, 2017, 2019, 2020.',
+    why: 'Verified Q500 + table.',
+    factCheck: 'KKR 3; RCB 2; others 1.',
+    parts: [
+      {
+        label: 'Tied leaders',
+        answers: ['chennai super kings & mumbai indians', 'chennai super kings', 'mumbai indians']
+      },
+      {
+        label: 'Titles',
+        answers: ['5 each']
+      },
+      {
+        label: 'CSK years',
+        answers: ['csk']
+      },
+      {
+        label: 'MI years',
+        answers: ['mi']
+      }
+    ]
   }
 ];;;
 
@@ -3147,7 +4414,7 @@ function writeSeen(seen) {
 }
 
 function makeRound() {
-  const { round: nextRound, nextSeenQuestionIds } = createQuestionRound(bank, readSeen());
+  const { round: nextRound, nextSeenQuestionIds } = createStarredRound(bank, starredQuestions, readSeen());
   writeSeen(nextSeenQuestionIds);
   return nextRound;
 }
@@ -3287,7 +4554,7 @@ function submit() {
   });
 
   if (ok) {
-    score++;
+    score += pointsFor(item, 1); // starred questions (Q5/Q10/Q15) count double
     streak++;
     $('feedback').textContent = `ON THE MONEY. ${item.fact}${partSummary}`;
     $('feedback').className = 'feedback correct';
@@ -3395,11 +4662,12 @@ function finish() {
   playCue('finish');
   startTheme('results');
   show('results');
+  const maxScore = (round || []).reduce((sum, q) => sum + pointsFor(q, 1), 0) || 15;
   $('finalScore').textContent = String(score).padStart(2, '0');
-  $('resultFill').style.width = `${(score / 15) * 100}%`;
+  $('resultFill').style.width = `${(score / maxScore) * 100}%`;
 
   let title, copy;
-  if (score === 15) {
+  if (score === maxScore) {
     title = 'YOU ARE THE IPL ARCHIVE.';
     copy = 'Flawless historical mastery. Somewhere, an IPL auctioneer just brought down the gavel in your honor.';
   } else if (score >= 12) {
@@ -3418,7 +4686,7 @@ function finish() {
 
   $('resultTitle').textContent = title;
   $('resultCopy').textContent = copy;
-  $('shareHint').textContent = `${score} / 15 CORRECT · ${Math.round((score / 15) * 100)}% ACCURACY`;
+  $('shareHint').textContent = `${score} / ${maxScore} POINTS · ${Math.round((score / maxScore) * 100)}% ACCURACY`;
 
   renderStudyMode();
 }

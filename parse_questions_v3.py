@@ -14,6 +14,90 @@ new_numbers = {
 }
 
 questions = []
+
+def synthesize_unlabelled_parts(answer_raw, question_text, known_players, known_teams, known_venues):
+    """Split an unlabelled multi-answer block into per-entity parts.
+
+    Conservative: only fires when the question wording implies several answers
+    or the answer itself clearly lists >=2 separate entities. Returns [] when
+    it cannot confidently split.
+    """
+    ans = answer_raw.strip()
+    if not ans:
+        return []
+    # Remove labelled lines (handled separately) and Accepted-style noise.
+    lines = [ln.strip() for ln in ans.split('\n') if ln.strip() and ln.strip() != '---']
+    labelled = [ln for ln in lines if re.match(r"^(?:[-–]\s*)?[A-Za-z0-9][A-Za-z0-9 &().'\u2013\u2014-]{0,60}:\s*\S", ln)]
+    if len(labelled) >= 2:
+        return []  # labelled path already handled
+    # Work on a single cleaned answer string.
+    text = ' '.join(lines)
+    text = re.sub(r'\s+', ' ', text).strip()
+    # Drop a trailing sentence period.
+    text = text.rstrip('.').strip()
+    # Drop a single trailing parenthetical that applies to the whole answer
+    # (e.g. "Shane Warne and Shane Watson (Rajasthan Royals)").
+    text = re.sub(r'\s*\([^()]*\)\s*$', '', text).strip()
+
+    multi_q = bool(re.search(
+        r'\b(identify both|name both|identify the two|name the two|identify these two|identify these three|'
+        r'name these three|name all three|identify the three|identify all|name all|both cricketers|both batsmen|'
+        r'both bowlers|both players|both teams|both franchises|which three|name the three|list both)\b',
+        question_text or '', re.I))
+
+    def keyify(token):
+        token = token.strip().strip().rstrip('.').strip()
+        token = re.sub(r'\s*\([^()]*\)\s*$', '', token).strip()  # strip per-token parenthetical
+        base = re.sub(r'^[-–—]\s*', '', token).strip()
+        if not base:
+            return []
+        keys = [base.lower()]
+        value_lower = token.lower()
+        for group in (known_players, known_teams, known_venues):
+            for entity in group:
+                if re.search(r'\b' + re.escape(entity) + r'\b', value_lower):
+                    keys.append(entity)
+        return list(dict.fromkeys(keys))[:10]
+
+    def to_parts(tokens):
+        out = []
+        for i, tok in enumerate(tokens, 1):
+            keys = keyify(tok)
+            if keys:
+                out.append({'label': f'ANSWER {i}', 'answers': keys})
+        return out if len(out) >= 2 else []
+
+    # 1) "X and Y" / "X, Y and Z" (and similar conjunctions).
+    if re.search(r'\s+and\s+', text, re.I):
+        # split on commas first, then 'and'
+        pieces = re.split(r'\s*,\s*', text)
+        tokens = []
+        for piece in pieces:
+            tokens.extend(re.split(r'\s+and\s+', piece, flags=re.I))
+        tokens = [t for t in (x.strip() for x in tokens) if t]
+        # strip leading "and" on final token already handled; drop empties
+        if len(tokens) >= 2:
+            p = to_parts(tokens)
+            if p:
+                return p
+    # 2) semicolon-separated
+    if ';' in text:
+        tokens = [t for t in (x.strip() for x in text.split(';')) if t]
+        if len(tokens) >= 2:
+            p = to_parts(tokens)
+            if p:
+                return p
+    # 3) comma-separated (only when question implies multiple answers)
+    if multi_q and ',' in text:
+        tokens = [t for t in (x.strip() for x in text.split(',')) if t]
+        # avoid splitting inside a name with comma like "Last, First"
+        if len(tokens) >= 2:
+            p = to_parts(tokens)
+            if p:
+                return p
+    return []
+
+
 for i, header in enumerate(headers):
     q_num = header.group(1)
     level = header.group(2)
@@ -208,7 +292,7 @@ for i, header in enumerate(headers):
         parts = []
         labelled_lines = [
             line.strip() for line in answer_raw.split('\n')
-            if re.match(r"^(?:[-–]\s*)?[A-Za-z][A-Za-z0-9 &().'-]{0,60}:\s*\S", line.strip())
+            if re.match(r"^(?:[-–]\s*)?[A-Za-z0-9][A-Za-z0-9 &().'\u2013\u2014-]{0,60}:\s*\S", line.strip())
         ]
         if len(labelled_lines) >= 2:
             for line in labelled_lines:
@@ -232,8 +316,25 @@ for i, header in enumerate(headers):
                     if re.search(r'\b' + re.escape(venue) + r'\b', value_lower):
                         keys.append(venue)
                 keys = list(dict.fromkeys(keys))[:10]
+                if not keys and value.strip():
+                    # Count-style values such as "3 wickets" or "5 titles":
+                    # keep the raw value so the part stays answerable. (The
+                    # label names the entity; here the value itself is the answer.)
+                    keys.append(value.strip().lower())
                 if keys:
                     parts.append({'label': label.strip(), 'answers': keys})
+
+        # Multi-answer questions that are NOT written as labelled lines:
+        # "n answers equals n spaces to answer". If no labelled parts were
+        # found but the answer lists several entities (X and Y / X; Y / X, Y
+        # or one per line) or the question asks for both/three, synthesize one
+        # part per entity, each with its own accepted answers.
+        if len(parts) < 2:
+            synthesized = synthesize_unlabelled_parts(
+                answer_raw, question_text, known_players, known_teams, known_venues
+            )
+            if synthesized and len(synthesized) >= 2 and len(parts) < len(synthesized):
+                parts = synthesized
 
         # Determine category
         cat = 'IPL TOURNAMENT TRIVIA'

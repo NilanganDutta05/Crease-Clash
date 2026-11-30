@@ -1,6 +1,6 @@
 # DEEP PLAY
 
-A no-options IPL trivia game built as a static website, with 500 curated questions covering 2008–2026: 235 tournament-trivia, 78 franchise-chronicles, 92 iconic-moment, 43 auction-and-transfer, and 52 iconic-player questions. Each 15-question round mixes all five topics. Answers are typed; accents, case and punctuation are normalized automatically, and a player's first name or surname or a franchise short name (such as `CSK`, `RCB` or `MI`) is accepted when it belongs to that question's answer. Spelling mistakes are not tolerated. Questions are remembered on each browser and will not repeat there until fewer than 15 unused questions remain. Play solo, or play a live, share-code group match with up to eight players.
+A no-options IPL trivia game built as a static website, with 900 curated questions covering 2008–2026: 235 tournament-trivia, 96 franchise-chronicles, 463 iconic-moment, 43 auction-and-transfer, and 63 iconic-player questions. Each 15-question round mixes all five topics. Answers are typed; accents, case and punctuation are normalized automatically, and a player's first name or surname or a franchise short name (such as `CSK`, `RCB` or `MI`) is accepted when it belongs to that question's answer. Spelling mistakes are not tolerated. Questions are remembered on each browser and will not repeat there until fewer than 15 unused questions remain. Play solo, or play a live, share-code group match with up to eight players.
 
 ## Run locally
 

@@ -6,7 +6,21 @@ export const historyQuestions = [
     a: ['the indian cricket league (icl); lalit modi; itc maurya, new delhi in 2008 (february 20, 2008)', 'the indian cricket league', 'lalit modi', 'maurya', 'new delhi', 'february'],
     fact: 'The Indian Cricket League (ICL); Lalit Modi; ITC Maurya, New Delhi in 2008 (February 20, 2008).',
     why: 'Subhash Chandra\'s Essel Group launched the unrecognised Indian Cricket League (ICL) in April 2007, signing international stars alongside prominent Indian domestic players. To neutralize the commercial threat, BCCI Vice-President Lalit Modi fast-tracked a blueprint for a city-franchise league. Following India\'s win at the 2007 T20 World Cup, the BCCI formally unveiled the IPL on September 13, 2007, culminating in the inaugural player auction on February 20, 2008, at the ITC Maurya in New Delhi.',
-    factCheck: 'The BCCI penalised players joining the ICL with worldwide bans and loss of domestic pensions before announcing an official amnesty scheme in 2009, enabling dozens of former ICL players (including Ambati Rayudu, Stuart Binny, and Shane Bond) to enter the IPL ecosystem.'
+    factCheck: 'The BCCI penalised players joining the ICL with worldwide bans and loss of domestic pensions before announcing an official amnesty scheme in 2009, enabling dozens of former ICL players (including Ambati Rayudu, Stuart Binny, and Shane Bond) to enter the IPL ecosystem.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['the indian cricket league']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['lalit modi']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['itc maurya, new delhi in 2008']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -52,7 +66,21 @@ export const historyQuestions = [
     a: ['vijay shankar, abhishek sharma, and shahbaz nadeem', 'abhishek sharma', 'shahbaz nadeem', 'vijay shankar'],
     fact: 'Vijay Shankar, Abhishek Sharma, and Shahbaz Nadeem.',
     why: 'Delhi acquired Dhawan (who scored 521 runs in 2019 to spearhead Delhi\'s playoff return), while SRH received all-rounder Vijay Shankar, young batter Abhishek Sharma, and left-arm spinner Shahbaz Nadeem.',
-    factCheck: 'Abhishek Sharma later blossomed into SRH\'s premier opener, smashing 484 runs at a strike rate of 204.22 in 2024.'
+    factCheck: 'Abhishek Sharma later blossomed into SRH\'s premier opener, smashing 484 runs at a strike rate of 204.22 in 2024.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['vijay shankar']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['abhishek sharma']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and shahbaz nadeem', 'shahbaz nadeem']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -60,7 +88,17 @@ export const historyQuestions = [
     a: ['hardik pandya (traded to mi); shubman gill (appointed gt captain)', 'hardik pandya', 'shubman gill', 'mi', 'gt'],
     fact: 'Hardik Pandya (traded to MI); Shubman Gill (appointed GT captain).',
     why: 'Hardik\'s move was the first time in IPL history a championship-winning captain was traded to another franchise.',
-    factCheck: 'Hardik had captained Gujarat Titans to the title in their debut 2022 season and the final in 2023 before returning to Mumbai.'
+    factCheck: 'Hardik had captained Gujarat Titans to the title in their debut 2022 season and the final in 2023 before returning to Mumbai.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['hardik pandya']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['shubman gill']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -68,7 +106,17 @@ export const historyQuestions = [
     a: ['kl rahul (₹17 crore); drafted alongside australian all-rounder marcus stoinis (₹9', 'kl rahul', 'marcus stoinis', 'rahul', 'australian', 'ravi bishnoi'],
     fact: 'KL Rahul (₹17 crore); drafted alongside Australian all-rounder Marcus Stoinis (₹9.',
     why: 'Gujarat Titans used their pre-auction picks on Hardik Pandya (₹15 crore), Rashid Khan (₹15 crore), and Shubman Gill (₹8 crore).',
-    factCheck: 'KL Rahul responded by scoring 616 runs with two centuries in 2022, guiding Lucknow Super Giants to the playoffs in their debut season.'
+    factCheck: 'KL Rahul responded by scoring 616 runs with two centuries in 2022, guiding Lucknow Super Giants to the playoffs in their debut season.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kl rahul (₹17 crore); drafted alongside australian all-rounder marcus stoinis', 'kl rahul', 'marcus stoinis']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['uncapped leg-spinner ravi bishnoi']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -158,7 +206,21 @@ export const historyQuestions = [
     a: ['six', '6', 'maximum six players'],
     fact: 'Maximum six players (at most five capped and at most two uncapped), with unused slots converted into Right-to-Match (RTM) cards.',
     why: 'The 2025 retention framework permitted up to six retentions—the highest before any mega auction—subject to a five-capped and two-uncapped ceiling, granting RTM cards for every slot left open.',
-    factCheck: 'Ahead of the 2026 mini-auction, the retention cap was lifted entirely, resulting in 173 retentions across the ten franchises.'
+    factCheck: 'Ahead of the 2026 mini-auction, the retention cap was lifted entirely, resulting in 173 retentions across the ten franchises.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['maximum six players (at most five capped']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['at most two uncapped)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['with unused slots converted into right-to-match (rtm) cards']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -174,7 +236,21 @@ export const historyQuestions = [
     a: ['prashant veer kartik sharma chennai super kings'],
     fact: 'Prashant Veer and Kartik Sharma, both bought by Chennai Super Kings for ₹14.',
     why: 'Rebuilding after their first-ever last-place finish in 2025, CSK invested ₹28.40 crore combined in Uttar Pradesh all-rounder Prashant Veer and Rajasthan wicketkeeper-batter Kartik Sharma, with Kartik debuting on 30 March 2026 in Guwahati.',
-    factCheck: 'They remain the joint-most expensive uncapped signings in IPL history.'
+    factCheck: 'They remain the joint-most expensive uncapped signings in IPL history.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['prashant veer']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['kartik sharma']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['both bought by chennai super kings for ₹14.20 crore each', 'chennai super kings']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -185,12 +261,24 @@ export const historyQuestions = [
     factCheck: 'Temporary replacement signings from the May 2025 restart were barred from the 173-player retention pool.',
     parts: [
       {
+        label: 'Date',
+        answers: ['16 december 2025']
+      },
+      {
         label: 'Host city',
         answers: ['abu dhabi']
       },
       {
         label: 'Purse per franchise',
         answers: ['₹125 crore']
+      },
+      {
+        label: 'Total players retained',
+        answers: ['173 (deadline: 15 november 2025)']
+      },
+      {
+        label: 'Total players sold',
+        answers: ['77 (from 369 shortlisted / 156 presented)']
       }
     ]
   },
@@ -256,7 +344,17 @@ export const historyQuestions = [
     a: ['all-time record (₹27 crore): rishabh pant (lucknow super giants) earlier record (₹26', 'rishabh pant', 'shreyas iyer', 'rajasthan royals', 'punjab kings', 'lucknow super giants', 'all', 'earlier', 'youngest', 'vaibhav sooryavanshi'],
     fact: 'All-time record (₹27 crore): Rishabh Pant (Lucknow Super Giants) Earlier record (₹26.',
     why: 'All three signings occurred during the two-day Jeddah mega auction (24–25 November 2024), where ten franchises operated with a ₹120 crore salary cap and 182 players were sold.',
-    factCheck: 'Prior to Jeddah, the auction record was ₹24.75 crore paid by KKR for Mitchell Starc in December 2023.'
+    factCheck: 'Prior to Jeddah, the auction record was ₹24.75 crore paid by KKR for Mitchell Starc in December 2023.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['all-time record (₹27 crore): rishabh pant (lucknow super giants) earlier record (₹26.75 crore): shreyas iyer (punjab kings) youngest ever sold (₹1.1 crore', 'rishabh pant', 'shreyas iyer', 'punjab kings', 'lucknow super giants']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['age 13): vaibhav sooryavanshi']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -282,7 +380,21 @@ export const historyQuestions = [
     a: ['virat kohli rajat patidar yash dayal'],
     fact: 'Virat Kohli (₹21 crore), Rajat Patidar (₹11 crore), and Yash Dayal (₹5 crore).',
     why: 'By retaining just three players for ₹37 crore combined, RCB entered the Jeddah mega auction with the second-largest purse (behind Punjab Kings) to build a balanced championship squad.',
-    factCheck: 'Yash Dayal was retained as an uncapped player for ₹5 crore after his breakout 2024 season with RCB.'
+    factCheck: 'Yash Dayal was retained as an uncapped player for ₹5 crore after his breakout 2024 season with RCB.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rajat patidar']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and yash dayal', 'yash dayal']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -290,7 +402,17 @@ export const historyQuestions = [
     a: ['prashant veer kartik sharma'],
     fact: 'Prashant Veer and Kartik Sharma.',
     why: 'Both players eclipsed Pawan Negi\'s long-standing ₹8.5 crore uncapped record (2016) by ₹5.70 crore apiece at the 16 December 2025 mini-auction.',
-    factCheck: 'Kartik Sharma went on to make his IPL debut on 30 March 2026 against Rajasthan Royals in Guwahati.'
+    factCheck: 'Kartik Sharma went on to make his IPL debut on 30 March 2026 against Rajasthan Royals in Guwahati.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['prashant veer']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['kartik sharma']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -320,7 +442,21 @@ export const historyQuestions = [
     a: ['ms dhoni chennai super kings ruturaj gaikwad'],
     fact: 'MS Dhoni; Chennai Super Kings; replacing Ruturaj Gaikwad.',
     why: 'Having last played international cricket in the 2019 ODI World Cup semi-final, MS Dhoni qualified as an uncapped player at ₹4 crore—far below CSK\'s ₹18 crore top-slab retentions in 2025.',
-    factCheck: 'The five-year uncapped rule was reintroduced by the IPL Governing Council ahead of the November 2024 mega auction.'
+    factCheck: 'The five-year uncapped rule was reintroduced by the IPL Governing Council ahead of the November 2024 mega auction.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['replacing ruturaj gaikwad', 'ruturaj gaikwad']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -328,7 +464,21 @@ export const historyQuestions = [
     a: ['ravichandran ashwin andre russell mohit sharma'],
     fact: 'Ravichandran Ashwin (27 August 2025), Andre Russell (30 November 2025), and Mohit Sharma (3 December 2025).',
     why: 'All three announced their retirements from the IPL ahead of the 16 December 2025 auction in Abu Dhabi, closing out careers spanning more than a decade each.',
-    factCheck: 'Ravichandran Ashwin retired with 187 IPL wickets across CSK, Rising Pune Supergiant, Punjab Kings, Delhi Capitals, and Rajasthan Royals.'
+    factCheck: 'Ravichandran Ashwin retired with 187 IPL wickets across CSK, Rising Pune Supergiant, Punjab Kings, Delhi Capitals, and Rajasthan Royals.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ravichandran ashwin']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['andre russell']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and mohit sharma']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -426,7 +576,17 @@ export const historyQuestions = [
     a: ['prashant veer kartik sharma'],
     fact: 'Prashant Veer and Kartik Sharma.',
     why: 'Uttar Pradesh spin-bowling all-rounder Prashant Veer and Rajasthan wicketkeeper-batter Kartik Sharma were both acquired by CSK for ₹14.20 crore apiece, eclipsing the previous uncapped record by ₹5.70 crore.',
-    factCheck: 'Prior to the 2025 mega auction, Mumbai Indians had also paid ₹15.25 crore for Ishan Kishan in 2022, though Kishan had already made his India T20I and ODI debuts in 2021 and was therefore capped.'
+    factCheck: 'Prior to the 2025 mega auction, Mumbai Indians had also paid ₹15.25 crore for Ishan Kishan in 2022, though Kishan had already made his India T20I and ODI debuts in 2021 and was therefore capped.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['prashant veer']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['kartik sharma']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -442,7 +602,21 @@ export const historyQuestions = [
     a: ['lucknow super giants punjab kings kolkata knight riders', 'lsg pbks kkr'],
     fact: 'Lucknow Super Giants (₹27 crore for Rishabh Pant), Punjab Kings (₹26.',
     why: 'Prior to the 2024–2025 auctions, the only player ever bought for over ₹23 crore was Mitchell Starc (₹24.75 crore by KKR in December 2023).',
-    factCheck: 'Among retained players, only Heinrich Klaasen (₹23 crore by SRH ahead of 2025) matched that ₹23 crore threshold.'
+    factCheck: 'Among retained players, only Heinrich Klaasen (₹23 crore by SRH ahead of 2025) matched that ₹23 crore threshold.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['lucknow super giants']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['punjab kings']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and kolkata knight riders', 'kolkata knight riders']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -536,7 +710,17 @@ export const historyQuestions = [
     a: ['virat kohli (109) and ab de villiers (129*)', 'virat kohli', 'ab de villiers', 'villiers'],
     fact: 'Virat Kohli (109) and AB de Villiers (129*).',
     why: 'Kohli and de Villiers hold the record for the two highest partnerships in IPL history (229 vs GL in 2016; 215* vs MI in 2015) and remain the only pair to share multiple 200-plus partnerships.',
-    factCheck: 'RCB posted 248/3 and bowled Gujarat out for 104, winning by 144 runs—the second-largest victory margin by runs in tournament history.'
+    factCheck: 'RCB posted 248/3 and bowled Gujarat out for 104, winning by 144 runs—the second-largest victory margin by runs in tournament history.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ab de villiers']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -544,7 +728,17 @@ export const historyQuestions = [
     a: ['2008 emerging player: shreevats goswami (royal challengers bangalore)', 'nitish kumar reddy', 'royal challengers bangalore', 'sunrisers hyderabad', 'emerging player', 'shreevats goswami'],
     fact: '2008 Emerging Player: Shreevats Goswami (Royal Challengers Bangalore).',
     why: 'Shreevats Goswami won the inaugural Under-19/Emerging Player award in 2008 (scoring 52 against Delhi Daredevils), while Nitish Kumar Reddy\'s breakout 2024 campaign earned him the award and subsequent India national selection.',
-    factCheck: 'Mustafizur Rahman (2016 for Sunrisers Hyderabad) remains the only overseas cricketer ever to win the Emerging Player of the Tournament award.'
+    factCheck: 'Mustafizur Rahman (2016 for Sunrisers Hyderabad) remains the only overseas cricketer ever to win the Emerging Player of the Tournament award.',
+    parts: [
+      {
+        label: '2008 Emerging Player',
+        answers: ['shreevats goswami (royal challengers bangalore)', 'royal challengers bangalore']
+      },
+      {
+        label: '2024 Emerging Player',
+        answers: ['nitish kumar reddy (sunrisers hyderabad)', 'nitish kumar reddy', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -648,7 +842,17 @@ export const historyQuestions = [
     a: ['rishabh pant kuldeep yadav'],
     fact: 'Rishabh Pant, traded back to Delhi Capitals for Kuldeep Yadav.',
     why: 'After leading LSG across 2025 and 2026 (including a century against RCB in Lucknow in 2025), Rishabh Pant returned to Delhi Capitals on 23 June 2026 in exchange for Kuldeep Yadav.',
-    factCheck: 'Pant\'s ₹27 crore bid in Jeddah had broken Shreyas Iyer\'s ₹26.75 crore record set earlier the same afternoon.'
+    factCheck: 'Pant\'s ₹27 crore bid in Jeddah had broken Shreyas Iyer\'s ₹26.75 crore record set earlier the same afternoon.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rishabh pant']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['traded back to delhi capitals for kuldeep yadav', 'delhi capitals']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -656,7 +860,21 @@ export const historyQuestions = [
     a: ['2021: ruturaj gaikwad (chennai super kings — 635 runs) 2025: sai sudharsan (gujarat titans — 759 runs) 2026: vaibhav sooryavanshi (rajasthan royals — 776 runs)', 'ruturaj gaikwad', 'chennai super kings', 'rajasthan royals', 'gujarat titans', 'sai sudharsan', 'vaibhav sooryavanshi'],
     fact: '2021: Ruturaj Gaikwad (Chennai Super Kings — 635 runs) 2025: Sai Sudharsan (Gujarat Titans — 759 runs) 2026: Vaibhav Sooryavanshi (Rajasthan Royals — 776 runs).',
     why: 'Because players are eligible for Emerging Player only once (and must enter the season with fewer than five Tests, 20 ODIs, and 25 IPL matches), achieving both awards simultaneously requires an immediate breakout at the very top of the run charts.',
-    factCheck: 'Shubman Gill won both awards separately—Emerging Player in 2019 (KKR) and Orange Cap in 2023 (GT)—making him ineligible for the single-season double.'
+    factCheck: 'Shubman Gill won both awards separately—Emerging Player in 2019 (KKR) and Orange Cap in 2023 (GT)—making him ineligible for the single-season double.',
+    parts: [
+      {
+        label: '2021',
+        answers: ['ruturaj gaikwad (chennai super kings — 635 runs)', 'ruturaj gaikwad', 'chennai super kings']
+      },
+      {
+        label: '2025',
+        answers: ['sai sudharsan (gujarat titans — 759 runs)', 'gujarat titans']
+      },
+      {
+        label: '2026',
+        answers: ['vaibhav sooryavanshi (rajasthan royals — 776 runs)', 'rajasthan royals']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -713,6 +931,10 @@ export const historyQuestions = [
       {
         label: 'Replacement captain',
         answers: ['ms dhoni']
+      },
+      {
+        label: 'Final league position',
+        answers: ['10th (last)']
       }
     ]
   },
@@ -814,7 +1036,17 @@ export const historyQuestions = [
     a: ['vaibhav sooryavanshi 28'],
     fact: 'Vaibhav Sooryavanshi; he hit 28 sixes (and seven fours) in his 204.',
     why: 'Vaibhav Sooryavanshi\'s 204 off 53 balls at Doha in November 2026 shattered world List A records for the fastest century (28 balls), fastest 150 (40 balls), and fastest double hundred in a single innings.',
-    factCheck: 'Sooryavanshi had made his Ranji Trophy debut for Bihar at 12 years and 284 days in January 2024.'
+    factCheck: 'Sooryavanshi had made his Ranji Trophy debut for Bihar at 12 years and 284 days in January 2024.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['vaibhav sooryavanshi']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['he hit 28 sixes (and seven fours) in his 204']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -878,7 +1110,17 @@ export const historyQuestions = [
     a: ['virat kohli and ab de villiers', 'kohli and de villiers'],
     fact: 'Virat Kohli and AB de Villiers.',
     why: 'Combining across multiple seasons at the top of Gujarat Titans\' batting order—and finishing second (732) and third (722) on the 2026 Orange Cap table—Gill and Sudharsan surpassed Kohli and de Villiers\' benchmark of 10 century partnerships.',
-    factCheck: 'Gill and Sudharsan also shared a record 210-run opening stand against Chennai Super Kings in Ahmedabad in May 2024.'
+    factCheck: 'Gill and Sudharsan also shared a record 210-run opening stand against Chennai Super Kings in Ahmedabad in May 2024.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ab de villiers']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -910,7 +1152,29 @@ export const historyQuestions = [
     a: ['best pitch arun jaitley stadium eden gardens'],
     fact: 'Best Pitch and Ground award; won by Arun Jaitley Cricket Stadium, Delhi (2025) and Eden Gardens, Kolkata (2026).',
     why: 'Awarded directly to the host state association\'s curators and groundstaff, the ₹50 lakh Best Pitch prize is five times larger than any individual player cash award on awards night.',
-    factCheck: 'In both 2025 and 2026, the Best Pitch trophy went to a stadium whose home franchise missed the playoffs (fifth-placed Delhi Capitals in 2025 and seventh-placed KKR in 2026).'
+    factCheck: 'In both 2025 and 2026, the Best Pitch trophy went to a stadium whose home franchise missed the playoffs (fifth-placed Delhi Capitals in 2025 and seventh-placed KKR in 2026).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['best pitch']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ground award; won by arun jaitley cricket stadium', 'arun jaitley']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['delhi']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['eden gardens']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['kolkata']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -926,7 +1190,25 @@ export const historyQuestions = [
     a: ['ms dhoni rohit sharma hardik pandya shreyas iyer'],
     fact: 'MS Dhoni (CSK), Rohit Sharma (MI), Gautam Gambhir (KKR), and Hardik Pandya (GT).',
     why: 'MS Dhoni (2010–13, 2018–19), Rohit Sharma (2019–20), Gautam Gambhir (2012, 2014—note: Gambhir actually won in 2012 and 2014, whereas Stephen Fleming never captained, wait: MS Dhoni, Rohit Sharma, Hardik Pandya (2022–23), and...). Factual correction: Across IPL history, the captains who reached consecutive finals are MS Dhoni (2010–11, 2012–13, 2018–19), Rohit Sharma (2019–20), Hardik Pandya (2022–23), and Rajat Patidar (2025–26)—making Patidar the fourth captain overall!',
-    factCheck: 'Shreyas Iyer reached back-to-back finals as captain in 2024 (KKR) and 2025 (PBKS), making him the only captain to reach consecutive finals with two different franchises.'
+    factCheck: 'Shreyas Iyer reached back-to-back finals as captain in 2024 (KKR) and 2025 (PBKS), making him the only captain to reach consecutive finals with two different franchises.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['gautam gambhir']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and hardik pandya', 'hardik pandya']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
@@ -951,5 +1233,275 @@ export const historyQuestions = [
     fact: 'Shreyas Iyer.',
     why: 'After guiding KKR to the 2024 trophy and fetching ₹26.75 crore from Punjab Kings in Jeddah, Shreyas Iyer took PBKS to the top of the 2025 table and within six runs of their maiden title.',
     factCheck: 'Iyer had originally debuted in the IPL for Delhi Daredevils in 2015, winning that season\'s Emerging Player award.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Only Indian to win the Orange Cap.',
+    a: ['player: sachin tendulkar season: 2010 franchise: mumbai indians runs: 618', 'sachin tendulkar', 'mumbai indians', 'sachin tendulkar season', 'mumbai indians runs'],
+    fact: 'Player: Sachin Tendulkar Season: 2010 Franchise: Mumbai Indians Runs: 618.',
+    why: 'Sachin 618 2010; only Indian; Player of Tournament.',
+    factCheck: 'CSK champions 2010.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['sachin tendulkar']
+      },
+      {
+        label: 'Season',
+        answers: ['2010']
+      },
+      {
+        label: 'Franchise',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runs',
+        answers: ['618']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Most Orange Caps.',
+    a: ['player: david warner count: 3 seasons: 2011, 2015, 2019', 'david warner', 'david warner count', 'seasons'],
+    fact: 'Player: David Warner Count: 3 Seasons: 2011, 2015, 2019.',
+    why: 'Warner 3 Orange Caps.',
+    factCheck: '2019 692 record; 562 in 2011 & 2015.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['david warner']
+      },
+      {
+        label: 'Count',
+        answers: ['3']
+      },
+      {
+        label: 'Seasons',
+        answers: ['2011, 2015, 2019']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Record runs in an IPL season.',
+    a: ['player: david warner runs: 692 season: 2019 franchise: sunrisers hyderabad award: orange cap', 'david warner', 'sunrisers hyderabad', 'david warner runs', 'sunrisers hyderabad award', 'orange cap'],
+    fact: 'Player: David Warner Runs: 692 Season: 2019 Franchise: Sunrisers Hyderabad Award: Orange Cap.',
+    why: 'Verified.',
+    factCheck: 'SRH 2019.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['david warner']
+      },
+      {
+        label: 'Runs',
+        answers: ['692']
+      },
+      {
+        label: 'Season',
+        answers: ['2019']
+      },
+      {
+        label: 'Franchise',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Award',
+        answers: ['orange cap']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Only non-Indian Purple Cap.',
+    a: ['player: lasith malinga nationality: sri lankan franchise: mumbai indians', 'lasith malinga', 'mumbai indians', 'lasith malinga nationality', 'sri lankan franchise'],
+    fact: 'Player: Lasith Malinga Nationality: Sri Lankan Franchise: Mumbai Indians.',
+    why: 'Malinga; only non-Indian Purple Cap.',
+    factCheck: 'Multiple Purple Caps; hat-tricks.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['lasith malinga']
+      },
+      {
+        label: 'Nationality',
+        answers: ['sri lankan']
+      },
+      {
+        label: 'Franchise',
+        answers: ['mumbai indians']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Only two players in IPL history share the record for most titles as a player, with six each but very different paths to six medals. Name both players and list their title seasons.',
+    a: ['player 1: rohit sharma rohit titles: deccan chargers 2009; mumbai indians 2013, 2015, 2017, 2019, 2020 player 2: ambati rayudu rayudu titles: mumbai indians 2013, 2015, 2017; chennai super kings 2018, 2021, 2023', 'rohit sharma', 'ambati rayudu', 'chennai super kings', 'mumbai indians', 'deccan chargers', 'rohit sharma rohit', 'ambati rayudu rayudu'],
+    fact: 'Player 1: Rohit Sharma Rohit titles: Deccan Chargers 2009; Mumbai Indians 2013, 2015, 2017, 2019, 2020 Player 2: Ambati Rayudu Rayudu titles: Mumbai Indians 2013, 2015, 2017; Chennai Super Kings 2018, 2021, 2023.',
+    why: 'Only two cricketers have six IPL titles. Rohit Sharma (one with Deccan, five as Mumbai captain) and Ambati Rayudu (three with Mumbai, three with Chennai). Rohit also leads MI to five as captain.',
+    factCheck: 'Rohit six total; Rayudu six total. Rayudu never captained. Rayudu retired after IPL 2023. MS Dhoni five; Hardik Pandya five across MI and GT.',
+    parts: [
+      {
+        label: 'Player 1',
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'Rohit titles',
+        answers: ['deccan chargers 2009; mumbai indians 2013, 2015, 2017, 2019, 2020', 'mumbai indians', 'deccan chargers']
+      },
+      {
+        label: 'Player 2',
+        answers: ['ambati rayudu']
+      },
+      {
+        label: 'Rayudu titles',
+        answers: ['mumbai indians 2013, 2015, 2017; chennai super kings 2018, 2021, 2023', 'chennai super kings', 'mumbai indians']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Captain with five titles (CSK).',
+    a: ['captain: ms dhoni franchise: chennai super kings titles: 5 seasons: 2010, 2011, 2018, 2021, 2023', 'ms dhoni', 'chennai super kings', 'dhoni franchise', 'chennai super kings titles', 'seasons'],
+    fact: 'Captain: MS Dhoni Franchise: Chennai Super Kings Titles: 5 Seasons: 2010, 2011, 2018, 2021, 2023.',
+    why: 'Dhoni 5 CSK.',
+    factCheck: 'Tied; retired 2024.',
+    parts: [
+      {
+        label: 'Captain',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'Franchise',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Titles',
+        answers: ['5']
+      },
+      {
+        label: 'Seasons',
+        answers: ['2010, 2011, 2018, 2021, 2023']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Mumbai captain five titles.',
+    a: ['captain: rohit sharma franchise: mumbai indians titles: 5 seasons: 2013, 2015, 2017, 2019, 2020', 'rohit sharma', 'mumbai indians', 'rohit sharma franchise', 'mumbai indians titles', 'seasons'],
+    fact: 'Captain: Rohit Sharma Franchise: Mumbai Indians Titles: 5 Seasons: 2013, 2015, 2017, 2019, 2020.',
+    why: 'Rohit 5 MI as captain.',
+    factCheck: 'Six incl DC 2009.',
+    parts: [
+      {
+        label: 'Captain',
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'Franchise',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Titles',
+        answers: ['5']
+      },
+      {
+        label: 'Seasons',
+        answers: ['2013, 2015, 2017, 2019, 2020']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Highest individual IPL score.',
+    a: ['player: chris gayle score: 175 not out season: 2013 match: rcb vs pune warriors', 'chris gayle', 'rcb', 'chris gayle score', 'pune warriors'],
+    fact: 'Player: Chris Gayle Score: 175 not out Season: 2013 Match: RCB vs Pune Warriors.',
+    why: 'Highest T20; verified.',
+    factCheck: 'Not Rohit 177*.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['chris gayle']
+      },
+      {
+        label: 'Score',
+        answers: ['175 not out']
+      },
+      {
+        label: 'Season',
+        answers: ['2013']
+      },
+      {
+        label: 'Match',
+        answers: ['rcb vs pune warriors', 'rcb']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Rohit Sharma IPL centuries.',
+    a: ['player: rohit sharma centuries: 2 scores: 109 not out vs kkr 2012; 105 not out vs csk 2024', 'rohit sharma', 'csk', 'kkr', 'rohit sharma centuries', 'scores'],
+    fact: 'Player: Rohit Sharma Centuries: 2 Scores: 109 not out vs KKR 2012; 105 not out vs CSK 2024.',
+    why: 'Rohit highest 109* (2012); second 105* 2024.',
+    factCheck: 'NOT 177*; verified web.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'Centuries',
+        answers: ['2']
+      },
+      {
+        label: 'Scores',
+        answers: ['csk', 'kkr']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Dhoni highest IPL score.',
+    a: ['player: ms dhoni score: 84 not out note: keeper-captain', 'ms dhoni', 'dhoni score', 'note', 'keeper'],
+    fact: 'Player: MS Dhoni Score: 84 not out Note: Keeper-captain.',
+    why: 'Dhoni highest 84*; NOT 91* in 2011 final.',
+    factCheck: '2011 final Dhoni 22.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'Score',
+        answers: ['84 not out']
+      },
+      {
+        label: 'Note',
+        answers: ['keeper-captain']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Virat Kohli most IPL runs.',
+    a: ['player: virat kohli franchise: royal challengers bengaluru note: most runs in ipl history', 'virat kohli', 'royal challengers bengaluru', 'virat kohli franchise', 'royal challengers bengaluru note', 'most'],
+    fact: 'Player: Virat Kohli Franchise: Royal Challengers Bengaluru Note: Most runs in IPL history.',
+    why: 'Kohli RCB; most IPL runs.',
+    factCheck: '2016 Player of Series.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'Franchise',
+        answers: ['royal challengers bengaluru']
+      },
+      {
+        label: 'Note',
+        answers: ['most runs in ipl history']
+      }
+    ]
   }
-];;;;;;;;;;;;;;;
+];;;;;;;;;;;;;;;;;;;;

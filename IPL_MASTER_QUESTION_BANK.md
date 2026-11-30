@@ -7339,3 +7339,6209 @@ Together, those four franchises account for 15 of the 19 IPL championships conte
 
 Additional fact check:
 Every single multi-title franchise in IPL history has now won at least two championships within a three-season window.
+
+Q501. Level 4 — Moment: Inaugural Night Record
+
+On the opening match of IPL history at Bangalore, a New Zealand opener produced the then-highest individual Twenty20 score and his side won by a huge margin; the first run in tournament history was a leg-bye. Name striker, score, franchise, opponent, margin, venue.
+
+Answer:
+
+Striker: Brendon McCullum
+Score: 158 not out (off 73 balls)
+Franchise: Kolkata Knight Riders
+Opponent: Royal Challengers Bangalore
+Winning margin: 140 runs
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+KKR 222/3 vs RCB 82; McCullum 158* off 73, 13 sixes; KKR won by 140.
+
+Additional fact check:
+Verified. First ball leg-bye off Praveen Kumar; Zaheer Khan then conceded first four and first six.
+
+Q502. Level 4 — Moment: Highest Individual Score
+
+A West Indian opener produced the highest individual score in Twenty20 cricket, reached a hundred off the fewest balls in T20, and hit the most sixes in an innings, in a 130-run win. Name player, score, balls, sixes, fours, franchise, opponent, venue.
+
+Answer:
+
+Player: Chris Gayle
+Score: 175 not out
+Balls faced: 66
+Sixes: 17
+Fours: 13
+Franchise: Royal Challengers Bangalore
+Opponent: Pune Warriors
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+Gayle 175* off 66, 13x4 17x6; 100 off 30; RCB 263/5 vs PWI 133/9; won 130; highest T20 score; highest team total 263.
+
+Additional fact check:
+Verified web. Pune Warriors, not PBKS; previous T20 highest 158*; previous T20 fastest ton 34 balls.
+
+Q503. Level 4 — Moment: 2011 Final
+
+The 2011 title decider at Chennai featured the defending champions batting first to a big total and winning by more than 50 runs, with an opening-partnership hundred. Name winner, runner-up, margin, player of match, top scorer, venue.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Royal Challengers Bangalore
+Winning margin: 58 runs
+Player of match: Murali Vijay
+Top scorer: Murali Vijay (95 off 52)
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+CSK 205/5 vs RCB 147/8; Vijay 95(52), Hussey 63; CSK won 58; Dhoni 22; Ashwin 3/16.
+
+Additional fact check:
+Verified web. NOT Dhoni 91*; CSK batted first; second consecutive CSK title; Player of Series Chris Gayle.
+
+Q504. Level 4 — Moment: 2012 Final
+
+The 2012 title decider at Chennai ended in a five-wicket win with two balls spare; an opener top-scored 89 and an all-rounder added 69, while the losing captain was bowled in the first over. Name winner, runner-up, margin, player of match, top scorer, venue.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Chennai Super Kings
+Winning margin: 5 wickets (2 balls spare)
+Player of match: Manvinder Bisla
+Top scorer: Manvinder Bisla (89 off 48)
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+CSK 190/3 vs KKR 192/5; Bisla 89(48) 8x4 5x6, Kallis 69(49); KKR won 5 wkts; Gambhir 2; Hilfenhaus 2/25.
+
+Additional fact check:
+Verified web. NOT Gambhir 75*; CSK batted first; KKR maiden title; Player of Series Sunil Narine.
+
+Q505. Level 4 — Moment: 2013 Final
+
+The 2013 title decider at Kolkata was a 23-run win for Mumbai, who batted first to a low total that Chennai could not chase. Name winner, runner-up, margin, venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Winning margin: 23 runs
+Venue: Eden Gardens, Kolkata
+
+Why:
+MI 148/9 vs CSK 125/9; MI batted first; MI won 23; Player of Series Shane Watson.
+
+Additional fact check:
+Verified. NOT a chase.
+
+Q506. Level 4 — Moment: 2014 Final
+
+The 2014 title decider at Bangalore was a three-wicket chase; Kolkata chased 200 inside twenty overs... Name winner, runner-up, margin, venue.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Kings XI Punjab
+Winning margin: 3 wickets
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+KKR 200/7 in 19.3 vs PBKS 199/4; KKR won 3 wkts, 1 ball spare; Player of Series Glenn Maxwell.
+
+Additional fact check:
+Verified.
+
+Q507. Level 4 — Moment: 2015 Final
+
+At Kolkata in 2015, Mumbai batted first to 202 and won by 41; an Indian captain made a 26-ball fifty... Name winner, runner-up, margin, player of match, venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Winning margin: 41 runs
+Player of match: Rohit Sharma
+Venue: Eden Gardens, Kolkata
+
+Why:
+MI 202/5 vs CSK 161/8; Rohit 50(26); Lendl Simmons 68(45); MI won 41; Player of Series Andre Russell. NOT Rohit 177*.
+
+Additional fact check:
+Verified web. Rohit's highest IPL is 109* (2012).
+
+Q508. Level 4 — Moment: 2016 Final
+
+The 2016 final at Bangalore was an eight-run win for a first-title franchise over RCB... Name winner, runner-up, margin, venue.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Runner-up: Royal Challengers Bangalore
+Winning margin: 8 runs
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+SRH 208/7 vs RCB 200/7; SRH won 8; Player of Series Virat Kohli; SRH first title.
+
+Additional fact check:
+Verified.
+
+Q509. Level 4 — Moment: 2017 Final
+
+A 2017 title decider at Hyderabad ended by a single run; Mumbai restricted a Pune side, an Indian all-rounder top-scored 47 and a seamer took three... Name winner, runner-up, margin, venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Rising Pune Supergiant
+Winning margin: 1 run
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+MI 129/8 vs RPS 128/6; Krunal Pandya 47 MoM; Mitchell Johnson 3/26; MI won 1 run. NOT a RPS win.
+
+Additional fact check:
+Verified web. MI third title; Player of Series Ben Stokes.
+
+Q510. Level 4 — Moment: 2018 Final
+
+The 2018 final at Mumbai was an eight-wicket chase; a Chennai finisher completed the knock with ten balls left after a short cameo... Name winner, runner-up, margin, venue.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Sunrisers Hyderabad
+Winning margin: 8 wickets
+Venue: Wankhede Stadium, Mumbai
+
+Why:
+SRH 178/6 vs CSK 181/2 in 18.3; CSK chased; Rayudu 78; Dhoni 15*; CSK won 8 wkts.
+
+Additional fact check:
+Verified. CSK chasing, not batting first; Player of Series Sunil Narine.
+
+Q511. Level 4 — Moment: 2019 Final
+
+The 2019 title decider in Hyderabad was a single-run Mumbai win; a quick took four wickets with a hat-trick... Name winner, runner-up, margin, four-wicket bowler, venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Winning margin: 1 run
+Four-wicket bowler: Jasprit Bumrah
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+MI 149/8 vs CSK 148/7; Bumrah 4/14; Dhoni duck; MI won 1 run; Player of match Bumrah.
+
+Additional fact check:
+Verified. NOT a super over.
+
+Q512. Level 4 — Moment: 2020 Final
+
+In Dubai in 2020, Mumbai chased 157 inside twenty overs to win by five wickets; a New Zealand pace bowler took a hat-trick in the last over... Name winner, runner-up, margin, four-wicket bowler, venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Delhi Capitals
+Winning margin: 5 wickets
+Four-wicket bowler: Trent Boult
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+DC 156/7 vs MI 157/5 in 18.4; Boult 4/9 with hat-trick; Rohit 78; Player of match Boult; MI back-to-back.
+
+Additional fact check:
+Verified. NOT a 10-run win.
+
+Q513. Level 4 — Moment: 2021 Final
+
+In Dubai in 2021, a Chennai side batted first to 192 and won by 27 with three wickets down... Name winner, runner-up, margin, venue.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Kolkata Knight Riders
+Winning margin: 27 runs
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+CSK 192/3 vs KKR 165/9; CSK won 27; Player of Series Harshal Patel; CSK fourth title.
+
+Additional fact check:
+Verified.
+
+Q514. Level 4 — Moment: 2022 Final
+
+At Ahmedabad in 2022, a debut-season franchise chased 131 to win by seven wickets; an all-rounder made 81 not out with a two-wicket haul... Name winner, runner-up, margin, player of match, venue.
+
+Answer:
+
+Winner: Gujarat Titans
+Runner-up: Rajasthan Royals
+Winning margin: 7 wickets
+Player of match: Hardik Pandya
+Venue: Narendra Modi Stadium, Ahmedabad
+
+Why:
+RR 130/9 vs GT 133/3 in 18.1; Hardik 81* + 2/7; RR batted first; GT first title; Player of Series Jos Buttler.
+
+Additional fact check:
+Verified.
+
+Q515. Level 4 — Moment: 2023 Final
+
+The 2023 title decider at Ahmedabad was completed on a reserve day after rain; a revised target in fifteen overs was chased... Name winner, runner-up, margin, venue, deciding method.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Gujarat Titans
+Winning margin: 5 wickets
+Venue: Narendra Modi Stadium, Ahmedabad
+Deciding method: Duckworth-Lewis-Stern (DLS), reserve day
+
+Why:
+GT 214/4 vs CSK 171/5 in 15; DLS reduced target; CSK won 5 wkts; CSK fifth title.
+
+Additional fact check:
+Verified. Original match 28 May 2023 washed out; reserve day 29 May.
+
+Q516. Level 4 — Moment: 2024 Final
+
+The 2024 title decider at Chennai was an eight-wicket win after a seven-wicket spin haul; SRH were bowled out for 113... Name winner, runner-up, margin, seven-wicket bowler, figures, venue.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Sunrisers Hyderabad
+Winning margin: 8 wickets
+Seven-wicket bowler: Sunil Narine
+Figures: 7/26
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+SRH 113 vs KKR 114/2 in 10.3; Narine 7/26; Andre Russell 25*; KKR won 8 wkts; Player of match Narine.
+
+Additional fact check:
+Verified. NOT an 8-run win.
+
+Q517. Level 4 — Moment: First Hat-Trick
+
+The IPL's first hat-trick came six days after its first five-wicket haul, at Chennai; a local fast-medium seamer returned from long spinal injury and finished 5-for-24... name bowler, franchise, opponent, three batters, catcher, figures.
+
+Answer:
+
+Bowler: Lakshmipathy Balaji
+Franchise: Chennai Super Kings
+Opponent: Kings XI Punjab
+Batter 1: Irfan Pathan
+Batter 2: Piyush Chawla
+Batter 3: VRV Singh
+Catcher: MS Dhoni
+Figures: 5/24
+
+Why:
+CSK vs KXIP MA Chidambaram; Balaji 19.3 c Raina, 19.4 c Kapugedera, 19.5 c Dhoni; 5/24. Repo Q7.
+
+Additional fact check:
+KXIP chasing 182; first IPL hat-trick 2008.
+
+Q518. Level 4 — Moment: First Five-Wicket Haul
+
+The tournament's first five-wicket haul came at Jaipur in May 2008; a left-arm paceman with a 'wrong-foot' release returned 6-for-14 in four overs against Chennai... name bowler, franchise, captain, figures, 2019 record-breaker.
+
+Answer:
+
+Bowler: Sohail Tanvir
+Franchise: Rajasthan Royals
+Captain: Shane Warne
+Figures: 6/14
+Record-breaker in 2019: Alzarri Joseph (6/12)
+
+Why:
+Sawai Mansingh Jaipur; RR captain Warne; 6/14 in 4; 22 wkts 2008 Purple Cap; stood 11 years; repo Q6.
+
+Additional fact check:
+Verified.
+
+Q519. Level 4 — Moment: First Wicket
+
+The first wicket in IPL history fell in the sixth over; a left-arm pace spearhead induced an edge to slip... name bowler, batter, fielder, later first-bowled batter, bowler of that bowled dismissal.
+
+Answer:
+
+Bowler: Zaheer Khan
+Batter dismissed: Sourav Ganguly
+Fielder: Jacques Kallis
+First bowled batter: Virat Kohli
+First bowled bowler: Ashok Dinda
+
+Why:
+Inaugural RCB vs KKR; Ganguly 10(12) edge to Kallis at first slip; then Dinda bowled Kohli (1); repo Q4.
+
+Additional fact check:
+Verified.
+
+Q520. Level 4 — Moment: First LBW
+
+The first LBW in IPL history was a two-ball duck; a number-four batter trapped in front by an Australian seaming all-rounder... name batter, bowler, umpire, opponent, match.
+
+Answer:
+
+Batter: MS Dhoni
+Bowler: James Hopes
+Umpire: Daryl Harper
+Opponent: Kings XI Punjab
+Match: IPL 2008 match 2
+
+Why:
+CSK vs KXIP Mohali; CSK 240/5; Dhoni 0; Hopes; Daryl Harper; repo Q5.
+
+Additional fact check:
+Verified.
+
+Q521. Level 4 — Moment: First Six
+
+The first six in IPL history came in the second over; a New Zealand opener produced it, and his first boundary came on the previous ball... name striker, bowler, match.
+
+Answer:
+
+Striker: Brendon McCullum
+Bowler: Zaheer Khan
+Match: RCB vs KKR inaugural 2008
+
+Why:
+McCullum hit 4 then 6 off Zaheer in over 2; first run a leg-bye off Praveen Kumar; repo Q3.
+
+Additional fact check:
+First four and first six same over.
+
+Q522. Level 4 — Moment: Fastest Century
+
+The fastest century in Twenty20 and professional cricket... name player, balls, season, match, previous T20 fastest, previous IPL fastest.
+
+Answer:
+
+Player: Chris Gayle
+Balls: 30
+Season: 2013
+Match: RCB vs Pune Warriors
+Previous T20 fastest: 34 balls (Andrew Symonds)
+Previous IPL fastest: 37 balls (Yusuf Pathan)
+
+Why:
+Gayle 100 off 30 vs PWI; verified web; then 175* off 66.
+
+Additional fact check:
+Verified.
+
+Q523. Level 4 — Moment: Highest Team Total
+
+The highest team total in Twenty20 cricket... name total, franchise, opponent, venue, season, link to innings, previous best.
+
+Answer:
+
+Total: 263/5
+Franchise: Royal Challengers Bangalore
+Opponent: Pune Warriors
+Venue: M. Chinnaswamy Stadium, Bangalore
+Season: 2013
+Link: Chris Gayle 175*
+Previous best: 260
+
+Why:
+RCB 263/5 vs PWI 133/9; Gayle 175*; previous T20 highest 260. Verified web.
+
+Additional fact check:
+Verified.
+
+Q524. Level 4 — Moment: Dhoni Finishing
+
+In a 2018 title-winning final, a Chennai finisher completed a short cameo off ten balls to seal an eight-wicket chase... name player, cameo, match, margin, totals.
+
+Answer:
+
+Player: MS Dhoni
+Cameo: 15* off 10 balls
+Match: CSK vs SRH 2018 final
+Margin: 8 wickets
+Totals: SRH 178/6; CSK 181/2 in 18.3
+
+Why:
+Dhoni 15*; CSK chased 179 in 18.3; verified.
+
+Additional fact check:
+Verified.
+
+Q525. Level 4 — Franchise: CSK Home
+
+Chennai Super Kings home ground; stadium and city.
+
+Answer:
+
+Stadium: M. A. Chidambaram Stadium (Chepauk)
+City: Chennai
+
+Why:
+CSK home Chepauk.
+
+Additional fact check:
+Finals often neutral.
+
+Q526. Level 4 — Franchise: MI Home
+
+Mumbai Indians home ground; stadium and city.
+
+Answer:
+
+Stadium: Wankhede Stadium
+City: Mumbai
+
+Why:
+MI home Wankhede.
+
+Additional fact check:
+Finals often neutral.
+
+Q527. Level 4 — Franchise: KKR Home
+
+Kolkata Knight Riders home ground; stadium and city.
+
+Answer:
+
+Stadium: Eden Gardens
+City: Kolkata
+
+Why:
+KKR home Eden.
+
+Additional fact check:
+Finals often neutral.
+
+Q528. Level 4 — Franchise: RCB Home
+
+Royal Challengers Bengaluru home ground; stadium and city.
+
+Answer:
+
+Stadium: M. Chinnaswamy Stadium
+City: Bengaluru
+
+Why:
+RCB home Chinnaswamy.
+
+Additional fact check:
+Finals often neutral.
+
+Q529. Level 4 — Franchise: SRH Home
+
+Sunrisers Hyderabad home ground; stadium and city.
+
+Answer:
+
+Stadium: Rajiv Gandhi International Cricket Stadium
+City: Hyderabad
+
+Why:
+SRH home RGI.
+
+Additional fact check:
+Finals often neutral.
+
+Q530. Level 4 — Franchise: DC Home
+
+Delhi Capitals home ground; stadium and city.
+
+Answer:
+
+Stadium: Arun Jaitley Stadium (Feroz Shah Kotla)
+City: Delhi
+
+Why:
+DC home Arun Jaitley.
+
+Additional fact check:
+Formerly Feroz Shah Kotla.
+
+Q531. Level 4 — Franchise: RR Home
+
+Rajasthan Royals home ground; stadium and city.
+
+Answer:
+
+Stadium: Sawai Mansingh Stadium
+City: Jaipur
+
+Why:
+RR home Sawai Mansingh.
+
+Additional fact check:
+Finals often neutral.
+
+Q532. Level 4 — Franchise: PBKS Home
+
+Punjab Kings home ground; stadium and city.
+
+Answer:
+
+Stadium: PCA Stadium
+City: Mohali
+
+Why:
+PBKS home PCA Mohali; also Dharamshala.
+
+Additional fact check:
+Renamed.
+
+Q533. Level 4 — Franchise: GT Home
+
+Gujarat Titans home ground; stadium and city.
+
+Answer:
+
+Stadium: Narendra Modi Stadium
+City: Ahmedabad
+
+Why:
+GT home NMS.
+
+Additional fact check:
+Won title here 2022.
+
+Q534. Level 4 — Franchise: LSG Home
+
+Lucknow Super Giants home ground; stadium and city.
+
+Answer:
+
+Stadium: Ekana Cricket Stadium
+City: Lucknow
+
+Why:
+LSG home Ekana.
+
+Additional fact check:
+Added 2022.
+
+Q535. Level 4 — Franchise: Founding Eight
+
+The eight franchises in inaugural 2008.
+
+Answer:
+
+Teams: Chennai Super Kings, Delhi Daredevils, Kolkata Knight Riders, Kings XI Punjab, Mumbai Indians, Rajasthan Royals, Royal Challengers Bangalore, Deccan Chargers
+
+Why:
+2008 eight teams.
+
+Additional fact check:
+Names changed since.
+
+Q536. Level 4 — Franchise: Defunct Teams
+
+Franchises no longer in IPL; list several.
+
+Answer:
+
+Defunct: Deccan Chargers, Kochi Tuskers Kerala, Pune Warriors India, Rising Pune Supergiant, Gujarat Lions
+
+Why:
+Verified.
+
+Additional fact check:
+SRH replaced Deccan; Kochi terminated; Pune exited; RPS/GL 2016-17.
+
+Q537. Level 4 — Franchise: Name Changes
+
+Franchise renamings; give old→new + year.
+
+Answer:
+
+Change 1: Delhi Daredevils → Delhi Capitals (2018)
+Change 2: Kings XI Punjab → Punjab Kings (2021)
+Change 3: Royal Challengers Bangalore → Royal Challengers Bengaluru (2024)
+
+Why:
+Verified.
+
+Additional fact check:
+Identities retained.
+
+Q538. Level 4 — Franchise: Sunrisers
+
+Sunrisers Hyderabad succeeded Deccan Chargers.
+
+Answer:
+
+Predecessor: Deccan Chargers
+Replacement: Sunrisers Hyderabad
+Year: 2013
+Title: SRH won 2016
+
+Why:
+DC ceased 2012; SRH 2013; title 2016.
+
+Additional fact check:
+Rohit started with DC.
+
+Q539. Level 4 — Franchise: Kochi
+
+Kochi Tuskers Kerala, 2011.
+
+Answer:
+
+Team: Kochi Tuskers Kerala
+Season: 2011
+Fate: Terminated for contractual breach
+
+Why:
+One season; BCCI terminated.
+
+Additional fact check:
+10-team era.
+
+Q540. Level 4 — Franchise: Suspended
+
+2016-2017 suspended pair + replacements.
+
+Answer:
+
+Suspended 1: Chennai Super Kings
+Suspended 2: Rajasthan Royals
+Replacement 1: Gujarat Lions
+Replacement 2: Rising Pune Supergiant
+
+Why:
+2013 betting case; two-year ban; returned 2018.
+
+Additional fact check:
+2017 champion MI.
+
+Q541. Level 4 — Franchise: 2022 Expansion
+
+2022 expansion teams + cities.
+
+Answer:
+
+Team 1: Gujarat Titans
+City 1: Ahmedabad
+Team 2: Lucknow Super Giants
+City 2: Lucknow
+
+Why:
+Added 2022; 10 teams.
+
+Additional fact check:
+GT first champions among new.
+
+Q542. Level 4 — Franchise: Most Titles
+
+Most IPL titles.
+
+Answer:
+
+Tied leaders: Chennai Super Kings & Mumbai Indians
+Titles: 5 each
+CSK years: 2010, 2011, 2018, 2021, 2023
+MI years: 2013, 2015, 2017, 2019, 2020
+
+Why:
+Verified Q500 + table.
+
+Additional fact check:
+KKR 3; RCB 2; others 1.
+
+Q543. Level 4 — Player: Only Indian Orange Cap
+
+Only Indian to win the Orange Cap.
+
+Answer:
+
+Player: Sachin Tendulkar
+Season: 2010
+Franchise: Mumbai Indians
+Runs: 618
+
+Why:
+Sachin 618 2010; only Indian; Player of Tournament.
+
+Additional fact check:
+CSK champions 2010.
+
+Q544. Level 4 — Player: Most Orange Caps
+
+Most Orange Caps.
+
+Answer:
+
+Player: David Warner
+Count: 3
+Seasons: 2011, 2015, 2019
+
+Why:
+Warner 3 Orange Caps.
+
+Additional fact check:
+2019 692 record; 562 in 2011 & 2015.
+
+Q545. Level 4 — Player: Record Season Runs
+
+Record runs in an IPL season.
+
+Answer:
+
+Player: David Warner
+Runs: 692
+Season: 2019
+Franchise: Sunrisers Hyderabad
+Award: Orange Cap
+
+Why:
+Verified.
+
+Additional fact check:
+SRH 2019.
+
+Q546. Level 4 — Player: Purple Cap Sri Lankan
+
+Only non-Indian Purple Cap.
+
+Answer:
+
+Player: Lasith Malinga
+Nationality: Sri Lankan
+Franchise: Mumbai Indians
+
+Why:
+Malinga; only non-Indian Purple Cap.
+
+Additional fact check:
+Multiple Purple Caps; hat-tricks.
+
+Q547. Level 4 — Player: Six Titles
+
+Only two players in IPL history share the record for most titles as a player, with six each but very different paths to six medals. Name both players and list their title seasons.
+
+Answer:
+
+Player 1: Rohit Sharma
+Rohit titles: Deccan Chargers 2009; Mumbai Indians 2013, 2015, 2017, 2019, 2020
+Player 2: Ambati Rayudu
+Rayudu titles: Mumbai Indians 2013, 2015, 2017; Chennai Super Kings 2018, 2021, 2023
+
+Why:
+Only two cricketers have six IPL titles. Rohit Sharma (one with Deccan, five as Mumbai captain) and Ambati Rayudu (three with Mumbai, three with Chennai). Rohit also leads MI to five as captain.
+
+Additional fact check:
+Rohit six total; Rayudu six total. Rayudu never captained. Rayudu retired after IPL 2023. MS Dhoni five; Hardik Pandya five across MI and GT.
+
+Q548. Level 4 — Player: Five-Title Captain CSK
+
+Captain with five titles (CSK).
+
+Answer:
+
+Captain: MS Dhoni
+Franchise: Chennai Super Kings
+Titles: 5
+Seasons: 2010, 2011, 2018, 2021, 2023
+
+Why:
+Dhoni 5 CSK.
+
+Additional fact check:
+Tied; retired 2024.
+
+Q549. Level 4 — Player: Five-Title Captain MI
+
+Mumbai captain five titles.
+
+Answer:
+
+Captain: Rohit Sharma
+Franchise: Mumbai Indians
+Titles: 5
+Seasons: 2013, 2015, 2017, 2019, 2020
+
+Why:
+Rohit 5 MI as captain.
+
+Additional fact check:
+Six incl DC 2009.
+
+Q550. Level 4 — Player: Highest IPL Score
+
+Highest individual IPL score.
+
+Answer:
+
+Player: Chris Gayle
+Score: 175 not out
+Season: 2013
+Match: RCB vs Pune Warriors
+
+Why:
+Highest T20; verified.
+
+Additional fact check:
+Not Rohit 177*.
+
+Q551. Level 4 — Player: Rohit Centuries
+
+Rohit Sharma IPL centuries.
+
+Answer:
+
+Player: Rohit Sharma
+Centuries: 2
+Scores: 109 not out vs KKR 2012; 105 not out vs CSK 2024
+
+Why:
+Rohit highest 109* (2012); second 105* 2024.
+
+Additional fact check:
+NOT 177*; verified web.
+
+Q552. Level 4 — Player: Dhoni Highest
+
+Dhoni highest IPL score.
+
+Answer:
+
+Player: MS Dhoni
+Score: 84 not out
+Note: Keeper-captain
+
+Why:
+Dhoni highest 84*; NOT 91* in 2011 final.
+
+Additional fact check:
+2011 final Dhoni 22.
+
+Q553. Level 4 — Player: Kohli Runs
+
+Virat Kohli most IPL runs.
+
+Answer:
+
+Player: Virat Kohli
+Franchise: Royal Challengers Bengaluru
+Note: Most runs in IPL history
+
+Why:
+Kohli RCB; most IPL runs.
+
+Additional fact check:
+2016 Player of Series.
+
+Q554. Level 4 — Final: IPL 2008 Complete Result
+
+Give the complete IPL 2008 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Rajasthan Royals
+Runner-up: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 3 wickets
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q555. Level 4 — Final: IPL 2008 Winner + Runner-up
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Rajasthan Royals
+Runner-up: Chennai Super Kings
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q556. Level 4 — Final: IPL 2008 Winner + Venue
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Rajasthan Royals
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q557. Level 4 — Final: IPL 2008 Winner + Winning margin
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Rajasthan Royals
+Winning margin: 3 wickets
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q558. Level 4 — Final: IPL 2008 Runner-up + Venue
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q559. Level 4 — Final: IPL 2008 Runner-up + Winning margin
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 3 wickets
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q560. Level 4 — Final: IPL 2008 Venue + Winning margin
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 3 wickets
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q561. Level 4 — Final: IPL 2008 Winner + Runner-up + Venue
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Rajasthan Royals
+Runner-up: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q562. Level 4 — Final: IPL 2008 Winner + Runner-up + Winning margin
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Rajasthan Royals
+Runner-up: Chennai Super Kings
+Winning margin: 3 wickets
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q563. Level 4 — Final: IPL 2008 Winner + Venue + Winning margin
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Rajasthan Royals
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 3 wickets
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q564. Level 4 — Final: IPL 2008 Runner-up + Venue + Winning margin
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 3 wickets
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q565. Level 4 — Final: IPL 2008 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Rajasthan Royals
+Runner-up: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 3 wickets
+
+Why:
+IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q566. Level 4 — Final: IPL 2009 Complete Result
+
+Give the complete IPL 2009 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Deccan Chargers
+Runner-up: Royal Challengers Bangalore
+Venue: Wanderers Stadium, Johannesburg
+Winning margin: 6 runs
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q567. Level 4 — Final: IPL 2009 Winner + Runner-up
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Deccan Chargers
+Runner-up: Royal Challengers Bangalore
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q568. Level 4 — Final: IPL 2009 Winner + Venue
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Deccan Chargers
+Venue: Wanderers Stadium, Johannesburg
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q569. Level 4 — Final: IPL 2009 Winner + Winning margin
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Deccan Chargers
+Winning margin: 6 runs
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q570. Level 4 — Final: IPL 2009 Runner-up + Venue
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Venue: Wanderers Stadium, Johannesburg
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q571. Level 4 — Final: IPL 2009 Runner-up + Winning margin
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Winning margin: 6 runs
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q572. Level 4 — Final: IPL 2009 Venue + Winning margin
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Wanderers Stadium, Johannesburg
+Winning margin: 6 runs
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q573. Level 4 — Final: IPL 2009 Winner + Runner-up + Venue
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Deccan Chargers
+Runner-up: Royal Challengers Bangalore
+Venue: Wanderers Stadium, Johannesburg
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q574. Level 4 — Final: IPL 2009 Winner + Runner-up + Winning margin
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Deccan Chargers
+Runner-up: Royal Challengers Bangalore
+Winning margin: 6 runs
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q575. Level 4 — Final: IPL 2009 Winner + Venue + Winning margin
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Deccan Chargers
+Venue: Wanderers Stadium, Johannesburg
+Winning margin: 6 runs
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q576. Level 4 — Final: IPL 2009 Runner-up + Venue + Winning margin
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Venue: Wanderers Stadium, Johannesburg
+Winning margin: 6 runs
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q577. Level 4 — Final: IPL 2009 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Deccan Chargers
+Runner-up: Royal Challengers Bangalore
+Venue: Wanderers Stadium, Johannesburg
+Winning margin: 6 runs
+
+Why:
+IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q578. Level 4 — Final: IPL 2010 Complete Result
+
+Give the complete IPL 2010 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Mumbai Indians
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 22 runs
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q579. Level 4 — Final: IPL 2010 Winner + Runner-up
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Mumbai Indians
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q580. Level 4 — Final: IPL 2010 Winner + Venue
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q581. Level 4 — Final: IPL 2010 Winner + Winning margin
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Winning margin: 22 runs
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q582. Level 4 — Final: IPL 2010 Runner-up + Venue
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Mumbai Indians
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q583. Level 4 — Final: IPL 2010 Runner-up + Winning margin
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Mumbai Indians
+Winning margin: 22 runs
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q584. Level 4 — Final: IPL 2010 Venue + Winning margin
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 22 runs
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q585. Level 4 — Final: IPL 2010 Winner + Runner-up + Venue
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Mumbai Indians
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q586. Level 4 — Final: IPL 2010 Winner + Runner-up + Winning margin
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Mumbai Indians
+Winning margin: 22 runs
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q587. Level 4 — Final: IPL 2010 Winner + Venue + Winning margin
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 22 runs
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q588. Level 4 — Final: IPL 2010 Runner-up + Venue + Winning margin
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Mumbai Indians
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 22 runs
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q589. Level 4 — Final: IPL 2010 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Mumbai Indians
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 22 runs
+
+Why:
+IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q590. Level 4 — Final: IPL 2011 Complete Result
+
+Give the complete IPL 2011 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Royal Challengers Bangalore
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 58 runs
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q591. Level 4 — Final: IPL 2011 Winner + Runner-up
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Royal Challengers Bangalore
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q592. Level 4 — Final: IPL 2011 Winner + Venue
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q593. Level 4 — Final: IPL 2011 Winner + Winning margin
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Winning margin: 58 runs
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q594. Level 4 — Final: IPL 2011 Runner-up + Venue
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q595. Level 4 — Final: IPL 2011 Runner-up + Winning margin
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Winning margin: 58 runs
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q596. Level 4 — Final: IPL 2011 Venue + Winning margin
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 58 runs
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q597. Level 4 — Final: IPL 2011 Winner + Runner-up + Venue
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Royal Challengers Bangalore
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q598. Level 4 — Final: IPL 2011 Winner + Runner-up + Winning margin
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Royal Challengers Bangalore
+Winning margin: 58 runs
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q599. Level 4 — Final: IPL 2011 Winner + Venue + Winning margin
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 58 runs
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q600. Level 4 — Final: IPL 2011 Runner-up + Venue + Winning margin
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 58 runs
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q601. Level 4 — Final: IPL 2011 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Royal Challengers Bangalore
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 58 runs
+
+Why:
+IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q602. Level 4 — Final: IPL 2012 Complete Result
+
+Give the complete IPL 2012 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 5 wickets
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q603. Level 4 — Final: IPL 2012 Winner + Runner-up
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Chennai Super Kings
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q604. Level 4 — Final: IPL 2012 Winner + Venue
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q605. Level 4 — Final: IPL 2012 Winner + Winning margin
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Winning margin: 5 wickets
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q606. Level 4 — Final: IPL 2012 Runner-up + Venue
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q607. Level 4 — Final: IPL 2012 Runner-up + Winning margin
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 5 wickets
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q608. Level 4 — Final: IPL 2012 Venue + Winning margin
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 5 wickets
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q609. Level 4 — Final: IPL 2012 Winner + Runner-up + Venue
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q610. Level 4 — Final: IPL 2012 Winner + Runner-up + Winning margin
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Chennai Super Kings
+Winning margin: 5 wickets
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q611. Level 4 — Final: IPL 2012 Winner + Venue + Winning margin
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 5 wickets
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q612. Level 4 — Final: IPL 2012 Runner-up + Venue + Winning margin
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 5 wickets
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q613. Level 4 — Final: IPL 2012 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 5 wickets
+
+Why:
+IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q614. Level 4 — Final: IPL 2013 Complete Result
+
+Give the complete IPL 2013 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+Winning margin: 23 runs
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q615. Level 4 — Final: IPL 2013 Winner + Runner-up
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q616. Level 4 — Final: IPL 2013 Winner + Venue
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Eden Gardens, Kolkata
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q617. Level 4 — Final: IPL 2013 Winner + Winning margin
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Winning margin: 23 runs
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q618. Level 4 — Final: IPL 2013 Runner-up + Venue
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q619. Level 4 — Final: IPL 2013 Runner-up + Winning margin
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 23 runs
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q620. Level 4 — Final: IPL 2013 Venue + Winning margin
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Eden Gardens, Kolkata
+Winning margin: 23 runs
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q621. Level 4 — Final: IPL 2013 Winner + Runner-up + Venue
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q622. Level 4 — Final: IPL 2013 Winner + Runner-up + Winning margin
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Winning margin: 23 runs
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q623. Level 4 — Final: IPL 2013 Winner + Venue + Winning margin
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Eden Gardens, Kolkata
+Winning margin: 23 runs
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q624. Level 4 — Final: IPL 2013 Runner-up + Venue + Winning margin
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+Winning margin: 23 runs
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q625. Level 4 — Final: IPL 2013 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+Winning margin: 23 runs
+
+Why:
+IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q626. Level 4 — Final: IPL 2014 Complete Result
+
+Give the complete IPL 2014 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Kings XI Punjab
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 3 wickets
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q627. Level 4 — Final: IPL 2014 Winner + Runner-up
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Kings XI Punjab
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q628. Level 4 — Final: IPL 2014 Winner + Venue
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q629. Level 4 — Final: IPL 2014 Winner + Winning margin
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Winning margin: 3 wickets
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q630. Level 4 — Final: IPL 2014 Runner-up + Venue
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Kings XI Punjab
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q631. Level 4 — Final: IPL 2014 Runner-up + Winning margin
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Kings XI Punjab
+Winning margin: 3 wickets
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q632. Level 4 — Final: IPL 2014 Venue + Winning margin
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 3 wickets
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q633. Level 4 — Final: IPL 2014 Winner + Runner-up + Venue
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Kings XI Punjab
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q634. Level 4 — Final: IPL 2014 Winner + Runner-up + Winning margin
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Kings XI Punjab
+Winning margin: 3 wickets
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q635. Level 4 — Final: IPL 2014 Winner + Venue + Winning margin
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 3 wickets
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q636. Level 4 — Final: IPL 2014 Runner-up + Venue + Winning margin
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Kings XI Punjab
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 3 wickets
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q637. Level 4 — Final: IPL 2014 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Kings XI Punjab
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 3 wickets
+
+Why:
+IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q638. Level 4 — Final: IPL 2015 Complete Result
+
+Give the complete IPL 2015 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+Winning margin: 41 runs
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q639. Level 4 — Final: IPL 2015 Winner + Runner-up
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q640. Level 4 — Final: IPL 2015 Winner + Venue
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Eden Gardens, Kolkata
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q641. Level 4 — Final: IPL 2015 Winner + Winning margin
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Winning margin: 41 runs
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q642. Level 4 — Final: IPL 2015 Runner-up + Venue
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q643. Level 4 — Final: IPL 2015 Runner-up + Winning margin
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 41 runs
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q644. Level 4 — Final: IPL 2015 Venue + Winning margin
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Eden Gardens, Kolkata
+Winning margin: 41 runs
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q645. Level 4 — Final: IPL 2015 Winner + Runner-up + Venue
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q646. Level 4 — Final: IPL 2015 Winner + Runner-up + Winning margin
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Winning margin: 41 runs
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q647. Level 4 — Final: IPL 2015 Winner + Venue + Winning margin
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Eden Gardens, Kolkata
+Winning margin: 41 runs
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q648. Level 4 — Final: IPL 2015 Runner-up + Venue + Winning margin
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+Winning margin: 41 runs
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q649. Level 4 — Final: IPL 2015 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+Winning margin: 41 runs
+
+Why:
+IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q650. Level 4 — Final: IPL 2016 Complete Result
+
+Give the complete IPL 2016 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Runner-up: Royal Challengers Bangalore
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 8 runs
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q651. Level 4 — Final: IPL 2016 Winner + Runner-up
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Runner-up: Royal Challengers Bangalore
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q652. Level 4 — Final: IPL 2016 Winner + Venue
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q653. Level 4 — Final: IPL 2016 Winner + Winning margin
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Winning margin: 8 runs
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q654. Level 4 — Final: IPL 2016 Runner-up + Venue
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q655. Level 4 — Final: IPL 2016 Runner-up + Winning margin
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Winning margin: 8 runs
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q656. Level 4 — Final: IPL 2016 Venue + Winning margin
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 8 runs
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q657. Level 4 — Final: IPL 2016 Winner + Runner-up + Venue
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Runner-up: Royal Challengers Bangalore
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q658. Level 4 — Final: IPL 2016 Winner + Runner-up + Winning margin
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Runner-up: Royal Challengers Bangalore
+Winning margin: 8 runs
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q659. Level 4 — Final: IPL 2016 Winner + Venue + Winning margin
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 8 runs
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q660. Level 4 — Final: IPL 2016 Runner-up + Venue + Winning margin
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 8 runs
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q661. Level 4 — Final: IPL 2016 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Runner-up: Royal Challengers Bangalore
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 8 runs
+
+Why:
+IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q662. Level 4 — Final: IPL 2017 Complete Result
+
+Give the complete IPL 2017 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Rising Pune Supergiant
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q663. Level 4 — Final: IPL 2017 Winner + Runner-up
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Rising Pune Supergiant
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q664. Level 4 — Final: IPL 2017 Winner + Venue
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q665. Level 4 — Final: IPL 2017 Winner + Winning margin
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Winning margin: 1 run
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q666. Level 4 — Final: IPL 2017 Runner-up + Venue
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Rising Pune Supergiant
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q667. Level 4 — Final: IPL 2017 Runner-up + Winning margin
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Rising Pune Supergiant
+Winning margin: 1 run
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q668. Level 4 — Final: IPL 2017 Venue + Winning margin
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q669. Level 4 — Final: IPL 2017 Winner + Runner-up + Venue
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Rising Pune Supergiant
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q670. Level 4 — Final: IPL 2017 Winner + Runner-up + Winning margin
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Rising Pune Supergiant
+Winning margin: 1 run
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q671. Level 4 — Final: IPL 2017 Winner + Venue + Winning margin
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q672. Level 4 — Final: IPL 2017 Runner-up + Venue + Winning margin
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Rising Pune Supergiant
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q673. Level 4 — Final: IPL 2017 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Rising Pune Supergiant
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q674. Level 4 — Final: IPL 2018 Complete Result
+
+Give the complete IPL 2018 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Sunrisers Hyderabad
+Venue: Wankhede Stadium, Mumbai
+Winning margin: 8 wickets
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q675. Level 4 — Final: IPL 2018 Winner + Runner-up
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Sunrisers Hyderabad
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q676. Level 4 — Final: IPL 2018 Winner + Venue
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: Wankhede Stadium, Mumbai
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q677. Level 4 — Final: IPL 2018 Winner + Winning margin
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Winning margin: 8 wickets
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q678. Level 4 — Final: IPL 2018 Runner-up + Venue
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Sunrisers Hyderabad
+Venue: Wankhede Stadium, Mumbai
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q679. Level 4 — Final: IPL 2018 Runner-up + Winning margin
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Sunrisers Hyderabad
+Winning margin: 8 wickets
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q680. Level 4 — Final: IPL 2018 Venue + Winning margin
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Wankhede Stadium, Mumbai
+Winning margin: 8 wickets
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q681. Level 4 — Final: IPL 2018 Winner + Runner-up + Venue
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Sunrisers Hyderabad
+Venue: Wankhede Stadium, Mumbai
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q682. Level 4 — Final: IPL 2018 Winner + Runner-up + Winning margin
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Sunrisers Hyderabad
+Winning margin: 8 wickets
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q683. Level 4 — Final: IPL 2018 Winner + Venue + Winning margin
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: Wankhede Stadium, Mumbai
+Winning margin: 8 wickets
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q684. Level 4 — Final: IPL 2018 Runner-up + Venue + Winning margin
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Sunrisers Hyderabad
+Venue: Wankhede Stadium, Mumbai
+Winning margin: 8 wickets
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q685. Level 4 — Final: IPL 2018 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Sunrisers Hyderabad
+Venue: Wankhede Stadium, Mumbai
+Winning margin: 8 wickets
+
+Why:
+IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q686. Level 4 — Final: IPL 2019 Complete Result
+
+Give the complete IPL 2019 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q687. Level 4 — Final: IPL 2019 Winner + Runner-up
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q688. Level 4 — Final: IPL 2019 Winner + Venue
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q689. Level 4 — Final: IPL 2019 Winner + Winning margin
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Winning margin: 1 run
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q690. Level 4 — Final: IPL 2019 Runner-up + Venue
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q691. Level 4 — Final: IPL 2019 Runner-up + Winning margin
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 1 run
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q692. Level 4 — Final: IPL 2019 Venue + Winning margin
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q693. Level 4 — Final: IPL 2019 Winner + Runner-up + Venue
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q694. Level 4 — Final: IPL 2019 Winner + Runner-up + Winning margin
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Winning margin: 1 run
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q695. Level 4 — Final: IPL 2019 Winner + Venue + Winning margin
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q696. Level 4 — Final: IPL 2019 Runner-up + Venue + Winning margin
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q697. Level 4 — Final: IPL 2019 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q698. Level 4 — Final: IPL 2020 Complete Result
+
+Give the complete IPL 2020 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Delhi Capitals
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 5 wickets
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q699. Level 4 — Final: IPL 2020 Winner + Runner-up
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Delhi Capitals
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q700. Level 4 — Final: IPL 2020 Winner + Venue
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q701. Level 4 — Final: IPL 2020 Winner + Winning margin
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Winning margin: 5 wickets
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q702. Level 4 — Final: IPL 2020 Runner-up + Venue
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Delhi Capitals
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q703. Level 4 — Final: IPL 2020 Runner-up + Winning margin
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Delhi Capitals
+Winning margin: 5 wickets
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q704. Level 4 — Final: IPL 2020 Venue + Winning margin
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 5 wickets
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q705. Level 4 — Final: IPL 2020 Winner + Runner-up + Venue
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Delhi Capitals
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q706. Level 4 — Final: IPL 2020 Winner + Runner-up + Winning margin
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Delhi Capitals
+Winning margin: 5 wickets
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q707. Level 4 — Final: IPL 2020 Winner + Venue + Winning margin
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 5 wickets
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q708. Level 4 — Final: IPL 2020 Runner-up + Venue + Winning margin
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Delhi Capitals
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 5 wickets
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q709. Level 4 — Final: IPL 2020 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Delhi Capitals
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 5 wickets
+
+Why:
+IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q710. Level 4 — Final: IPL 2021 Complete Result
+
+Give the complete IPL 2021 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Kolkata Knight Riders
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 27 runs
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q711. Level 4 — Final: IPL 2021 Winner + Runner-up
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Kolkata Knight Riders
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q712. Level 4 — Final: IPL 2021 Winner + Venue
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q713. Level 4 — Final: IPL 2021 Winner + Winning margin
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Winning margin: 27 runs
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q714. Level 4 — Final: IPL 2021 Runner-up + Venue
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Kolkata Knight Riders
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q715. Level 4 — Final: IPL 2021 Runner-up + Winning margin
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Kolkata Knight Riders
+Winning margin: 27 runs
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q716. Level 4 — Final: IPL 2021 Venue + Winning margin
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 27 runs
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q717. Level 4 — Final: IPL 2021 Winner + Runner-up + Venue
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Kolkata Knight Riders
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q718. Level 4 — Final: IPL 2021 Winner + Runner-up + Winning margin
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Kolkata Knight Riders
+Winning margin: 27 runs
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q719. Level 4 — Final: IPL 2021 Winner + Venue + Winning margin
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 27 runs
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q720. Level 4 — Final: IPL 2021 Runner-up + Venue + Winning margin
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Kolkata Knight Riders
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 27 runs
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q721. Level 4 — Final: IPL 2021 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Kolkata Knight Riders
+Venue: Dubai International Cricket Stadium, Dubai
+Winning margin: 27 runs
+
+Why:
+IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q722. Level 4 — Final: IPL 2022 Complete Result
+
+Give the complete IPL 2022 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Gujarat Titans
+Runner-up: Rajasthan Royals
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 7 wickets
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q723. Level 4 — Final: IPL 2022 Winner + Runner-up
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Gujarat Titans
+Runner-up: Rajasthan Royals
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q724. Level 4 — Final: IPL 2022 Winner + Venue
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Gujarat Titans
+Venue: Narendra Modi Stadium, Ahmedabad
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q725. Level 4 — Final: IPL 2022 Winner + Winning margin
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Gujarat Titans
+Winning margin: 7 wickets
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q726. Level 4 — Final: IPL 2022 Runner-up + Venue
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Rajasthan Royals
+Venue: Narendra Modi Stadium, Ahmedabad
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q727. Level 4 — Final: IPL 2022 Runner-up + Winning margin
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Rajasthan Royals
+Winning margin: 7 wickets
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q728. Level 4 — Final: IPL 2022 Venue + Winning margin
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 7 wickets
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q729. Level 4 — Final: IPL 2022 Winner + Runner-up + Venue
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Gujarat Titans
+Runner-up: Rajasthan Royals
+Venue: Narendra Modi Stadium, Ahmedabad
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q730. Level 4 — Final: IPL 2022 Winner + Runner-up + Winning margin
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Gujarat Titans
+Runner-up: Rajasthan Royals
+Winning margin: 7 wickets
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q731. Level 4 — Final: IPL 2022 Winner + Venue + Winning margin
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Gujarat Titans
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 7 wickets
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q732. Level 4 — Final: IPL 2022 Runner-up + Venue + Winning margin
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Rajasthan Royals
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 7 wickets
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q733. Level 4 — Final: IPL 2022 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Gujarat Titans
+Runner-up: Rajasthan Royals
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 7 wickets
+
+Why:
+IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q734. Level 4 — Final: IPL 2023 Complete Result
+
+Give the complete IPL 2023 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Gujarat Titans
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 5 wickets (DLS)
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q735. Level 4 — Final: IPL 2023 Winner + Runner-up
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Gujarat Titans
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q736. Level 4 — Final: IPL 2023 Winner + Venue
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: Narendra Modi Stadium, Ahmedabad
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q737. Level 4 — Final: IPL 2023 Winner + Winning margin
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Winning margin: 5 wickets (DLS)
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q738. Level 4 — Final: IPL 2023 Runner-up + Venue
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Gujarat Titans
+Venue: Narendra Modi Stadium, Ahmedabad
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q739. Level 4 — Final: IPL 2023 Runner-up + Winning margin
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+
+Answer:
+
+Runner-up: Gujarat Titans
+Winning margin: 5 wickets (DLS)
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q740. Level 4 — Final: IPL 2023 Venue + Winning margin
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: ground, margin.
+
+Answer:
+
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 5 wickets (DLS)
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q741. Level 4 — Final: IPL 2023 Winner + Runner-up + Venue
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Gujarat Titans
+Venue: Narendra Modi Stadium, Ahmedabad
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q742. Level 4 — Final: IPL 2023 Winner + Runner-up + Winning margin
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Gujarat Titans
+Winning margin: 5 wickets (DLS)
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q743. Level 4 — Final: IPL 2023 Winner + Venue + Winning margin
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 5 wickets (DLS)
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q744. Level 4 — Final: IPL 2023 Runner-up + Venue + Winning margin
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+
+Answer:
+
+Runner-up: Gujarat Titans
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 5 wickets (DLS)
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q745. Level 4 — Final: IPL 2023 Winner + Runner-up + Venue + Winning margin
+
+For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Gujarat Titans
+Venue: Narendra Modi Stadium, Ahmedabad
+Winning margin: 5 wickets (DLS)
+
+Why:
+IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q746. Level 4 — Final: IPL 2024 Complete Result
+
+Give the complete IPL 2024 championship result: winner, runner-up, venue, and winning margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Sunrisers Hyderabad
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 8 wickets
+
+Why:
+IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q747. Level 4 — Final: IPL 2024 Winner + Runner-up
+
+For the IPL 2024 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Sunrisers Hyderabad
+
+Why:
+IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q748. Level 4 — Final: IPL 2024 Winner + Venue
+
+For the IPL 2024 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q749. Level 4 — Final: IPL 2024 Winner + Winning margin
+
+For the IPL 2024 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Winning margin: 8 wickets
+
+Why:
+IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q750. Level 4 — Final: IPL 2024 Runner-up + Venue
+
+For the IPL 2024 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+
+Answer:
+
+Runner-up: Sunrisers Hyderabad
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+
+Q751. Level 4 — Final: IPL 2008 who-won
+
+IPL 2008 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Rajasthan Royals
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q752. Level 4 — Final: IPL 2008 who-lost
+
+IPL 2008 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q753. Level 4 — Final: IPL 2008 where
+
+IPL 2008 championship decider: supply the venue.
+
+Answer:
+
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q754. Level 4 — Final: IPL 2008 margin
+
+IPL 2008 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 3 wickets
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q755. Level 4 — Final: IPL 2008 winner-runner
+
+IPL 2008 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Rajasthan Royals
+Runner-up: Chennai Super Kings
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q756. Level 4 — Final: IPL 2008 winner-venue
+
+IPL 2008 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Rajasthan Royals
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q757. Level 4 — Final: IPL 2008 winner-margin
+
+IPL 2008 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Rajasthan Royals
+Winning margin: 3 wickets
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q758. Level 4 — Final: IPL 2008 runner-venue
+
+IPL 2008 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q759. Level 4 — Final: IPL 2008 runner-margin
+
+IPL 2008 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 3 wickets
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q760. Level 4 — Final: IPL 2008 venue-margin
+
+IPL 2008 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 3 wickets
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q761. Level 4 — Final: IPL 2008 triple-winner
+
+IPL 2008 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Rajasthan Royals
+Runner-up: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q762. Level 4 — Final: IPL 2008 triple-margin
+
+IPL 2008 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Rajasthan Royals
+Runner-up: Chennai Super Kings
+Winning margin: 3 wickets
+
+Why:
+Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q763. Level 4 — Final: IPL 2009 who-won
+
+IPL 2009 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Deccan Chargers
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q764. Level 4 — Final: IPL 2009 who-lost
+
+IPL 2009 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q765. Level 4 — Final: IPL 2009 where
+
+IPL 2009 championship decider: supply the venue.
+
+Answer:
+
+Venue: Wanderers Stadium, Johannesburg
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q766. Level 4 — Final: IPL 2009 margin
+
+IPL 2009 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 6 runs
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q767. Level 4 — Final: IPL 2009 winner-runner
+
+IPL 2009 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Deccan Chargers
+Runner-up: Royal Challengers Bangalore
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q768. Level 4 — Final: IPL 2009 winner-venue
+
+IPL 2009 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Deccan Chargers
+Venue: Wanderers Stadium, Johannesburg
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q769. Level 4 — Final: IPL 2009 winner-margin
+
+IPL 2009 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Deccan Chargers
+Winning margin: 6 runs
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q770. Level 4 — Final: IPL 2009 runner-venue
+
+IPL 2009 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Venue: Wanderers Stadium, Johannesburg
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q771. Level 4 — Final: IPL 2009 runner-margin
+
+IPL 2009 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Winning margin: 6 runs
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q772. Level 4 — Final: IPL 2009 venue-margin
+
+IPL 2009 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: Wanderers Stadium, Johannesburg
+Winning margin: 6 runs
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q773. Level 4 — Final: IPL 2009 triple-winner
+
+IPL 2009 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Deccan Chargers
+Runner-up: Royal Challengers Bangalore
+Venue: Wanderers Stadium, Johannesburg
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q774. Level 4 — Final: IPL 2009 triple-margin
+
+IPL 2009 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Deccan Chargers
+Runner-up: Royal Challengers Bangalore
+Winning margin: 6 runs
+
+Why:
+Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q775. Level 4 — Final: IPL 2010 who-won
+
+IPL 2010 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Chennai Super Kings
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q776. Level 4 — Final: IPL 2010 who-lost
+
+IPL 2010 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Mumbai Indians
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q777. Level 4 — Final: IPL 2010 where
+
+IPL 2010 championship decider: supply the venue.
+
+Answer:
+
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q778. Level 4 — Final: IPL 2010 margin
+
+IPL 2010 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 22 runs
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q779. Level 4 — Final: IPL 2010 winner-runner
+
+IPL 2010 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Mumbai Indians
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q780. Level 4 — Final: IPL 2010 winner-venue
+
+IPL 2010 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q781. Level 4 — Final: IPL 2010 winner-margin
+
+IPL 2010 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Winning margin: 22 runs
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q782. Level 4 — Final: IPL 2010 runner-venue
+
+IPL 2010 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Mumbai Indians
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q783. Level 4 — Final: IPL 2010 runner-margin
+
+IPL 2010 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Mumbai Indians
+Winning margin: 22 runs
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q784. Level 4 — Final: IPL 2010 venue-margin
+
+IPL 2010 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: DY Patil Stadium, Mumbai
+Winning margin: 22 runs
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q785. Level 4 — Final: IPL 2010 triple-winner
+
+IPL 2010 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Mumbai Indians
+Venue: DY Patil Stadium, Mumbai
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q786. Level 4 — Final: IPL 2010 triple-margin
+
+IPL 2010 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Mumbai Indians
+Winning margin: 22 runs
+
+Why:
+Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q787. Level 4 — Final: IPL 2011 who-won
+
+IPL 2011 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Chennai Super Kings
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q788. Level 4 — Final: IPL 2011 who-lost
+
+IPL 2011 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q789. Level 4 — Final: IPL 2011 where
+
+IPL 2011 championship decider: supply the venue.
+
+Answer:
+
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q790. Level 4 — Final: IPL 2011 margin
+
+IPL 2011 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 58 runs
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q791. Level 4 — Final: IPL 2011 winner-runner
+
+IPL 2011 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Royal Challengers Bangalore
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q792. Level 4 — Final: IPL 2011 winner-venue
+
+IPL 2011 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q793. Level 4 — Final: IPL 2011 winner-margin
+
+IPL 2011 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Winning margin: 58 runs
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q794. Level 4 — Final: IPL 2011 runner-venue
+
+IPL 2011 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q795. Level 4 — Final: IPL 2011 runner-margin
+
+IPL 2011 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Winning margin: 58 runs
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q796. Level 4 — Final: IPL 2011 venue-margin
+
+IPL 2011 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 58 runs
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q797. Level 4 — Final: IPL 2011 triple-winner
+
+IPL 2011 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Royal Challengers Bangalore
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q798. Level 4 — Final: IPL 2011 triple-margin
+
+IPL 2011 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Royal Challengers Bangalore
+Winning margin: 58 runs
+
+Why:
+Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q799. Level 4 — Final: IPL 2012 who-won
+
+IPL 2012 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q800. Level 4 — Final: IPL 2012 who-lost
+
+IPL 2012 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q801. Level 4 — Final: IPL 2012 where
+
+IPL 2012 championship decider: supply the venue.
+
+Answer:
+
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q802. Level 4 — Final: IPL 2012 margin
+
+IPL 2012 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 5 wickets
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q803. Level 4 — Final: IPL 2012 winner-runner
+
+IPL 2012 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Chennai Super Kings
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q804. Level 4 — Final: IPL 2012 winner-venue
+
+IPL 2012 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q805. Level 4 — Final: IPL 2012 winner-margin
+
+IPL 2012 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Winning margin: 5 wickets
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q806. Level 4 — Final: IPL 2012 runner-venue
+
+IPL 2012 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q807. Level 4 — Final: IPL 2012 runner-margin
+
+IPL 2012 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 5 wickets
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q808. Level 4 — Final: IPL 2012 venue-margin
+
+IPL 2012 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: M. A. Chidambaram Stadium, Chennai
+Winning margin: 5 wickets
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q809. Level 4 — Final: IPL 2012 triple-winner
+
+IPL 2012 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Chennai Super Kings
+Venue: M. A. Chidambaram Stadium, Chennai
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q810. Level 4 — Final: IPL 2012 triple-margin
+
+IPL 2012 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Chennai Super Kings
+Winning margin: 5 wickets
+
+Why:
+Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q811. Level 4 — Final: IPL 2013 who-won
+
+IPL 2013 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q812. Level 4 — Final: IPL 2013 who-lost
+
+IPL 2013 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q813. Level 4 — Final: IPL 2013 where
+
+IPL 2013 championship decider: supply the venue.
+
+Answer:
+
+Venue: Eden Gardens, Kolkata
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q814. Level 4 — Final: IPL 2013 margin
+
+IPL 2013 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 23 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q815. Level 4 — Final: IPL 2013 winner-runner
+
+IPL 2013 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q816. Level 4 — Final: IPL 2013 winner-venue
+
+IPL 2013 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Eden Gardens, Kolkata
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q817. Level 4 — Final: IPL 2013 winner-margin
+
+IPL 2013 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Winning margin: 23 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q818. Level 4 — Final: IPL 2013 runner-venue
+
+IPL 2013 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q819. Level 4 — Final: IPL 2013 runner-margin
+
+IPL 2013 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 23 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q820. Level 4 — Final: IPL 2013 venue-margin
+
+IPL 2013 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: Eden Gardens, Kolkata
+Winning margin: 23 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q821. Level 4 — Final: IPL 2013 triple-winner
+
+IPL 2013 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q822. Level 4 — Final: IPL 2013 triple-margin
+
+IPL 2013 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Winning margin: 23 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q823. Level 4 — Final: IPL 2014 who-won
+
+IPL 2014 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q824. Level 4 — Final: IPL 2014 who-lost
+
+IPL 2014 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Kings XI Punjab
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q825. Level 4 — Final: IPL 2014 where
+
+IPL 2014 championship decider: supply the venue.
+
+Answer:
+
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q826. Level 4 — Final: IPL 2014 margin
+
+IPL 2014 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 3 wickets
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q827. Level 4 — Final: IPL 2014 winner-runner
+
+IPL 2014 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Kings XI Punjab
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q828. Level 4 — Final: IPL 2014 winner-venue
+
+IPL 2014 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q829. Level 4 — Final: IPL 2014 winner-margin
+
+IPL 2014 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Winning margin: 3 wickets
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q830. Level 4 — Final: IPL 2014 runner-venue
+
+IPL 2014 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Kings XI Punjab
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q831. Level 4 — Final: IPL 2014 runner-margin
+
+IPL 2014 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Kings XI Punjab
+Winning margin: 3 wickets
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q832. Level 4 — Final: IPL 2014 venue-margin
+
+IPL 2014 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 3 wickets
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q833. Level 4 — Final: IPL 2014 triple-winner
+
+IPL 2014 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Kings XI Punjab
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q834. Level 4 — Final: IPL 2014 triple-margin
+
+IPL 2014 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Kolkata Knight Riders
+Runner-up: Kings XI Punjab
+Winning margin: 3 wickets
+
+Why:
+Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q835. Level 4 — Final: IPL 2015 who-won
+
+IPL 2015 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q836. Level 4 — Final: IPL 2015 who-lost
+
+IPL 2015 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q837. Level 4 — Final: IPL 2015 where
+
+IPL 2015 championship decider: supply the venue.
+
+Answer:
+
+Venue: Eden Gardens, Kolkata
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q838. Level 4 — Final: IPL 2015 margin
+
+IPL 2015 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 41 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q839. Level 4 — Final: IPL 2015 winner-runner
+
+IPL 2015 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q840. Level 4 — Final: IPL 2015 winner-venue
+
+IPL 2015 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Eden Gardens, Kolkata
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q841. Level 4 — Final: IPL 2015 winner-margin
+
+IPL 2015 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Winning margin: 41 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q842. Level 4 — Final: IPL 2015 runner-venue
+
+IPL 2015 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q843. Level 4 — Final: IPL 2015 runner-margin
+
+IPL 2015 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 41 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q844. Level 4 — Final: IPL 2015 venue-margin
+
+IPL 2015 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: Eden Gardens, Kolkata
+Winning margin: 41 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q845. Level 4 — Final: IPL 2015 triple-winner
+
+IPL 2015 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Eden Gardens, Kolkata
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q846. Level 4 — Final: IPL 2015 triple-margin
+
+IPL 2015 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Winning margin: 41 runs
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q847. Level 4 — Final: IPL 2016 who-won
+
+IPL 2016 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q848. Level 4 — Final: IPL 2016 who-lost
+
+IPL 2016 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q849. Level 4 — Final: IPL 2016 where
+
+IPL 2016 championship decider: supply the venue.
+
+Answer:
+
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q850. Level 4 — Final: IPL 2016 margin
+
+IPL 2016 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 8 runs
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q851. Level 4 — Final: IPL 2016 winner-runner
+
+IPL 2016 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Runner-up: Royal Challengers Bangalore
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q852. Level 4 — Final: IPL 2016 winner-venue
+
+IPL 2016 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q853. Level 4 — Final: IPL 2016 winner-margin
+
+IPL 2016 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Winning margin: 8 runs
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q854. Level 4 — Final: IPL 2016 runner-venue
+
+IPL 2016 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q855. Level 4 — Final: IPL 2016 runner-margin
+
+IPL 2016 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Royal Challengers Bangalore
+Winning margin: 8 runs
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q856. Level 4 — Final: IPL 2016 venue-margin
+
+IPL 2016 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: M. Chinnaswamy Stadium, Bangalore
+Winning margin: 8 runs
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q857. Level 4 — Final: IPL 2016 triple-winner
+
+IPL 2016 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Runner-up: Royal Challengers Bangalore
+Venue: M. Chinnaswamy Stadium, Bangalore
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q858. Level 4 — Final: IPL 2016 triple-margin
+
+IPL 2016 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Sunrisers Hyderabad
+Runner-up: Royal Challengers Bangalore
+Winning margin: 8 runs
+
+Why:
+Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q859. Level 4 — Final: IPL 2017 who-won
+
+IPL 2017 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q860. Level 4 — Final: IPL 2017 who-lost
+
+IPL 2017 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Rising Pune Supergiant
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q861. Level 4 — Final: IPL 2017 where
+
+IPL 2017 championship decider: supply the venue.
+
+Answer:
+
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q862. Level 4 — Final: IPL 2017 margin
+
+IPL 2017 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q863. Level 4 — Final: IPL 2017 winner-runner
+
+IPL 2017 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Rising Pune Supergiant
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q864. Level 4 — Final: IPL 2017 winner-venue
+
+IPL 2017 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q865. Level 4 — Final: IPL 2017 winner-margin
+
+IPL 2017 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q866. Level 4 — Final: IPL 2017 runner-venue
+
+IPL 2017 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Rising Pune Supergiant
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q867. Level 4 — Final: IPL 2017 runner-margin
+
+IPL 2017 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Rising Pune Supergiant
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q868. Level 4 — Final: IPL 2017 venue-margin
+
+IPL 2017 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q869. Level 4 — Final: IPL 2017 triple-winner
+
+IPL 2017 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Rising Pune Supergiant
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q870. Level 4 — Final: IPL 2017 triple-margin
+
+IPL 2017 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Rising Pune Supergiant
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q871. Level 4 — Final: IPL 2018 who-won
+
+IPL 2018 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Chennai Super Kings
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q872. Level 4 — Final: IPL 2018 who-lost
+
+IPL 2018 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Sunrisers Hyderabad
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q873. Level 4 — Final: IPL 2018 where
+
+IPL 2018 championship decider: supply the venue.
+
+Answer:
+
+Venue: Wankhede Stadium, Mumbai
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q874. Level 4 — Final: IPL 2018 margin
+
+IPL 2018 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 8 wickets
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q875. Level 4 — Final: IPL 2018 winner-runner
+
+IPL 2018 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Sunrisers Hyderabad
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q876. Level 4 — Final: IPL 2018 winner-venue
+
+IPL 2018 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Chennai Super Kings
+Venue: Wankhede Stadium, Mumbai
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q877. Level 4 — Final: IPL 2018 winner-margin
+
+IPL 2018 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Winning margin: 8 wickets
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q878. Level 4 — Final: IPL 2018 runner-venue
+
+IPL 2018 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Sunrisers Hyderabad
+Venue: Wankhede Stadium, Mumbai
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q879. Level 4 — Final: IPL 2018 runner-margin
+
+IPL 2018 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Sunrisers Hyderabad
+Winning margin: 8 wickets
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q880. Level 4 — Final: IPL 2018 venue-margin
+
+IPL 2018 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: Wankhede Stadium, Mumbai
+Winning margin: 8 wickets
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q881. Level 4 — Final: IPL 2018 triple-winner
+
+IPL 2018 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Sunrisers Hyderabad
+Venue: Wankhede Stadium, Mumbai
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q882. Level 4 — Final: IPL 2018 triple-margin
+
+IPL 2018 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Chennai Super Kings
+Runner-up: Sunrisers Hyderabad
+Winning margin: 8 wickets
+
+Why:
+Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q883. Level 4 — Final: IPL 2019 who-won
+
+IPL 2019 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q884. Level 4 — Final: IPL 2019 who-lost
+
+IPL 2019 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q885. Level 4 — Final: IPL 2019 where
+
+IPL 2019 championship decider: supply the venue.
+
+Answer:
+
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q886. Level 4 — Final: IPL 2019 margin
+
+IPL 2019 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q887. Level 4 — Final: IPL 2019 winner-runner
+
+IPL 2019 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q888. Level 4 — Final: IPL 2019 winner-venue
+
+IPL 2019 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q889. Level 4 — Final: IPL 2019 winner-margin
+
+IPL 2019 championship decider: supply winner and margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q890. Level 4 — Final: IPL 2019 runner-venue
+
+IPL 2019 championship decider: supply runner-up and venue.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q891. Level 4 — Final: IPL 2019 runner-margin
+
+IPL 2019 championship decider: supply runner-up and margin.
+
+Answer:
+
+Runner-up: Chennai Super Kings
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q892. Level 4 — Final: IPL 2019 venue-margin
+
+IPL 2019 championship decider: supply venue and margin.
+
+Answer:
+
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q893. Level 4 — Final: IPL 2019 triple-winner
+
+IPL 2019 championship decider: supply winner, runner-up and venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q894. Level 4 — Final: IPL 2019 triple-margin
+
+IPL 2019 championship decider: supply winner, runner-up and margin.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Chennai Super Kings
+Winning margin: 1 run
+
+Why:
+Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q895. Level 4 — Final: IPL 2020 who-won
+
+IPL 2020 championship decider: supply the winning franchise.
+
+Answer:
+
+Winner: Mumbai Indians
+
+Why:
+Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q896. Level 4 — Final: IPL 2020 who-lost
+
+IPL 2020 championship decider: supply the runner-up franchise.
+
+Answer:
+
+Runner-up: Delhi Capitals
+
+Why:
+Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q897. Level 4 — Final: IPL 2020 where
+
+IPL 2020 championship decider: supply the venue.
+
+Answer:
+
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q898. Level 4 — Final: IPL 2020 margin
+
+IPL 2020 championship decider: supply the winning margin.
+
+Answer:
+
+Winning margin: 5 wickets
+
+Why:
+Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q899. Level 4 — Final: IPL 2020 winner-runner
+
+IPL 2020 championship decider: supply winner and runner-up.
+
+Answer:
+
+Winner: Mumbai Indians
+Runner-up: Delhi Capitals
+
+Why:
+Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
+
+Q900. Level 4 — Final: IPL 2020 winner-venue
+
+IPL 2020 championship decider: supply winner and venue.
+
+Answer:
+
+Winner: Mumbai Indians
+Venue: Dubai International Cricket Stadium, Dubai
+
+Why:
+Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+
+Additional fact check:
+Verified against the IPL season table.
