@@ -151,6 +151,53 @@ async function connect() {
   uid = credential.user.uid;
 }
 function clearListeners() { if (unsubRoom) unsubRoom(); if (unsubPlayers) unsubPlayers(); unsubRoom = unsubPlayers = undefined; }
+
+// Persist room membership so a page reload does NOT kick you out of the room.
+const ROOM_KEY = 'deepplay.room';
+function saveRoom(id) { try { sessionStorage.setItem(ROOM_KEY, id); } catch {} try { localStorage.setItem(ROOM_KEY, id); } catch {} }
+function clearRoom() { try { sessionStorage.removeItem(ROOM_KEY); } catch {} try { localStorage.removeItem(ROOM_KEY); } catch {} }
+function savedRoom() { try { return sessionStorage.getItem(ROOM_KEY) || localStorage.getItem(ROOM_KEY); } catch { return null; } }
+
+async function restoreRoom() {
+  const saved = savedRoom();
+  if (!saved) return;
+  try {
+    await connect();
+    const roomRef = doc(db, 'rooms', saved);
+    const snap = await getDoc(roomRef);
+    if (!snap.exists()) { clearRoom(); roomId = undefined; return; }
+    roomId = saved;
+    const room = snap.data();
+    // still a member? re-attach if our player doc is missing and we can rejoin while waiting
+    const playerRef = doc(db, 'rooms', saved, 'players', uid);
+    if (!(await getDoc(playerRef)).exists()) {
+      if (room.status === 'waiting' && (room.playerIds || []).length < 8) {
+        try {
+          await runTransaction(db, async tx => {
+            const r = await tx.get(roomRef);
+            if (!r.exists()) return;
+            const d = r.data();
+            if (d.status === 'waiting' && !(d.playerIds || []).includes(uid) && (d.playerIds || []).length < 8) {
+              tx.update(roomRef, { playerIds: [...(d.playerIds || []), uid] });
+            }
+          });
+          const nm = saved;
+          if (!(await getDoc(playerRef)).exists()) await setDoc(playerRef, { name: 'CRICKET FAN', score: 0, index: 0, finished: false });
+          void nm;
+        } catch {}
+      } else { clearRoom(); roomId = undefined; return; }
+    }
+    currentRoundNumber = room.roundNumber || 0;
+    resetLocalRoundUI();
+    myPlayer = { id: uid, name: 'CRICKET FAN', score: 0, index: 0, finished: false };
+    listenToRoom();
+    // reveal the multi panel back to the room
+    section('intro', false); section('quiz', false); section('results', false); section('multi', true);
+    if (room.status === 'waiting') { section('multiLobby', false); section('multiWaiting', true); section('multiMatch', false); $('roomCodeDisplay').textContent = roomId; }
+    else { section('multiLobby', false); section('multiWaiting', false); section('multiMatch', true); }
+    $('multiBack').dataset.restore = '1';
+  } catch { /* stay out; user can rejoin manually */ }
+}
 function listenToRoom() {
   clearListeners();
   unsubRoom = onSnapshot(doc(db, 'rooms', roomId), snap => {
@@ -364,7 +411,7 @@ async function createRoom() {
     await setDoc(doc(db, 'rooms', code, 'players', uid), { name, score: 0, index: 0, finished: false });
     currentRoundNumber = 0; resetLocalRoundUI();
     roomId = code; myPlayer = { id: uid, name, score: 0, index: 0, finished: false }; $('roomCodeDisplay').textContent = code;
-    section('multiLobby', false); section('multiWaiting', true); listenToRoom();
+    saveRoom(code); section('multiLobby', false); section('multiWaiting', true); listenToRoom();
   } catch (error) { lobbyMessage(error.message, true); }
   finally { $('createRoom').disabled = $('joinRoom').disabled = false; }
 }
@@ -387,7 +434,7 @@ async function joinRoom() {
     if (!await getDoc(doc(db, 'rooms', code, 'players', uid)).then(s => s.exists())) await setDoc(doc(db, 'rooms', code, 'players', uid), { name, score: 0, index: 0, finished: false });
     currentRoundNumber = 0; resetLocalRoundUI();
     roomId = code; myPlayer = { id: uid, name, score: 0, index: 0, finished: false }; $('roomCodeDisplay').textContent = code;
-    section('multiLobby', false); section('multiWaiting', true); listenToRoom();
+    saveRoom(code); section('multiLobby', false); section('multiWaiting', true); listenToRoom();
   } catch (error) { lobbyMessage(error.message, true); }
   finally { $('createRoom').disabled = $('joinRoom').disabled = false; }
 }
@@ -511,6 +558,7 @@ $('multiBack').addEventListener('click', () => {
   stopAllThemes(); if (isSoundOn()) startTheme('landing');
   showMultiPanel(); section('multi', false); section('intro', true);
   roomId = undefined; roomData = undefined; myPlayer = undefined; playerData = []; currentRoundNumber = 0;
+  clearRoom(); // also clear persisted membership so reload does not re-enter
 });
 $('createRoom').addEventListener('click', createRoom); $('joinRoom').addEventListener('click', joinRoom); $('beginMatch').addEventListener('click', kickOff);
 $('multiPlayAgain').addEventListener('click', playAgain);
@@ -520,3 +568,6 @@ $('copyCode').addEventListener('click', async () => { try { await navigator.clip
 $('modeClassic')?.addEventListener('click', () => setSelectedMode('classic'));
 $('modeFcfs')?.addEventListener('click', () => setSelectedMode(FCFS_MODE));
 setSelectedMode('classic');
+
+// Restore room membership after a page reload (do not kick the player out).
+restoreRoom();
