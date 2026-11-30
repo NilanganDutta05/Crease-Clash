@@ -158,3 +158,6 @@
 
 /* Landing page: current-era badge */
 .new-tag{font:500 8px var(--mono);letter-spacing:.12em;color:var(--bg);background:var(--green);padding:4px 7px;border-radius:2px;white-space:nowrap}
+
+/* Multiplayer mode picker (classic / FCFS) */
+.mode-picker{display:flex;gap:8px;margin:16px 0 8px}.mode-btn{flex:1;border:1px solid var(--line);background:transparent;color:var(--muted);padding:10px 12px;cursor:pointer;text-align:left;font:500 10px var(--mono);letter-spacing:.1em;transition:border-color .15s,color .15s,background .15s}.mode-btn:hover{color:var(--paper);border-color:var(--green)}.mode-btn.is-selected{color:var(--bg);background:var(--green);border-color:var(--green)}.mode-btn small{display:block;font-size:8px;letter-spacing:.06em;margin-top:4px;opacity:.75}.mode-hint{font:8px var(--mono);letter-spacing:.07em;color:var(--muted);margin:0 0 16px;min-height:12px;line-height:1.5}.room-mode-display{font:9px var(--mono);letter-spacing:.12em;color:var(--green);margin:12px 0 4px}.room-mode-display.match-mode{margin:0 0 12px}.online-btn .new-tag{margin-left:8px}

@@ -27,7 +27,7 @@ service cloud.firestore {
     }
 
     // NOTE (honest): Firestore rules cannot RANK submissions. FCFS scoring
-    // (first correct +3 / second +1, starred x2, all-parts, synchronized
+    // (first correct +3 / second +2 / third +1, starred x2, all-parts, synchronized
     // advance) is computed app-side (fcfs.js) and rules only PERMIT writes;
     // ordering is not secured against a malicious client.
 
@@ -112,7 +112,7 @@ service cloud.firestore {
           && request.resource.data.playerIds.size() == resource.data.playerIds.size() + 1
           && request.resource.data.playerIds.hasAll(resource.data.playerIds)
           && request.auth.uid in request.resource.data.playerIds
-          && !(request.auth.uid in request.resource.data.playerIds)
+          && !(request.auth.uid in resource.data.playerIds)
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['playerIds']))
         // FCFS synchronized advance: in an fcfs room a player may bump
         // questionIndex by exactly 1 once the current question is closed;
@@ -161,7 +161,7 @@ service cloud.firestore {
             && request.resource.data.finished == (request.resource.data.index == 15))
           // FCFS (separate; scoring app-side, ranking NOT rule-enforced):
           // a player may update own score (non-negative int, per-question
-          // gain <= 6 = starred +3 first / +2 second / +1; NOT a guarantee).
+          // gain <= 6 = starred +6 first / +4 second / +2 third; not a guarantee).
           || (isFcfs(roomId)
             && request.auth.uid == playerId
             && request.resource.data.score is int

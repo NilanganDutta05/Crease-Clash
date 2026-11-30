@@ -4,7 +4,9 @@
 //
 // - Every player sees the SAME question at the SAME time (synchronized round);
 //   the round advances for everyone together.
-// - Scoring per question: first CORRECT +3, second CORRECT +1, everyone else 0.
+// - Scoring per question: first CORRECT +3, second +2, third +1, everyone else 0.
+//   The reward list is capped by the player count, so a two-player room pays
+//   +3/+2 and a room of three or more pays +3/+2/+1.
 // - A correct answer counts only if EVERY part is correct (multi-part questions).
 // - Close / advance rule for N players:
 //     * question stays open until all N have submitted, OR
@@ -13,7 +15,7 @@
 //       scores 0, and still advances ("the last player doesn't get to complete
 //       the answer and gets 0"); OR
 //     * if not enough players are correct, remaining players CAN still answer
-//       and earn +3 (if no correct yet) or +1 (if one correct already).
+//       and earn the next reward in +3 / +2 / +1 order.
 //     * for N = 2 there is no early close; both must submit.
 //
 // Pure and synchronous (no Firebase): feed it ordered submissions.
@@ -22,8 +24,10 @@ import { createRound, starredMultiplier } from './quiz-engine.js';
 import { checkAnswer } from './answer-match.js';
 
 export const FCFS_MODE = 'fcfs';
-export const FCFS_FIRST_POINTS = 3;
-export const FCFS_SECOND_POINTS = 1;
+export const FCFS_POINTS = [3, 2, 1];
+export const FCFS_FIRST_POINTS = FCFS_POINTS[0];
+export const FCFS_SECOND_POINTS = FCFS_POINTS[1];
+export const FCFS_THIRD_POINTS = FCFS_POINTS[2];
 
 const asCount = n => (Number.isFinite(n) ? Math.max(0, Math.floor(n)) : 0);
 
@@ -60,7 +64,8 @@ export function fcfsCountedSubmissions(submissions, playerCount) {
 
 /**
  * Per-question points. { [playerId]: number }. All listed players default 0.
- * first correct -> +3, second correct -> +1, rest 0. Last/non-submitter -> 0.
+ * Correct answers in arrival order earn +3, +2, +1 (capped by player count);
+ * everyone else, including a last/non-submitter, gets 0.
  */
 export function scoreFcfsQuestion(submissions, playerCount, playerIds) {
   const n = asCount(playerCount);
@@ -72,8 +77,12 @@ export function scoreFcfsQuestion(submissions, playerCount, playerIds) {
   const correctOrdered = counted.filter(s => s.correct);
   // starred (harder) questions give double points
   const mult = correctOrdered.length ? starredMultiplier(correctOrdered[0]) : 1;
-  if (correctOrdered.length > 0) points[correctOrdered[0].playerId] = (points[correctOrdered[0].playerId] || 0) + FCFS_FIRST_POINTS * mult;
-  if (correctOrdered.length > 1) points[correctOrdered[1].playerId] = (points[correctOrdered[1].playerId] || 0) + FCFS_SECOND_POINTS * mult;
+  const rewards = FCFS_POINTS.slice(0, Math.min(n, FCFS_POINTS.length));
+  correctOrdered.forEach((submission, rank) => {
+    if (rank < rewards.length) {
+      points[submission.playerId] = (points[submission.playerId] || 0) + rewards[rank] * mult;
+    }
+  });
   return { points, counted, correctOrdered, closed: fcfsQuestionClosed(counted, n), starred: mult > 1 };
 }
 
