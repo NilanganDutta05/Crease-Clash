@@ -118,7 +118,7 @@ test('repeated quiz runs never duplicate a question within one round', () => {
 });
 
 test('every question in the markdown master bank reaches the quiz engine', () => {
-  assert.equal(masterQuestions.length, 500, 'the master bank must contain all 500 questions');
+  assert.equal(masterQuestions.length, 900, 'the master bank must contain all 900 questions');
 
   const banked = new Set(questionBank.map(question => normalize(question.q)));
   const missing = masterQuestions.filter(text => !banked.has(normalize(text)));

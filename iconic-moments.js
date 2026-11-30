@@ -180,7 +180,21 @@ export const iconicQuestions = [
     a: ['2009 final: adam gilchrist (deccan chargers)', 'ms dhoni', 'david warner', 'adam gilchrist', 'chennai super kings', 'sunrisers hyderabad', 'deccan chargers', 'dhoni'],
     fact: '2009 Final: Adam Gilchrist (Deccan Chargers).',
     why: 'Gilchrist\'s Deccan Chargers defended 143/6 at the Wanderers; Dhoni\'s CSK defended 205/5 at Chepauk; and Warner\'s SRH defended 208/7 at the Chinnaswamy.',
-    factCheck: 'RCB\'s three final defeats (2009, 2011, 2016) stood as the longest championship drought among the multi-finalist founding franchises until their breakthrough in the 2025 era.'
+    factCheck: 'RCB\'s three final defeats (2009, 2011, 2016) stood as the longest championship drought among the multi-finalist founding franchises until their breakthrough in the 2025 era.',
+    parts: [
+      {
+        label: '2009 Final',
+        answers: ['adam gilchrist (deccan chargers)', 'adam gilchrist', 'deccan chargers']
+      },
+      {
+        label: '2011 Final',
+        answers: ['ms dhoni (chennai super kings)', 'ms dhoni', 'chennai super kings']
+      },
+      {
+        label: '2016 Final',
+        answers: ['david warner (sunrisers hyderabad)', 'david warner', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -188,7 +202,29 @@ export const iconicQuestions = [
     a: ['2008 (lost to rr), 2012 (lost to kkr), 2013 (lost to mi), 2015 (lost to mi), and 2019 (lost to mi)', 'mi', 'kkr', 'rr'],
     fact: '2008 (lost to RR), 2012 (lost to KKR), 2013 (lost to MI), 2015 (lost to MI), and 2019 (lost to MI).',
     why: 'CSK appeared in 10 finals (2008, 2010, 2011, 2012, 2013, 2015, 2018, 2019, 2021, 2023), winning five titles (2010, 2011, 2018, 2021, 2023) and finishing runners-up five times.',
-    factCheck: 'In the 15 seasons CSK contested between 2008 and 2024, they qualified for the playoffs 12 times and reached the final 10 times.'
+    factCheck: 'In the 15 seasons CSK contested between 2008 and 2024, they qualified for the playoffs 12 times and reached the final 10 times.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['2008']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2012']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['2013']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['2015']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['and 2019']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -196,7 +232,17 @@ export const iconicQuestions = [
     a: ['murali vijay and michael hussey', 'michael hussey', 'murali vijay'],
     fact: 'Murali Vijay and Michael Hussey.',
     why: 'Vijay and Hussey\'s 159-run stand stood as the highest partnership for any wicket in an IPL final for over a decade, delivering the first successful title defence in IPL history.',
-    factCheck: 'Michael Hussey later won the Orange Cap in 2013 for CSK with 733 runs, tying Chris Gayle\'s single-season record at the time.'
+    factCheck: 'Michael Hussey later won the Orange Cap in 2013 for CSK with 733 runs, tying Chris Gayle\'s single-season record at the time.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['murali vijay']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['michael hussey']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -204,7 +250,21 @@ export const iconicQuestions = [
     a: ['lakshmipathy balaji, amit mishra, and makhaya ntini', 'amit mishra', 'lakshmipathy balaji', 'makhaya ntini'],
     fact: 'Lakshmipathy Balaji, Amit Mishra, and Makhaya Ntini.',
     why: 'Balaji took the first hat-trick in IPL history on May 10, 2008; Amit Mishra took the second on May 15, 2008; and Makhaya Ntini took the third on May 18, 2008 (dismissing Sourav Ganguly, Debabrata Das, and David Hussey).',
-    factCheck: 'Chennai Super Kings became the first franchise in IPL history to have two different bowlers (Balaji and Ntini) claim hat-tricks in the same edition. PART 5: SEASON-BY-SEASON CHRONICLE (2008–2024): CAMPAIGNS, TURNING POINTS, AND OFFICIAL AWARDS (Q81–Q100)'
+    factCheck: 'Chennai Super Kings became the first franchise in IPL history to have two different bowlers (Balaji and Ntini) claim hat-tricks in the same edition. PART 5: SEASON-BY-SEASON CHRONICLE (2008–2024): CAMPAIGNS, TURNING POINTS, AND OFFICIAL AWARDS (Q81–Q100)',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['lakshmipathy balaji']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['amit mishra']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and makhaya ntini']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -248,7 +308,17 @@ export const iconicQuestions = [
     a: ['lasith malinga (bowler) and shane watson (batsman — 80 off 59 balls)', 'shane watson', 'lasith malinga'],
     fact: 'Lasith Malinga (bowler) and Shane Watson (batsman — 80 off 59 balls).',
     why: 'Despite leaking 42 runs in his first three overs, Malinga conceded just 7 runs in the 20th over (during which Watson was run out off the fourth ball) before trapping Shardul Thakur LBW on the final ball.',
-    factCheck: 'This victory made Mumbai Indians the first franchise to win four IPL titles (2013, 2015, 2017, 2019).'
+    factCheck: 'This victory made Mumbai Indians the first franchise to win four IPL titles (2013, 2015, 2017, 2019).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['lasith malinga']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['shane watson']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -264,7 +334,17 @@ export const iconicQuestions = [
     a: ['wriddhiman saha (kings xi punjab centurion) and manish pandey (kkr player of the match)', 'manish pandey', 'wriddhiman saha', 'kkr', 'kings xi punjab', 'centurion', 'kings', 'punjab'],
     fact: 'Wriddhiman Saha (Kings XI Punjab centurion) and Manish Pandey (KKR Player of the Match).',
     why: 'Saha\'s 115* was the maiden century in an IPL final (followed only by Shane Watson\'s 117* in 2018), while Manish Pandey\'s 94 anchored KKR\'s chase of 200.',
-    factCheck: 'Piyush Chawla struck the championship-winning boundary off delivery 19.3 with 5 runs needed off 4 balls, sealing victory with three deliveries to spare.'
+    factCheck: 'Piyush Chawla struck the championship-winning boundary off delivery 19.3 with 5 runs needed off 4 balls, sealing victory with three deliveries to spare.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['wriddhiman saha']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['manish pandey']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -272,7 +352,17 @@ export const iconicQuestions = [
     a: ['chris gayle and mayank agarwal', 'chris gayle', 'mayank agarwal'],
     fact: 'Chris Gayle and Mayank Agarwal.',
     why: 'After Mayank Agarwal leaped over the midwicket rope to save four runs off Kieron Pollard, Punjab sent Chris Gayle (who hit Boult\'s first ball for six) and Mayank Agarwal (who hit consecutive boundaries off balls three and four) to win the first Double Super Over in IPL history.',
-    factCheck: 'Earlier that very same afternoon (October 18, 2020), KKR defeated SRH in a Super Over in Abu Dhabi, giving fans three Super Overs on a single Sunday.'
+    factCheck: 'Earlier that very same afternoon (October 18, 2020), KKR defeated SRH in a Super Over in Abu Dhabi, giving fans three Super Overs on a single Sunday.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['chris gayle']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['mayank agarwal']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -320,7 +410,17 @@ export const iconicQuestions = [
     a: ['ravichandran ashwin — csk became the first franchise in ipl history to successfully defend their championship title, and the first team to win an ipl final on their home ground', 'ravichandran ashwin', 'csk'],
     fact: 'Ravichandran Ashwin — CSK became the first franchise in IPL history to successfully defend their championship title, and the first team to win an IPL final on their home ground.',
     why: 'Ashwin had Gayle caught behind by Dhoni off the fourth delivery of the chase, extinguishing Bangalore\'s challenge.',
-    factCheck: 'Murali Vijay\'s 95 off 52 balls won Player of the Match, falling just five runs short of the first IPL final century.'
+    factCheck: 'Murali Vijay\'s 95 off 52 balls won Player of the Match, falling just five runs short of the first IPL final century.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ravichandran ashwin — csk became the first franchise in ipl history to successfully defend their championship title', 'ravichandran ashwin', 'csk']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and the first team to win an ipl final on their home ground']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -336,7 +436,17 @@ export const iconicQuestions = [
     a: ['549 runs and 38 sixes (22 by srh, 16 by rcb)', 'rcb', 'srh'],
     fact: '549 runs and 38 sixes (22 by SRH, 16 by RCB).',
     why: 'SRH\'s 287/3 broke their own 277/3 record set weeks earlier against Mumbai Indians, while the combined 549 runs established a world T20 match record.',
-    factCheck: 'All four frontline RCB fast bowlers (Lockie Ferguson, Reece Topley, Yash Dayal, and Vijaykumar Vyshak) conceded over 50 runs apiece in their four-over spells.'
+    factCheck: 'All four frontline RCB fast bowlers (Lockie Ferguson, Reece Topley, Yash Dayal, and Vijaykumar Vyshak) conceded over 50 runs apiece in their four-over spells.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['549 runs']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['38 sixes']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -392,7 +502,21 @@ export const iconicQuestions = [
     a: ['2009: lost to deccan chargers by 6 runs (kohli scored 7)', 'chennai super kings', 'sunrisers hyderabad', 'deccan chargers', 'lost', 'kohli'],
     fact: '2009: Lost to Deccan Chargers by 6 runs (Kohli scored 7).',
     why: 'Kohli played in all three RCB finals during that span, falling agonizingly short in 2009 and 2016.',
-    factCheck: 'In 2016, Kohli and Chris Gayle put on a 114-run opening stand in 10.2 overs before RCB\'s middle order faltered chasing 209.'
+    factCheck: 'In 2016, Kohli and Chris Gayle put on a 114-run opening stand in 10.2 overs before RCB\'s middle order faltered chasing 209.',
+    parts: [
+      {
+        label: '2009',
+        answers: ['lost to deccan chargers by 6 runs (kohli scored 7)', 'deccan chargers']
+      },
+      {
+        label: '2011',
+        answers: ['lost to chennai super kings by 58 runs (kohli scored 35)', 'chennai super kings']
+      },
+      {
+        label: '2016',
+        answers: ['lost to sunrisers hyderabad by 8 runs (kohli scored 54, as captain)', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -408,7 +532,17 @@ export const iconicQuestions = [
     a: ['wriddhiman saha (115* off 55 balls for kxip in 2014) and shane watson (117* off 57 balls for csk in 2018)', 'shane watson', 'wriddhiman saha', 'csk', 'kxip'],
     fact: 'Wriddhiman Saha (115* off 55 balls for KXIP in 2014) and Shane Watson (117* off 57 balls for CSK in 2018).',
     why: 'Saha\'s 115* was eclipsed by KKR\'s chase of 200, whereas Watson\'s 117* powered CSK to an 8-wicket victory over Sunrisers Hyderabad.',
-    factCheck: 'Murali Vijay (95 in 2011), Manish Pandey (94 in 2014), and Sai Sudharsan (96 in 2023) are the next highest individual scores in IPL finals.'
+    factCheck: 'Murali Vijay (95 in 2011), Manish Pandey (94 in 2014), and Sai Sudharsan (96 in 2023) are the next highest individual scores in IPL finals.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['wriddhiman saha']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['shane watson']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -416,7 +550,21 @@ export const iconicQuestions = [
     a: ['shane watson, rohit sharma, and sunil narine', 'rohit sharma', 'shane watson', 'sunil narine'],
     fact: 'Shane Watson, Rohit Sharma, and Sunil Narine.',
     why: 'Rohit Sharma: Hat-trick for Deccan Chargers vs MI (2009); centuries for MI in 2012 and 2024. Shane Watson: Hat-trick for RR vs SRH (2014); four IPL centuries (two for RR, two for CSK). Sunil Narine: Hat-trick for KKR vs KXIP (2013); century for KKR vs RR (2024).',
-    factCheck: 'Rohit Sharma\'s 2009 hat-trick was taken against Mumbai Indians—the very franchise he later captained to five titles.'
+    factCheck: 'Rohit Sharma\'s 2009 hat-trick was taken against Mumbai Indians—the very franchise he later captained to five titles.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['shane watson']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and sunil narine', 'sunil narine']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -432,7 +580,17 @@ export const iconicQuestions = [
     a: ['he repeatedly pointed with his right index finger to the surgical stitches and bandage on his left hand'],
     fact: 'He repeatedly pointed with his right index finger to the surgical stitches and bandage on his left hand.',
     why: 'Batting through severe pain with a heavily strapped left hand, Kohli\'s 113 powered RCB to 211/3 in 15 overs and an 82-run DLS victory.',
-    factCheck: 'This was Kohli\'s fourth century of the 2016 season, part of his all-time record 973-run campaign.'
+    factCheck: 'This was Kohli\'s fourth century of the 2016 season, part of his all-time record 973-run campaign.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['he repeatedly pointed with his right index finger to the surgical stitches']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['bandage on his left hand']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -547,6 +705,10 @@ export const iconicQuestions = [
         answers: ['gujarat titans']
       },
       {
+        label: 'Total score & balls faced',
+        answers: ['101 off 38 balls']
+      },
+      {
         label: 'Sixes hit',
         answers: ['11']
       }
@@ -560,6 +722,10 @@ export const iconicQuestions = [
     why: 'After both sides finished on 188/5 and 188/4 respectively, Mitchell Starc bowled the Super Over for Delhi, restricting Rajasthan to 11/2 in 0.5 overs before KL Rahul and Tristan Stubbs chased 13/0 in four balls.',
     factCheck: 'Starc had also delivered a pinpoint final over in regulation time to force the tie when Rajasthan needed nine off six balls.',
     parts: [
+      {
+        label: 'Date',
+        answers: ['16 april 2025']
+      },
       {
         label: 'Venue',
         answers: ['arun jaitley cricket stadium, delhi', 'arun jaitley']
@@ -614,7 +780,21 @@ export const iconicQuestions = [
     a: ['rajat patidar', 'venkatesh iyer', '62 runs', 'jacob duffy'],
     fact: 'Rajat Patidar won the toss; Venkatesh Iyer scored 32 as Impact Player; Jacob Duffy was the listed substitute.',
     why: 'Rajat Patidar elected to bowl, and Venkatesh Iyer came in for Jacob Duffy to add 62 in 4.3 overs with Virat Kohli (four fours, two sixes) before falling to Mohammed Siraj.',
-    factCheck: 'Jacob Duffy had won Player of the Match on his IPL debut in the 2026 curtain-raiser against SRH, completing a rare opener-to-final arc.'
+    factCheck: 'Jacob Duffy had won Player of the Match on his IPL debut in the 2026 curtain-raiser against SRH, completing a rare opener-to-final arc.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rajat patidar won the toss']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['venkatesh iyer scored 32 as impact player']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['jacob duffy was the listed substitute']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -622,7 +802,21 @@ export const iconicQuestions = [
     a: ['k n ananthapadmanabhan', 'nitin menon', 'javagal srinath', 'all five officials indian'],
     fact: 'K.',
     why: 'Joined by third umpire Jayaraman Madanagopal and reserve umpire Virender Sharma, the five-man Indian officiating crew made history at Narendra Modi Stadium on 31 May 2026.',
-    factCheck: 'Prior IPL finals had always included at least one overseas umpire or match referee on the ICC Elite Panel.'
+    factCheck: 'Prior IPL finals had always included at least one overseas umpire or match referee on the ICC Elite Panel.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['k. n. ananthapadmanabhan']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['nitin menon']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['with javagal srinath as match referee']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -646,7 +840,17 @@ export const iconicQuestions = [
     a: ['rajasthan royals', 'sunrisers hyderabad', 'won by 47 runs', 'vaibhav sooryavanshi'],
     fact: 'Rajasthan Royals defeated Sunrisers Hyderabad by 47 runs; Vaibhav Sooryavanshi broke Chris Gayle\'s record.',
     why: 'On 27 May 2026 at Mullanpur, Vaibhav Sooryavanshi\'s 97 off 29 balls propelled RR to 243/8 before Jofra Archer\'s 3/58 bowled out SRH for 196 in 19.2 overs. Sooryavanshi finished the 2026 season with 72 sixes, obliterating Gayle\'s 14-year mark of 59.',
-    factCheck: 'Despite finishing third on 18 points to RR\'s 16, SRH exited in the Eliminator.'
+    factCheck: 'Despite finishing third on 18 points to RR\'s 16, SRH exited in the Eliminator.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rajasthan royals defeated sunrisers hyderabad by 47 runs', 'sunrisers hyderabad', 'rajasthan royals']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['vaibhav sooryavanshi broke chris gayle\'s record', 'chris gayle']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -654,7 +858,21 @@ export const iconicQuestions = [
     a: ['gujarat titans', 'rajasthan royals', 'won by 7 wickets', 'shubman gill 104', '23 innings'],
     fact: 'Gujarat Titans defeated Rajasthan Royals by 7 wickets; Shubman Gill scored 104, and Vaibhav Sooryavanshi reached 1,000 IPL runs in 23 innings.',
     why: 'On 29 May 2026, Sooryavanshi\'s 96 lifted RR to 214/6, surpassing teammate Yashasvi Jaiswal\'s Indian record for fastest to 1,000 IPL runs by innings (23). Shubman Gill\'s 104 off 53 balls then guided GT to 219/3 in 18.4 overs.',
-    factCheck: 'Earlier in April 2026, Sooryavanshi had also become the fastest player in overall T20 history to 1,000 runs by balls faced (473 deliveries).'
+    factCheck: 'Earlier in April 2026, Sooryavanshi had also become the fastest player in overall T20 history to 1,000 runs by balls faced (473 deliveries).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['gujarat titans defeated rajasthan royals by 7 wickets; shubman gill scored 104', 'shubman gill', 'rajasthan royals', 'gujarat titans']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and vaibhav sooryavanshi reached 1']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['000 ipl runs in 23 innings']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -662,7 +880,17 @@ export const iconicQuestions = [
     a: ['sunrisers hyderabad rajasthan royals vaibhav sooryavanshi ishan kishan'],
     fact: 'Sunrisers Hyderabad defeated Rajasthan Royals by 5 wickets; Vaibhav Sooryavanshi scored 103, and Ishan Kishan made 74 (Player of the Match).',
     why: 'Deputising as SRH captain during Pat Cummins\' early-season absence, Ishan Kishan hammered 74 off 31 balls to eclipse Sooryavanshi\'s 37-ball hundred and seal a five-wicket chase with nine balls to spare.',
-    factCheck: 'Unlike his unbeaten 97 in the Eliminator and 96 in Qualifier 2, Sooryavanshi\'s 103 against SRH ended in defeat—one of the highest individual scores in a losing IPL chase-defence.'
+    factCheck: 'Unlike his unbeaten 97 in the Eliminator and 96 in Qualifier 2, Sooryavanshi\'s 103 against SRH ended in defeat—one of the highest individual scores in a losing IPL chase-defence.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sunrisers hyderabad defeated rajasthan royals by 5 wickets; vaibhav sooryavanshi scored 103', 'sunrisers hyderabad', 'rajasthan royals']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and ishan kishan made 74']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -678,7 +906,21 @@ export const iconicQuestions = [
     a: ['tilak varma ashwani kumar gujarat titans'],
     fact: 'Tilak Varma (101*), Ashwani Kumar (4/24), and Gujarat Titans (who lost to Mumbai Indians by 99 runs).',
     why: 'At Narendra Modi Stadium, Tilak Varma\'s maiden IPL hundred and Ashwani Kumar\'s 4/24 handed Mumbai Indians a crushing 99-run victory over Gujarat Titans.',
-    factCheck: 'During the same innings, Hardik Pandya became the seventh batter to pass 2,000 IPL runs for Mumbai Indians.'
+    factCheck: 'During the same innings, Hardik Pandya became the seventh batter to pass 2,000 IPL runs for Mumbai Indians.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['tilak varma']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ashwani kumar']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and gujarat titans', 'gujarat titans']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -686,7 +928,17 @@ export const iconicQuestions = [
     a: ['jacob duffy royal challengers bengaluru sunrisers hyderabad'],
     fact: 'Jacob Duffy (3/22); Royal Challengers Bengaluru defeated Sunrisers Hyderabad by 6 wickets.',
     why: 'At M. Chinnaswamy Stadium, Ishan Kishan\'s 80 lifted SRH to 201/9 before Jacob Duffy\'s 3/22 on debut and Virat Kohli\'s 69* off 38 balls steered RCB to a six-wicket win.',
-    factCheck: 'Jacob Duffy went on to feature in the 2026 final as RCB\'s listed substitute who made way for Impact Player Venkatesh Iyer.'
+    factCheck: 'Jacob Duffy went on to feature in the 2026 final as RCB\'s listed substitute who made way for Impact Player Venkatesh Iyer.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['jacob duffy']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['royal challengers bengaluru defeated sunrisers hyderabad by 6 wickets', 'royal challengers bengaluru', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -710,7 +962,17 @@ export const iconicQuestions = [
     a: ['rajat patidar', 'four others'],
     fact: 'Rajat Patidar; four captains had reached consecutive IPL finals before him (MS Dhoni, Rohit Sharma, Gautam Gambhir, and Hardik Pandya).',
     why: 'Appointed RCB skipper ahead of 2025, Rajat Patidar led the side to titles in both 2025 and 2026—punctuated by his unbeaten 93 off 33 balls in the 2026 Qualifier 1—becoming the fifth skipper overall to appear in consecutive finals.',
-    factCheck: 'Before Patidar\'s appointment, RCB had lost all three of their previous finals (2009 under Anil Kumble, 2011 under Daniel Vettori, and 2016 under Virat Kohli).'
+    factCheck: 'Before Patidar\'s appointment, RCB had lost all three of their previous finals (2009 under Anil Kumble, 2011 under Daniel Vettori, and 2016 under Virat Kohli).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rajat patidar']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['four captains had reached consecutive ipl finals before him']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -718,7 +980,17 @@ export const iconicQuestions = [
     a: ['93-scorer: finn allen (kkr) first overseas player to 200 ipl matches: sunil narine (kkr) batter reaching 1,000 ipl runs: cameron green (kkr)', 'sunil narine', 'cameron green', 'kkr', 'finn allen', 'first', 'batter'],
     fact: '93-scorer: Finn Allen (KKR) First overseas player to 200 IPL matches: Sunil Narine (KKR) Batter reaching 1,000 IPL runs: Cameron Green (KKR).',
     why: 'Finn Allen\'s 93 off 35 balls set up KKR\'s 247/2, Sunil Narine celebrated his 200th IPL outing with 2/29 and Player of the Match honours, and Cameron Green passed 1,000 IPL runs during the contest.',
-    factCheck: 'The match also marked Kolkata Knight Riders becoming the second franchise (after Mumbai Indians at Wankhede) to play 100 IPL fixtures at a single home stadium.'
+    factCheck: 'The match also marked Kolkata Knight Riders becoming the second franchise (after Mumbai Indians at Wankhede) to play 100 IPL fixtures at a single home stadium.',
+    parts: [
+      {
+        label: '93-scorer',
+        answers: ['finn allen (kkr)', 'kkr']
+      },
+      {
+        label: 'First overseas player to 200 IPL matches',
+        answers: ['sunil narine (kkr)', 'sunil narine', 'kkr']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -742,7 +1014,17 @@ export const iconicQuestions = [
     a: ['shubman gill sai sudharsan'],
     fact: 'Shubman Gill and Sai Sudharsan.',
     why: 'Combining across multiple seasons at the top of Gujarat Titans\' order—including finishing second (732 runs) and third (722 runs) on the 2026 Orange Cap chart—Shubman Gill and Sai Sudharsan set the all-time men\'s T20 record of 11 hundred-run stands.',
-    factCheck: 'They surpassed the previous T20 benchmark of 10 century partnerships held by Virat Kohli and AB de Villiers.'
+    factCheck: 'They surpassed the previous T20 benchmark of 10 century partnerships held by Virat Kohli and AB de Villiers.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['shubman gill']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['sai sudharsan']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -750,7 +1032,21 @@ export const iconicQuestions = [
     a: ['player: krunal pandya 2017 final margin: 1 run (mi 129/8 beat rps 128/6) 2025 final margin: 6 runs (rcb 190/9 beat pbks 184/7)', 'mi', 'rcb', 'pbks', 'krunal pandya'],
     fact: 'Player: Krunal Pandya 2017 final margin: 1 run (MI 129/8 beat RPS 128/6) 2025 final margin: 6 runs (RCB 190/9 beat PBKS 184/7).',
     why: 'Krunal Pandya\'s 47 rescued Mumbai from 79/7 in the 2017 final in Hyderabad, while his 2/17 throttled Punjab Kings\' chase in Ahmedabad eight years later.',
-    factCheck: 'No other player has won multiple IPL final Player of the Match awards across the league\'s first nineteen editions.'
+    factCheck: 'No other player has won multiple IPL final Player of the Match awards across the league\'s first nineteen editions.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['krunal pandya']
+      },
+      {
+        label: '2017 final margin',
+        answers: ['mi']
+      },
+      {
+        label: '2025 final margin',
+        answers: ['rcb', 'pbks']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -777,6 +1073,10 @@ export const iconicQuestions = [
         answers: ['punjab kings (184/7)', 'punjab kings']
       },
       {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      },
+      {
         label: 'Player of the Match',
         answers: ['krunal pandya (2/17 in 4 overs)']
       }
@@ -799,6 +1099,10 @@ export const iconicQuestions = [
         answers: ['gujarat titans (155/8 in 20 overs)', 'gujarat titans']
       },
       {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      },
+      {
         label: 'Player of the Match',
         answers: ['virat kohli (75* off 42 balls)', 'virat kohli']
       }
@@ -810,7 +1114,17 @@ export const iconicQuestions = [
     a: ['kl rahul prabhsimran singh'],
     fact: 'KL Rahul (152*) and Prabhsimran Singh (76 off 26 balls).',
     why: 'Despite ending on the losing side, KL Rahul was named Player of the Match for his historic 152*, while Punjab Kings broke their own all-time IPL chase record of 262 (set against KKR in 2024).',
-    factCheck: 'Bought by Delhi Capitals for ₹14 crore at the Jeddah mega auction, Rahul\'s 152* stands as the third-highest individual score in IPL history overall behind Chris Gayle (175*) and Brendon McCullum (158*).'
+    factCheck: 'Bought by Delhi Capitals for ₹14 crore at the Jeddah mega auction, Rahul\'s 152* stands as the third-highest individual score in IPL history overall behind Chris Gayle (175*) and Brendon McCullum (158*).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kl rahul']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['prabhsimran singh']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -826,7 +1140,21 @@ export const iconicQuestions = [
     a: ['krunal pandya hardik pandya'],
     fact: 'Krunal Pandya (2017 and 2025) and Hardik Pandya (2022).',
     why: '(Note: Corrected 2023 to 2022 for Hardik Pandya—Hardik won POTM in the 2022 final for GT against RR). Together, Krunal and Hardik Pandya have won three of the nine IPL final Player of the Match awards handed out between 2017 and 2025.',
-    factCheck: 'Krunal Pandya remains the only individual player to win Player of the Match in two separate IPL finals (2017 and 2025).'
+    factCheck: 'Krunal Pandya remains the only individual player to win Player of the Match in two separate IPL finals (2017 and 2025).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['krunal pandya (2017']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2025)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['hardik pandya']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -842,7 +1170,17 @@ export const iconicQuestions = [
     a: ['mullanpur and ahmedabad', 'new chandigarh and ahmedabad'],
     fact: 'Mullanpur (New Chandigarh) and Ahmedabad.',
     why: 'Mullanpur hosted Qualifier 1 (29 May) and the Eliminator (30 May), while Ahmedabad staged Qualifier 2 (1 June) and the final (3 June).',
-    factCheck: 'The four league-stage venues used during the May restart were Bengaluru, Delhi, Jaipur, and Lucknow.'
+    factCheck: 'The four league-stage venues used during the May restart were Bengaluru, Delhi, Jaipur, and Lucknow.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['mullanpur']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ahmedabad']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -850,7 +1188,21 @@ export const iconicQuestions = [
     a: ['state assembly elections', 'assam tamil nadu west bengal elections'],
     fact: 'Because polling dates for state assembly elections in Assam, Tamil Nadu, and West Bengal were only finalised on 15 March 2026.',
     why: 'To avoid security and logistical clashes with state polling days in Guwahati, Chennai, and Kolkata, the BCCI initially released only the first 20 matches on 11 March before publishing the remaining 50 league games on 26 March.',
-    factCheck: 'A separate municipal election in Gujarat also forced a late venue swap in April 2026, shifting a CSK–GT clash from Ahmedabad to Chepauk.'
+    factCheck: 'A separate municipal election in Gujarat also forced a late venue swap in April 2026, shifting a CSK–GT clash from Ahmedabad to Chepauk.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['because polling dates for state assembly elections in assam']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['tamil nadu']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and west bengal were only finalised on 15 march 2026']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -882,7 +1234,17 @@ export const iconicQuestions = [
     a: ['jayaraman madanagopal and virender sharma'],
     fact: 'Jayaraman Madanagopal (third umpire) and Virender Sharma (fourth/reserve umpire).',
     why: 'Across the first 18 IPL finals (2008–2025), at least one overseas ICC Elite Panel umpire or referee had always officiated, making the 2026 final a landmark for Indian match officials.',
-    factCheck: 'Nitin Menon had also officiated in multiple prior IPL finals, while Javagal Srinath has served as an ICC Elite Panel match referee since 2006.'
+    factCheck: 'Nitin Menon had also officiated in multiple prior IPL finals, while Javagal Srinath has served as an ICC Elite Panel match referee since 2006.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['jayaraman madanagopal']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['virender sharma']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -906,7 +1268,17 @@ export const iconicQuestions = [
     a: ['kl rahul and tristan stubbs'],
     fact: 'KL Rahul and Tristan Stubbs.',
     why: 'KL Rahul took two, four, and single off the first three balls before Tristan Stubbs launched a six off the fourth delivery to seal Delhi\'s Super Over victory.',
-    factCheck: 'Mitchell Starc won Player of the Match for both his pinpoint 20th over in regulation time and his two-wicket Super Over.'
+    factCheck: 'Mitchell Starc won Player of the Match for both his pinpoint 20th over in regulation time and his two-wicket Super Over.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kl rahul']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['tristan stubbs']
+      }
+    ]
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -938,6 +1310,7098 @@ export const iconicQuestions = [
     a: ['punjab kings and gujarat titans'],
     fact: 'Punjab Kings (0 prior titles in 2025) and Gujarat Titans (1 prior title—2022—in 2026).',
     why: 'Punjab Kings were appearing in their second IPL final (after 2014) still chasing a maiden crown, whereas Gujarat Titans were appearing in their third final in five years (after winning in 2022 and finishing runners-up in 2023).',
-    factCheck: 'Notably, Gujarat Titans had won their lone title at Narendra Modi Stadium in 2022, the very ground where RCB defeated them in 2026.'
+    factCheck: 'Notably, Gujarat Titans had won their lone title at Narendra Modi Stadium in 2022, the very ground where RCB defeated them in 2026.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['punjab kings']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['gujarat titans']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'On the opening match of IPL history at Bangalore, a New Zealand opener produced the then-highest individual Twenty20 score and his side won by a huge margin; the first run in tournament history was a leg-bye. Name striker, score, franchise, opponent, margin, venue.',
+    a: ['striker: brendon mccullum score: 158 not out (off 73 balls) franchise: kolkata knight riders opponent: royal challengers bangalore winning margin: 140 runs venue: m', 'brendon mccullum', 'royal challengers bangalore', 'kolkata knight riders', 'chinnaswamy', 'striker', 'brendon', 'kolkata knight riders opponent', 'royal challengers bangalore winning', 'venue'],
+    fact: 'Striker: Brendon McCullum Score: 158 not out (off 73 balls) Franchise: Kolkata Knight Riders Opponent: Royal Challengers Bangalore Winning margin: 140 runs Venue: M.',
+    why: 'KKR 222/3 vs RCB 82; McCullum 158* off 73, 13 sixes; KKR won by 140.',
+    factCheck: 'Verified. First ball leg-bye off Praveen Kumar; Zaheer Khan then conceded first four and first six.',
+    parts: [
+      {
+        label: 'Striker',
+        answers: ['brendon mccullum']
+      },
+      {
+        label: 'Score',
+        answers: ['158 not out (off 73 balls)']
+      },
+      {
+        label: 'Franchise',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Opponent',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['140 runs']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A West Indian opener produced the highest individual score in Twenty20 cricket, reached a hundred off the fewest balls in T20, and hit the most sixes in an innings, in a 130-run win. Name player, score, balls, sixes, fours, franchise, opponent, venue.',
+    a: ['player: chris gayle score: 175 not out balls faced: 66 sixes: 17 fours: 13 franchise: royal challengers bangalore opponent: pune warriors venue: m', 'chris gayle', 'royal challengers bangalore', 'chinnaswamy', 'chris gayle score', 'sixes', 'fours', 'royal challengers bangalore opponent', 'pune warriors venue', 'chinnaswamy stadium'],
+    fact: 'Player: Chris Gayle Score: 175 not out Balls faced: 66 Sixes: 17 Fours: 13 Franchise: Royal Challengers Bangalore Opponent: Pune Warriors Venue: M.',
+    why: 'Gayle 175* off 66, 13x4 17x6; 100 off 30; RCB 263/5 vs PWI 133/9; won 130; highest T20 score; highest team total 263.',
+    factCheck: 'Verified web. Pune Warriors, not PBKS; previous T20 highest 158*; previous T20 fastest ton 34 balls.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['chris gayle']
+      },
+      {
+        label: 'Score',
+        answers: ['175 not out']
+      },
+      {
+        label: 'Balls faced',
+        answers: ['66']
+      },
+      {
+        label: 'Sixes',
+        answers: ['17']
+      },
+      {
+        label: 'Fours',
+        answers: ['13']
+      },
+      {
+        label: 'Franchise',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Opponent',
+        answers: ['pune warriors']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2011 title decider at Chennai featured the defending champions batting first to a big total and winning by more than 50 runs, with an opening-partnership hundred. Name winner, runner-up, margin, player of match, top scorer, venue.',
+    a: ['winner: chennai super kings runner-up: royal challengers bangalore winning margin: 58 runs player of match: murali vijay top scorer: murali vijay (95 off 52) venue: m', 'murali vijay', 'chennai super kings', 'royal challengers bangalore', 'chidambaram', 'chennai super kings runner', 'royal challengers bangalore winning', 'murali vijay top', 'venue', 'chidambaram stadium'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Royal Challengers Bangalore Winning margin: 58 runs Player of match: Murali Vijay Top scorer: Murali Vijay (95 off 52) Venue: M.',
+    why: 'CSK 205/5 vs RCB 147/8; Vijay 95(52), Hussey 63; CSK won 58; Dhoni 22; Ashwin 3/16.',
+    factCheck: 'Verified web. NOT Dhoni 91*; CSK batted first; second consecutive CSK title; Player of Series Chris Gayle.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      },
+      {
+        label: 'Player of match',
+        answers: ['murali vijay']
+      },
+      {
+        label: 'Top scorer',
+        answers: ['murali vijay (95 off 52)', 'murali vijay']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2012 title decider at Chennai ended in a five-wicket win with two balls spare; an opener top-scored 89 and an all-rounder added 69, while the losing captain was bowled in the first over. Name winner, runner-up, margin, player of match, top scorer, venue.',
+    a: ['winner: kolkata knight riders runner-up: chennai super kings winning margin: 5 wickets (2 balls spare) player of match: manvinder bisla top scorer: manvinder bisla (89 off 48) venue: m', 'chennai super kings', 'kolkata knight riders', 'chidambaram', 'kolkata knight riders runner', 'chennai super kings winning', 'manvinder bisla top', 'manvinder bisla', 'venue', 'chidambaram stadium'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Chennai Super Kings Winning margin: 5 wickets (2 balls spare) Player of match: Manvinder Bisla Top scorer: Manvinder Bisla (89 off 48) Venue: M.',
+    why: 'CSK 190/3 vs KKR 192/5; Bisla 89(48) 8x4 5x6, Kallis 69(49); KKR won 5 wkts; Gambhir 2; Hilfenhaus 2/25.',
+    factCheck: 'Verified web. NOT Gambhir 75*; CSK batted first; KKR maiden title; Player of Series Sunil Narine.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets (2 balls spare)']
+      },
+      {
+        label: 'Player of match',
+        answers: ['manvinder bisla']
+      },
+      {
+        label: 'Top scorer',
+        answers: ['manvinder bisla (89 off 48)']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2013 title decider at Kolkata was a 23-run win for Mumbai, who batted first to a low total that Chennai could not chase. Name winner, runner-up, margin, venue.',
+    a: ['winner: mumbai indians runner-up: chennai super kings winning margin: 23 runs venue: eden gardens, kolkata', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings winning', 'venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Winning margin: 23 runs Venue: Eden Gardens, Kolkata.',
+    why: 'MI 148/9 vs CSK 125/9; MI batted first; MI won 23; Player of Series Shane Watson.',
+    factCheck: 'Verified. NOT a chase.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2014 title decider at Bangalore was a three-wicket chase; Kolkata chased 200 inside twenty overs... Name winner, runner-up, margin, venue.',
+    a: ['winner: kolkata knight riders runner-up: kings xi punjab winning margin: 3 wickets venue: m', 'kolkata knight riders', 'kings xi punjab', 'chinnaswamy', 'kolkata knight riders runner', 'kings', 'punjab winning', 'venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Kings XI Punjab Winning margin: 3 wickets Venue: M.',
+    why: 'KKR 200/7 in 19.3 vs PBKS 199/4; KKR won 3 wkts, 1 ball spare; Player of Series Glenn Maxwell.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'At Kolkata in 2015, Mumbai batted first to 202 and won by 41; an Indian captain made a 26-ball fifty... Name winner, runner-up, margin, player of match, venue.',
+    a: ['winner: mumbai indians runner-up: chennai super kings winning margin: 41 runs player of match: rohit sharma venue: eden gardens, kolkata', 'rohit sharma', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings winning', 'rohit sharma venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Winning margin: 41 runs Player of match: Rohit Sharma Venue: Eden Gardens, Kolkata.',
+    why: 'MI 202/5 vs CSK 161/8; Rohit 50(26); Lendl Simmons 68(45); MI won 41; Player of Series Andre Russell. NOT Rohit 177*.',
+    factCheck: 'Verified web. Rohit\'s highest IPL is 109* (2012).',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      },
+      {
+        label: 'Player of match',
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2016 final at Bangalore was an eight-run win for a first-title franchise over RCB... Name winner, runner-up, margin, venue.',
+    a: ['winner: sunrisers hyderabad runner-up: royal challengers bangalore winning margin: 8 runs venue: m', 'royal challengers bangalore', 'sunrisers hyderabad', 'chinnaswamy', 'sunrisers hyderabad runner', 'royal challengers bangalore winning', 'venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Sunrisers Hyderabad Runner-up: Royal Challengers Bangalore Winning margin: 8 runs Venue: M.',
+    why: 'SRH 208/7 vs RCB 200/7; SRH won 8; Player of Series Virat Kohli; SRH first title.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'A 2017 title decider at Hyderabad ended by a single run; Mumbai restricted a Pune side, an Indian all-rounder top-scored 47 and a seamer took three... Name winner, runner-up, margin, venue.',
+    a: ['winner: mumbai indians runner-up: rising pune supergiant winning margin: 1 run venue: rajiv gandhi international cricket stadium, hyderabad', 'mumbai indians', 'rising pune supergiant', 'rajiv gandhi', 'mumbai indians runner', 'rising pune supergiant winning', 'venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Runner-up: Rising Pune Supergiant Winning margin: 1 run Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'MI 129/8 vs RPS 128/6; Krunal Pandya 47 MoM; Mitchell Johnson 3/26; MI won 1 run. NOT a RPS win.',
+    factCheck: 'Verified web. MI third title; Player of Series Ben Stokes.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2018 final at Mumbai was an eight-wicket chase; a Chennai finisher completed the knock with ten balls left after a short cameo... Name winner, runner-up, margin, venue.',
+    a: ['winner: chennai super kings runner-up: sunrisers hyderabad winning margin: 8 wickets venue: wankhede stadium, mumbai', 'chennai super kings', 'sunrisers hyderabad', 'wankhede', 'chennai super kings runner', 'sunrisers hyderabad winning', 'venue', 'wankhede stadium', 'mumbai'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Sunrisers Hyderabad Winning margin: 8 wickets Venue: Wankhede Stadium, Mumbai.',
+    why: 'SRH 178/6 vs CSK 181/2 in 18.3; CSK chased; Rayudu 78; Dhoni 15*; CSK won 8 wkts.',
+    factCheck: 'Verified. CSK chasing, not batting first; Player of Series Sunil Narine.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2019 title decider in Hyderabad was a single-run Mumbai win; a quick took four wickets with a hat-trick... Name winner, runner-up, margin, four-wicket bowler, venue.',
+    a: ['winner: mumbai indians runner-up: chennai super kings winning margin: 1 run four-wicket bowler: jasprit bumrah venue: rajiv gandhi international cricket stadium, hyderabad', 'jasprit bumrah', 'chennai super kings', 'mumbai indians', 'rajiv gandhi', 'mumbai indians runner', 'chennai super kings winning', 'jasprit bumrah venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Winning margin: 1 run Four-wicket bowler: Jasprit Bumrah Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'MI 149/8 vs CSK 148/7; Bumrah 4/14; Dhoni duck; MI won 1 run; Player of match Bumrah.',
+    factCheck: 'Verified. NOT a super over.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      },
+      {
+        label: 'Four-wicket bowler',
+        answers: ['jasprit bumrah']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In Dubai in 2020, Mumbai chased 157 inside twenty overs to win by five wickets; a New Zealand pace bowler took a hat-trick in the last over... Name winner, runner-up, margin, four-wicket bowler, venue.',
+    a: ['winner: mumbai indians runner-up: delhi capitals winning margin: 5 wickets four-wicket bowler: trent boult venue: dubai international cricket stadium, dubai', 'trent boult', 'mumbai indians', 'delhi capitals', 'dubai', 'dubai international', 'mumbai indians runner', 'delhi capitals winning', 'trent boult venue', 'dubai international cricket stadium'],
+    fact: 'Winner: Mumbai Indians Runner-up: Delhi Capitals Winning margin: 5 wickets Four-wicket bowler: Trent Boult Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'DC 156/7 vs MI 157/5 in 18.4; Boult 4/9 with hat-trick; Rohit 78; Player of match Boult; MI back-to-back.',
+    factCheck: 'Verified. NOT a 10-run win.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      },
+      {
+        label: 'Four-wicket bowler',
+        answers: ['trent boult']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In Dubai in 2021, a Chennai side batted first to 192 and won by 27 with three wickets down... Name winner, runner-up, margin, venue.',
+    a: ['winner: chennai super kings runner-up: kolkata knight riders winning margin: 27 runs venue: dubai international cricket stadium, dubai', 'chennai super kings', 'kolkata knight riders', 'dubai', 'dubai international', 'chennai super kings runner', 'kolkata knight riders winning', 'venue', 'dubai international cricket stadium'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Kolkata Knight Riders Winning margin: 27 runs Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'CSK 192/3 vs KKR 165/9; CSK won 27; Player of Series Harshal Patel; CSK fourth title.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['27 runs']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'At Ahmedabad in 2022, a debut-season franchise chased 131 to win by seven wickets; an all-rounder made 81 not out with a two-wicket haul... Name winner, runner-up, margin, player of match, venue.',
+    a: ['winner: gujarat titans runner-up: rajasthan royals winning margin: 7 wickets player of match: hardik pandya venue: narendra modi stadium, ahmedabad', 'hardik pandya', 'rajasthan royals', 'gujarat titans', 'narendra modi stadium', 'gujarat titans runner', 'rajasthan royals winning', 'hardik pandya venue', 'ahmedabad'],
+    fact: 'Winner: Gujarat Titans Runner-up: Rajasthan Royals Winning margin: 7 wickets Player of match: Hardik Pandya Venue: Narendra Modi Stadium, Ahmedabad.',
+    why: 'RR 130/9 vs GT 133/3 in 18.1; Hardik 81* + 2/7; RR batted first; GT first title; Player of Series Jos Buttler.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['7 wickets']
+      },
+      {
+        label: 'Player of match',
+        answers: ['hardik pandya']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2023 title decider at Ahmedabad was completed on a reserve day after rain; a revised target in fifteen overs was chased... Name winner, runner-up, margin, venue, deciding method.',
+    a: ['winner: chennai super kings runner-up: gujarat titans winning margin: 5 wickets venue: narendra modi stadium, ahmedabad deciding method: duckworth-lewis-stern (dls), reserve day', 'chennai super kings', 'gujarat titans', 'narendra modi stadium', 'chennai super kings runner', 'gujarat titans winning', 'venue', 'ahmedabad deciding', 'duckworth', 'lewis'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Gujarat Titans Winning margin: 5 wickets Venue: Narendra Modi Stadium, Ahmedabad Deciding method: Duckworth-Lewis-Stern (DLS), reserve day.',
+    why: 'GT 214/4 vs CSK 171/5 in 15; DLS reduced target; CSK won 5 wkts; CSK fifth title.',
+    factCheck: 'Verified. Original match 28 May 2023 washed out; reserve day 29 May.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Deciding method',
+        answers: ['duckworth-lewis-stern (dls), reserve day']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The 2024 title decider at Chennai was an eight-wicket win after a seven-wicket spin haul; SRH were bowled out for 113... Name winner, runner-up, margin, seven-wicket bowler, figures, venue.',
+    a: ['winner: kolkata knight riders runner-up: sunrisers hyderabad winning margin: 8 wickets seven-wicket bowler: sunil narine figures: 7/26 venue: m', 'sunil narine', 'kolkata knight riders', 'sunrisers hyderabad', 'chidambaram', 'kolkata knight riders runner', 'sunrisers hyderabad winning', 'seven', 'sunil narine figures', 'venue'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Sunrisers Hyderabad Winning margin: 8 wickets Seven-wicket bowler: Sunil Narine Figures: 7/26 Venue: M.',
+    why: 'SRH 113 vs KKR 114/2 in 10.3; Narine 7/26; Andre Russell 25*; KKR won 8 wkts; Player of match Narine.',
+    factCheck: 'Verified. NOT an 8-run win.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      },
+      {
+        label: 'Seven-wicket bowler',
+        answers: ['sunil narine']
+      },
+      {
+        label: 'Figures',
+        answers: ['7/26']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The IPL\'s first hat-trick came six days after its first five-wicket haul, at Chennai; a local fast-medium seamer returned from long spinal injury and finished 5-for-24... name bowler, franchise, opponent, three batters, catcher, figures.',
+    a: ['bowler: lakshmipathy balaji franchise: chennai super kings opponent: kings xi punjab batter 1: irfan pathan batter 2: piyush chawla batter 3: vrv singh catcher: ms dhoni figures: 5/24', 'ms dhoni', 'irfan pathan', 'piyush chawla', 'chennai super kings', 'kings xi punjab', 'lakshmipathy balaji franchise', 'chennai super kings opponent', 'kings', 'punjab batter'],
+    fact: 'Bowler: Lakshmipathy Balaji Franchise: Chennai Super Kings Opponent: Kings XI Punjab Batter 1: Irfan Pathan Batter 2: Piyush Chawla Batter 3: VRV Singh Catcher: MS Dhoni Figures: 5/24.',
+    why: 'CSK vs KXIP MA Chidambaram; Balaji 19.3 c Raina, 19.4 c Kapugedera, 19.5 c Dhoni; 5/24. Repo Q7.',
+    factCheck: 'KXIP chasing 182; first IPL hat-trick 2008.',
+    parts: [
+      {
+        label: 'Bowler',
+        answers: ['lakshmipathy balaji']
+      },
+      {
+        label: 'Franchise',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Opponent',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Batter 1',
+        answers: ['irfan pathan']
+      },
+      {
+        label: 'Batter 2',
+        answers: ['piyush chawla']
+      },
+      {
+        label: 'Batter 3',
+        answers: ['vrv singh']
+      },
+      {
+        label: 'Catcher',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'Figures',
+        answers: ['5/24']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The tournament\'s first five-wicket haul came at Jaipur in May 2008; a left-arm paceman with a \'wrong-foot\' release returned 6-for-14 in four overs against Chennai... name bowler, franchise, captain, figures, 2019 record-breaker.',
+    a: ['bowler: sohail tanvir franchise: rajasthan royals captain: shane warne figures: 6/14 record-breaker in 2019: alzarri joseph (6/12)', 'shane warne', 'sohail tanvir', 'rajasthan royals', 'sohail tanvir franchise', 'rajasthan royals captain', 'shane warne figures', 'alzarri joseph'],
+    fact: 'Bowler: Sohail Tanvir Franchise: Rajasthan Royals Captain: Shane Warne Figures: 6/14 Record-breaker in 2019: Alzarri Joseph (6/12).',
+    why: 'Sawai Mansingh Jaipur; RR captain Warne; 6/14 in 4; 22 wkts 2008 Purple Cap; stood 11 years; repo Q6.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Bowler',
+        answers: ['sohail tanvir']
+      },
+      {
+        label: 'Franchise',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Captain',
+        answers: ['shane warne']
+      },
+      {
+        label: 'Figures',
+        answers: ['6/14']
+      },
+      {
+        label: 'Record-breaker in 2019',
+        answers: ['alzarri joseph (6/12)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The first wicket in IPL history fell in the sixth over; a left-arm pace spearhead induced an edge to slip... name bowler, batter, fielder, later first-bowled batter, bowler of that bowled dismissal.',
+    a: ['bowler: zaheer khan batter dismissed: sourav ganguly fielder: jacques kallis first bowled batter: virat kohli first bowled bowler: ashok dinda', 'virat kohli', 'sourav ganguly', 'zaheer khan', 'zaheer khan batter', 'sourav ganguly fielder', 'jacques kallis first', 'virat kohli first', 'ashok dinda'],
+    fact: 'Bowler: Zaheer Khan Batter dismissed: Sourav Ganguly Fielder: Jacques Kallis First bowled batter: Virat Kohli First bowled bowler: Ashok Dinda.',
+    why: 'Inaugural RCB vs KKR; Ganguly 10(12) edge to Kallis at first slip; then Dinda bowled Kohli (1); repo Q4.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Bowler',
+        answers: ['zaheer khan']
+      },
+      {
+        label: 'Batter dismissed',
+        answers: ['sourav ganguly']
+      },
+      {
+        label: 'Fielder',
+        answers: ['jacques kallis']
+      },
+      {
+        label: 'First bowled batter',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'First bowled bowler',
+        answers: ['ashok dinda']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The first LBW in IPL history was a two-ball duck; a number-four batter trapped in front by an Australian seaming all-rounder... name batter, bowler, umpire, opponent, match.',
+    a: ['batter: ms dhoni bowler: james hopes umpire: daryl harper opponent: kings xi punjab match: ipl 2008 match 2', 'ms dhoni', 'kings xi punjab', 'batter', 'dhoni bowler', 'james hopes umpire', 'daryl harper opponent', 'kings', 'punjab match'],
+    fact: 'Batter: MS Dhoni Bowler: James Hopes Umpire: Daryl Harper Opponent: Kings XI Punjab Match: IPL 2008 match 2.',
+    why: 'CSK vs KXIP Mohali; CSK 240/5; Dhoni 0; Hopes; Daryl Harper; repo Q5.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Batter',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'Bowler',
+        answers: ['james hopes']
+      },
+      {
+        label: 'Umpire',
+        answers: ['daryl harper']
+      },
+      {
+        label: 'Opponent',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Match',
+        answers: ['ipl 2008 match 2']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The first six in IPL history came in the second over; a New Zealand opener produced it, and his first boundary came on the previous ball... name striker, bowler, match.',
+    a: ['striker: brendon mccullum bowler: zaheer khan match: rcb vs kkr inaugural 2008', 'brendon mccullum', 'zaheer khan', 'rcb', 'kkr', 'striker', 'brendon', 'zaheer khan match'],
+    fact: 'Striker: Brendon McCullum Bowler: Zaheer Khan Match: RCB vs KKR inaugural 2008.',
+    why: 'McCullum hit 4 then 6 off Zaheer in over 2; first run a leg-bye off Praveen Kumar; repo Q3.',
+    factCheck: 'First four and first six same over.',
+    parts: [
+      {
+        label: 'Striker',
+        answers: ['brendon mccullum']
+      },
+      {
+        label: 'Bowler',
+        answers: ['zaheer khan']
+      },
+      {
+        label: 'Match',
+        answers: ['rcb vs kkr inaugural 2008', 'rcb', 'kkr']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The fastest century in Twenty20 and professional cricket... name player, balls, season, match, previous T20 fastest, previous IPL fastest.',
+    a: ['player: chris gayle balls: 30 season: 2013 match: rcb vs pune warriors previous t20 fastest: 34 balls (andrew symonds) previous ipl fastest: 37 balls (yusuf pathan)', 'chris gayle', 'yusuf pathan', 'rcb', 'chris gayle balls', 'pune warriors previous', 'andrew symonds', 'previous'],
+    fact: 'Player: Chris Gayle Balls: 30 Season: 2013 Match: RCB vs Pune Warriors Previous T20 fastest: 34 balls (Andrew Symonds) Previous IPL fastest: 37 balls (Yusuf Pathan).',
+    why: 'Gayle 100 off 30 vs PWI; verified web; then 175* off 66.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['chris gayle']
+      },
+      {
+        label: 'Balls',
+        answers: ['30']
+      },
+      {
+        label: 'Season',
+        answers: ['2013']
+      },
+      {
+        label: 'Match',
+        answers: ['rcb vs pune warriors', 'rcb']
+      },
+      {
+        label: 'Previous T20 fastest',
+        answers: ['34 balls (andrew symonds)']
+      },
+      {
+        label: 'Previous IPL fastest',
+        answers: ['yusuf pathan']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'The highest team total in Twenty20 cricket... name total, franchise, opponent, venue, season, link to innings, previous best.',
+    a: ['total: 263/5 franchise: royal challengers bangalore opponent: pune warriors venue: m', 'chris gayle', 'royal challengers bangalore', 'chinnaswamy', 'royal challengers bangalore opponent', 'pune warriors venue', 'chinnaswamy stadium', 'bangalore season', 'link', 'previous'],
+    fact: 'Total: 263/5 Franchise: Royal Challengers Bangalore Opponent: Pune Warriors Venue: M.',
+    why: 'RCB 263/5 vs PWI 133/9; Gayle 175*; previous T20 highest 260. Verified web.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Total',
+        answers: ['263/5']
+      },
+      {
+        label: 'Franchise',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Opponent',
+        answers: ['pune warriors']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Season',
+        answers: ['2013']
+      },
+      {
+        label: 'Link',
+        answers: ['chris gayle 175*', 'chris gayle']
+      },
+      {
+        label: 'Previous best',
+        answers: ['260']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'In a 2018 title-winning final, a Chennai finisher completed a short cameo off ten balls to seal an eight-wicket chase... name player, cameo, match, margin, totals.',
+    a: ['player: ms dhoni cameo: 15* off 10 balls match: csk vs srh 2018 final margin: 8 wickets totals: srh 178/6; csk 181/2 in 18', 'ms dhoni', 'csk', 'srh', 'dhoni cameo', 'margin', 'totals'],
+    fact: 'Player: MS Dhoni Cameo: 15* off 10 balls Match: CSK vs SRH 2018 final Margin: 8 wickets Totals: SRH 178/6; CSK 181/2 in 18.',
+    why: 'Dhoni 15*; CSK chased 179 in 18.3; verified.',
+    factCheck: 'Verified.',
+    parts: [
+      {
+        label: 'Player',
+        answers: ['ms dhoni']
+      },
+      {
+        label: 'Cameo',
+        answers: ['15* off 10 balls']
+      },
+      {
+        label: 'Match',
+        answers: ['csk vs srh 2018 final', 'csk', 'srh']
+      },
+      {
+        label: 'Margin',
+        answers: ['8 wickets']
+      },
+      {
+        label: 'Totals',
+        answers: ['srh 178/6; csk 181/2 in 18', 'csk', 'srh']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2008 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: rajasthan royals runner-up: chennai super kings venue: dy patil stadium, mumbai winning margin: 3 wickets', 'chennai super kings', 'rajasthan royals', 'dy patil', 'dy patil stadium', 'rajasthan royals runner', 'chennai super kings venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Winner: Rajasthan Royals Runner-up: Chennai Super Kings Venue: DY Patil Stadium, Mumbai Winning margin: 3 wickets.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: rajasthan royals runner-up: chennai super kings', 'chennai super kings', 'rajasthan royals', 'rajasthan royals runner'],
+    fact: 'Winner: Rajasthan Royals Runner-up: Chennai Super Kings.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: rajasthan royals venue: dy patil stadium, mumbai', 'rajasthan royals', 'dy patil', 'dy patil stadium', 'rajasthan royals venue', 'patil stadium', 'mumbai'],
+    fact: 'Winner: Rajasthan Royals Venue: DY Patil Stadium, Mumbai.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: rajasthan royals winning margin: 3 wickets', 'rajasthan royals', 'rajasthan royals winning'],
+    fact: 'Winner: Rajasthan Royals Winning margin: 3 wickets.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: chennai super kings venue: dy patil stadium, mumbai', 'chennai super kings', 'dy patil', 'dy patil stadium', 'chennai super kings venue', 'patil stadium', 'mumbai'],
+    fact: 'Runner-up: Chennai Super Kings Venue: DY Patil Stadium, Mumbai.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: chennai super kings winning margin: 3 wickets', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 3 wickets.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: dy patil stadium, mumbai winning margin: 3 wickets', 'dy patil', 'dy patil stadium', 'venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Venue: DY Patil Stadium, Mumbai Winning margin: 3 wickets.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: rajasthan royals runner-up: chennai super kings venue: dy patil stadium, mumbai', 'chennai super kings', 'rajasthan royals', 'dy patil', 'dy patil stadium', 'rajasthan royals runner', 'chennai super kings venue', 'patil stadium', 'mumbai'],
+    fact: 'Winner: Rajasthan Royals Runner-up: Chennai Super Kings Venue: DY Patil Stadium, Mumbai.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: rajasthan royals runner-up: chennai super kings winning margin: 3 wickets', 'chennai super kings', 'rajasthan royals', 'rajasthan royals runner', 'chennai super kings winning'],
+    fact: 'Winner: Rajasthan Royals Runner-up: Chennai Super Kings Winning margin: 3 wickets.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: rajasthan royals venue: dy patil stadium, mumbai winning margin: 3 wickets', 'rajasthan royals', 'dy patil', 'dy patil stadium', 'rajasthan royals venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Winner: Rajasthan Royals Venue: DY Patil Stadium, Mumbai Winning margin: 3 wickets.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: chennai super kings venue: dy patil stadium, mumbai winning margin: 3 wickets', 'chennai super kings', 'dy patil', 'dy patil stadium', 'chennai super kings venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Runner-up: Chennai Super Kings Venue: DY Patil Stadium, Mumbai Winning margin: 3 wickets.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: rajasthan royals runner-up: chennai super kings venue: dy patil stadium, mumbai winning margin: 3 wickets', 'chennai super kings', 'rajasthan royals', 'dy patil', 'dy patil stadium', 'rajasthan royals runner', 'chennai super kings venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Winner: Rajasthan Royals Runner-up: Chennai Super Kings Venue: DY Patil Stadium, Mumbai Winning margin: 3 wickets.',
+    why: 'IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2009 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: deccan chargers runner-up: royal challengers bangalore venue: wanderers stadium, johannesburg winning margin: 6 runs', 'royal challengers bangalore', 'deccan chargers', 'wanderers', 'johannesburg', 'deccan chargers runner', 'royal challengers bangalore venue', 'wanderers stadium', 'johannesburg winning'],
+    fact: 'Winner: Deccan Chargers Runner-up: Royal Challengers Bangalore Venue: Wanderers Stadium, Johannesburg Winning margin: 6 runs.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: deccan chargers runner-up: royal challengers bangalore', 'royal challengers bangalore', 'deccan chargers', 'deccan chargers runner'],
+    fact: 'Winner: Deccan Chargers Runner-up: Royal Challengers Bangalore.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: deccan chargers venue: wanderers stadium, johannesburg', 'deccan chargers', 'wanderers', 'johannesburg', 'deccan chargers venue', 'wanderers stadium'],
+    fact: 'Winner: Deccan Chargers Venue: Wanderers Stadium, Johannesburg.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: deccan chargers winning margin: 6 runs', 'deccan chargers', 'deccan chargers winning'],
+    fact: 'Winner: Deccan Chargers Winning margin: 6 runs.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: royal challengers bangalore venue: wanderers stadium, johannesburg', 'royal challengers bangalore', 'wanderers', 'johannesburg', 'royal challengers bangalore venue', 'wanderers stadium'],
+    fact: 'Runner-up: Royal Challengers Bangalore Venue: Wanderers Stadium, Johannesburg.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: royal challengers bangalore winning margin: 6 runs', 'royal challengers bangalore', 'royal challengers bangalore winning'],
+    fact: 'Runner-up: Royal Challengers Bangalore Winning margin: 6 runs.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: wanderers stadium, johannesburg winning margin: 6 runs', 'wanderers', 'johannesburg', 'venue', 'wanderers stadium', 'johannesburg winning'],
+    fact: 'Venue: Wanderers Stadium, Johannesburg Winning margin: 6 runs.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: deccan chargers runner-up: royal challengers bangalore venue: wanderers stadium, johannesburg', 'royal challengers bangalore', 'deccan chargers', 'wanderers', 'johannesburg', 'deccan chargers runner', 'royal challengers bangalore venue', 'wanderers stadium'],
+    fact: 'Winner: Deccan Chargers Runner-up: Royal Challengers Bangalore Venue: Wanderers Stadium, Johannesburg.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: deccan chargers runner-up: royal challengers bangalore winning margin: 6 runs', 'royal challengers bangalore', 'deccan chargers', 'deccan chargers runner', 'royal challengers bangalore winning'],
+    fact: 'Winner: Deccan Chargers Runner-up: Royal Challengers Bangalore Winning margin: 6 runs.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: deccan chargers venue: wanderers stadium, johannesburg winning margin: 6 runs', 'deccan chargers', 'wanderers', 'johannesburg', 'deccan chargers venue', 'wanderers stadium', 'johannesburg winning'],
+    fact: 'Winner: Deccan Chargers Venue: Wanderers Stadium, Johannesburg Winning margin: 6 runs.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: royal challengers bangalore venue: wanderers stadium, johannesburg winning margin: 6 runs', 'royal challengers bangalore', 'wanderers', 'johannesburg', 'royal challengers bangalore venue', 'wanderers stadium', 'johannesburg winning'],
+    fact: 'Runner-up: Royal Challengers Bangalore Venue: Wanderers Stadium, Johannesburg Winning margin: 6 runs.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: deccan chargers runner-up: royal challengers bangalore venue: wanderers stadium, johannesburg winning margin: 6 runs', 'royal challengers bangalore', 'deccan chargers', 'wanderers', 'johannesburg', 'deccan chargers runner', 'royal challengers bangalore venue', 'wanderers stadium', 'johannesburg winning'],
+    fact: 'Winner: Deccan Chargers Runner-up: Royal Challengers Bangalore Venue: Wanderers Stadium, Johannesburg Winning margin: 6 runs.',
+    why: 'IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2010 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: chennai super kings runner-up: mumbai indians venue: dy patil stadium, mumbai winning margin: 22 runs', 'chennai super kings', 'mumbai indians', 'dy patil', 'dy patil stadium', 'chennai super kings runner', 'mumbai indians venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Mumbai Indians Venue: DY Patil Stadium, Mumbai Winning margin: 22 runs.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: chennai super kings runner-up: mumbai indians', 'chennai super kings', 'mumbai indians', 'chennai super kings runner'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Mumbai Indians.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: chennai super kings venue: dy patil stadium, mumbai', 'chennai super kings', 'dy patil', 'dy patil stadium', 'chennai super kings venue', 'patil stadium', 'mumbai'],
+    fact: 'Winner: Chennai Super Kings Venue: DY Patil Stadium, Mumbai.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: chennai super kings winning margin: 22 runs', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Winner: Chennai Super Kings Winning margin: 22 runs.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: mumbai indians venue: dy patil stadium, mumbai', 'mumbai indians', 'dy patil', 'dy patil stadium', 'mumbai indians venue', 'patil stadium', 'mumbai'],
+    fact: 'Runner-up: Mumbai Indians Venue: DY Patil Stadium, Mumbai.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: mumbai indians winning margin: 22 runs', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Runner-up: Mumbai Indians Winning margin: 22 runs.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: dy patil stadium, mumbai winning margin: 22 runs', 'dy patil', 'dy patil stadium', 'venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Venue: DY Patil Stadium, Mumbai Winning margin: 22 runs.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: chennai super kings runner-up: mumbai indians venue: dy patil stadium, mumbai', 'chennai super kings', 'mumbai indians', 'dy patil', 'dy patil stadium', 'chennai super kings runner', 'mumbai indians venue', 'patil stadium', 'mumbai'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Mumbai Indians Venue: DY Patil Stadium, Mumbai.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: chennai super kings runner-up: mumbai indians winning margin: 22 runs', 'chennai super kings', 'mumbai indians', 'chennai super kings runner', 'mumbai indians winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Mumbai Indians Winning margin: 22 runs.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: chennai super kings venue: dy patil stadium, mumbai winning margin: 22 runs', 'chennai super kings', 'dy patil', 'dy patil stadium', 'chennai super kings venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Winner: Chennai Super Kings Venue: DY Patil Stadium, Mumbai Winning margin: 22 runs.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: mumbai indians venue: dy patil stadium, mumbai winning margin: 22 runs', 'mumbai indians', 'dy patil', 'dy patil stadium', 'mumbai indians venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Runner-up: Mumbai Indians Venue: DY Patil Stadium, Mumbai Winning margin: 22 runs.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: chennai super kings runner-up: mumbai indians venue: dy patil stadium, mumbai winning margin: 22 runs', 'chennai super kings', 'mumbai indians', 'dy patil', 'dy patil stadium', 'chennai super kings runner', 'mumbai indians venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Mumbai Indians Venue: DY Patil Stadium, Mumbai Winning margin: 22 runs.',
+    why: 'IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2011 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: chennai super kings runner-up: royal challengers bangalore venue: m', 'chennai super kings', 'royal challengers bangalore', 'chidambaram', 'chennai super kings runner', 'royal challengers bangalore venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: chennai super kings runner-up: royal challengers bangalore', 'chennai super kings', 'royal challengers bangalore', 'chennai super kings runner'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Royal Challengers Bangalore.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: chennai super kings venue: m', 'chennai super kings', 'chidambaram', 'chennai super kings venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Winner: Chennai Super Kings Venue: M.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: chennai super kings winning margin: 58 runs', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Winner: Chennai Super Kings Winning margin: 58 runs.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'chidambaram', 'royal challengers bangalore venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: royal challengers bangalore winning margin: 58 runs', 'royal challengers bangalore', 'royal challengers bangalore winning'],
+    fact: 'Runner-up: Royal Challengers Bangalore Winning margin: 58 runs.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: m', 'chidambaram', 'venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Venue: M.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: chennai super kings runner-up: royal challengers bangalore venue: m', 'chennai super kings', 'royal challengers bangalore', 'chidambaram', 'chennai super kings runner', 'royal challengers bangalore venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: chennai super kings runner-up: royal challengers bangalore winning margin: 58 runs', 'chennai super kings', 'royal challengers bangalore', 'chennai super kings runner', 'royal challengers bangalore winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Royal Challengers Bangalore Winning margin: 58 runs.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: chennai super kings venue: m', 'chennai super kings', 'chidambaram', 'chennai super kings venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Winner: Chennai Super Kings Venue: M.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'chidambaram', 'royal challengers bangalore venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: chennai super kings runner-up: royal challengers bangalore venue: m', 'chennai super kings', 'royal challengers bangalore', 'chidambaram', 'chennai super kings runner', 'royal challengers bangalore venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2012 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: kolkata knight riders runner-up: chennai super kings venue: m', 'chennai super kings', 'kolkata knight riders', 'chidambaram', 'kolkata knight riders runner', 'chennai super kings venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Chennai Super Kings Venue: M.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: kolkata knight riders runner-up: chennai super kings', 'chennai super kings', 'kolkata knight riders', 'kolkata knight riders runner'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Chennai Super Kings.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: kolkata knight riders venue: m', 'kolkata knight riders', 'chidambaram', 'kolkata knight riders venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Winner: Kolkata Knight Riders Venue: M.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: kolkata knight riders winning margin: 5 wickets', 'kolkata knight riders', 'kolkata knight riders winning'],
+    fact: 'Winner: Kolkata Knight Riders Winning margin: 5 wickets.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: chennai super kings venue: m', 'chennai super kings', 'chidambaram', 'chennai super kings venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Runner-up: Chennai Super Kings Venue: M.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: chennai super kings winning margin: 5 wickets', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 5 wickets.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: m', 'chidambaram', 'venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Venue: M.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: kolkata knight riders runner-up: chennai super kings venue: m', 'chennai super kings', 'kolkata knight riders', 'chidambaram', 'kolkata knight riders runner', 'chennai super kings venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Chennai Super Kings Venue: M.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: kolkata knight riders runner-up: chennai super kings winning margin: 5 wickets', 'chennai super kings', 'kolkata knight riders', 'kolkata knight riders runner', 'chennai super kings winning'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Chennai Super Kings Winning margin: 5 wickets.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: kolkata knight riders venue: m', 'kolkata knight riders', 'chidambaram', 'kolkata knight riders venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Winner: Kolkata Knight Riders Venue: M.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: chennai super kings venue: m', 'chennai super kings', 'chidambaram', 'chennai super kings venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Runner-up: Chennai Super Kings Venue: M.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: kolkata knight riders runner-up: chennai super kings venue: m', 'chennai super kings', 'kolkata knight riders', 'chidambaram', 'kolkata knight riders runner', 'chennai super kings venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Chennai Super Kings Venue: M.',
+    why: 'IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2013 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: eden gardens, kolkata winning margin: 23 runs', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings venue', 'kolkata winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata Winning margin: 23 runs.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: mumbai indians runner-up: chennai super kings', 'chennai super kings', 'mumbai indians', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: mumbai indians venue: eden gardens, kolkata', 'mumbai indians', 'eden gardens', 'mumbai indians venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Venue: Eden Gardens, Kolkata.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: mumbai indians winning margin: 23 runs', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Winner: Mumbai Indians Winning margin: 23 runs.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: chennai super kings venue: eden gardens, kolkata', 'chennai super kings', 'eden gardens', 'chennai super kings venue', 'kolkata'],
+    fact: 'Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: chennai super kings winning margin: 23 runs', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 23 runs.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: eden gardens, kolkata winning margin: 23 runs', 'eden gardens', 'venue', 'kolkata winning'],
+    fact: 'Venue: Eden Gardens, Kolkata Winning margin: 23 runs.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: eden gardens, kolkata', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings winning margin: 23 runs', 'chennai super kings', 'mumbai indians', 'mumbai indians runner', 'chennai super kings winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Winning margin: 23 runs.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: mumbai indians venue: eden gardens, kolkata winning margin: 23 runs', 'mumbai indians', 'eden gardens', 'mumbai indians venue', 'kolkata winning'],
+    fact: 'Winner: Mumbai Indians Venue: Eden Gardens, Kolkata Winning margin: 23 runs.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: chennai super kings venue: eden gardens, kolkata winning margin: 23 runs', 'chennai super kings', 'eden gardens', 'chennai super kings venue', 'kolkata winning'],
+    fact: 'Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata Winning margin: 23 runs.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: eden gardens, kolkata winning margin: 23 runs', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings venue', 'kolkata winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata Winning margin: 23 runs.',
+    why: 'IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2014 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: kolkata knight riders runner-up: kings xi punjab venue: m', 'kolkata knight riders', 'kings xi punjab', 'chinnaswamy', 'kolkata knight riders runner', 'kings', 'punjab venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Kings XI Punjab Venue: M.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: kolkata knight riders runner-up: kings xi punjab', 'kolkata knight riders', 'kings xi punjab', 'kolkata knight riders runner', 'kings', 'punjab'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Kings XI Punjab.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: kolkata knight riders venue: m', 'kolkata knight riders', 'chinnaswamy', 'kolkata knight riders venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Kolkata Knight Riders Venue: M.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: kolkata knight riders winning margin: 3 wickets', 'kolkata knight riders', 'kolkata knight riders winning'],
+    fact: 'Winner: Kolkata Knight Riders Winning margin: 3 wickets.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: kings xi punjab venue: m', 'kings xi punjab', 'chinnaswamy', 'kings', 'punjab venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Runner-up: Kings XI Punjab Venue: M.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: kings xi punjab winning margin: 3 wickets', 'kings xi punjab', 'kings', 'punjab winning'],
+    fact: 'Runner-up: Kings XI Punjab Winning margin: 3 wickets.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: m', 'chinnaswamy', 'venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Venue: M.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: kolkata knight riders runner-up: kings xi punjab venue: m', 'kolkata knight riders', 'kings xi punjab', 'chinnaswamy', 'kolkata knight riders runner', 'kings', 'punjab venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Kings XI Punjab Venue: M.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: kolkata knight riders runner-up: kings xi punjab winning margin: 3 wickets', 'kolkata knight riders', 'kings xi punjab', 'kolkata knight riders runner', 'kings', 'punjab winning'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Kings XI Punjab Winning margin: 3 wickets.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: kolkata knight riders venue: m', 'kolkata knight riders', 'chinnaswamy', 'kolkata knight riders venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Winner: Kolkata Knight Riders Venue: M.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: kings xi punjab venue: m', 'kings xi punjab', 'chinnaswamy', 'kings', 'punjab venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Runner-up: Kings XI Punjab Venue: M.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: kolkata knight riders runner-up: kings xi punjab venue: m', 'kolkata knight riders', 'kings xi punjab', 'chinnaswamy', 'kolkata knight riders runner', 'kings', 'punjab venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Kings XI Punjab Venue: M.',
+    why: 'IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2015 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: eden gardens, kolkata winning margin: 41 runs', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings venue', 'kolkata winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata Winning margin: 41 runs.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: mumbai indians runner-up: chennai super kings', 'chennai super kings', 'mumbai indians', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: mumbai indians venue: eden gardens, kolkata', 'mumbai indians', 'eden gardens', 'mumbai indians venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Venue: Eden Gardens, Kolkata.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: mumbai indians winning margin: 41 runs', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Winner: Mumbai Indians Winning margin: 41 runs.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: chennai super kings venue: eden gardens, kolkata', 'chennai super kings', 'eden gardens', 'chennai super kings venue', 'kolkata'],
+    fact: 'Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: chennai super kings winning margin: 41 runs', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 41 runs.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: eden gardens, kolkata winning margin: 41 runs', 'eden gardens', 'venue', 'kolkata winning'],
+    fact: 'Venue: Eden Gardens, Kolkata Winning margin: 41 runs.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: eden gardens, kolkata', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings winning margin: 41 runs', 'chennai super kings', 'mumbai indians', 'mumbai indians runner', 'chennai super kings winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Winning margin: 41 runs.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: mumbai indians venue: eden gardens, kolkata winning margin: 41 runs', 'mumbai indians', 'eden gardens', 'mumbai indians venue', 'kolkata winning'],
+    fact: 'Winner: Mumbai Indians Venue: Eden Gardens, Kolkata Winning margin: 41 runs.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: chennai super kings venue: eden gardens, kolkata winning margin: 41 runs', 'chennai super kings', 'eden gardens', 'chennai super kings venue', 'kolkata winning'],
+    fact: 'Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata Winning margin: 41 runs.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: eden gardens, kolkata winning margin: 41 runs', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings venue', 'kolkata winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata Winning margin: 41 runs.',
+    why: 'IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2016 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: sunrisers hyderabad runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'sunrisers hyderabad', 'chinnaswamy', 'sunrisers hyderabad runner', 'royal challengers bangalore venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Winner: Sunrisers Hyderabad Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: sunrisers hyderabad runner-up: royal challengers bangalore', 'royal challengers bangalore', 'sunrisers hyderabad', 'sunrisers hyderabad runner'],
+    fact: 'Winner: Sunrisers Hyderabad Runner-up: Royal Challengers Bangalore.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: sunrisers hyderabad venue: m', 'sunrisers hyderabad', 'chinnaswamy', 'sunrisers hyderabad venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Sunrisers Hyderabad Venue: M.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: sunrisers hyderabad winning margin: 8 runs', 'sunrisers hyderabad', 'sunrisers hyderabad winning'],
+    fact: 'Winner: Sunrisers Hyderabad Winning margin: 8 runs.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'chinnaswamy', 'royal challengers bangalore venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: royal challengers bangalore winning margin: 8 runs', 'royal challengers bangalore', 'royal challengers bangalore winning'],
+    fact: 'Runner-up: Royal Challengers Bangalore Winning margin: 8 runs.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: m', 'chinnaswamy', 'venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Venue: M.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: sunrisers hyderabad runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'sunrisers hyderabad', 'chinnaswamy', 'sunrisers hyderabad runner', 'royal challengers bangalore venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Sunrisers Hyderabad Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: sunrisers hyderabad runner-up: royal challengers bangalore winning margin: 8 runs', 'royal challengers bangalore', 'sunrisers hyderabad', 'sunrisers hyderabad runner', 'royal challengers bangalore winning'],
+    fact: 'Winner: Sunrisers Hyderabad Runner-up: Royal Challengers Bangalore Winning margin: 8 runs.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: sunrisers hyderabad venue: m', 'sunrisers hyderabad', 'chinnaswamy', 'sunrisers hyderabad venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Winner: Sunrisers Hyderabad Venue: M.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'chinnaswamy', 'royal challengers bangalore venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: sunrisers hyderabad runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'sunrisers hyderabad', 'chinnaswamy', 'sunrisers hyderabad runner', 'royal challengers bangalore venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Winner: Sunrisers Hyderabad Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2017 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: mumbai indians runner-up: rising pune supergiant venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'mumbai indians', 'rising pune supergiant', 'rajiv gandhi', 'mumbai indians runner', 'rising pune supergiant venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Rising Pune Supergiant Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: mumbai indians runner-up: rising pune supergiant', 'mumbai indians', 'rising pune supergiant', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Rising Pune Supergiant.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: mumbai indians venue: rajiv gandhi international cricket stadium, hyderabad', 'mumbai indians', 'rajiv gandhi', 'mumbai indians venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: mumbai indians winning margin: 1 run', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Winner: Mumbai Indians Winning margin: 1 run.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: rising pune supergiant venue: rajiv gandhi international cricket stadium, hyderabad', 'rising pune supergiant', 'rajiv gandhi', 'rising pune supergiant venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Runner-up: Rising Pune Supergiant Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: rising pune supergiant winning margin: 1 run', 'rising pune supergiant', 'rising pune supergiant winning'],
+    fact: 'Runner-up: Rising Pune Supergiant Winning margin: 1 run.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'rajiv gandhi', 'venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: mumbai indians runner-up: rising pune supergiant venue: rajiv gandhi international cricket stadium, hyderabad', 'mumbai indians', 'rising pune supergiant', 'rajiv gandhi', 'mumbai indians runner', 'rising pune supergiant venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Runner-up: Rising Pune Supergiant Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: mumbai indians runner-up: rising pune supergiant winning margin: 1 run', 'mumbai indians', 'rising pune supergiant', 'mumbai indians runner', 'rising pune supergiant winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Rising Pune Supergiant Winning margin: 1 run.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: mumbai indians venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'mumbai indians', 'rajiv gandhi', 'mumbai indians venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Winner: Mumbai Indians Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: rising pune supergiant venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'rising pune supergiant', 'rajiv gandhi', 'rising pune supergiant venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Runner-up: Rising Pune Supergiant Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: mumbai indians runner-up: rising pune supergiant venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'mumbai indians', 'rising pune supergiant', 'rajiv gandhi', 'mumbai indians runner', 'rising pune supergiant venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Rising Pune Supergiant Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2018 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: chennai super kings runner-up: sunrisers hyderabad venue: wankhede stadium, mumbai winning margin: 8 wickets', 'chennai super kings', 'sunrisers hyderabad', 'wankhede', 'chennai super kings runner', 'sunrisers hyderabad venue', 'wankhede stadium', 'mumbai winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Sunrisers Hyderabad Venue: Wankhede Stadium, Mumbai Winning margin: 8 wickets.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: chennai super kings runner-up: sunrisers hyderabad', 'chennai super kings', 'sunrisers hyderabad', 'chennai super kings runner'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Sunrisers Hyderabad.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: chennai super kings venue: wankhede stadium, mumbai', 'chennai super kings', 'wankhede', 'chennai super kings venue', 'wankhede stadium', 'mumbai'],
+    fact: 'Winner: Chennai Super Kings Venue: Wankhede Stadium, Mumbai.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: chennai super kings winning margin: 8 wickets', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Winner: Chennai Super Kings Winning margin: 8 wickets.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: sunrisers hyderabad venue: wankhede stadium, mumbai', 'sunrisers hyderabad', 'wankhede', 'sunrisers hyderabad venue', 'wankhede stadium', 'mumbai'],
+    fact: 'Runner-up: Sunrisers Hyderabad Venue: Wankhede Stadium, Mumbai.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: sunrisers hyderabad winning margin: 8 wickets', 'sunrisers hyderabad', 'sunrisers hyderabad winning'],
+    fact: 'Runner-up: Sunrisers Hyderabad Winning margin: 8 wickets.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: wankhede stadium, mumbai winning margin: 8 wickets', 'wankhede', 'venue', 'wankhede stadium', 'mumbai winning'],
+    fact: 'Venue: Wankhede Stadium, Mumbai Winning margin: 8 wickets.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: chennai super kings runner-up: sunrisers hyderabad venue: wankhede stadium, mumbai', 'chennai super kings', 'sunrisers hyderabad', 'wankhede', 'chennai super kings runner', 'sunrisers hyderabad venue', 'wankhede stadium', 'mumbai'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Sunrisers Hyderabad Venue: Wankhede Stadium, Mumbai.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: chennai super kings runner-up: sunrisers hyderabad winning margin: 8 wickets', 'chennai super kings', 'sunrisers hyderabad', 'chennai super kings runner', 'sunrisers hyderabad winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Sunrisers Hyderabad Winning margin: 8 wickets.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: chennai super kings venue: wankhede stadium, mumbai winning margin: 8 wickets', 'chennai super kings', 'wankhede', 'chennai super kings venue', 'wankhede stadium', 'mumbai winning'],
+    fact: 'Winner: Chennai Super Kings Venue: Wankhede Stadium, Mumbai Winning margin: 8 wickets.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: sunrisers hyderabad venue: wankhede stadium, mumbai winning margin: 8 wickets', 'sunrisers hyderabad', 'wankhede', 'sunrisers hyderabad venue', 'wankhede stadium', 'mumbai winning'],
+    fact: 'Runner-up: Sunrisers Hyderabad Venue: Wankhede Stadium, Mumbai Winning margin: 8 wickets.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: chennai super kings runner-up: sunrisers hyderabad venue: wankhede stadium, mumbai winning margin: 8 wickets', 'chennai super kings', 'sunrisers hyderabad', 'wankhede', 'chennai super kings runner', 'sunrisers hyderabad venue', 'wankhede stadium', 'mumbai winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Sunrisers Hyderabad Venue: Wankhede Stadium, Mumbai Winning margin: 8 wickets.',
+    why: 'IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2019 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'chennai super kings', 'mumbai indians', 'rajiv gandhi', 'mumbai indians runner', 'chennai super kings venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: mumbai indians runner-up: chennai super kings', 'chennai super kings', 'mumbai indians', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: mumbai indians venue: rajiv gandhi international cricket stadium, hyderabad', 'mumbai indians', 'rajiv gandhi', 'mumbai indians venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: mumbai indians winning margin: 1 run', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Winner: Mumbai Indians Winning margin: 1 run.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: chennai super kings venue: rajiv gandhi international cricket stadium, hyderabad', 'chennai super kings', 'rajiv gandhi', 'chennai super kings venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Runner-up: Chennai Super Kings Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: chennai super kings winning margin: 1 run', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 1 run.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'rajiv gandhi', 'venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: rajiv gandhi international cricket stadium, hyderabad', 'chennai super kings', 'mumbai indians', 'rajiv gandhi', 'mumbai indians runner', 'chennai super kings venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings winning margin: 1 run', 'chennai super kings', 'mumbai indians', 'mumbai indians runner', 'chennai super kings winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Winning margin: 1 run.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: mumbai indians venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'mumbai indians', 'rajiv gandhi', 'mumbai indians venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Winner: Mumbai Indians Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: chennai super kings venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'chennai super kings', 'rajiv gandhi', 'chennai super kings venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Runner-up: Chennai Super Kings Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'chennai super kings', 'mumbai indians', 'rajiv gandhi', 'mumbai indians runner', 'chennai super kings venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2020 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: mumbai indians runner-up: delhi capitals venue: dubai international cricket stadium, dubai winning margin: 5 wickets', 'mumbai indians', 'delhi capitals', 'dubai', 'dubai international', 'mumbai indians runner', 'delhi capitals venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Delhi Capitals Venue: Dubai International Cricket Stadium, Dubai Winning margin: 5 wickets.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: mumbai indians runner-up: delhi capitals', 'mumbai indians', 'delhi capitals', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Delhi Capitals.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: mumbai indians venue: dubai international cricket stadium, dubai', 'mumbai indians', 'dubai', 'dubai international', 'mumbai indians venue', 'dubai international cricket stadium'],
+    fact: 'Winner: Mumbai Indians Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: mumbai indians winning margin: 5 wickets', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Winner: Mumbai Indians Winning margin: 5 wickets.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: delhi capitals venue: dubai international cricket stadium, dubai', 'delhi capitals', 'dubai', 'dubai international', 'delhi capitals venue', 'dubai international cricket stadium'],
+    fact: 'Runner-up: Delhi Capitals Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: delhi capitals winning margin: 5 wickets', 'delhi capitals', 'delhi capitals winning'],
+    fact: 'Runner-up: Delhi Capitals Winning margin: 5 wickets.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: dubai international cricket stadium, dubai winning margin: 5 wickets', 'dubai', 'dubai international', 'venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Venue: Dubai International Cricket Stadium, Dubai Winning margin: 5 wickets.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: mumbai indians runner-up: delhi capitals venue: dubai international cricket stadium, dubai', 'mumbai indians', 'delhi capitals', 'dubai', 'dubai international', 'mumbai indians runner', 'delhi capitals venue', 'dubai international cricket stadium'],
+    fact: 'Winner: Mumbai Indians Runner-up: Delhi Capitals Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: mumbai indians runner-up: delhi capitals winning margin: 5 wickets', 'mumbai indians', 'delhi capitals', 'mumbai indians runner', 'delhi capitals winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Delhi Capitals Winning margin: 5 wickets.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: mumbai indians venue: dubai international cricket stadium, dubai winning margin: 5 wickets', 'mumbai indians', 'dubai', 'dubai international', 'mumbai indians venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Winner: Mumbai Indians Venue: Dubai International Cricket Stadium, Dubai Winning margin: 5 wickets.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: delhi capitals venue: dubai international cricket stadium, dubai winning margin: 5 wickets', 'delhi capitals', 'dubai', 'dubai international', 'delhi capitals venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Runner-up: Delhi Capitals Venue: Dubai International Cricket Stadium, Dubai Winning margin: 5 wickets.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: mumbai indians runner-up: delhi capitals venue: dubai international cricket stadium, dubai winning margin: 5 wickets', 'mumbai indians', 'delhi capitals', 'dubai', 'dubai international', 'mumbai indians runner', 'delhi capitals venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Delhi Capitals Venue: Dubai International Cricket Stadium, Dubai Winning margin: 5 wickets.',
+    why: 'IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2021 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: chennai super kings runner-up: kolkata knight riders venue: dubai international cricket stadium, dubai winning margin: 27 runs', 'chennai super kings', 'kolkata knight riders', 'dubai', 'dubai international', 'chennai super kings runner', 'kolkata knight riders venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Kolkata Knight Riders Venue: Dubai International Cricket Stadium, Dubai Winning margin: 27 runs.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['27 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: chennai super kings runner-up: kolkata knight riders', 'chennai super kings', 'kolkata knight riders', 'chennai super kings runner'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Kolkata Knight Riders.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kolkata knight riders']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: chennai super kings venue: dubai international cricket stadium, dubai', 'chennai super kings', 'dubai', 'dubai international', 'chennai super kings venue', 'dubai international cricket stadium'],
+    fact: 'Winner: Chennai Super Kings Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: chennai super kings winning margin: 27 runs', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Winner: Chennai Super Kings Winning margin: 27 runs.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['27 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: kolkata knight riders venue: dubai international cricket stadium, dubai', 'kolkata knight riders', 'dubai', 'dubai international', 'kolkata knight riders venue', 'dubai international cricket stadium'],
+    fact: 'Runner-up: Kolkata Knight Riders Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: kolkata knight riders winning margin: 27 runs', 'kolkata knight riders', 'kolkata knight riders winning'],
+    fact: 'Runner-up: Kolkata Knight Riders Winning margin: 27 runs.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['27 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: dubai international cricket stadium, dubai winning margin: 27 runs', 'dubai', 'dubai international', 'venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Venue: Dubai International Cricket Stadium, Dubai Winning margin: 27 runs.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['27 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: chennai super kings runner-up: kolkata knight riders venue: dubai international cricket stadium, dubai', 'chennai super kings', 'kolkata knight riders', 'dubai', 'dubai international', 'chennai super kings runner', 'kolkata knight riders venue', 'dubai international cricket stadium'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Kolkata Knight Riders Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: chennai super kings runner-up: kolkata knight riders winning margin: 27 runs', 'chennai super kings', 'kolkata knight riders', 'chennai super kings runner', 'kolkata knight riders winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Kolkata Knight Riders Winning margin: 27 runs.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['27 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: chennai super kings venue: dubai international cricket stadium, dubai winning margin: 27 runs', 'chennai super kings', 'dubai', 'dubai international', 'chennai super kings venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Winner: Chennai Super Kings Venue: Dubai International Cricket Stadium, Dubai Winning margin: 27 runs.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['27 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: kolkata knight riders venue: dubai international cricket stadium, dubai winning margin: 27 runs', 'kolkata knight riders', 'dubai', 'dubai international', 'kolkata knight riders venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Runner-up: Kolkata Knight Riders Venue: Dubai International Cricket Stadium, Dubai Winning margin: 27 runs.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['27 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: chennai super kings runner-up: kolkata knight riders venue: dubai international cricket stadium, dubai winning margin: 27 runs', 'chennai super kings', 'kolkata knight riders', 'dubai', 'dubai international', 'chennai super kings runner', 'kolkata knight riders venue', 'dubai international cricket stadium', 'dubai winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Kolkata Knight Riders Venue: Dubai International Cricket Stadium, Dubai Winning margin: 27 runs.',
+    why: 'IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['27 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2022 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: gujarat titans runner-up: rajasthan royals venue: narendra modi stadium, ahmedabad winning margin: 7 wickets', 'rajasthan royals', 'gujarat titans', 'narendra modi stadium', 'gujarat titans runner', 'rajasthan royals venue', 'ahmedabad winning'],
+    fact: 'Winner: Gujarat Titans Runner-up: Rajasthan Royals Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 7 wickets.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['7 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: gujarat titans runner-up: rajasthan royals', 'rajasthan royals', 'gujarat titans', 'gujarat titans runner'],
+    fact: 'Winner: Gujarat Titans Runner-up: Rajasthan Royals.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rajasthan royals']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: gujarat titans venue: narendra modi stadium, ahmedabad', 'gujarat titans', 'narendra modi stadium', 'gujarat titans venue', 'ahmedabad'],
+    fact: 'Winner: Gujarat Titans Venue: Narendra Modi Stadium, Ahmedabad.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: gujarat titans winning margin: 7 wickets', 'gujarat titans', 'gujarat titans winning'],
+    fact: 'Winner: Gujarat Titans Winning margin: 7 wickets.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['7 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: rajasthan royals venue: narendra modi stadium, ahmedabad', 'rajasthan royals', 'narendra modi stadium', 'rajasthan royals venue', 'ahmedabad'],
+    fact: 'Runner-up: Rajasthan Royals Venue: Narendra Modi Stadium, Ahmedabad.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: rajasthan royals winning margin: 7 wickets', 'rajasthan royals', 'rajasthan royals winning'],
+    fact: 'Runner-up: Rajasthan Royals Winning margin: 7 wickets.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['7 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: narendra modi stadium, ahmedabad winning margin: 7 wickets', 'narendra modi stadium', 'venue', 'ahmedabad winning'],
+    fact: 'Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 7 wickets.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['7 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: gujarat titans runner-up: rajasthan royals venue: narendra modi stadium, ahmedabad', 'rajasthan royals', 'gujarat titans', 'narendra modi stadium', 'gujarat titans runner', 'rajasthan royals venue', 'ahmedabad'],
+    fact: 'Winner: Gujarat Titans Runner-up: Rajasthan Royals Venue: Narendra Modi Stadium, Ahmedabad.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: gujarat titans runner-up: rajasthan royals winning margin: 7 wickets', 'rajasthan royals', 'gujarat titans', 'gujarat titans runner', 'rajasthan royals winning'],
+    fact: 'Winner: Gujarat Titans Runner-up: Rajasthan Royals Winning margin: 7 wickets.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['7 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: gujarat titans venue: narendra modi stadium, ahmedabad winning margin: 7 wickets', 'gujarat titans', 'narendra modi stadium', 'gujarat titans venue', 'ahmedabad winning'],
+    fact: 'Winner: Gujarat Titans Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 7 wickets.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['7 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: rajasthan royals venue: narendra modi stadium, ahmedabad winning margin: 7 wickets', 'rajasthan royals', 'narendra modi stadium', 'rajasthan royals venue', 'ahmedabad winning'],
+    fact: 'Runner-up: Rajasthan Royals Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 7 wickets.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['7 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: gujarat titans runner-up: rajasthan royals venue: narendra modi stadium, ahmedabad winning margin: 7 wickets', 'rajasthan royals', 'gujarat titans', 'narendra modi stadium', 'gujarat titans runner', 'rajasthan royals venue', 'ahmedabad winning'],
+    fact: 'Winner: Gujarat Titans Runner-up: Rajasthan Royals Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 7 wickets.',
+    why: 'IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['7 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2023 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: chennai super kings runner-up: gujarat titans venue: narendra modi stadium, ahmedabad winning margin: 5 wickets (dls)', 'chennai super kings', 'gujarat titans', 'narendra modi stadium', 'chennai super kings runner', 'gujarat titans venue', 'ahmedabad winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Gujarat Titans Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 5 wickets (DLS).',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets (dls)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: chennai super kings runner-up: gujarat titans', 'chennai super kings', 'gujarat titans', 'chennai super kings runner'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Gujarat Titans.',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['gujarat titans']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: chennai super kings venue: narendra modi stadium, ahmedabad', 'chennai super kings', 'narendra modi stadium', 'chennai super kings venue', 'ahmedabad'],
+    fact: 'Winner: Chennai Super Kings Venue: Narendra Modi Stadium, Ahmedabad.',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: chennai super kings winning margin: 5 wickets (dls)', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Winner: Chennai Super Kings Winning margin: 5 wickets (DLS).',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets (dls)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: gujarat titans venue: narendra modi stadium, ahmedabad', 'gujarat titans', 'narendra modi stadium', 'gujarat titans venue', 'ahmedabad'],
+    fact: 'Runner-up: Gujarat Titans Venue: Narendra Modi Stadium, Ahmedabad.',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: losing franchise, margin.',
+    a: ['runner-up: gujarat titans winning margin: 5 wickets (dls)', 'gujarat titans', 'gujarat titans winning'],
+    fact: 'Runner-up: Gujarat Titans Winning margin: 5 wickets (DLS).',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets (dls)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: ground, margin.',
+    a: ['venue: narendra modi stadium, ahmedabad winning margin: 5 wickets (dls)', 'narendra modi stadium', 'venue', 'ahmedabad winning'],
+    fact: 'Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 5 wickets (DLS).',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets (dls)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.',
+    a: ['winner: chennai super kings runner-up: gujarat titans venue: narendra modi stadium, ahmedabad', 'chennai super kings', 'gujarat titans', 'narendra modi stadium', 'chennai super kings runner', 'gujarat titans venue', 'ahmedabad'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Gujarat Titans Venue: Narendra Modi Stadium, Ahmedabad.',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.',
+    a: ['winner: chennai super kings runner-up: gujarat titans winning margin: 5 wickets (dls)', 'chennai super kings', 'gujarat titans', 'chennai super kings runner', 'gujarat titans winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Gujarat Titans Winning margin: 5 wickets (DLS).',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets (dls)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.',
+    a: ['winner: chennai super kings venue: narendra modi stadium, ahmedabad winning margin: 5 wickets (dls)', 'chennai super kings', 'narendra modi stadium', 'chennai super kings venue', 'ahmedabad winning'],
+    fact: 'Winner: Chennai Super Kings Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 5 wickets (DLS).',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets (dls)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.',
+    a: ['runner-up: gujarat titans venue: narendra modi stadium, ahmedabad winning margin: 5 wickets (dls)', 'gujarat titans', 'narendra modi stadium', 'gujarat titans venue', 'ahmedabad winning'],
+    fact: 'Runner-up: Gujarat Titans Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 5 wickets (DLS).',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets (dls)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.',
+    a: ['winner: chennai super kings runner-up: gujarat titans venue: narendra modi stadium, ahmedabad winning margin: 5 wickets (dls)', 'chennai super kings', 'gujarat titans', 'narendra modi stadium', 'chennai super kings runner', 'gujarat titans venue', 'ahmedabad winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Gujarat Titans Venue: Narendra Modi Stadium, Ahmedabad Winning margin: 5 wickets (DLS).',
+    why: 'IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['gujarat titans']
+      },
+      {
+        label: 'Venue',
+        answers: ['narendra modi stadium, ahmedabad', 'narendra modi stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets (dls)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'Give the complete IPL 2024 championship result: winner, runner-up, venue, and winning margin.',
+    a: ['winner: kolkata knight riders runner-up: sunrisers hyderabad venue: m', 'kolkata knight riders', 'sunrisers hyderabad', 'chidambaram', 'kolkata knight riders runner', 'sunrisers hyderabad venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Sunrisers Hyderabad Venue: M.',
+    why: 'IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2024 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.',
+    a: ['winner: kolkata knight riders runner-up: sunrisers hyderabad', 'kolkata knight riders', 'sunrisers hyderabad', 'kolkata knight riders runner'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Sunrisers Hyderabad.',
+    why: 'IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2024 title decider between two named franchises at a known ground, supply: winning franchise, ground.',
+    a: ['winner: kolkata knight riders venue: m', 'kolkata knight riders', 'chidambaram', 'kolkata knight riders venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Winner: Kolkata Knight Riders Venue: M.',
+    why: 'IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2024 title decider between two named franchises at a known ground, supply: winning franchise, margin.',
+    a: ['winner: kolkata knight riders winning margin: 8 wickets', 'kolkata knight riders', 'kolkata knight riders winning'],
+    fact: 'Winner: Kolkata Knight Riders Winning margin: 8 wickets.',
+    why: 'IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'For the IPL 2024 title decider between two named franchises at a known ground, supply: losing franchise, ground.',
+    a: ['runner-up: sunrisers hyderabad venue: m', 'sunrisers hyderabad', 'chidambaram', 'sunrisers hyderabad venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Runner-up: Sunrisers Hyderabad Venue: M.',
+    why: 'IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply the winning franchise.',
+    a: ['winner: rajasthan royals', 'rajasthan royals'],
+    fact: 'Winner: Rajasthan Royals.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: chennai super kings', 'chennai super kings'],
+    fact: 'Runner-up: Chennai Super Kings.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply the venue.',
+    a: ['venue: dy patil stadium, mumbai', 'dy patil', 'dy patil stadium', 'venue', 'patil stadium', 'mumbai'],
+    fact: 'Venue: DY Patil Stadium, Mumbai.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply the winning margin.',
+    a: ['winning margin: 3 wickets', 'winning'],
+    fact: 'Winning margin: 3 wickets.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply winner and runner-up.',
+    a: ['winner: rajasthan royals runner-up: chennai super kings', 'chennai super kings', 'rajasthan royals', 'rajasthan royals runner'],
+    fact: 'Winner: Rajasthan Royals Runner-up: Chennai Super Kings.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply winner and venue.',
+    a: ['winner: rajasthan royals venue: dy patil stadium, mumbai', 'rajasthan royals', 'dy patil', 'dy patil stadium', 'rajasthan royals venue', 'patil stadium', 'mumbai'],
+    fact: 'Winner: Rajasthan Royals Venue: DY Patil Stadium, Mumbai.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply winner and margin.',
+    a: ['winner: rajasthan royals winning margin: 3 wickets', 'rajasthan royals', 'rajasthan royals winning'],
+    fact: 'Winner: Rajasthan Royals Winning margin: 3 wickets.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply runner-up and venue.',
+    a: ['runner-up: chennai super kings venue: dy patil stadium, mumbai', 'chennai super kings', 'dy patil', 'dy patil stadium', 'chennai super kings venue', 'patil stadium', 'mumbai'],
+    fact: 'Runner-up: Chennai Super Kings Venue: DY Patil Stadium, Mumbai.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply runner-up and margin.',
+    a: ['runner-up: chennai super kings winning margin: 3 wickets', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 3 wickets.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply venue and margin.',
+    a: ['venue: dy patil stadium, mumbai winning margin: 3 wickets', 'dy patil', 'dy patil stadium', 'venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Venue: DY Patil Stadium, Mumbai Winning margin: 3 wickets.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: rajasthan royals runner-up: chennai super kings venue: dy patil stadium, mumbai', 'chennai super kings', 'rajasthan royals', 'dy patil', 'dy patil stadium', 'rajasthan royals runner', 'chennai super kings venue', 'patil stadium', 'mumbai'],
+    fact: 'Winner: Rajasthan Royals Runner-up: Chennai Super Kings Venue: DY Patil Stadium, Mumbai.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2008 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: rajasthan royals runner-up: chennai super kings winning margin: 3 wickets', 'chennai super kings', 'rajasthan royals', 'rajasthan royals runner', 'chennai super kings winning'],
+    fact: 'Winner: Rajasthan Royals Runner-up: Chennai Super Kings Winning margin: 3 wickets.',
+    why: 'Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply the winning franchise.',
+    a: ['winner: deccan chargers', 'deccan chargers'],
+    fact: 'Winner: Deccan Chargers.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: royal challengers bangalore', 'royal challengers bangalore'],
+    fact: 'Runner-up: Royal Challengers Bangalore.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply the venue.',
+    a: ['venue: wanderers stadium, johannesburg', 'wanderers', 'johannesburg', 'venue', 'wanderers stadium'],
+    fact: 'Venue: Wanderers Stadium, Johannesburg.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply the winning margin.',
+    a: ['winning margin: 6 runs', 'winning'],
+    fact: 'Winning margin: 6 runs.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply winner and runner-up.',
+    a: ['winner: deccan chargers runner-up: royal challengers bangalore', 'royal challengers bangalore', 'deccan chargers', 'deccan chargers runner'],
+    fact: 'Winner: Deccan Chargers Runner-up: Royal Challengers Bangalore.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply winner and venue.',
+    a: ['winner: deccan chargers venue: wanderers stadium, johannesburg', 'deccan chargers', 'wanderers', 'johannesburg', 'deccan chargers venue', 'wanderers stadium'],
+    fact: 'Winner: Deccan Chargers Venue: Wanderers Stadium, Johannesburg.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply winner and margin.',
+    a: ['winner: deccan chargers winning margin: 6 runs', 'deccan chargers', 'deccan chargers winning'],
+    fact: 'Winner: Deccan Chargers Winning margin: 6 runs.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply runner-up and venue.',
+    a: ['runner-up: royal challengers bangalore venue: wanderers stadium, johannesburg', 'royal challengers bangalore', 'wanderers', 'johannesburg', 'royal challengers bangalore venue', 'wanderers stadium'],
+    fact: 'Runner-up: Royal Challengers Bangalore Venue: Wanderers Stadium, Johannesburg.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply runner-up and margin.',
+    a: ['runner-up: royal challengers bangalore winning margin: 6 runs', 'royal challengers bangalore', 'royal challengers bangalore winning'],
+    fact: 'Runner-up: Royal Challengers Bangalore Winning margin: 6 runs.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply venue and margin.',
+    a: ['venue: wanderers stadium, johannesburg winning margin: 6 runs', 'wanderers', 'johannesburg', 'venue', 'wanderers stadium', 'johannesburg winning'],
+    fact: 'Venue: Wanderers Stadium, Johannesburg Winning margin: 6 runs.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: deccan chargers runner-up: royal challengers bangalore venue: wanderers stadium, johannesburg', 'royal challengers bangalore', 'deccan chargers', 'wanderers', 'johannesburg', 'deccan chargers runner', 'royal challengers bangalore venue', 'wanderers stadium'],
+    fact: 'Winner: Deccan Chargers Runner-up: Royal Challengers Bangalore Venue: Wanderers Stadium, Johannesburg.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['wanderers stadium, johannesburg', 'wanderers', 'johannesburg']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2009 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: deccan chargers runner-up: royal challengers bangalore winning margin: 6 runs', 'royal challengers bangalore', 'deccan chargers', 'deccan chargers runner', 'royal challengers bangalore winning'],
+    fact: 'Winner: Deccan Chargers Runner-up: Royal Challengers Bangalore Winning margin: 6 runs.',
+    why: 'Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['6 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply the winning franchise.',
+    a: ['winner: chennai super kings', 'chennai super kings'],
+    fact: 'Winner: Chennai Super Kings.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: mumbai indians', 'mumbai indians'],
+    fact: 'Runner-up: Mumbai Indians.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply the venue.',
+    a: ['venue: dy patil stadium, mumbai', 'dy patil', 'dy patil stadium', 'venue', 'patil stadium', 'mumbai'],
+    fact: 'Venue: DY Patil Stadium, Mumbai.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply the winning margin.',
+    a: ['winning margin: 22 runs', 'winning'],
+    fact: 'Winning margin: 22 runs.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply winner and runner-up.',
+    a: ['winner: chennai super kings runner-up: mumbai indians', 'chennai super kings', 'mumbai indians', 'chennai super kings runner'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Mumbai Indians.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply winner and venue.',
+    a: ['winner: chennai super kings venue: dy patil stadium, mumbai', 'chennai super kings', 'dy patil', 'dy patil stadium', 'chennai super kings venue', 'patil stadium', 'mumbai'],
+    fact: 'Winner: Chennai Super Kings Venue: DY Patil Stadium, Mumbai.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply winner and margin.',
+    a: ['winner: chennai super kings winning margin: 22 runs', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Winner: Chennai Super Kings Winning margin: 22 runs.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply runner-up and venue.',
+    a: ['runner-up: mumbai indians venue: dy patil stadium, mumbai', 'mumbai indians', 'dy patil', 'dy patil stadium', 'mumbai indians venue', 'patil stadium', 'mumbai'],
+    fact: 'Runner-up: Mumbai Indians Venue: DY Patil Stadium, Mumbai.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply runner-up and margin.',
+    a: ['runner-up: mumbai indians winning margin: 22 runs', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Runner-up: Mumbai Indians Winning margin: 22 runs.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply venue and margin.',
+    a: ['venue: dy patil stadium, mumbai winning margin: 22 runs', 'dy patil', 'dy patil stadium', 'venue', 'patil stadium', 'mumbai winning'],
+    fact: 'Venue: DY Patil Stadium, Mumbai Winning margin: 22 runs.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: chennai super kings runner-up: mumbai indians venue: dy patil stadium, mumbai', 'chennai super kings', 'mumbai indians', 'dy patil', 'dy patil stadium', 'chennai super kings runner', 'mumbai indians venue', 'patil stadium', 'mumbai'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Mumbai Indians Venue: DY Patil Stadium, Mumbai.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dy patil stadium, mumbai', 'dy patil', 'dy patil stadium']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2010 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: chennai super kings runner-up: mumbai indians winning margin: 22 runs', 'chennai super kings', 'mumbai indians', 'chennai super kings runner', 'mumbai indians winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Mumbai Indians Winning margin: 22 runs.',
+    why: 'Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['22 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply the winning franchise.',
+    a: ['winner: chennai super kings', 'chennai super kings'],
+    fact: 'Winner: Chennai Super Kings.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: royal challengers bangalore', 'royal challengers bangalore'],
+    fact: 'Runner-up: Royal Challengers Bangalore.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply the venue.',
+    a: ['venue: m', 'chidambaram', 'venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Venue: M.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply the winning margin.',
+    a: ['winning margin: 58 runs', 'winning'],
+    fact: 'Winning margin: 58 runs.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply winner and runner-up.',
+    a: ['winner: chennai super kings runner-up: royal challengers bangalore', 'chennai super kings', 'royal challengers bangalore', 'chennai super kings runner'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Royal Challengers Bangalore.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply winner and venue.',
+    a: ['winner: chennai super kings venue: m', 'chennai super kings', 'chidambaram', 'chennai super kings venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Winner: Chennai Super Kings Venue: M.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply winner and margin.',
+    a: ['winner: chennai super kings winning margin: 58 runs', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Winner: Chennai Super Kings Winning margin: 58 runs.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply runner-up and venue.',
+    a: ['runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'chidambaram', 'royal challengers bangalore venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply runner-up and margin.',
+    a: ['runner-up: royal challengers bangalore winning margin: 58 runs', 'royal challengers bangalore', 'royal challengers bangalore winning'],
+    fact: 'Runner-up: Royal Challengers Bangalore Winning margin: 58 runs.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply venue and margin.',
+    a: ['venue: m', 'chidambaram', 'venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Venue: M.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: chennai super kings runner-up: royal challengers bangalore venue: m', 'chennai super kings', 'royal challengers bangalore', 'chidambaram', 'chennai super kings runner', 'royal challengers bangalore venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2011 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: chennai super kings runner-up: royal challengers bangalore winning margin: 58 runs', 'chennai super kings', 'royal challengers bangalore', 'chennai super kings runner', 'royal challengers bangalore winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Royal Challengers Bangalore Winning margin: 58 runs.',
+    why: 'Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['58 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply the winning franchise.',
+    a: ['winner: kolkata knight riders', 'kolkata knight riders'],
+    fact: 'Winner: Kolkata Knight Riders.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: chennai super kings', 'chennai super kings'],
+    fact: 'Runner-up: Chennai Super Kings.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply the venue.',
+    a: ['venue: m', 'chidambaram', 'venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Venue: M.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply the winning margin.',
+    a: ['winning margin: 5 wickets', 'winning'],
+    fact: 'Winning margin: 5 wickets.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply winner and runner-up.',
+    a: ['winner: kolkata knight riders runner-up: chennai super kings', 'chennai super kings', 'kolkata knight riders', 'kolkata knight riders runner'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Chennai Super Kings.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply winner and venue.',
+    a: ['winner: kolkata knight riders venue: m', 'kolkata knight riders', 'chidambaram', 'kolkata knight riders venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Winner: Kolkata Knight Riders Venue: M.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply winner and margin.',
+    a: ['winner: kolkata knight riders winning margin: 5 wickets', 'kolkata knight riders', 'kolkata knight riders winning'],
+    fact: 'Winner: Kolkata Knight Riders Winning margin: 5 wickets.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply runner-up and venue.',
+    a: ['runner-up: chennai super kings venue: m', 'chennai super kings', 'chidambaram', 'chennai super kings venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Runner-up: Chennai Super Kings Venue: M.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply runner-up and margin.',
+    a: ['runner-up: chennai super kings winning margin: 5 wickets', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 5 wickets.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply venue and margin.',
+    a: ['venue: m', 'chidambaram', 'venue', 'chidambaram stadium', 'chennai winning'],
+    fact: 'Venue: M.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: kolkata knight riders runner-up: chennai super kings venue: m', 'chennai super kings', 'kolkata knight riders', 'chidambaram', 'kolkata knight riders runner', 'chennai super kings venue', 'chidambaram stadium', 'chennai'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Chennai Super Kings Venue: M.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chidambaram']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2012 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: kolkata knight riders runner-up: chennai super kings winning margin: 5 wickets', 'chennai super kings', 'kolkata knight riders', 'kolkata knight riders runner', 'chennai super kings winning'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Chennai Super Kings Winning margin: 5 wickets.',
+    why: 'Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['5 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply the winning franchise.',
+    a: ['winner: mumbai indians', 'mumbai indians'],
+    fact: 'Winner: Mumbai Indians.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: chennai super kings', 'chennai super kings'],
+    fact: 'Runner-up: Chennai Super Kings.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply the venue.',
+    a: ['venue: eden gardens, kolkata', 'eden gardens', 'venue', 'kolkata'],
+    fact: 'Venue: Eden Gardens, Kolkata.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply the winning margin.',
+    a: ['winning margin: 23 runs', 'winning'],
+    fact: 'Winning margin: 23 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply winner and runner-up.',
+    a: ['winner: mumbai indians runner-up: chennai super kings', 'chennai super kings', 'mumbai indians', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply winner and venue.',
+    a: ['winner: mumbai indians venue: eden gardens, kolkata', 'mumbai indians', 'eden gardens', 'mumbai indians venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Venue: Eden Gardens, Kolkata.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply winner and margin.',
+    a: ['winner: mumbai indians winning margin: 23 runs', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Winner: Mumbai Indians Winning margin: 23 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply runner-up and venue.',
+    a: ['runner-up: chennai super kings venue: eden gardens, kolkata', 'chennai super kings', 'eden gardens', 'chennai super kings venue', 'kolkata'],
+    fact: 'Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply runner-up and margin.',
+    a: ['runner-up: chennai super kings winning margin: 23 runs', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 23 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply venue and margin.',
+    a: ['venue: eden gardens, kolkata winning margin: 23 runs', 'eden gardens', 'venue', 'kolkata winning'],
+    fact: 'Venue: Eden Gardens, Kolkata Winning margin: 23 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: eden gardens, kolkata', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2013 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings winning margin: 23 runs', 'chennai super kings', 'mumbai indians', 'mumbai indians runner', 'chennai super kings winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Winning margin: 23 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['23 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply the winning franchise.',
+    a: ['winner: kolkata knight riders', 'kolkata knight riders'],
+    fact: 'Winner: Kolkata Knight Riders.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: kings xi punjab', 'kings xi punjab', 'kings', 'punjab'],
+    fact: 'Runner-up: Kings XI Punjab.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply the venue.',
+    a: ['venue: m', 'chinnaswamy', 'venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Venue: M.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply the winning margin.',
+    a: ['winning margin: 3 wickets', 'winning'],
+    fact: 'Winning margin: 3 wickets.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply winner and runner-up.',
+    a: ['winner: kolkata knight riders runner-up: kings xi punjab', 'kolkata knight riders', 'kings xi punjab', 'kolkata knight riders runner', 'kings', 'punjab'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Kings XI Punjab.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply winner and venue.',
+    a: ['winner: kolkata knight riders venue: m', 'kolkata knight riders', 'chinnaswamy', 'kolkata knight riders venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Kolkata Knight Riders Venue: M.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply winner and margin.',
+    a: ['winner: kolkata knight riders winning margin: 3 wickets', 'kolkata knight riders', 'kolkata knight riders winning'],
+    fact: 'Winner: Kolkata Knight Riders Winning margin: 3 wickets.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply runner-up and venue.',
+    a: ['runner-up: kings xi punjab venue: m', 'kings xi punjab', 'chinnaswamy', 'kings', 'punjab venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Runner-up: Kings XI Punjab Venue: M.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply runner-up and margin.',
+    a: ['runner-up: kings xi punjab winning margin: 3 wickets', 'kings xi punjab', 'kings', 'punjab winning'],
+    fact: 'Runner-up: Kings XI Punjab Winning margin: 3 wickets.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply venue and margin.',
+    a: ['venue: m', 'chinnaswamy', 'venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Venue: M.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: kolkata knight riders runner-up: kings xi punjab venue: m', 'kolkata knight riders', 'kings xi punjab', 'chinnaswamy', 'kolkata knight riders runner', 'kings', 'punjab venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Kings XI Punjab Venue: M.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2014 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: kolkata knight riders runner-up: kings xi punjab winning margin: 3 wickets', 'kolkata knight riders', 'kings xi punjab', 'kolkata knight riders runner', 'kings', 'punjab winning'],
+    fact: 'Winner: Kolkata Knight Riders Runner-up: Kings XI Punjab Winning margin: 3 wickets.',
+    why: 'Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['3 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply the winning franchise.',
+    a: ['winner: mumbai indians', 'mumbai indians'],
+    fact: 'Winner: Mumbai Indians.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: chennai super kings', 'chennai super kings'],
+    fact: 'Runner-up: Chennai Super Kings.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply the venue.',
+    a: ['venue: eden gardens, kolkata', 'eden gardens', 'venue', 'kolkata'],
+    fact: 'Venue: Eden Gardens, Kolkata.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply the winning margin.',
+    a: ['winning margin: 41 runs', 'winning'],
+    fact: 'Winning margin: 41 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply winner and runner-up.',
+    a: ['winner: mumbai indians runner-up: chennai super kings', 'chennai super kings', 'mumbai indians', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply winner and venue.',
+    a: ['winner: mumbai indians venue: eden gardens, kolkata', 'mumbai indians', 'eden gardens', 'mumbai indians venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Venue: Eden Gardens, Kolkata.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply winner and margin.',
+    a: ['winner: mumbai indians winning margin: 41 runs', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Winner: Mumbai Indians Winning margin: 41 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply runner-up and venue.',
+    a: ['runner-up: chennai super kings venue: eden gardens, kolkata', 'chennai super kings', 'eden gardens', 'chennai super kings venue', 'kolkata'],
+    fact: 'Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply runner-up and margin.',
+    a: ['runner-up: chennai super kings winning margin: 41 runs', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 41 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply venue and margin.',
+    a: ['venue: eden gardens, kolkata winning margin: 41 runs', 'eden gardens', 'venue', 'kolkata winning'],
+    fact: 'Venue: Eden Gardens, Kolkata Winning margin: 41 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: eden gardens, kolkata', 'chennai super kings', 'mumbai indians', 'eden gardens', 'mumbai indians runner', 'chennai super kings venue', 'kolkata'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Eden Gardens, Kolkata.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['eden gardens, kolkata', 'eden gardens']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2015 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings winning margin: 41 runs', 'chennai super kings', 'mumbai indians', 'mumbai indians runner', 'chennai super kings winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Winning margin: 41 runs.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['41 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply the winning franchise.',
+    a: ['winner: sunrisers hyderabad', 'sunrisers hyderabad'],
+    fact: 'Winner: Sunrisers Hyderabad.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: royal challengers bangalore', 'royal challengers bangalore'],
+    fact: 'Runner-up: Royal Challengers Bangalore.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply the venue.',
+    a: ['venue: m', 'chinnaswamy', 'venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Venue: M.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply the winning margin.',
+    a: ['winning margin: 8 runs', 'winning'],
+    fact: 'Winning margin: 8 runs.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply winner and runner-up.',
+    a: ['winner: sunrisers hyderabad runner-up: royal challengers bangalore', 'royal challengers bangalore', 'sunrisers hyderabad', 'sunrisers hyderabad runner'],
+    fact: 'Winner: Sunrisers Hyderabad Runner-up: Royal Challengers Bangalore.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply winner and venue.',
+    a: ['winner: sunrisers hyderabad venue: m', 'sunrisers hyderabad', 'chinnaswamy', 'sunrisers hyderabad venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Sunrisers Hyderabad Venue: M.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply winner and margin.',
+    a: ['winner: sunrisers hyderabad winning margin: 8 runs', 'sunrisers hyderabad', 'sunrisers hyderabad winning'],
+    fact: 'Winner: Sunrisers Hyderabad Winning margin: 8 runs.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply runner-up and venue.',
+    a: ['runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'chinnaswamy', 'royal challengers bangalore venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply runner-up and margin.',
+    a: ['runner-up: royal challengers bangalore winning margin: 8 runs', 'royal challengers bangalore', 'royal challengers bangalore winning'],
+    fact: 'Runner-up: Royal Challengers Bangalore Winning margin: 8 runs.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply venue and margin.',
+    a: ['venue: m', 'chinnaswamy', 'venue', 'chinnaswamy stadium', 'bangalore winning'],
+    fact: 'Venue: M.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: sunrisers hyderabad runner-up: royal challengers bangalore venue: m', 'royal challengers bangalore', 'sunrisers hyderabad', 'chinnaswamy', 'sunrisers hyderabad runner', 'royal challengers bangalore venue', 'chinnaswamy stadium', 'bangalore'],
+    fact: 'Winner: Sunrisers Hyderabad Runner-up: Royal Challengers Bangalore Venue: M.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Venue',
+        answers: ['m', 'chinnaswamy']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2016 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: sunrisers hyderabad runner-up: royal challengers bangalore winning margin: 8 runs', 'royal challengers bangalore', 'sunrisers hyderabad', 'sunrisers hyderabad runner', 'royal challengers bangalore winning'],
+    fact: 'Winner: Sunrisers Hyderabad Runner-up: Royal Challengers Bangalore Winning margin: 8 runs.',
+    why: 'Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['royal challengers bangalore']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 runs']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply the winning franchise.',
+    a: ['winner: mumbai indians', 'mumbai indians'],
+    fact: 'Winner: Mumbai Indians.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: rising pune supergiant', 'rising pune supergiant'],
+    fact: 'Runner-up: Rising Pune Supergiant.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply the venue.',
+    a: ['venue: rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi', 'venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply the winning margin.',
+    a: ['winning margin: 1 run', 'winning'],
+    fact: 'Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply winner and runner-up.',
+    a: ['winner: mumbai indians runner-up: rising pune supergiant', 'mumbai indians', 'rising pune supergiant', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Rising Pune Supergiant.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply winner and venue.',
+    a: ['winner: mumbai indians venue: rajiv gandhi international cricket stadium, hyderabad', 'mumbai indians', 'rajiv gandhi', 'mumbai indians venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply winner and margin.',
+    a: ['winner: mumbai indians winning margin: 1 run', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Winner: Mumbai Indians Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply runner-up and venue.',
+    a: ['runner-up: rising pune supergiant venue: rajiv gandhi international cricket stadium, hyderabad', 'rising pune supergiant', 'rajiv gandhi', 'rising pune supergiant venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Runner-up: Rising Pune Supergiant Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply runner-up and margin.',
+    a: ['runner-up: rising pune supergiant winning margin: 1 run', 'rising pune supergiant', 'rising pune supergiant winning'],
+    fact: 'Runner-up: Rising Pune Supergiant Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply venue and margin.',
+    a: ['venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'rajiv gandhi', 'venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: mumbai indians runner-up: rising pune supergiant venue: rajiv gandhi international cricket stadium, hyderabad', 'mumbai indians', 'rising pune supergiant', 'rajiv gandhi', 'mumbai indians runner', 'rising pune supergiant venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Runner-up: Rising Pune Supergiant Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2017 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: mumbai indians runner-up: rising pune supergiant winning margin: 1 run', 'mumbai indians', 'rising pune supergiant', 'mumbai indians runner', 'rising pune supergiant winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Rising Pune Supergiant Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['rising pune supergiant']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply the winning franchise.',
+    a: ['winner: chennai super kings', 'chennai super kings'],
+    fact: 'Winner: Chennai Super Kings.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: sunrisers hyderabad', 'sunrisers hyderabad'],
+    fact: 'Runner-up: Sunrisers Hyderabad.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply the venue.',
+    a: ['venue: wankhede stadium, mumbai', 'wankhede', 'venue', 'wankhede stadium', 'mumbai'],
+    fact: 'Venue: Wankhede Stadium, Mumbai.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply the winning margin.',
+    a: ['winning margin: 8 wickets', 'winning'],
+    fact: 'Winning margin: 8 wickets.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply winner and runner-up.',
+    a: ['winner: chennai super kings runner-up: sunrisers hyderabad', 'chennai super kings', 'sunrisers hyderabad', 'chennai super kings runner'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Sunrisers Hyderabad.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply winner and venue.',
+    a: ['winner: chennai super kings venue: wankhede stadium, mumbai', 'chennai super kings', 'wankhede', 'chennai super kings venue', 'wankhede stadium', 'mumbai'],
+    fact: 'Winner: Chennai Super Kings Venue: Wankhede Stadium, Mumbai.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply winner and margin.',
+    a: ['winner: chennai super kings winning margin: 8 wickets', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Winner: Chennai Super Kings Winning margin: 8 wickets.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply runner-up and venue.',
+    a: ['runner-up: sunrisers hyderabad venue: wankhede stadium, mumbai', 'sunrisers hyderabad', 'wankhede', 'sunrisers hyderabad venue', 'wankhede stadium', 'mumbai'],
+    fact: 'Runner-up: Sunrisers Hyderabad Venue: Wankhede Stadium, Mumbai.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply runner-up and margin.',
+    a: ['runner-up: sunrisers hyderabad winning margin: 8 wickets', 'sunrisers hyderabad', 'sunrisers hyderabad winning'],
+    fact: 'Runner-up: Sunrisers Hyderabad Winning margin: 8 wickets.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply venue and margin.',
+    a: ['venue: wankhede stadium, mumbai winning margin: 8 wickets', 'wankhede', 'venue', 'wankhede stadium', 'mumbai winning'],
+    fact: 'Venue: Wankhede Stadium, Mumbai Winning margin: 8 wickets.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: chennai super kings runner-up: sunrisers hyderabad venue: wankhede stadium, mumbai', 'chennai super kings', 'sunrisers hyderabad', 'wankhede', 'chennai super kings runner', 'sunrisers hyderabad venue', 'wankhede stadium', 'mumbai'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Sunrisers Hyderabad Venue: Wankhede Stadium, Mumbai.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Venue',
+        answers: ['wankhede stadium, mumbai', 'wankhede']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2018 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: chennai super kings runner-up: sunrisers hyderabad winning margin: 8 wickets', 'chennai super kings', 'sunrisers hyderabad', 'chennai super kings runner', 'sunrisers hyderabad winning'],
+    fact: 'Winner: Chennai Super Kings Runner-up: Sunrisers Hyderabad Winning margin: 8 wickets.',
+    why: 'Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['8 wickets']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply the winning franchise.',
+    a: ['winner: mumbai indians', 'mumbai indians'],
+    fact: 'Winner: Mumbai Indians.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: chennai super kings', 'chennai super kings'],
+    fact: 'Runner-up: Chennai Super Kings.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply the venue.',
+    a: ['venue: rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi', 'venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply the winning margin.',
+    a: ['winning margin: 1 run', 'winning'],
+    fact: 'Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply winner and runner-up.',
+    a: ['winner: mumbai indians runner-up: chennai super kings', 'chennai super kings', 'mumbai indians', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply winner and venue.',
+    a: ['winner: mumbai indians venue: rajiv gandhi international cricket stadium, hyderabad', 'mumbai indians', 'rajiv gandhi', 'mumbai indians venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply winner and margin.',
+    a: ['winner: mumbai indians winning margin: 1 run', 'mumbai indians', 'mumbai indians winning'],
+    fact: 'Winner: Mumbai Indians Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply runner-up and venue.',
+    a: ['runner-up: chennai super kings venue: rajiv gandhi international cricket stadium, hyderabad', 'chennai super kings', 'rajiv gandhi', 'chennai super kings venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Runner-up: Chennai Super Kings Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply runner-up and margin.',
+    a: ['runner-up: chennai super kings winning margin: 1 run', 'chennai super kings', 'chennai super kings winning'],
+    fact: 'Runner-up: Chennai Super Kings Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply venue and margin.',
+    a: ['venue: rajiv gandhi international cricket stadium, hyderabad winning margin: 1 run', 'rajiv gandhi', 'venue', 'rajiv gandhi international cricket stadium', 'hyderabad winning'],
+    fact: 'Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply winner, runner-up and venue.',
+    a: ['winner: mumbai indians runner-up: chennai super kings venue: rajiv gandhi international cricket stadium, hyderabad', 'chennai super kings', 'mumbai indians', 'rajiv gandhi', 'mumbai indians runner', 'chennai super kings venue', 'rajiv gandhi international cricket stadium', 'hyderabad'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Venue',
+        answers: ['rajiv gandhi international cricket stadium, hyderabad', 'rajiv gandhi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2019 championship decider: supply winner, runner-up and margin.',
+    a: ['winner: mumbai indians runner-up: chennai super kings winning margin: 1 run', 'chennai super kings', 'mumbai indians', 'mumbai indians runner', 'chennai super kings winning'],
+    fact: 'Winner: Mumbai Indians Runner-up: Chennai Super Kings Winning margin: 1 run.',
+    why: 'Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'Winning margin',
+        answers: ['1 run']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2020 championship decider: supply the winning franchise.',
+    a: ['winner: mumbai indians', 'mumbai indians'],
+    fact: 'Winner: Mumbai Indians.',
+    why: 'Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2020 championship decider: supply the runner-up franchise.',
+    a: ['runner-up: delhi capitals', 'delhi capitals'],
+    fact: 'Runner-up: Delhi Capitals.',
+    why: 'Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2020 championship decider: supply the venue.',
+    a: ['venue: dubai international cricket stadium, dubai', 'dubai', 'dubai international', 'venue', 'dubai international cricket stadium'],
+    fact: 'Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2020 championship decider: supply the winning margin.',
+    a: ['winning margin: 5 wickets', 'winning'],
+    fact: 'Winning margin: 5 wickets.',
+    why: 'Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.'
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2020 championship decider: supply winner and runner-up.',
+    a: ['winner: mumbai indians runner-up: delhi capitals', 'mumbai indians', 'delhi capitals', 'mumbai indians runner'],
+    fact: 'Winner: Mumbai Indians Runner-up: Delhi Capitals.',
+    why: 'Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Runner-up',
+        answers: ['delhi capitals']
+      }
+    ]
+  },
+  {
+    cat: 'IPL ICONIC MOMENTS',
+    q: 'IPL 2020 championship decider: supply winner and venue.',
+    a: ['winner: mumbai indians venue: dubai international cricket stadium, dubai', 'mumbai indians', 'dubai', 'dubai international', 'mumbai indians venue', 'dubai international cricket stadium'],
+    fact: 'Winner: Mumbai Indians Venue: Dubai International Cricket Stadium, Dubai.',
+    why: 'Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.',
+    factCheck: 'Verified against the IPL season table.',
+    parts: [
+      {
+        label: 'Winner',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'Venue',
+        answers: ['dubai international cricket stadium, dubai', 'dubai', 'dubai international']
+      }
+    ]
   }
-];;;;;;;;;;;;;;;;
+];;;;;;;;;;;;;;;;;;;;;
