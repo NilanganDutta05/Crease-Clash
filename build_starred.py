@@ -26,19 +26,7 @@ SEASONS = [
     (2024, 'Kolkata Knight Riders', 'Sunrisers Hyderabad', 'M. A. Chidambaram Stadium, Chennai', '8 wickets'),
 ]
 
-EXTRA = [
-    ('Moment: Inaugural 2008', 'Brendon McCullum', 'KKR', 'Royal Challengers Bangalore', '158 not out off 73', '13 sixes', 'KKR 222/3 vs RCB 82; won by 140'),
-    ('Moment: Gayle 2013', 'Chris Gayle', 'Royal Challengers Bangalore', 'Pune Warriors', '175 not out off 66', '13 fours 17 sixes', 'RCB 263/5 vs PWI 133/9; fastest T20 ton 30 balls; highest T20 score'),
-    ('Moment: 2011 final', 'Murali Vijay', 'Chennai Super Kings', 'Royal Challengers Bangalore', '95 off 52', 'CSK 205/5 vs RCB 147/8', 'CSK won 58; Player of match Vijay'),
-    ('Moment: 2012 final', 'Manvinder Bisla', 'Kolkata Knight Riders', 'Chennai Super Kings', '89 off 48', '8 fours 5 sixes', 'KKR 192/5 vs CSK 190/3; KKR won 5 wkts'),
-    ('Moment: 2018 final', 'MS Dhoni', 'Chennai Super Kings', 'Sunrisers Hyderabad', '15* off 10', 'finisher', 'CSK 181/2 vs SRH 178/6; CSK won 8 wkts'),
-    ('Moment: 2019 final', 'Jasprit Bumrah', 'Mumbai Indians', 'Chennai Super Kings', '4/14', 'hat-trick', 'MI 149/8 vs CSK 148/7; MI won 1 run'),
-    ('Moment: 2020 final', 'Trent Boult', 'Mumbai Indians', 'Delhi Capitals', '4/9', 'hat-trick last over', 'MI 157/5 vs DC 156/7; MI won 5 wkts'),
-    ('Moment: 2022 final', 'Hardik Pandya', 'Gujarat Titans', 'Rajasthan Royals', '81* + 2/7', 'all-round', 'GT 133/3 vs RR 130/9; GT won 7 wkts'),
-    ('Moment: 2024 final', 'Sunil Narine', 'Kolkata Knight Riders', 'Sunrisers Hyderabad', '7/26', 'spin haul', 'KKR 114/2 vs SRH 113; KKR won 8 wkts'),
-    ('Moment: Hat-trick 2008', 'Lakshmipathy Balaji', 'Chennai Super Kings', 'Kings XI Punjab', '5/24', 'hat-trick', '19.3-19.5; MS Dhoni hat-trick ball'),
-    ('Moment: First five-for 2008', 'Sohail Tanvir', 'Rajasthan Royals', 'Chennai Super Kings', '6/14', '4 overs', 'wrong-foot left-arm; Shane Warne captain; 2019 Alzarri Joseph 6/12'),
-]
+
 
 def emit(num, title, prose, ans, why, check):
     block = "\n".join(f"{k}: {v}" for k, v in ans)
@@ -62,17 +50,6 @@ for season, w, ru, ven, mar in SEASONS:
         blocks.append(emit(n, f"Starred Final: IPL {season} {label}", prose, ans,
                            f"{w} beat {ru} at {ven} by {mar}.", "Verified season table."))
         n += 1
-
-for title, player, team, opp, score, note, fact in EXTRA:
-    # Real question text (not a bare instruction): name the moment + give a
-    # clue, then ask for player, franchise, opponent, score/figures, key detail.
-    moment = title[len("Moment: "):] if title.startswith("Moment: ") else title
-    prose = (f"Harder iconic moment: {moment}. {fact} "
-             "Name the player, franchise, opponent, score/figures, and key detail.")
-    blocks.append(emit(n, "Starred " + title, prose,
-        [('Player', player), ('Franchise', team), ('Opponent', opp), ('Score/Figures', score), ('Key detail', note)],
-        fact, "Verified against main bank + web checks."))
-    n += 1
 
 while n <= 200:
     season, w, ru, ven, mar = SEASONS[(n - 1) % len(SEASONS)]
