@@ -69,7 +69,10 @@ export function createRound(questions, seenQuestionIds = new Set(), random = Mat
  * from `questions`. Starred questions are flagged `starred: true`.
  */
 export function createStarredRound(questions, starredQuestions = [], seenQuestionIds = new Set(), random = Math.random) {
-  const base = createRound(questions, seenQuestionIds, random).round; // 15
+  // Non-starred slots are filled ONLY from non-starred questions; starred
+  // questions are reserved exclusively for the starred positions (5/10/15).
+  const nonStarred = (Array.isArray(questions) ? questions : []).filter(q => q && !q.starred);
+  const base = createRound(nonStarred, seenQuestionIds, random).round; // 15
   const starredPool = Array.isArray(starredQuestions) ? starredQuestions.filter(q => q && q.q) : [];
   const round = [...base];
   if (starredPool.length) {
@@ -81,6 +84,6 @@ export function createStarredRound(questions, starredQuestions = [], seenQuestio
     });
   }
   // starred positions stay starred; others non-starred
-  round.forEach((q, i) => { if (!STARRED_POSITIONS.includes(i + 1)) { if (q && q.starred && !starredPool.includes(q)) q.starred = false; } });
+  round.forEach((q, i) => { if (!STARRED_POSITIONS.includes(i + 1)) { if (q && q.starred) q.starred = false; } });
   return { round, nextSeenQuestionIds: new Set([...seenQuestionIds, ...round.map(q => q.q)]) };
 }

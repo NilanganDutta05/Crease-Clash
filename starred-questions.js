@@ -1633,8 +1633,8 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['brendon mccullum', 'kkr', 'royal challengers bangalore', '13 sixes'],
+  q: 'Harder iconic moment: Inaugural 2008. KKR 222/3 vs RCB 82; won by 140 Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['brendon mccullum', 'kkr', 'royal challengers bangalore', '158 not out off 73', '13 sixes'],
   fact: 'player: brendon mccullum franchise: kkr opponent: royal challengers bangalore score/figures: 158 not out off 73 key detail: 13 sixes.',
   why: 'KKR 222/3 vs RCB 82; won by 140',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
@@ -1653,6 +1653,10 @@ export const starredQuestions = [
       answers: ['royal challengers bangalore']
     },
     {
+      label: 'Score/Figures',
+      answers: ['158 not out off 73']
+    },
+    {
       label: 'Key detail',
       answers: ['13 sixes']
     }
@@ -1660,8 +1664,8 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['chris gayle', 'royal challengers bangalore', 'pune warriors', '13 fours 17 sixes'],
+  q: 'Harder iconic moment: Gayle 2013. RCB 263/5 vs PWI 133/9; fastest T20 ton 30 balls; highest T20 score Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['chris gayle', 'royal challengers bangalore', 'pune warriors', '175 not out off 66', '13 fours 17 sixes'],
   fact: 'player: chris gayle franchise: royal challengers bangalore opponent: pune warriors score/figures: 175 not out off 66 key detail: 13 fours 17 sixes.',
   why: 'RCB 263/5 vs PWI 133/9; fastest T20 ton 30 balls; highest T20 score',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
@@ -1680,6 +1684,10 @@ export const starredQuestions = [
       answers: ['pune warriors']
     },
     {
+      label: 'Score/Figures',
+      answers: ['175 not out off 66']
+    },
+    {
       label: 'Key detail',
       answers: ['13 fours 17 sixes']
     }
@@ -1687,8 +1695,8 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['murali vijay', 'chennai super kings', 'royal challengers bangalore', 'csk 205/5 vs rcb 147/8'],
+  q: 'Harder iconic moment: 2011 final. CSK won 58; Player of match Vijay Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['murali vijay', 'chennai super kings', 'royal challengers bangalore', '95 off 52', 'csk 205/5 vs rcb 147/8'],
   fact: 'player: murali vijay franchise: chennai super kings opponent: royal challengers bangalore score/figures: 95 off 52 key detail: csk 205/5 vs rcb 147/8.',
   why: 'CSK won 58; Player of match Vijay',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
@@ -1707,6 +1715,10 @@ export const starredQuestions = [
       answers: ['royal challengers bangalore']
     },
     {
+      label: 'Score/Figures',
+      answers: ['95 off 52']
+    },
+    {
       label: 'Key detail',
       answers: ['csk 205/5 vs rcb 147/8']
     }
@@ -1714,8 +1726,8 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['manvinder bisla', 'kolkata knight riders', 'chennai super kings', '8 fours 5 sixes'],
+  q: 'Harder iconic moment: 2012 final. KKR 192/5 vs CSK 190/3; KKR won 5 wkts Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['manvinder bisla', 'kolkata knight riders', 'chennai super kings', '89 off 48', '8 fours 5 sixes'],
   fact: 'player: manvinder bisla franchise: kolkata knight riders opponent: chennai super kings score/figures: 89 off 48 key detail: 8 fours 5 sixes.',
   why: 'KKR 192/5 vs CSK 190/3; KKR won 5 wkts',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
@@ -1734,6 +1746,10 @@ export const starredQuestions = [
       answers: ['chennai super kings']
     },
     {
+      label: 'Score/Figures',
+      answers: ['89 off 48']
+    },
+    {
       label: 'Key detail',
       answers: ['8 fours 5 sixes']
     }
@@ -1741,9 +1757,9 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['ms dhoni', 'chennai super kings', 'sunrisers hyderabad', 'finisher'],
-  fact: 'player: ms dhoni franchise: chennai super kings opponent: sunrisers hyderabad score/figures: 15* off 10 key detail: finisher.',
+  q: 'Harder iconic moment: 2018 final. CSK 181/2 vs SRH 178/6; CSK won 8 wkts Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['ms dhoni', 'chennai super kings', 'sunrisers hyderabad', '15 off 10', 'finisher'],
+  fact: 'player: ms dhoni franchise: chennai super kings opponent: sunrisers hyderabad score/figures: 15 off 10 key detail: finisher.',
   why: 'CSK 181/2 vs SRH 178/6; CSK won 8 wkts',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
   starred: true,
@@ -1761,6 +1777,10 @@ export const starredQuestions = [
       answers: ['sunrisers hyderabad']
     },
     {
+      label: 'Score/Figures',
+      answers: ['15 off 10']
+    },
+    {
       label: 'Key detail',
       answers: ['finisher']
     }
@@ -1768,8 +1788,8 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['jasprit bumrah', 'mumbai indians', 'chennai super kings', 'hat-trick'],
+  q: 'Harder iconic moment: 2019 final. MI 149/8 vs CSK 148/7; MI won 1 run Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['jasprit bumrah', 'mumbai indians', 'chennai super kings', '4/14', 'hat-trick'],
   fact: 'player: jasprit bumrah franchise: mumbai indians opponent: chennai super kings score/figures: 4/14 key detail: hat-trick.',
   why: 'MI 149/8 vs CSK 148/7; MI won 1 run',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
@@ -1788,6 +1808,10 @@ export const starredQuestions = [
       answers: ['chennai super kings']
     },
     {
+      label: 'Score/Figures',
+      answers: ['4/14']
+    },
+    {
       label: 'Key detail',
       answers: ['hat-trick']
     }
@@ -1795,8 +1819,8 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['trent boult', 'mumbai indians', 'delhi capitals', 'hat-trick last over'],
+  q: 'Harder iconic moment: 2020 final. MI 157/5 vs DC 156/7; MI won 5 wkts Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['trent boult', 'mumbai indians', 'delhi capitals', '4/9', 'hat-trick last over'],
   fact: 'player: trent boult franchise: mumbai indians opponent: delhi capitals score/figures: 4/9 key detail: hat-trick last over.',
   why: 'MI 157/5 vs DC 156/7; MI won 5 wkts',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
@@ -1815,6 +1839,10 @@ export const starredQuestions = [
       answers: ['delhi capitals']
     },
     {
+      label: 'Score/Figures',
+      answers: ['4/9']
+    },
+    {
       label: 'Key detail',
       answers: ['hat-trick last over']
     }
@@ -1822,9 +1850,9 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['hardik pandya', 'gujarat titans', 'rajasthan royals', 'all-round'],
-  fact: 'player: hardik pandya franchise: gujarat titans opponent: rajasthan royals score/figures: 81* + 2/7 key detail: all-round.',
+  q: 'Harder iconic moment: 2022 final. GT 133/3 vs RR 130/9; GT won 7 wkts Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['hardik pandya', 'gujarat titans', 'rajasthan royals', '81 + 2/7', 'all-round'],
+  fact: 'player: hardik pandya franchise: gujarat titans opponent: rajasthan royals score/figures: 81 + 2/7 key detail: all-round.',
   why: 'GT 133/3 vs RR 130/9; GT won 7 wkts',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
   starred: true,
@@ -1842,6 +1870,10 @@ export const starredQuestions = [
       answers: ['rajasthan royals']
     },
     {
+      label: 'Score/Figures',
+      answers: ['81 + 2/7']
+    },
+    {
       label: 'Key detail',
       answers: ['all-round']
     }
@@ -1849,8 +1881,8 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['sunil narine', 'kolkata knight riders', 'sunrisers hyderabad', 'spin haul'],
+  q: 'Harder iconic moment: 2024 final. KKR 114/2 vs SRH 113; KKR won 8 wkts Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['sunil narine', 'kolkata knight riders', 'sunrisers hyderabad', '7/26', 'spin haul'],
   fact: 'player: sunil narine franchise: kolkata knight riders opponent: sunrisers hyderabad score/figures: 7/26 key detail: spin haul.',
   why: 'KKR 114/2 vs SRH 113; KKR won 8 wkts',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
@@ -1869,6 +1901,10 @@ export const starredQuestions = [
       answers: ['sunrisers hyderabad']
     },
     {
+      label: 'Score/Figures',
+      answers: ['7/26']
+    },
+    {
       label: 'Key detail',
       answers: ['spin haul']
     }
@@ -1876,8 +1912,8 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['lakshmipathy balaji', 'chennai super kings', 'kings xi punjab', 'hat-trick'],
+  q: 'Harder iconic moment: Hat-trick 2008. 19.3-19.5; MS Dhoni hat-trick ball Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['lakshmipathy balaji', 'chennai super kings', 'kings xi punjab', '5/24', 'hat-trick'],
   fact: 'player: lakshmipathy balaji franchise: chennai super kings opponent: kings xi punjab score/figures: 5/24 key detail: hat-trick.',
   why: '19.3-19.5; MS Dhoni hat-trick ball',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
@@ -1896,6 +1932,10 @@ export const starredQuestions = [
       answers: ['kings xi punjab']
     },
     {
+      label: 'Score/Figures',
+      answers: ['5/24']
+    },
+    {
       label: 'Key detail',
       answers: ['hat-trick']
     }
@@ -1903,8 +1943,8 @@ export const starredQuestions = [
 },
 {
   cat: 'IPL STARRED',
-  q: 'Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.',
-  a: ['sohail tanvir', 'rajasthan royals', 'chennai super kings', '4 overs'],
+  q: 'Harder iconic moment: First five-for 2008. wrong-foot left-arm; Shane Warne captain; 2019 Alzarri Joseph 6/12 Name the player, franchise, opponent, score/figures, and key detail.',
+  a: ['sohail tanvir', 'rajasthan royals', 'chennai super kings', '6/14', '4 overs'],
   fact: 'player: sohail tanvir franchise: rajasthan royals opponent: chennai super kings score/figures: 6/14 key detail: 4 overs.',
   why: 'wrong-foot left-arm; Shane Warne captain; 2019 Alzarri Joseph 6/12',
   factCheck: 'Verified against main bank + web checks. Starred: yes (double points)',
@@ -1921,6 +1961,10 @@ export const starredQuestions = [
     {
       label: 'Opponent',
       answers: ['chennai super kings']
+    },
+    {
+      label: 'Score/Figures',
+      answers: ['6/14']
     },
     {
       label: 'Key detail',

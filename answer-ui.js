@@ -3,6 +3,7 @@
 // every question's placeholder without a DOM.
 
 const MULTI_ANSWER_Q_RE = /\b(identify both|name both|identify the two|name the two|identify these two|identify these three|name these three|name all three|identify the three|both cricketers|both batsmen|both bowlers|both players|both teams|both franchises|which three)\b/i;
+const MULTI_LABEL_RE = /\b(both|two|three|four|five|franchises|stadiums|seasons|years|batters|batsmen|bowlers|teams|players|cricketers|venue|venues|winners|cities|awards|captains|grounds|hosts)\b/i;
 const SPLIT_RE = /\s*,\s*|\s+and\s+|\s*&\s*|\s+—\s+|\s+–\s+/;
 
 const norm = text => (text || '')
@@ -38,7 +39,7 @@ export function getAnswerPlaceholder(item, partIndex = 0) {
 // a list such as "a, b, and c" is stripped too.
 function splitCombined(text) {
   return String(text || '')
-    .replace(/\([^)]*\)/g, '')
+    .replace(/\([^)]*\)?/g, '')
     .split(SPLIT_RE)
     .map(piece => piece.replace(/^(and|the)\s+/i, '').trim())
     .filter(piece => piece.length >= 2);
@@ -60,14 +61,14 @@ export function answerFields(item) {
     }];
   }
 
-  return parts.flatMap(part => {
+  const fields = parts.flatMap(part => {
     const label = part?.label || 'ANSWER';
     const plainField = {
       label,
       placeholder: part?.placeholder || String(label).toUpperCase(),
       answers: Array.isArray(part?.answers) ? part.answers : []
     };
-    if (!Array.isArray(part?.answers)) return [plainField];
+    if (!MULTI_LABEL_RE.test(label) || !Array.isArray(part?.answers)) return [plainField];
 
     const combined = [...part.answers].sort((a, b) => String(b).length - String(a).length)[0];
     const pieces = splitCombined(combined);
@@ -83,5 +84,16 @@ export function answerFields(item) {
       const fieldLabel = `${label} ${index + 1}`;
       return { label: fieldLabel, placeholder: fieldLabel.toUpperCase(), answers };
     });
+  });
+
+  // Ensure every answer box has a UNIQUE placeholder, even when two parts
+  // share a label (e.g. two "To Rajasthan Royals" parts). Scoring uses the
+  // same fields, so counts/results are unaffected; only the label text grows.
+  const seen = new Map();
+  return fields.map(field => {
+    const base = String(field.placeholder || field.label || 'ANSWER');
+    const count = seen.get(base) || 0;
+    seen.set(base, count + 1);
+    return count === 0 ? field : { ...field, placeholder: `${base} ${count + 1}` };
   });
 }

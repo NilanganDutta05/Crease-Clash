@@ -64,8 +64,12 @@ for season, w, ru, ven, mar in SEASONS:
         n += 1
 
 for title, player, team, opp, score, note, fact in EXTRA:
-    blocks.append(emit(n, "Starred " + title,
-        "Harder iconic moment: name player, franchise, opponent, score/figures, and key detail.",
+    # Real question text (not a bare instruction): name the moment + give a
+    # clue, then ask for player, franchise, opponent, score/figures, key detail.
+    moment = title[len("Moment: "):] if title.startswith("Moment: ") else title
+    prose = (f"Harder iconic moment: {moment}. {fact} "
+             "Name the player, franchise, opponent, score/figures, and key detail.")
+    blocks.append(emit(n, "Starred " + title, prose,
         [('Player', player), ('Franchise', team), ('Opponent', opp), ('Score/Figures', score), ('Key detail', note)],
         fact, "Verified against main bank + web checks."))
     n += 1

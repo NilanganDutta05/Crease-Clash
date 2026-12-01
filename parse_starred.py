@@ -11,7 +11,14 @@ OUT = 'starred-questions.js'
 content = open(SRC, encoding='utf-8').read()
 header_pattern = r'^(?:###\s*)?Q(\d+)\. Level (\d+)\s*[\u2014\u2013-]\s*([^\n]+)'
 headers = list(re.finditer(header_pattern, content, re.M))
-LABELLED = re.compile(r"^(?:[-–]\s*)?[A-Za-z0-9][A-Za-z0-9 &().'\u2013\u2014-]{0,60}:\s*\S")
+# Labelled answer lines. The label class includes `/`, `&`, `*`, `_`, `,`, `.`
+# and `+` so entities like `Score/Figures`, `Qualifier 1 & Eliminator venue`,
+# `Winner + margin`, `last, first`, or bold `**Label:**` are not silently
+# dropped. A leading `* ` bullet / `**` bold / `N. ` numbering is tolerated.
+LABELLED = re.compile(
+    r"^(?:[-–*]\s*)?(?:\*{1,2}\s*)?(?:\d+\.\s+)?\*{0,2}\s*"
+    r"[A-Za-z0-9][A-Za-z0-9 &().'\u2013\u2014\-/&*_+,]{0,60}?\*{0,2}\s*:\s*\S"
+)
 ANSWER = re.compile(r'\*{0,2}(Answer|Why|Additional fact check):\*{0,2}')
 
 def esc(s):
@@ -19,6 +26,8 @@ def esc(s):
 
 def keyify(v):
     v = v.strip().strip().rstrip('.').strip()
+    v = re.sub(r'\*{1,2}', '', v).strip()      # drop bold markers
+    v = re.sub(r'^\d+\.\s+', '', v).strip()    # drop numbered-list prefix
     return v.lower()
 
 questions = []
@@ -39,8 +48,11 @@ for i, header in enumerate(headers):
     labelled = [ln.strip() for ln in answer.split('\n') if LABELLED.match(ln.strip())]
     parts = []
     for line in labelled:
-        label, value = re.sub(r'^[-–]\s*', '', line).split(':', 1)
-        label = label.strip(); value = value.strip()
+        line = re.sub(r'^[-–*]\s*', '', line)
+        line = re.sub(r'^\d+\.\s+', '', line)            # drop numbered-list prefix
+        line = re.sub(r'\*{1,2}', '', line)               # drop bold markers
+        label, value = line.split(':', 1)
+        label = label.strip().strip('*').strip(); value = value.strip().strip('*').strip()
         keys = [keyify(value)]
         # include aliases inside parentheses too
         keys = list(dict.fromkeys(k for k in keys if k))
