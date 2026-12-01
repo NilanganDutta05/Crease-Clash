@@ -7334,6214 +7334,4849 @@ Kolkata Knight Riders: 3 titles (2012, 2014, 2024)
 
 Royal Challengers Bengaluru: 2 titles (2025, 2026)
 
+PART 13: DEEP PLAYOFF TACTICS, ELIMINATOR TURNING POINTS, AND QUALIFIER CLASSICS (Q501–Q550)
+Q501. Level 3 — The 2011 Qualifier 1 Raina Rescue at the Wankhede
+In the very first Qualifier 1 under the IPL's new four-match Page playoff format in May 2011 at Mumbai's Wankhede Stadium, Chennai Super Kings slumped to 7/2 chasing Royal Challengers Bangalore's 175/4 (built on Virat Kohli's 70\*). Which CSK left-hander counter-attacked with an unbeaten 73 off 50 balls, sharing a decisive fourth-wicket stand with Albie Morkel (28\* off 10) to seal a six-wicket win with two balls to spare?
+
+Answer:
+Suresh Raina.
+
 Why:
-Together, those four franchises account for 15 of the 19 IPL championships contested between 2008 and 2026, with Rajasthan Royals (2008), Deccan Chargers (2009), Sunrisers Hyderabad (2016), and Gujarat Titans (2022) claiming one apiece.
+Raina absorbed early pressure from Zaheer Khan and Sreenath Aravind before accelerating in the death overs alongside Morkel, sending CSK straight into the 2011 final.
 
 Additional fact check:
-Every single multi-title franchise in IPL history has now won at least two championships within a three-season window.
-
-Q501. Level 4 — Moment: Inaugural Night Record
+RCB recovered via Qualifier 2 against Mumbai Indians in Chennai to set up a rematch with CSK in the 2011 final.
 
-On the opening match of IPL history at Bangalore, a New Zealand opener produced the then-highest individual Twenty20 score and his side won by a huge margin; the first run in tournament history was a leg-bye. Name striker, score, franchise, opponent, margin, venue.
+Q502. Level 3 — The 2012 Eliminator Meltdown at Chinnaswamy
+In the 2012 Eliminator at Bengaluru, Chennai Super Kings posted 187/5 behind MS Dhoni's blistering 51\* off 20 balls. In reply, Mumbai Indians looked well placed at 104/2 before collapsing by 38 runs—losing Sachin Tendulkar to a freak run-out and witnessing their West Indian power-hitter bowled off the very first ball he faced. Which CSK all-rounder bowled Kieron Pollard for a golden duck and finished with 2/33?
 
 Answer:
+Dwayne Bravo.
 
-Striker: Brendon McCullum
-Score: 158 not out (off 73 balls)
-Franchise: Kolkata Knight Riders
-Opponent: Royal Challengers Bangalore
-Winning margin: 140 runs
-Venue: M. Chinnaswamy Stadium, Bangalore
-
 Why:
-KKR 222/3 vs RCB 82; McCullum 158* off 73, 13 sixes; KKR won by 140.
+Bravo also celebrated Pollard's dismissal with an animated send-off in front of his Trinidad and Tobago compatriot, tilting the knockout decisively toward CSK.
 
 Additional fact check:
-Verified. First ball leg-bye off Praveen Kumar; Zaheer Khan then conceded first four and first six.
-
-Q502. Level 4 — Moment: Highest Individual Score
+CSK went on to beat Delhi Daredevils by 86 runs in Qualifier 2 (powered by Murali Vijay's 113) before losing the final to KKR.
 
-A West Indian opener produced the highest individual score in Twenty20 cricket, reached a hundred off the fewest balls in T20, and hit the most sixes in an innings, in a 130-run win. Name player, score, balls, sixes, fours, franchise, opponent, venue.
+Q503. Level 4 — Murali Vijay's 113 in the 2012 Qualifier 2: A Selection Gamble Vindicated
+Ahead of the 2012 Qualifier 2 against table-toppers Delhi Daredevils at Chepauk, Chennai Super Kings dropped an out-of-form Tamil Nadu opener in the Eliminator before recalling him for the semi-final clash—where he smashed 113 off 58 balls (15 fours, 4 sixes) to propel CSK to 222/5 and an 86-run rout. Identify this centurion and the South African fast bowler Delhi controversially left out of their XI that night.
 
 Answer:
+Murali Vijay (centurion); Morne Morkel (omitted by Delhi Daredevils).
 
-Player: Chris Gayle
-Score: 175 not out
-Balls faced: 66
-Sixes: 17
-Fours: 13
-Franchise: Royal Challengers Bangalore
-Opponent: Pune Warriors
-Venue: M. Chinnaswamy Stadium, Bangalore
-
 Why:
-Gayle 175* off 66, 13x4 17x6; 100 off 30; RCB 263/5 vs PWI 133/9; won 130; highest T20 score; highest team total 263.
+Despite Morne Morkel leading the tournament with 25 wickets (winning the Purple Cap), Delhi opted for Andre Russell and Sunny Gupta instead, watching Vijay dismantle their attack.
 
 Additional fact check:
-Verified web. Pune Warriors, not PBKS; previous T20 highest 158*; previous T20 fastest ton 34 balls.
-
-Q503. Level 4 — Moment: 2011 Final
+Vijay's 113 stood as the highest individual score in an IPL playoff match until Virender Sehwag's 122 in 2014.
 
-The 2011 title decider at Chennai featured the defending champions batting first to a big total and winning by more than 50 runs, with an opening-partnership hundred. Name winner, runner-up, margin, player of match, top scorer, venue.
+Q504. Level 3 — The 2013 Qualifier 2 Harbhajan Masterclass at Eden Gardens
+In the 2013 Qualifier 2 at Eden Gardens, Rajasthan Royals posted 165/6 behind Rahul Dravid (43) and Dishant Yagnik (31\*). In reply, Mumbai Indians' chase wobbled when Kieron Pollard and Rohit Sharma fell in quick succession, until a veteran Indian off-spinner promoted up the order struck three boundaries in an unbeaten cameo and earlier returned 3/23 with the ball to win Player of the Match. Identify him.
 
 Answer:
+Harbhajan Singh.
 
-Winner: Chennai Super Kings
-Runner-up: Royal Challengers Bangalore
-Winning margin: 58 runs
-Player of match: Murali Vijay
-Top scorer: Murali Vijay (95 off 52)
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-CSK 205/5 vs RCB 147/8; Vijay 95(52), Hussey 63; CSK won 58; Dhoni 22; Ashwin 3/16.
+Harbhajan removed Ajinkya Rahane, Shane Watson, and Stuart Binny in a match-turning spell before Aditya Tare (35) and Rishi Dhawan completed the four-wicket chase with one ball to spare.
 
 Additional fact check:
-Verified web. NOT Dhoni 91*; CSK batted first; second consecutive CSK title; Player of Series Chris Gayle.
-
-Q504. Level 4 — Moment: 2012 Final
+This match marked Rahul Dravid's final IPL appearance as a player before transitioning into Rajasthan Royals' mentor role.
 
-The 2012 title decider at Chennai ended in a five-wicket win with two balls spare; an opener top-scored 89 and an all-rounder added 69, while the losing captain was bowled in the first over. Name winner, runner-up, margin, player of match, top scorer, venue.
+Q505. Level 3 — The 2014 Eliminator Chase at Brabourne
+In the 2014 Eliminator at Mumbai's Brabourne Stadium, Mumbai Indians posted 173/8 against Chennai Super Kings despite a middle-order collapse. Chasing 174, CSK rode an unbeaten 54 off 34 balls from their dependable No. 3 left-hander and a rapid 40\* off 29 balls from an Australian middle-order batter signed as an injury replacement to cruise home by seven wickets with eight balls to spare. Identify both batters.
 
 Answer:
+Suresh Raina (54\*) and David Hussey (40\*).
 
-Winner: Kolkata Knight Riders
-Runner-up: Chennai Super Kings
-Winning margin: 5 wickets (2 balls spare)
-Player of match: Manvinder Bisla
-Top scorer: Manvinder Bisla (89 off 48)
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-CSK 190/3 vs KKR 192/5; Bisla 89(48) 8x4 5x6, Kallis 69(49); KKR won 5 wkts; Gambhir 2; Hilfenhaus 2/25.
+After Michael Hussey moved to Mumbai Indians in 2014, CSK signed his younger brother David Hussey as an injury replacement for Dwayne Bravo; David Hussey's 40\* off 29 balls paired with Raina's 54\* to eliminate MI.
 
 Additional fact check:
-Verified web. NOT Gambhir 75*; CSK batted first; KKR maiden title; Player of Series Sunil Narine.
-
-Q505. Level 4 — Moment: 2013 Final
+CSK's victory ended Mumbai Indians' title defence before Kings XI Punjab defeated CSK in Qualifier 2.
 
-The 2013 title decider at Kolkata was a 23-run win for Mumbai, who batted first to a low total that Chennai could not chase. Name winner, runner-up, margin, venue.
+Q506. Level 4 — Raina's 87 off 25 Balls in Vain: The 2014 Qualifier 2 Powerplay Frenzy
+Chasing Kings XI Punjab's 226/6 in the 2014 Qualifier 2 at the Wankhede Stadium—built on Virender Sehwag's 122—Chennai Super Kings lost Faf du Plessis on the second ball before Suresh Raina unleashed the greatest powerplay assault in IPL history, racing to 87 off just 25 deliveries (12 fours, 6 sixes) to lift CSK to 100/2 in six overs. How was Raina dismissed on the first ball after the powerplay, triggering a collapse?
 
 Answer:
+Run out at the non-striker's end by a direct hit from George Bailey while attempting a risky single off Parvinder Awana.
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Winning margin: 23 runs
-Venue: Eden Gardens, Kolkata
-
 Why:
-MI 148/9 vs CSK 125/9; MI batted first; MI won 23; Player of Series Shane Watson.
+After striking 33 runs off Parvinder Awana's fifth over (6, 6, 4, 4, 4+nb, 4, 4), Raina was caught short by KXIP captain George Bailey's throw from midwicket, as CSK fell 24 runs short on 202/7.
 
 Additional fact check:
-Verified. NOT a chase.
-
-Q506. Level 4 — Moment: 2014 Final
+Raina's 87 inside the six-over powerplay remains the highest individual score by any batter inside the first six overs of a T20 match.
 
-The 2014 title decider at Bangalore was a three-wicket chase; Kolkata chased 200 inside twenty overs... Name winner, runner-up, margin, venue.
+Q507. Level 3 — The 2015 Qualifier 1 Simmons-Pollard Surge at Wankhede
+In the 2015 Qualifier 1 at the Wankhede Stadium, Mumbai Indians posted 187/6 against Chennai Super Kings behind Lendl Simmons's 65 and Kieron Pollard's 41 off 17 balls, before bowling CSK out for 162 to win by 25 runs. Which Mumbai off-spinner claimed two wickets in two balls (removing Suresh Raina and MS Dhoni) to break CSK's spine?
 
 Answer:
+Harbhajan Singh (2/26 in 4 overs).
 
-Winner: Kolkata Knight Riders
-Runner-up: Kings XI Punjab
-Winning margin: 3 wickets
-Venue: M. Chinnaswamy Stadium, Bangalore
-
 Why:
-KKR 200/7 in 19.3 vs PBKS 199/4; KKR won 3 wkts, 1 ball spare; Player of Series Glenn Maxwell.
+Harbhajan dismissed Raina (25) and trapped MS Dhoni LBW for a golden duck on consecutive deliveries in the 14th over, sending MI directly into the 2015 final.
 
 Additional fact check:
-Verified.
+Lasith Malinga took 3/23 and R. Vinay Kumar claimed 2/26 as CSK lost their final six wickets for 47 runs.
 
-Q507. Level 4 — Moment: 2015 Final
+Q508. Level 3 — The 2016 Qualifier 2 Warner Masterclass at Kotla
+In the 2016 Qualifier 2 at New Delhi's Feroz Shah Kotla, Sunrisers Hyderabad collapsed to 84/5 chasing Gujarat Lions' 162/7 (Aaron Finch 50). Which SRH opening captain carried his bat from start to finish with an unbeaten 93 off 58 balls—partnering Bipul Sharma (27\* off 11)—to seal a four-wicket win with four balls remaining?
 
-At Kolkata in 2015, Mumbai batted first to 202 and won by 41; an Indian captain made a 26-ball fifty... Name winner, runner-up, margin, player of match, venue.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Winning margin: 41 runs
-Player of match: Rohit Sharma
-Venue: Eden Gardens, Kolkata
+David Warner.
 
 Why:
-MI 202/5 vs CSK 161/8; Rohit 50(26); Lendl Simmons 68(45); MI won 41; Player of Series Andre Russell. NOT Rohit 177*.
+Warner struck 11 fours and 3 sixes on a sluggish Delhi surface, steering SRH into their maiden IPL final against Royal Challengers Bangalore.
 
 Additional fact check:
-Verified web. Rohit's highest IPL is 109* (2012).
+Bipul Sharma launched three crucial sixes off Dwayne Bravo and Praveen Kumar in the death overs to relieve pressure on Warner.
 
-Q508. Level 4 — Moment: 2016 Final
+Q509. Level 4 — The 2017 Eliminator Rain-Delayed 48-Run Chase in Bengaluru
+In the 2017 Eliminator at M. Chinnaswamy Stadium, Sunrisers Hyderabad posted 128/7 before torrential rain halted play for over three hours, leaving Kolkata Knight Riders a revised DLS target of 48 runs in 6 overs at 12:55 AM. Despite losing three early wickets in the mini-chase, which KKR captain remained unbeaten on 32 off 19 balls to finish the game in 5.2 overs?
 
-The 2016 final at Bangalore was an eight-run win for a first-title franchise over RCB... Name winner, runner-up, margin, venue.
-
 Answer:
-
-Winner: Sunrisers Hyderabad
-Runner-up: Royal Challengers Bangalore
-Winning margin: 8 runs
-Venue: M. Chinnaswamy Stadium, Bangalore
+Gautam Gambhir.
 
 Why:
-SRH 208/7 vs RCB 200/7; SRH won 8; Player of Series Virat Kohli; SRH first title.
+After Chris Lynn, Yusuf Pathan, and Robin Uthappa fell inside 11 deliveries, Gambhir's composed 32\* guided KKR to 48/3 and a seven-wicket DLS victory.
 
 Additional fact check:
-Verified.
+Two nights later in Qualifier 2 at the same venue, KKR were bowled out for 107 by Mumbai Indians (Karn Sharma 4/16).
 
-Q509. Level 4 — Moment: 2017 Final
+Q510. Level 3 — Faf du Plessis's Lone-Handed 67\* in the 2018 Qualifier 1
+Returning from a two-year suspension in 2018, Chennai Super Kings slumped to 62/6 chasing Sunrisers Hyderabad's 139/7 in Qualifier 1 at the Wankhede Stadium—reeling against Rashid Khan (2/11) and Sandeep Sharma (2/30). Which South African batter stood firm with an unbeaten 67 off 42 balls, hitting a six off Bhuvneshwar Kumar in the final over to seal a two-wicket thriller?
 
-A 2017 title decider at Hyderabad ended by a single run; Mumbai restricted a Pune side, an Indian all-rounder top-scored 47 and a seamer took three... Name winner, runner-up, margin, venue.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Rising Pune Supergiant
-Winning margin: 1 run
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Faf du Plessis.
 
 Why:
-MI 129/8 vs RPS 128/6; Krunal Pandya 47 MoM; Mitchell Johnson 3/26; MI won 1 run. NOT a RPS win.
+Du Plessis farmed the strike with tailenders Deepak Chahar and Shardul Thakur, taking 20 runs off Carlos Brathwaite's 18th over before finishing the chase with five balls to spare.
 
 Additional fact check:
-Verified web. MI third title; Player of Series Ben Stokes.
+CSK defeated SRH again five days later in the 2018 final at the exact same venue.
 
-Q510. Level 4 — Moment: 2018 Final
+Q511. Level 4 — Rashid Khan's All-Round Demolition in the 2018 Qualifier 2
+In the 2018 Qualifier 2 at Eden Gardens, Sunrisers Hyderabad recovered from 134/6 to 174/7 after an Afghan leg-spinner smashed 34\* off 10 balls (2 fours, 4 sixes) in the final two overs—before returning bowling figures of 3/19 in four overs (removing Chris Lynn, Robin Uthappa, and Andre Russell) and taking two catches and a run-out to eliminate KKR by 14 runs. Identify this Player of the Match.
 
-The 2018 final at Mumbai was an eight-wicket chase; a Chennai finisher completed the knock with ten balls left after a short cameo... Name winner, runner-up, margin, venue.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Sunrisers Hyderabad
-Winning margin: 8 wickets
-Venue: Wankhede Stadium, Mumbai
+Rashid Khan.
 
 Why:
-SRH 178/6 vs CSK 181/2 in 18.3; CSK chased; Rayudu 78; Dhoni 15*; CSK won 8 wkts.
+Rashid's 34\* off 10 balls gave SRH decisive momentum, and his spell completely stifled KKR's chase after Sunil Narine and Chris Lynn had raced to 87/1.
 
 Additional fact check:
-Verified. CSK chasing, not batting first; Player of Series Sunil Narine.
+Sachin Tendulkar publicly praised Rashid Khan's display as one of the finest all-round T20 performances in IPL playoff history.
 
-Q511. Level 4 — Moment: 2019 Final
+Q512. Level 3 — Suryakumar Yadav's 71\* at Chepauk in the 2019 Qualifier 1
+In the 2019 Qualifier 1 at the M. A. Chidambaram Stadium, Chennai Super Kings posted 131/4 on a slow turning track against Mumbai Indians. Chasing 132 against Harbhajan Singh, Imran Tahir, and Ravindra Jadeja, which Mumbai No. 3 batter played a masterclass against spin with an unbeaten 71 off 54 balls to guide MI into the final by six wickets?
 
-The 2019 title decider in Hyderabad was a single-run Mumbai win; a quick took four wickets with a hat-trick... Name winner, runner-up, margin, four-wicket bowler, venue.
-
 Answer:
+Suryakumar Yadav.
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Winning margin: 1 run
-Four-wicket bowler: Jasprit Bumrah
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-
 Why:
-MI 149/8 vs CSK 148/7; Bumrah 4/14; Dhoni duck; MI won 1 run; Player of match Bumrah.
+Suryakumar swept and cut CSK's spinners with surgical precision after Rohit Sharma and Quinton de Kock fell early, earning Player of the Match.
 
 Additional fact check:
-Verified. NOT a super over.
-
-Q512. Level 4 — Moment: 2020 Final
+Rahul Chahar (2/14) and Jayant Yadav (1/25) had earlier restricted CSK's top order on a gripping Chepauk surface.
 
-In Dubai in 2020, Mumbai chased 157 inside twenty overs to win by five wickets; a New Zealand pace bowler took a hat-trick in the last over... Name winner, runner-up, margin, four-wicket bowler, venue.
+Q513. Level 3 — Bumrah's 4/14 and Hardik's 37\* in the 2020 Qualifier 1
+In the 2020 Qualifier 1 in Dubai, Mumbai Indians posted 200/5 behind Suryakumar Yadav (51), Ishan Kishan (55\*), and Hardik Pandya (37\* off 14 balls) before reducing Delhi Capitals to 0/3 inside eight deliveries. Which Mumbai fast bowler returned 4/14 in four overs—dismissing Shikhar Dhawan, Shreyas Iyer, Marcus Stoinis, and Daniel Sams—to seal a 57-run win?
 
 Answer:
+Jasprit Bumrah.
 
-Winner: Mumbai Indians
-Runner-up: Delhi Capitals
-Winning margin: 5 wickets
-Four-wicket bowler: Trent Boult
-Venue: Dubai International Cricket Stadium, Dubai
-
 Why:
-DC 156/7 vs MI 157/5 in 18.4; Boult 4/9 with hat-trick; Rohit 78; Player of match Boult; MI back-to-back.
+Bumrah and Trent Boult (2/9) destroyed Delhi's top order before Marcus Stoinis (65) salvaged respectability at 143/8.
 
 Additional fact check:
-Verified. NOT a 10-run win.
-
-Q513. Level 4 — Moment: 2021 Final
+Bumrah's 4/14 stood as his best IPL bowling figures until his 5/10 against KKR in 2022.
 
-In Dubai in 2021, a Chennai side batted first to 192 and won by 27 with three wickets down... Name winner, runner-up, margin, venue.
+Q514. Level 3 — Marcus Stoinis's All-Round Heroics in the 2020 Qualifier 2
+Rebounding from their Qualifier 1 defeat, Delhi Capitals faced Sunrisers Hyderabad in the 2020 Qualifier 2 in Abu Dhabi. Promoted to open alongside Shikhar Dhawan (78), which Australian all-rounder scored 38 off 27 balls to power DC to 189/3, and then claimed 3/26 (dismissing Priyam Garg, Manish Pandey, and Kane Williamson) to seal a 17-run win and Delhi's maiden IPL final berth?
 
 Answer:
+Marcus Stoinis.
 
-Winner: Chennai Super Kings
-Runner-up: Kolkata Knight Riders
-Winning margin: 27 runs
-Venue: Dubai International Cricket Stadium, Dubai
-
 Why:
-CSK 192/3 vs KKR 165/9; CSK won 27; Player of Series Harshal Patel; CSK fourth title.
+Stoinis won Player of the Match for his dual impact as DC held off Kane Williamson's 67 and Abdul Samad's 33.
 
 Additional fact check:
-Verified.
-
-Q514. Level 4 — Moment: 2022 Final
+This victory gave Delhi Capitals their first appearance in an IPL championship decider after thirteen seasons.
 
-At Ahmedabad in 2022, a debut-season franchise chased 131 to win by seven wickets; an all-rounder made 81 not out with a two-wicket haul... Name winner, runner-up, margin, player of match, venue.
+Q515. Level 3 — MS Dhoni's Final-Over Finish in the 2021 Qualifier 1
+In the 2021 Qualifier 1 in Dubai, chasing Delhi Capitals' 172/5 (Prithvi Shaw 60, Rishabh Pant 51\*), Chennai Super Kings needed 13 runs off the final over bowled by Tom Curran after losing Moeen Ali off the first ball. Which veteran CSK captain struck three boundaries in four deliveries (finishing on 18\* off 6 balls) to seal a four-wicket win with two balls to spare?
 
 Answer:
+MS Dhoni.
 
-Winner: Gujarat Titans
-Runner-up: Rajasthan Royals
-Winning margin: 7 wickets
-Player of match: Hardik Pandya
-Venue: Narendra Modi Stadium, Ahmedabad
-
 Why:
-RR 130/9 vs GT 133/3 in 18.1; Hardik 81* + 2/7; RR batted first; GT first title; Player of Series Jos Buttler.
+Dhoni carved Curran over short fine leg, punched a four through extra cover, and pulled the fourth ball to square leg to send CSK into their ninth IPL final.
 
 Additional fact check:
-Verified.
-
-Q515. Level 4 — Moment: 2023 Final
+Ruturaj Gaikwad had earlier laid the foundation with 70 off 50 balls, while Robin Uthappa struck 63 off 44.
 
-The 2023 title decider at Ahmedabad was completed on a reserve day after rain; a revised target in fifteen overs was chased... Name winner, runner-up, margin, venue, deciding method.
+Q516. Level 4 — Rahul Tripathi's Final-Ball Six in the 2021 Qualifier 2 at Sharjah
+In the 2021 Qualifier 2 on a low, gripping Sharjah surface, Kolkata Knight Riders appeared to be cruising at 123/1 chasing Delhi Capitals' 135/5 before losing five wickets for seven runs in 17 balls—leaving 6 runs needed off the final two deliveries from Ravichandran Ashwin. Which KKR No. 3 batter stepped down the pitch to launch Ashwin over long-off for six on delivery 19.5 to seal a three-wicket victory?
 
 Answer:
+Rahul Tripathi.
 
-Winner: Chennai Super Kings
-Runner-up: Gujarat Titans
-Winning margin: 5 wickets
-Venue: Narendra Modi Stadium, Ahmedabad
-Deciding method: Duckworth-Lewis-Stern (DLS), reserve day
-
 Why:
-GT 214/4 vs CSK 171/5 in 15; DLS reduced target; CSK won 5 wkts; CSK fifth title.
+Following a dramatic collapse induced by Kagiso Rabada, Anrich Nortje, and Ashwin, Tripathi's clean strike over long-off sent KKR into the 2021 final against CSK.
 
 Additional fact check:
-Verified. Original match 28 May 2023 washed out; reserve day 29 May.
+Venkatesh Iyer (55) and Shubman Gill (46) had put on 96 for the first wicket before KKR's near-catastrophic late-order wobble.
 
-Q516. Level 4 — Moment: 2024 Final
+Q517. Level 4 — Rajat Patidar's 112\* in the 2022 Eliminator at Eden Gardens
+Originally unpicked at the 2022 mega auction before joining Royal Challengers Bangalore as an injury replacement for Luvnith Sisodia, which Madhya Pradesh right-hander smashed 112\* off 54 balls (12 fours, 7 sixes) against Lucknow Super Giants in the 2022 Eliminator at Eden Gardens—becoming the first uncapped player in IPL history to score a century in a playoff match?
 
-The 2024 title decider at Chennai was an eight-wicket win after a seven-wicket spin haul; SRH were bowled out for 113... Name winner, runner-up, margin, seven-wicket bowler, figures, venue.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Runner-up: Sunrisers Hyderabad
-Winning margin: 8 wickets
-Seven-wicket bowler: Sunil Narine
-Figures: 7/26
-Venue: M. A. Chidambaram Stadium, Chennai
+Rajat Patidar.
 
 Why:
-SRH 113 vs KKR 114/2 in 10.3; Narine 7/26; Andre Russell 25*; KKR won 8 wkts; Player of match Narine.
+Patidar's 49-ball hundred lifted RCB to 207/4 and a 14-run victory over LSG despite KL Rahul's 79 and Deepak Hooda's 45.
 
 Additional fact check:
-Verified. NOT an 8-run win.
+Patidar went on to be appointed RCB captain in 2025, leading the franchise to back-to-back IPL titles in 2025 and 2026.
 
-Q517. Level 4 — Moment: First Hat-Trick
+Q518. Level 3 — David Miller's Three Final-Over Sixes in the 2022 Qualifier 1
+In the 2022 Qualifier 1 at Eden Gardens, debutants Gujarat Titans needed 16 runs off the final over bowled by Prasidh Krishna to chase Rajasthan Royals' 188/6 (Jos Buttler 89). Which South African left-hander—who finished unbeaten on 68 off 38 balls—smashed Krishna's first three deliveries of the 20th over for six to send GT straight into the final?
 
-The IPL's first hat-trick came six days after its first five-wicket haul, at Chennai; a local fast-medium seamer returned from long spinal injury and finished 5-for-24... name bowler, franchise, opponent, three batters, catcher, figures.
-
 Answer:
-
-Bowler: Lakshmipathy Balaji
-Franchise: Chennai Super Kings
-Opponent: Kings XI Punjab
-Batter 1: Irfan Pathan
-Batter 2: Piyush Chawla
-Batter 3: VRV Singh
-Catcher: MS Dhoni
-Figures: 5/24
+David Miller.
 
 Why:
-CSK vs KXIP MA Chidambaram; Balaji 19.3 c Raina, 19.4 c Kapugedera, 19.5 c Dhoni; 5/24. Repo Q7.
+Sharing an unbroken 106-run fourth-wicket stand with captain Hardik Pandya (40\* off 27), Miller sealed a seven-wicket victory with three balls to spare.
 
 Additional fact check:
-KXIP chasing 182; first IPL hat-trick 2008.
+Rajasthan Royals rebounded in Qualifier 2 at Ahmedabad behind Jos Buttler's 106\* to meet Gujarat again in the 2022 final.
 
-Q518. Level 4 — Moment: First Five-Wicket Haul
+Q519. Level 4 — Akash Madhwal's 5/5 in the 2023 Eliminator at Chepauk
+In the 2023 Eliminator at Chennai, Mumbai Indians posted 182/8 before an Uttarakhand right-arm fast bowler—a former tennis-ball cricketer and civil engineer—returned extraordinary figures of 3.3-0-5-5 to bowl Lucknow Super Giants out for 101 and win by 81 runs. Identify this bowler and state what all-time playoff record his figures established.
 
-The tournament's first five-wicket haul came at Jaipur in May 2008; a left-arm paceman with a 'wrong-foot' release returned 6-for-14 in four overs against Chennai... name bowler, franchise, captain, figures, 2019 record-breaker.
-
 Answer:
-
-Bowler: Sohail Tanvir
-Franchise: Rajasthan Royals
-Captain: Shane Warne
-Figures: 6/14
-Record-breaker in 2019: Alzarri Joseph (6/12)
+Akash Madhwal — best bowling figures in IPL playoff history (5/5).
 
 Why:
-Sawai Mansingh Jaipur; RR captain Warne; 6/14 in 4; 22 wkts 2008 Purple Cap; stood 11 years; repo Q6.
+Madhwal dismissed Prerak Mankad, Ayush Badoni, Nicholas Pooran (for a golden duck), Ravi Bishnoi, and Mohsin Khan while conceding zero boundaries, equalling Anil Kumble's 2009 figures (5/5) as the most economical five-wicket haul in IPL history.
 
 Additional fact check:
-Verified.
+LSG also suffered three run-outs during their innings collapse from 69/2 to 101 all out.
 
-Q519. Level 4 — Moment: First Wicket
+Q520. Level 3 — Shubman Gill's 129 in the 2023 Qualifier 2 at Ahmedabad
+In the 2023 Qualifier 2 at Narendra Modi Stadium, Gujarat Titans piled up 233/3 against Mumbai Indians before winning by 62 runs (Mohit Sharma 5/10). Which Gujarat Titans opener smashed 129 off 60 balls (7 fours, 10 sixes)—then the highest individual score in IPL playoff history—to propel GT into their second consecutive final?
 
-The first wicket in IPL history fell in the sixth over; a left-arm pace spearhead induced an edge to slip... name bowler, batter, fielder, later first-bowled batter, bowler of that bowled dismissal.
-
 Answer:
-
-Bowler: Zaheer Khan
-Batter dismissed: Sourav Ganguly
-Fielder: Jacques Kallis
-First bowled batter: Virat Kohli
-First bowled bowler: Ashok Dinda
+Shubman Gill.
 
 Why:
-Inaugural RCB vs KKR; Ganguly 10(12) edge to Kallis at first slip; then Dinda bowled Kohli (1); repo Q4.
+Gill reached his third century of the 2023 season in 49 deliveries, eclipsing Virender Sehwag's 122 (2014) as the highest playoff score in tournament history.
 
 Additional fact check:
-Verified.
+Suryakumar Yadav fought back with 61 off 38 balls for Mumbai Indians before Mohit Sharma's 5/10 wrapped up the innings in 18.2 overs.
 
-Q520. Level 4 — Moment: First LBW
+Q521. Level 3 — Mitchell Starc's Powerplay Blitz in the 2024 Qualifier 1
+In the 2024 Qualifier 1 at Ahmedabad, Kolkata Knight Riders routed Sunrisers Hyderabad by eight wickets after bowling them out for 159—with Venkatesh Iyer (51\*) and Shreyas Iyer (58\*) knocking off the target in 13.4 overs. Which Australian left-arm paceman earned Player of the Match by taking 3/34 in four overs, including clean bowling Travis Head for a second-ball duck?
 
-The first LBW in IPL history was a two-ball duck; a number-four batter trapped in front by an Australian seaming all-rounder... name batter, bowler, umpire, opponent, match.
-
 Answer:
+Mitchell Starc.
 
-Batter: MS Dhoni
-Bowler: James Hopes
-Umpire: Daryl Harper
-Opponent: Kings XI Punjab
-Match: IPL 2008 match 2
-
 Why:
-CSK vs KXIP Mohali; CSK 240/5; Dhoni 0; Hopes; Daryl Harper; repo Q5.
+Starc removed Travis Head, Nitish Kumar Reddy, and Shahbaz Ahmed inside the powerplay to reduce SRH to 39/4, repeating his Player of the Match heroics five days later in the Chennai final.
 
 Additional fact check:
-Verified.
-
-Q521. Level 4 — Moment: First Six
+Sunrisers Hyderabad bounced back in Qualifier 2 at Chepauk by defeating Rajasthan Royals by 36 runs behind Shahbaz Ahmed's 3/23 and 18.
 
-The first six in IPL history came in the second over; a New Zealand opener produced it, and his first boundary came on the previous ball... name striker, bowler, match.
+Q522. Level 3 — The 2008 Semi-Final Bowling Demolition at the Wankhede
+In the first semi-final of the inaugural 2008 season at the Wankhede Stadium, Rajasthan Royals posted 192/9 behind Shane Watson (52) and Yusuf Pathan (45) before dismantling Delhi Daredevils for 87 all out—a 105-run victory. Which Australian all-rounder took 3/10 in three overs to complement his half-century and win Player of the Match?
 
 Answer:
+Shane Watson.
 
-Striker: Brendon McCullum
-Bowler: Zaheer Khan
-Match: RCB vs KKR inaugural 2008
-
 Why:
-McCullum hit 4 then 6 off Zaheer in over 2; first run a leg-bye off Praveen Kumar; repo Q3.
+Watson removed Gautam Gambhir, Shikhar Dhawan, and Shoaib Malik inside the powerplay as Delhi slumped to 25/5, sending Rajasthan into the 2008 final.
 
 Additional fact check:
-First four and first six same over.
-
-Q522. Level 4 — Moment: Fastest Century
+In the second semi-final the following evening at the exact same venue, Chennai Super Kings beat Kings XI Punjab by nine wickets after Makhaya Ntini and Manpreet Gony stifled Punjab to 112/8.
 
-The fastest century in Twenty20 and professional cricket... name player, balls, season, match, previous T20 fastest, previous IPL fastest.
+Q523. Level 4 — Adam Gilchrist's 35-Ball 85 in the 2009 Semi-Final at Centurion
+In the 2009 semi-final at SuperSport Park in Centurion, table-toppers Delhi Daredevils posted 153/8 against Deccan Chargers (Tillakaratne Dilshan 65). Chasing 154, Deccan's Australian wicketkeeper-captain blasted 85 off just 35 deliveries (10 fours, 5 sixes)—reaching his fifty in 17 balls, then an IPL record—to power a six-wicket win with 14 balls to spare. Name him.
 
 Answer:
+Adam Gilchrist.
 
-Player: Chris Gayle
-Balls: 30
-Season: 2013
-Match: RCB vs Pune Warriors
-Previous T20 fastest: 34 balls (Andrew Symonds)
-Previous IPL fastest: 37 balls (Yusuf Pathan)
-
 Why:
-Gayle 100 off 30 vs PWI; verified web; then 175* off 66.
+Gilchrist tore into Dirk Nannes and Pradeep Sangwan in the powerplay, propelling Deccan Chargers into the Johannesburg final where they defeated RCB.
 
 Additional fact check:
-Verified.
-
-Q523. Level 4 — Moment: Highest Team Total
+Gilchrist's 17-ball fifty stood as the fastest half-century in IPL playoff history until Suresh Raina's 16-ball fifty in 2014.
 
-The highest team total in Twenty20 cricket... name total, franchise, opponent, venue, season, link to innings, previous best.
+Q524. Level 3 — Kieron Pollard's 33\* off 13 Balls in the 2010 Semi-Final
+In the 2010 semi-final at DY Patil Stadium, Mumbai Indians recovered from 111/4 against Royal Challengers Bangalore after a Trinidadian all-rounder smashed 33\* off just 13 balls (including three sixes in the 20th over) to lift MI to 184/5—before taking 3/17 with his medium pace to seal a 35-run victory and Mumbai's first IPL final berth. Identify this Player of the Match.
 
 Answer:
+Kieron Pollard.
 
-Total: 263/5
-Franchise: Royal Challengers Bangalore
-Opponent: Pune Warriors
-Venue: M. Chinnaswamy Stadium, Bangalore
-Season: 2013
-Link: Chris Gayle 175*
-Previous best: 260
-
 Why:
-RCB 263/5 vs PWI 133/9; Gayle 175*; previous T20 highest 260. Verified web.
+Pollard removed Ross Taylor, Virat Kohli, and Robin Uthappa in the middle overs as RCB finished on 149/9.
 
 Additional fact check:
-Verified.
-
-Q524. Level 4 — Moment: Dhoni Finishing
+In the other 2010 semi-final, Chennai Super Kings defended 142/7 to beat defending champions Deccan Chargers by 38 runs behind Doug Bollinger's 4/13.
 
-In a 2018 title-winning final, a Chennai finisher completed a short cameo off ten balls to seal an eight-wicket chase... name player, cameo, match, margin, totals.
+Q525. Level 4 — The 2024 Eliminator Heartbreak for RCB in Ahmedabad
+After winning six consecutive league matches to sneak into the 2024 playoffs, Royal Challengers Bengaluru posted 172/8 in the Eliminator at Ahmedabad before losing by four wickets to Rajasthan Royals with six balls to spare—extending RCB's title drought to 17 years prior to their 2025 breakthrough. Which Rajasthan all-rounder top-scored with 36 and which Indian off-spinner returned 2/19 in four overs to win Player of the Match?
 
 Answer:
+Riyan Parag (36) and Ravichandran Ashwin (2/19 — Player of the Match).
 
-Player: MS Dhoni
-Cameo: 15* off 10 balls
-Match: CSK vs SRH 2018 final
-Margin: 8 wickets
-Totals: SRH 178/6; CSK 181/2 in 18.3
-
 Why:
-Dhoni 15*; CSK chased 179 in 18.3; verified.
+Ashwin dismissed Cameron Green and Glenn Maxwell off consecutive deliveries in the 13th over to halt RCB's momentum before Shimron Hetmyer (26) and Rovman Powell (16\*) finished the chase.
 
 Additional fact check:
-Verified.
+This match also marked the final IPL appearance of veteran RCB wicketkeeper-batter Dinesh Karthik before his retirement.
 
-Q525. Level 4 — Franchise: CSK Home
+PART 14: INDIVIDUAL BATTING INNINGS, CENTURY CLASSICS, AND CHASE ANOMALIES (Q526–Q580)
+Q526. Level 3 — AB de Villiers's 133\* at the Wankhede: Twin 200-Run Stands
+In May 2015 at the Wankhede Stadium, Royal Challengers Bangalore piled up 235/1 against Mumbai Indians behind an unbeaten 215-run second-wicket stand between Virat Kohli (82\* off 50) and AB de Villiers—who hammered 133\* off 59 balls (19 fours, 4 sixes). Against which Mumbai Indians fast bowler did de Villiers repeatedly scoop and lap-sweep boundaries over fine leg in that innings?
 
-Chennai Super Kings home ground; stadium and city.
-
 Answer:
-
-Stadium: M. A. Chidambaram Stadium (Chepauk)
-City: Chennai
+Lasith Malinga (who conceded 0/53 in 4 overs).
 
 Why:
-CSK home Chepauk.
+De Villiers dismantled Malinga's yorkers with unconventional scoops behind square, powering RCB to a 39-run victory over the eventual 2015 champions.
 
 Additional fact check:
-Finals often neutral.
+This 215\* stand stood as the highest partnership in IPL history for exactly one year until Kohli and de Villiers broke their own record with 229 against Gujarat Lions in May 2016.
 
-Q526. Level 4 — Franchise: MI Home
+Q527. Level 3 — Sanath Jayasuriya's 114\* off 48 Balls at the Wankhede (2008)
+After losing their first four matches of the inaugural 2008 season, Mumbai Indians turned their campaign around in May 2008 against Chennai Super Kings at the Wankhede Stadium. Chasing 157, a 38-year-old Sri Lankan opening legend smashed 114\* off just 48 deliveries (9 fours, 11 sixes) to knock off the target in 13.5 overs for a nine-wicket win. Identify him.
 
-Mumbai Indians home ground; stadium and city.
-
 Answer:
-
-Stadium: Wankhede Stadium
-City: Mumbai
+Sanath Jayasuriya.
 
 Why:
-MI home Wankhede.
+Jayasuriya reached his century in 45 balls—the fastest hundred of the inaugural 2008 season—sharing an unbroken 132-run stand with Robin Uthappa.
 
 Additional fact check:
-Finals often neutral.
+Jayasuriya finished the 2008 season with 514 runs (third overall behind Shaun Marsh and Gautam Gambhir) and 31 sixes.
 
-Q527. Level 4 — Franchise: KKR Home
+Q528. Level 3 — Andrew Symonds's 117\* in Vain: The First Century in a Losing Cause (2008)
+In April 2008 at Hyderabad, an Australian middle-order powerhouse smashed 117\* off 53 balls (11 fours, 7 sixes) for Deccan Chargers against Rajasthan Royals to propel his team to 214/5—yet still ended on the losing side after Yusuf Pathan's 61 off 28 balls sealed a three-wicket chase for Rajasthan. Name this centurion.
 
-Kolkata Knight Riders home ground; stadium and city.
-
 Answer:
-
-Stadium: Eden Gardens
-City: Kolkata
+Andrew Symonds.
 
 Why:
-KKR home Eden.
+Symonds became the first batter in IPL history to score a century in a losing match, with his 117\* standing as Deccan Chargers' highest individual score across their five-year existence.
 
 Additional fact check:
-Finals often neutral.
+Symonds had been the second-most expensive purchase at the 2008 player auction (\$1.35 million), trailing only MS Dhoni ($1.5 million).
 
-Q528. Level 4 — Franchise: RCB Home
+Q529. Level 4 — Murali Vijay's 127 off 56 Balls: The 246-Run Chepauk Avalanche (2010)
+In April 2010 at the M. A. Chidambaram Stadium, Chennai Super Kings posted 246/5 against Rajasthan Royals—the highest team total of the tournament's first five seasons—anchored by a local Tamil Nadu opener's 127 off 56 balls (8 fours, 11 sixes) and Albie Morkel's 62 off 34. Despite Naman Ojha's 94\* and Shane Watson's 60 in reply, CSK won by 23 runs. Identify the CSK centurion.
 
-Royal Challengers Bengaluru home ground; stadium and city.
-
 Answer:
-
-Stadium: M. Chinnaswamy Stadium
-City: Bengaluru
+Murali Vijay.
 
 Why:
-RCB home Chinnaswamy.
+Vijay's 127 stood as the highest individual score by an Indian batter in IPL history for eight years until Rishabh Pant's 128\* in 2018.
 
 Additional fact check:
-Finals often neutral.
+The match aggregate of 469 runs (246/5 + 223/5) stood as the highest-scoring IPL match for over a decade.
 
-Q529. Level 4 — Franchise: SRH Home
+Q530. Level 3 — Mahela Jayawardene's 110\* in the 200-Run Chase at Eden Gardens (2010)
+In April 2010 at Eden Gardens, Kolkata Knight Riders posted 200/3 behind Chris Gayle's 88 off 42 balls. In reply, Kings XI Punjab chased down 204/2 in 18.2 overs—their highest successful run chase of the early IPL era—courtesy of a Sri Lankan batting maestro who struck 110\* off 59 balls (14 fours, 3 sixes). Name him.
 
-Sunrisers Hyderabad home ground; stadium and city.
-
 Answer:
+Mahela Jayawardene.
 
-Stadium: Rajiv Gandhi International Cricket Stadium
-City: Hyderabad
-
 Why:
-SRH home RGI.
+Jayawardene shared a 112-run partnership with Kumar Sangakkara (38) and an unbroken 82-run stand with Yuvraj Singh (33\* off 16) to seal an eight-wicket victory.
 
 Additional fact check:
-Finals often neutral.
-
-Q530. Level 4 — Franchise: DC Home
+Despite Jayawardene's century, Kings XI Punjab finished eighth (last) on the 2010 points table with just four wins.
 
-Delhi Capitals home ground; stadium and city.
+Q531. Level 3 — Paul Valthaty's 120\* Against Defending Champions CSK (2011)
+Purchased at his \$20,000 base price after playing just one match for Rajasthan Royals in 2009, an uncapped Mumbai opener produced one of the greatest Cinderella knocks in IPL history in April 2011 at Mohali—chasing down Chennai Super Kings' 188/4 with an unbeaten 120 off 63 balls (19 fours, 2 sixes) for Kings XI Punjab. Name him.
 
 Answer:
+Paul Valthaty.
 
-Stadium: Arun Jaitley Stadium (Feroz Shah Kotla)
-City: Delhi
-
 Why:
-DC home Arun Jaitley.
+Valthaty's 19 fours set a single-innings IPL record for boundaries at the time, powering KXIP to a six-wicket upset with five balls to spare.
 
 Additional fact check:
-Formerly Feroz Shah Kotla.
-
-Q531. Level 4 — Franchise: RR Home
+Valthaty followed his 120\* with 75 and 4/29 against Deccan Chargers three days later, though a chronic wrist injury prematurely curtailed his IPL career after 2013.
 
-Rajasthan Royals home ground; stadium and city.
+Q532. Level 3 — Virender Sehwag's 119 off 56 Balls in Hyderabad (2011)
+In May 2011 at the Rajiv Gandhi International Stadium, Delhi Daredevils slumped to 25/3 chasing Deccan Chargers' 175/5 against Dale Steyn and Ishant Sharma. Which Delhi captain single-handedly rescued the chase by blasting 119 off 56 balls (13 fours, 6 sixes) to guide Delhi to a four-wicket victory with an over to spare?
 
 Answer:
+Virender Sehwag.
 
-Stadium: Sawai Mansingh Stadium
-City: Jaipur
-
 Why:
-RR home Sawai Mansingh.
+Scoring 67.6% of Delhi's 179/6, Sehwag unleashed a ferocious assault on Ishant Sharma and Amit Mishra after early wickets tumbled.
 
 Additional fact check:
-Finals often neutral.
-
-Q532. Level 4 — Franchise: PBKS Home
+This 119 remained Sehwag's highest IPL score until his 122 against Chennai Super Kings in the 2014 Qualifier 2.
 
-Punjab Kings home ground; stadium and city.
+Q533. Level 4 — Adam Gilchrist and Shaun Marsh's 206-Run Stand in Dharamshala (2011)
+In May 2011 at the scenic HPCA Stadium in Dharamshala, Kings XI Punjab piled up 232/2 against Royal Challengers Bangalore before bowling RCB out for 121 to win by 111 runs. Which two Australian left-handed batters shared a 206-run second-wicket partnership—the first 200-run stand in IPL history—with the captain scoring 106 off 55 balls and his partner making 79\* off 49?
 
 Answer:
+Adam Gilchrist (106) and Shaun Marsh (79\*).
 
-Stadium: PCA Stadium
-City: Mohali
-
 Why:
-PBKS home PCA Mohali; also Dharamshala.
+Gilchrist struck 8 fours and 9 sixes against RCB's attack, recording the first 200-plus partnership in tournament history.
 
 Additional fact check:
-Renamed.
-
-Q533. Level 4 — Franchise: GT Home
+At age 39 years and 184 days, Gilchrist became the oldest player in IPL history to score a century.
 
-Gujarat Titans home ground; stadium and city.
+Q534. Level 3 — Kevin Pietersen's 103\* on Debut for Delhi Daredevils (2012)
+In April 2012 at New Delhi's Feroz Shah Kotla, chasing Deccan Chargers' 157/8, Delhi Daredevils stumbled to 42/3 before an English batting superstar—playing his first season for Delhi after spells with RCB and Deccan—hammered 103\* off 64 balls (6 fours, 9 sixes) to seal a five-wicket victory with five balls to spare. Identify him.
 
 Answer:
+Kevin Pietersen.
 
-Stadium: Narendra Modi Stadium
-City: Ahmedabad
-
 Why:
-GT home NMS.
+Pietersen struck nine maximums, including a towering switch-hit six off Dale Steyn, to record his lone IPL century.
 
 Additional fact check:
-Won title here 2022.
+Pietersen finished the 2012 campaign with 305 runs in 8 matches at an average of 61.00 before departing early for England Test duty.
 
-Q534. Level 4 — Franchise: LSG Home
+Q535. Level 3 — David Miller's 38-Ball 101\* at Mohali: "Killer Miller" Arrives (2013)
+In May 2013 at Mohali, Kings XI Punjab were reeling at 64/4 in the 10th over chasing Royal Challengers Bangalore's 190/3 (Chris Gayle 61, Cheteshwar Pujara 51). After Virat Kohli dropped a catch at extra cover when the South African batter was on 41, he erupted to reach his century in 38 deliveries (101\* off 38 balls, 8 fours, 7 sixes) to win with two overs to spare. Name him.
 
-Lucknow Super Giants home ground; stadium and city.
-
 Answer:
-
-Stadium: Ekana Cricket Stadium
-City: Lucknow
+David Miller.
 
 Why:
-LSG home Ekana.
+Miller's 38-ball hundred was the third-fastest in IPL history at the time, powering KXIP to 194/4 in 18 overs.
 
 Additional fact check:
-Added 2022.
+During the post-match presentation, Miller famously coined the mantra "If it's in the V, it's in the tree; if it's in the arc, it's out the park."
 
-Q535. Level 4 — Franchise: Founding Eight
+Q536. Level 4 — Sanju Samson's 102 off 63 Balls: First Century of the 2017 Edition
+Having debuted for Rajasthan Royals in 2013 and moved to Delhi Daredevils during RR's suspension, a 22-year-old Kerala wicketkeeper-batter scored the maiden century of the 2017 IPL season in Pune—smashing 102 off 63 balls (8 fours, 5 sixes) to lift Delhi to 205/4 in a 97-run rout of Rising Pune Supergiant. Name him.
 
-The eight franchises in inaugural 2008.
-
 Answer:
-
-Teams: Chennai Super Kings, Delhi Daredevils, Kolkata Knight Riders, Kings XI Punjab, Mumbai Indians, Rajasthan Royals, Royal Challengers Bangalore, Deccan Chargers
+Sanju Samson.
 
 Why:
-2008 eight teams.
+Samson reached his century with a towering six over long-on off Adam Zampa, initiating a career tally of three IPL hundreds across Delhi and Rajasthan.
 
 Additional fact check:
-Names changed since.
+In 2021, Samson became the first player in IPL history to score a century in his very first match as an IPL captain (119 off 63 balls for RR against Punjab Kings).
 
-Q536. Level 4 — Franchise: Defunct Teams
+Q537. Level 3 — Ambati Rayudu's 100\* Against Sunrisers Hyderabad in Pune (2018)
+Reinvented as an opening batter by Chennai Super Kings in 2018 after eight middle-order seasons with Mumbai Indians, which Indian batter struck his maiden IPL century—an unbeaten 100 off 62 balls (7 fours, 7 sixes)—in Pune in May 2018 to help CSK chase down Sunrisers Hyderabad's 179/4 by eight wickets?
 
-Franchises no longer in IPL; list several.
-
 Answer:
-
-Defunct: Deccan Chargers, Kochi Tuskers Kerala, Pune Warriors India, Rising Pune Supergiant, Gujarat Lions
+Ambati Rayudu.
 
 Why:
-Verified.
+Sharing a 134-run opening stand with Shane Watson (57), Rayudu dismantled SRH's premier bowling attack (Rashid Khan, Bhuvneshwar Kumar, Siddarth Kaul) to reach three figures in the final over.
 
 Additional fact check:
-SRH replaced Deccan; Kochi terminated; Pune exited; RPS/GL 2016-17.
+Rayudu finished the 2018 season with 602 runs—the highest single-season run tally of his 14-year IPL career.
 
-Q537. Level 4 — Franchise: Name Changes
+Q538. Level 3 — KL Rahul's 14-Ball Half-Century in Mohali (2018)
+In April 2018 at Mohali, making his debut for Kings XI Punjab against his former franchise Delhi Daredevils, which Karnataka right-hander smashed 51 off just 16 balls—reaching his half-century in 14 deliveries (6 fours, 4 sixes) off Amit Mishra and Trent Boult to shatter Sunil Narine and Yusuf Pathan's 15-ball record?
 
-Franchise renamings; give old→new + year.
-
 Answer:
-
-Change 1: Delhi Daredevils → Delhi Capitals (2018)
-Change 2: Kings XI Punjab → Punjab Kings (2021)
-Change 3: Royal Challengers Bangalore → Royal Challengers Bengaluru (2024)
+KL Rahul.
 
 Why:
-Verified.
+Rahul's 14-ball fifty set up a six-wicket chase of 167 in 18.5 overs, standing as the fastest half-century in IPL history for five years until Yashasvi Jaiswal's 13-ball fifty in 2023.
 
 Additional fact check:
-Identities retained.
+Rahul went on to score 659 runs in 2018—the first of four separate 600-plus run seasons in his IPL career.
 
-Q538. Level 4 — Franchise: Sunrisers
+Q539. Level 3 — Pat Cummins's 14-Ball Fifty Against Mumbai Indians in Pune (2022)
+In April 2022 at Pune's MCA Stadium, chasing Mumbai Indians' 161/4, Kolkata Knight Riders stood at 101/5 after 13.1 overs before an Australian fast-bowling all-rounder blasted 56\* off 15 balls—reaching his fifty in just 14 deliveries, including taking 35 runs off Daniel Sams's 16th over—to finish the match four overs early. Identify him.
 
-Sunrisers Hyderabad succeeded Deccan Chargers.
-
 Answer:
-
-Predecessor: Deccan Chargers
-Replacement: Sunrisers Hyderabad
-Year: 2013
-Title: SRH won 2016
+Pat Cummins.
 
 Why:
-DC ceased 2012; SRH 2013; title 2016.
+Cummins hit 4, 6, 6, 6, 2+nb, 4, 6 in Sams's over to equal KL Rahul's then-record 14-ball IPL half-century.
 
 Additional fact check:
-Rohit started with DC.
+Two years later in 2024, Cummins captained Sunrisers Hyderabad to the IPL final after being bought for ₹20.50 crore.
 
-Q539. Level 4 — Franchise: Kochi
+Q540. Level 4 — Marcus Stoinis's 124\* at Chepauk: Highest Chase Century Against CSK (2024)
+In April 2024 at the M. A. Chidambaram Stadium, Chennai Super Kings piled up 210/4 behind Ruturaj Gaikwad's 108\* off 60 balls. In reply, Lucknow Super Giants lost two early wickets before an Australian all-rounder batted at No. 3 and carried his bat for an unbeaten 124 off 63 balls (13 fours, 6 sixes), chasing 211 with three balls to spare. Name him.
 
-Kochi Tuskers Kerala, 2011.
-
 Answer:
-
-Team: Kochi Tuskers Kerala
-Season: 2011
-Fate: Terminated for contractual breach
+Marcus Stoinis.
 
 Why:
-One season; BCCI terminated.
+Stoinis's 124\* broke Paul Valthaty's 120\* (2011) as the highest individual score ever made in a successful IPL run chase, overpowering Mustafizur Rahman in the final over.
 
 Additional fact check:
-10-team era.
+This defeat snapped Chennai Super Kings' long home dominance in high-scoring chases at Chepauk.
 
-Q540. Level 4 — Franchise: Suspended
+Q541. Level 3 — Ruturaj Gaikwad's 101\* in Abu Dhabi: First CSK Century in a Losing Cause (2021)
+In October 2021 in Abu Dhabi, Chennai Super Kings opener Ruturaj Gaikwad carried his bat for 101\* off 60 balls against Rajasthan Royals to lift CSK to 189/4. However, which young Rajasthan opener smashed 50 off 21 balls alongside Shivam Dube (64\* off 42) to chase down 190 in just 17.3 overs for a seven-wicket win?
 
-2016-2017 suspended pair + replacements.
-
 Answer:
-
-Suspended 1: Chennai Super Kings
-Suspended 2: Rajasthan Royals
-Replacement 1: Gujarat Lions
-Replacement 2: Rising Pune Supergiant
+Yashasvi Jaiswal.
 
 Why:
-2013 betting case; two-year ban; returned 2018.
+Jaiswal and Evin Lewis (27 off 12) raced to 77 in the powerplay, spoiling Gaikwad's maiden IPL century—though Gaikwad went on to win both the Orange Cap and the championship two weeks later.
 
 Additional fact check:
-2017 champion MI.
+Gaikwad's 101\* made him the youngest player to score a century for Chennai Super Kings (aged 24 years and 244 days).
 
-Q541. Level 4 — Franchise: 2022 Expansion
+Q542. Level 3 — Suryakumar Yadav's 103\* at Wankhede Against Gujarat Titans (2023)
+In May 2023 at the Wankhede Stadium, Mumbai Indians posted 218/5 against defending champions Gujarat Titans behind a Mumbai batter's maiden IPL century—an unbeaten 103 off 49 balls (11 fours, 6 sixes) featuring trademark whip-flicks over fine leg off Rashid Khan and Mohammed Shami—before MI won by 27 runs despite Rashid Khan's 79\* off 32 balls. Identify the Mumbai centurion.
 
-2022 expansion teams + cities.
-
 Answer:
-
-Team 1: Gujarat Titans
-City 1: Ahmedabad
-Team 2: Lucknow Super Giants
-City 2: Lucknow
+Suryakumar Yadav.
 
 Why:
-Added 2022; 10 teams.
+Suryakumar reached three figures off the final ball of the innings with a six over square leg off Alzarri Joseph, carrying MI to a vital late-season victory.
 
 Additional fact check:
-GT first champions among new.
+Rashid Khan's 79\* off 32 balls (10 sixes) in the second innings remains the highest score by a No. 8 or lower batter in IPL history.
 
-Q542. Level 4 — Franchise: Most Titles
+Q543. Level 4 — Cameron Green's 47-Ball Century in a Must-Win Chase (2023)
+In May 2023 at the Wankhede Stadium, needing a victory over Sunrisers Hyderabad on the final day of the league stage to stay alive for the playoffs, Mumbai Indians chased down 201 in just 18 overs behind Rohit Sharma's 56 and an Australian all-rounder's unbeaten 100 off 47 balls (8 fours, 8 sixes). Identify this centurion.
 
-Most IPL titles.
-
 Answer:
+Cameron Green.
 
-Tied leaders: Chennai Super Kings & Mumbai Indians
-Titles: 5 each
-CSK years: 2010, 2011, 2018, 2021, 2023
-MI years: 2013, 2015, 2017, 2019, 2020
-
 Why:
-Verified Q500 + table.
+Signed by Mumbai Indians for ₹17.5 crore at the 2023 auction, Green hammered his maiden IPL century to seal an eight-wicket victory and propel MI into the playoffs once RCB lost to GT later that evening.
 
 Additional fact check:
-KKR 3; RCB 2; others 1.
-
-Q543. Level 4 — Player: Only Indian Orange Cap
+Green was subsequently traded to RCB ahead of 2024 before becoming the costliest overseas player in IPL history (₹25.20 crore to KKR) in December 2025.
 
-Only Indian to win the Orange Cap.
+Q544. Level 3 — Heinrich Klaasen's 104 in Vain Against Virat Kohli's 100\* (2023)
+In May 2023 at Hyderabad, Sunrisers Hyderabad posted 186/5 behind a South African wicketkeeper-batter's 104 off 51 balls (8 fours, 6 sixes). In reply, Royal Challengers Bangalore chased 187 in 19.2 overs with eight wickets in hand after their former captain struck 100\* off 63 balls—marking the first time in IPL history that opposing batters scored centuries in both innings of the same match. Identify both centurions.
 
 Answer:
+Heinrich Klaasen (SRH) and Virat Kohli (RCB).
 
-Player: Sachin Tendulkar
-Season: 2010
-Franchise: Mumbai Indians
-Runs: 618
-
 Why:
-Sachin 618 2010; only Indian; Player of Tournament.
+Kohli shared a 172-run opening stand with Faf du Plessis (71) to eclipse Klaasen's maiden IPL hundred, achieving a rare twin-century match across both innings.
 
 Additional fact check:
-CSK champions 2010.
-
-Q544. Level 4 — Player: Most Orange Caps
+Three days later against Gujarat Titans, Kohli struck 101\* to become only the third batter in IPL history to score consecutive centuries.
 
-Most Orange Caps.
+Q545. Level 3 — Devon Conway's 92\* in Punjab's Chepauk Thriller (2023)
+In April 2023 at Chepauk, Chennai Super Kings posted 200/4 behind a New Zealand left-handed opener's unbeaten 92 off 52 balls (16 fours, 1 six). However, Punjab Kings pulled off the highest successful run chase in Chepauk's IPL history by reaching 201/6 off the final delivery via Sikandar Raza. Identify the CSK opener.
 
 Answer:
+Devon Conway.
 
-Player: David Warner
-Count: 3
-Seasons: 2011, 2015, 2019
-
 Why:
-Warner 3 Orange Caps.
+Conway amassed 672 runs in CSK's 2023 title-winning season, forming one of the tournament's most prolific opening partnerships alongside Ruturaj Gaikwad.
 
 Additional fact check:
-2019 692 record; 562 in 2011 & 2015.
-
-Q545. Level 4 — Player: Record Season Runs
+Conway went on to win Player of the Match in the 2023 IPL final in Ahmedabad with 47 off 25 balls.
 
-Record runs in an IPL season.
+Q546. Level 4 — Jonny Bairstow's 108\* and Shashank Singh's 68\*: The 42-Six World Record (2024)
+During Punjab Kings' historic 262-run chase against Kolkata Knight Riders at Eden Gardens on 26 April 2024, Jonny Bairstow scored 108\* off 48 balls and Shashank Singh struck 68\* off 28 balls. How many sixes did Punjab Kings hit as a team in their innings, setting an all-time single-innings IPL record?
 
 Answer:
+24 sixes (contributing to a world T20 match record of 42 sixes alongside KKR's 18 sixes).
 
-Player: David Warner
-Runs: 692
-Season: 2019
-Franchise: Sunrisers Hyderabad
-Award: Orange Cap
-
 Why:
-Verified.
+Bairstow hit 9 sixes, Shashank hit 8, Prabhsimran Singh hit 5, and Rilee Rossouw hit 2 as Punjab Kings chased 262 in 18.4 overs for the loss of just two wickets.
 
 Additional fact check:
-SRH 2019.
-
-Q546. Level 4 — Player: Purple Cap Sri Lankan
+The previous single-innings sixes record in the IPL was 21 sixes, held by Royal Challengers Bangalore (2013 vs Pune Warriors) and Sunrisers Hyderabad (2024 vs RCB).
 
-Only non-Indian Purple Cap.
+Q547. Level 3 — Sunil Narine's Maiden T20 Century: 109 off 56 Balls (2024)
+After sixteen years of professional T20 cricket without reaching three figures, which Trinidadian all-rounder struck his maiden T20 century—109 off 56 balls (13 fours, 6 sixes)—for Kolkata Knight Riders against Rajasthan Royals at Eden Gardens on 16 April 2024, only for Jos Buttler's 107\* to snatch a two-wicket chase off the final ball?
 
 Answer:
+Sunil Narine.
 
-Player: Lasith Malinga
-Nationality: Sri Lankan
-Franchise: Mumbai Indians
-
 Why:
-Malinga; only non-Indian Purple Cap.
+Promoted back to open under mentor Gautam Gambhir in 2024, Narine became the third centurion in KKR history (after Brendon McCullum and Venkatesh Iyer) and joined Shane Watson and Rohit Sharma in the exclusive career century-plus-hat-trick club.
 
 Additional fact check:
-Multiple Purple Caps; hat-tricks.
+Jos Buttler's 107\* off 60 balls in the second innings made it the second match in IPL history (after Klaasen/Kohli in 2023) to feature centuries in both innings.
 
-Q547. Level 4 — Player: Six Titles
+Q548. Level 3 — Will Jacks's 41-Ball Century: 100\* After Reaching 50 in 31 Balls (2024)
+In April 2024 at Ahmedabad, chasing Gujarat Titans' 200/3, Royal Challengers Bengaluru cruised home by nine wickets in 16 overs behind Virat Kohli (70\*) and an English all-rounder who reached his half-century in 31 balls before exploding for his next 50 runs in just 10 deliveries—finishing unbeaten on 100 off 41 balls by smashing Rashid Khan for 29 runs in the 16th over. Name him.
 
-Only two players in IPL history share the record for most titles as a player, with six each but very different paths to six medals. Name both players and list their title seasons.
-
 Answer:
-
-Player 1: Rohit Sharma
-Rohit titles: Deccan Chargers 2009; Mumbai Indians 2013, 2015, 2017, 2019, 2020
-Player 2: Ambati Rayudu
-Rayudu titles: Mumbai Indians 2013, 2015, 2017; Chennai Super Kings 2018, 2021, 2023
+Will Jacks.
 
 Why:
-Only two cricketers have six IPL titles. Rohit Sharma (one with Deccan, five as Mumbai captain) and Ambati Rayudu (three with Mumbai, three with Chennai). Rohit also leads MI to five as captain.
+Jacks took 28 runs off Mohit Sharma's 15th over and 29 runs off Rashid Khan's 16th over (6, 6, 4, 6, 1, 6), reaching his hundred with a six that simultaneously won the match.
 
 Additional fact check:
-Rohit six total; Rayudu six total. Rayudu never captained. Rayudu retired after IPL 2023. MS Dhoni five; Hardik Pandya five across MI and GT.
+His 10-ball sprint from 50 to 100 is the fastest second-fifty conversion in IPL century history.
 
-Q548. Level 4 — Player: Five-Title Captain CSK
+Q549. Level 3 — Travis Head's 39-Ball Century at Chinnaswamy (2024)
+In April 2024 at the M. Chinnaswamy Stadium, spearheading Sunrisers Hyderabad's all-time record total of 287/3 against Royal Challengers Bengaluru, which Australian left-handed opener reached his century in just 39 deliveries (finishing with 102 off 41 balls, 9 fours, 8 sixes)—setting the fastest century in Sunrisers Hyderabad franchise history?
 
-Captain with five titles (CSK).
-
 Answer:
-
-Captain: MS Dhoni
-Franchise: Chennai Super Kings
-Titles: 5
-Seasons: 2010, 2011, 2018, 2021, 2023
+Travis Head.
 
 Why:
-Dhoni 5 CSK.
+Head shattered David Warner's previous SRH record (43 balls vs KKR in 2017), setting up a 25-run victory in a 549-run match aggregate.
 
 Additional fact check:
-Tied; retired 2024.
+Head finished the 2024 season with 567 runs at a strike rate of 191.55, partnering Abhishek Sharma in the most destructive opening combination of the season.
 
-Q549. Level 4 — Player: Five-Title Captain MI
+Q550. Level 4 — Karun Nair's Delhi Capitals Comeback Century
+Having previously etched his name in IPL trivia as the first uncapped T20 player to captain a franchise (for Delhi Daredevils in 2017), this Karnataka batter returned to Delhi Capitals in the 2025–2026 cycle and struck a blistering century—his first in the IPL—proving his enduring class in the Impact Player era. Identify him.
 
-Mumbai captain five titles.
-
 Answer:
-
-Captain: Rohit Sharma
-Franchise: Mumbai Indians
-Titles: 5
-Seasons: 2013, 2015, 2017, 2019, 2020
+Karun Nair.
 
 Why:
-Rohit 5 MI as captain.
+Signed by Delhi Capitals in the Jeddah mega auction after prolific domestic seasons for Vidarbha, Nair made an immediate impact on his return to the capital franchise.
 
 Additional fact check:
-Six incl DC 2009.
+Nair remains one of only two Indian batters in history (alongside Virender Sehwag) to have scored a triple century in Test cricket.
 
-Q550. Level 4 — Player: Highest IPL Score
+PART 15: BOWLING SPELLS, HAT-TRICK HISTORIES, AND ECONOMICAL STRANGLEHOLDS (Q551–Q610)
+Q551. Level 3 — Anil Kumble's 5/5 in Cape Town: Dismantling the Defending Champions (2009)
+On the opening day of the 2009 season in South Africa (April 18 at Newlands), defending champions Rajasthan Royals were skittled for 58 all out in 15.1 overs chasing Royal Challengers Bangalore's 133/8. Which RCB captain and leg-spin legend returned figures of 3.1-1-5-5—the most economical five-wicket haul in IPL history?
 
-Highest individual IPL score.
-
 Answer:
-
-Player: Chris Gayle
-Score: 175 not out
-Season: 2013
-Match: RCB vs Pune Warriors
+Anil Kumble.
 
 Why:
-Highest T20; verified.
+Kumble dismissed Yusuf Pathan, Ravindra Jadeja, Shane Warne, Munaf Patel, and Kamran Khan while conceding just five runs in 19 deliveries to seal a 75-run win.
 
 Additional fact check:
-Not Rohit 177*.
+His 5/5 stood alone as the most economical five-for in IPL history for fourteen years until Akash Madhwal matched it with 3.3-0-5-5 in the 2023 Eliminator.
 
-Q551. Level 4 — Player: Rohit Centuries
+Q552. Level 3 — Lasith Malinga's 5/13 in Delhi: Opening-Day Toe-Crushers (2011)
+In April 2011 at New Delhi's Feroz Shah Kotla, Mumbai Indians bowled Delhi Daredevils out for 95 in 17.4 overs before cruising to an eight-wicket victory. Which Sri Lankan fast bowler tore through Delhi's batting with figures of 3.4-1-13-5—clean bowling four of his five victims (David Warner, Unmukt Chand, Venugopal Rao, and Morne Morkel)?
 
-Rohit Sharma IPL centuries.
-
 Answer:
+Lasith Malinga.
 
-Player: Rohit Sharma
-Centuries: 2
-Scores: 109 not out vs KKR 2012; 105 not out vs CSK 2024
-
 Why:
-Rohit highest 109* (2012); second 105* 2024.
+Malinga's 5/13 anchored a dominant 2011 campaign in which he claimed 28 wickets to win the Purple Cap.
 
 Additional fact check:
-NOT 177*; verified web.
-
-Q552. Level 4 — Player: Dhoni Highest
+Malinga finished his IPL career with 170 wickets in 122 matches at an economy rate of 7.14, all for Mumbai Indians.
 
-Dhoni highest IPL score.
+Q553. Level 4 — Ishant Sharma's 5/12 in Kochi: Five Wickets in Three Overs (2011)
+In April 2011 at Kochi's Jawaharlal Nehru Stadium, Deccan Chargers defended a modest 129/7 by bowling debutants Kochi Tuskers Kerala out for 74 in 16.3 overs. Which tall Delhi fast bowler dismantled Kochi's top order with figures of 3-0-12-5—dismissing Parthiv Patel, Raiphi Gomez, Brad Hodge, Kedar Jadhav, and Mahela Jayawardene inside his first 15 deliveries?
 
 Answer:
+Ishant Sharma.
 
-Player: MS Dhoni
-Score: 84 not out
-Note: Keeper-captain
-
 Why:
-Dhoni highest 84*; NOT 91* in 2011 final.
+Ishant reduced Kochi to 11/5 inside four overs, earning Player of the Match in a 55-run victory.
 
 Additional fact check:
-2011 final Dhoni 22.
-
-Q553. Level 4 — Player: Kohli Runs
+Despite that 5/12 masterpiece, Ishant finished the 2011 season with only 11 wickets across 12 appearances.
 
-Virat Kohli most IPL runs.
+Q554. Level 3 — Munaf Patel's 5/21 in Mohali: A Career-Best Spell in Vain (2011)
+In May 2011 at Mohali, Mumbai Indians restricted Kings XI Punjab to 163/8 thanks to a Gujarat fast bowler's career-best IPL spell of 5/21 (removing Shaun Marsh, Dinesh Karthik, David Hussey, Ryan Harris, and Praveen Kumar)—yet Mumbai collapsed to 87 all out in 12.5 overs to lose by 76 runs. Identify the five-wicket bowler.
 
 Answer:
+Munaf Patel.
 
-Player: Virat Kohli
-Franchise: Royal Challengers Bengaluru
-Note: Most runs in IPL history
-
 Why:
-Kohli RCB; most IPL runs.
+Munaf's 5/21 was overshadowed by Bhargav Bhatt's 4/22 and Piyush Chawla's 3/17 as Mumbai suffered one of their heaviest batting collapses.
 
 Additional fact check:
-2016 Player of Series.
-
-Q554. Level 4 — Final: IPL 2008 Complete Result
+Munaf Patel was a key member of Mumbai Indians' 2013 championship squad after previously winning the 2008 title with Rajasthan Royals.
 
-Give the complete IPL 2008 championship result: winner, runner-up, venue, and winning margin.
+Q555. Level 3 — Ravindra Jadeja's 5/16 in Visakhapatnam (2012)
+In April 2012 at Visakhapatnam, Chennai Super Kings posted 193/6 before bowling Deccan Chargers out for 119 to win by 74 runs. Which Saurashtra left-arm spinner—signed by CSK for \$2 million in the February 2012 tie-breaker auction—returned career-best IPL figures of 4-0-16-5 (dismissing Parthiv Patel, Bharat Chipli, Jean-Paul Duminy, Biplab Samantray, and Dale Steyn) alongside scoring 48 off 29 balls?
 
 Answer:
+Ravindra Jadeja.
 
-Winner: Rajasthan Royals
-Runner-up: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 3 wickets
-
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Jadeja's all-round performance earned him Player of the Match and justified CSK's massive \$2 million outlay following Kochi Tuskers' termination.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q555. Level 4 — Final: IPL 2008 Winner + Runner-up
+Jadeja also famously claimed 3/13 in 4 overs (including a triple-wicket maiden) against Rajasthan Royals at Chepauk in 2021.
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q556. Level 3 — Sunil Narine's 5/19 Against Kings XI Punjab at Eden Gardens (2012)
+In April 2012 at Eden Gardens, Kolkata Knight Riders suffered a 2-run defeat to Kings XI Punjab chasing 135—yet Player of the Match was awarded to a Trinidadian mystery spinner in his debut IPL season who returned 4-0-19-5 (dismissing Adam Gilchrist, Shaun Marsh, Bipul Sharma, Piyush Chawla, and Praveen Kumar). Name him.
 
 Answer:
+Sunil Narine.
 
-Winner: Rajasthan Royals
-Runner-up: Chennai Super Kings
-
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Narine's 5/19 announced his arrival in the IPL, kicking off a debut campaign in which he took 24 wickets at an economy of 5.47 to win Player of the Tournament.
 
 Additional fact check:
-Verified against the IPL season table.
+Narine remains one of the rare bowlers in IPL history to win Player of the Match in a losing cause during a regular-season fixture.
 
-Q556. Level 4 — Final: IPL 2008 Winner + Venue
+Q557. Level 4 — James Faulkner's Twin Five-Wicket Hauls Against Sunrisers Hyderabad (2013)
+During the 2013 IPL season, an Australian left-arm medium-fast bowler representing Rajasthan Royals achieved the unique distinction of taking two five-wicket hauls in the same season—remarkably achieving both against the exact same opponent (5/20 in Jaipur on April 27, and 5/16 in Hyderabad on May 17). Identify this bowler and the franchise he victimized twice.
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, ground.
-
 Answer:
-
-Winner: Rajasthan Royals
-Venue: DY Patil Stadium, Mumbai
+James Faulkner — against Sunrisers Hyderabad.
 
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Faulkner finished second on the 2013 Purple Cap leaderboard with 28 wickets (behind Dwayne Bravo's 32), remaining the only bowler to take two five-fers against the same opponent in one IPL edition.
 
 Additional fact check:
-Verified against the IPL season table.
+Despite Faulkner's 5/16 in Hyderabad on May 17, 2013, Rajasthan Royals still lost by 23 runs after crashing to 113/9 chasing 137.
 
-Q557. Level 4 — Final: IPL 2008 Winner + Winning margin
+Q558. Level 3 — Adam Zampa's 6/19 in Visakhapatnam: Second-Best Figures of the Decade (2016)
+In May 2016 at Visakhapatnam, Rising Pune Supergiants restricted Sunrisers Hyderabad to 137/8—only to fall four runs short in a thriller. Which Australian leg-spinner claimed 6/19 in four overs (dismissing Yuvraj Singh, Kane Williamson, Moises Henriques, Deepak Hooda, Naman Ojha, and Bhuvneshwar Kumar) to win Player of the Match in a losing cause?
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, margin.
-
 Answer:
-
-Winner: Rajasthan Royals
-Winning margin: 3 wickets
+Adam Zampa.
 
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Zampa's 6/19 stood as the second-best bowling figures in IPL history at the time (behind Sohail Tanvir's 6/14) until Alzarri Joseph's 6/12 in 2019.
 
 Additional fact check:
-Verified against the IPL season table.
+Zampa took five of his six wickets across his final two overs (18th and 20th) as SRH attempted to accelerate.
 
-Q558. Level 4 — Final: IPL 2008 Runner-up + Venue
+Q559. Level 3 — Andrew Tye's Debut Hat-Trick and 5/17 for Gujarat Lions (2017)
+On April 14, 2017, at Rajkot, making his IPL debut for Gujarat Lions against Rising Pune Supergiant, which Australian right-arm fast bowler claimed a hat-trick in the 20th over (dismissing Ankit Sharma, Manoj Tiwary, and Shardul Thakur) to finish with 5/17 in four overs—the best bowling figures on IPL debut at the time?
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: losing franchise, ground.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
+Andrew Tye.
 
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Tye became the first bowler in IPL history to take a five-wicket haul and a hat-trick on his IPL debut, setting a debut benchmark broken two years later by Alzarri Joseph's 6/12.
 
 Additional fact check:
-Verified against the IPL season table.
+Earlier that very same afternoon in Bengaluru, RCB's Samuel Badree had taken a hat-trick against Mumbai Indians—making April 14, 2017, the only date in IPL history with two hat-tricks on the same day.
 
-Q559. Level 4 — Final: IPL 2008 Runner-up + Winning margin
+Q560. Level 3 — Samuel Badree's Powerplay Hat-Trick Maiden at Chinnaswamy (2017)
+On April 14, 2017, at the M. Chinnaswamy Stadium, Royal Challengers Bangalore leg-spinner Samuel Badree dismissed Parthiv Patel, Mitchell McClenaghan, and Rohit Sharma across deliveries 2.2, 2.3, and 2.4 against Mumbai Indians, finishing with 4-1-9-4. What rare feat did his third over accomplish?
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: losing franchise, margin.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Winning margin: 3 wickets
+A wicket-maiden over containing a hat-trick (hat-trick maiden).
 
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Badree's powerplay hat-trick maiden reduced Mumbai Indians to 7/4 before Kieron Pollard's 70 off 47 balls rescued MI to a four-wicket victory.
 
 Additional fact check:
-Verified against the IPL season table.
+Badree and Jaydev Unadkat (May 2017) remain the only two bowlers in IPL history to bowl a hat-trick maiden.
 
-Q560. Level 4 — Final: IPL 2008 Venue + Winning margin
+Q561. Level 4 — Ankit Rajpoot's 5/14 for Kings XI Punjab: Uncapped Bowling Benchmark (2018)
+In April 2018 at Hyderabad, defending a modest 132/6 against Sunrisers Hyderabad, an uncapped Uttar Pradesh fast bowler representing Kings XI Punjab dismantled SRH's top order with figures of 4-0-14-5 (dismissing Kane Williamson, Shikhar Dhawan, Wriddhiman Saha, Manish Pandey, and Mohammad Nabi)—though SRH still scraped home by 13 runs. Name this bowler.
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: ground, margin.
-
 Answer:
+Ankit Rajpoot.
 
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 3 wickets
-
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Rajpoot's 5/14 set the record for the best bowling figures by an uncapped player in IPL history, standing until Akash Madhwal's 5/5 in the 2023 Eliminator.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q561. Level 4 — Final: IPL 2008 Winner + Runner-up + Venue
+Rajpoot removed Williamson, Dhawan, and Saha inside the powerplay to leave SRH reeling at 27/3.
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q562. Level 3 — Varun Chakaravarthy's 5/20 Against Delhi Capitals in Abu Dhabi (2020)
+Trained as an architect before turning to mystery spin, which Tamil Nadu bowler claimed the sole five-wicket haul of the 2020 IPL season—returning 5/20 in four overs for Kolkata Knight Riders against Delhi Capitals in Abu Dhabi (dismissing Rishabh Pant, Shimron Hetmyer, Shreyas Iyer, Marcus Stoinis, and Axar Patel) in a 59-run victory?
 
 Answer:
+Varun Chakaravarthy.
 
-Winner: Rajasthan Royals
-Runner-up: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
-
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Chakaravarthy's 5/20 propelled KKR past Delhi Capitals alongside Nitish Rana (81) and Sunil Narine (64), earning him his first Indian national T20I call-up shortly afterward.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q562. Level 4 — Final: IPL 2008 Winner + Runner-up + Winning margin
+Chakaravarthy later played a vital role in KKR's 2024 championship run, finishing second on the season wicket chart with 21 scalps.
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q563. Level 3 — Andre Russell's 5/15 in Two Overs Against Mumbai Indians (2021)
+In April 2021 at Chepauk, Kolkata Knight Riders restricted Mumbai Indians to 152 all out after a Jamaican all-rounder bowled just 12 deliveries (overs 18 and 20) and claimed 5 wickets for 15 runs (dismissing Kieron Pollard, Krunal Pandya, Marco Jansen, Rahul Chahar, and Jasprit Bumrah)—the best bowling figures by a KKR bowler in IPL history. Identify him.
 
 Answer:
+Andre Russell.
 
-Winner: Rajasthan Royals
-Runner-up: Chennai Super Kings
-Winning margin: 3 wickets
-
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Russell's 2-0-15-5 wiped out Mumbai's lower order, though Rahul Chahar's 4/27 in the second innings still carried Mumbai to a 10-run victory.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q563. Level 4 — Final: IPL 2008 Winner + Venue + Winning margin
+Russell became the first bowler in IPL history to take a five-wicket haul in two overs or fewer.
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q564. Level 3 — Harshal Patel's Opening-Day 5/27 and Hat-Trick Against Mumbai Indians (2021)
+During his record-equalling 32-wicket Purple Cap campaign for Royal Challengers Bangalore in 2021, Harshal Patel dismantled Mumbai Indians twice: taking 5/27 in the season opener at Chepauk (including three wickets in the 20th over) and claiming a hat-trick in Dubai in September. Which three Mumbai Indians batters did Harshal dismiss for his 2021 hat-trick?
 
 Answer:
+Hardik Pandya, Kieron Pollard, and Rahul Chahar.
 
-Winner: Rajasthan Royals
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 3 wickets
-
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Dismissing Pandya, Pollard, and Chahar across deliveries 16.1, 16.2, and 16.3 powered RCB to a 54-run win over Mumbai Indians.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q564. Level 4 — Final: IPL 2008 Runner-up + Venue + Winning margin
+Harshal's 5/27 in the 2021 season opener was the first five-wicket haul ever taken against Mumbai Indians in IPL history.
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+Q565. Level 3 — Jasprit Bumrah's 5/10 Against Kolkata Knight Riders at DY Patil (2022)
+In May 2022 at Navi Mumbai's DY Patil Stadium, Mumbai Indians restricted Kolkata Knight Riders to 165/9—despite losing by 52 runs—after their premier Indian fast bowler delivered a spell of 4-1-10-5 (dismissing Andre Russell, Nitish Rana, Sheldon Jackson, Pat Cummins, and Sunil Narine). Identify this bowler.
 
 Answer:
+Jasprit Bumrah.
 
-Runner-up: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 3 wickets
-
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Bumrah claimed three wickets in a single over (the 18th) to record his maiden IPL five-wicket haul, conceding just 10 runs.
 
 Additional fact check:
-Verified against the IPL season table.
+Bumrah added a second IPL five-for in April 2024 at Wankhede Stadium, taking 5/21 against Royal Challengers Bengaluru.
 
-Q565. Level 4 — Final: IPL 2008 Winner + Runner-up + Venue + Winning margin
+Q566. Level 4 — Wanindu Hasaranga's 5/18 Against Sunrisers Hyderabad at Wankhede (2022)
+In May 2022 at the Wankhede Stadium, Royal Challengers Bangalore defended 192/3 to beat Sunrisers Hyderabad by 67 runs. Which Sri Lankan leg-spinner—purchased by RCB for ₹10.75 crore at the 2022 mega auction—returned figures of 4-1-18-5 (dismissing Aiden Markram, Nicholas Pooran, Jagadeesha Suchith, Shashank Singh, and Umran Malik) to finish second in the 2022 Purple Cap race with 26 wickets?
 
-For the IPL 2008 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
-
 Answer:
-
-Winner: Rajasthan Royals
-Runner-up: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 3 wickets
+Wanindu Hasaranga.
 
 Why:
-IPL 2008: Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Hasaranga's 26 wickets trailed only Yuzvendra Chahal (27) in 2022, carrying RCB to Qualifier 2.
 
 Additional fact check:
-Verified against the IPL season table.
+Hasaranga celebrated his wickets with Neymar's signature "hang loose" gesture, becoming a fan favorite at Chinnaswamy.
 
-Q566. Level 4 — Final: IPL 2009 Complete Result
+Q567. Level 3 — Bhuvneshwar Kumar's 5/30 Against Gujarat Titans in Ahmedabad (2023)
+In May 2023 at Narendra Modi Stadium, Gujarat Titans posted 188/9 behind Shubman Gill's 101 before winning by 34 runs to eliminate Sunrisers Hyderabad. Which SRH swing bowler claimed 5/30—including four wickets in the final over of GT's innings (dismissing Shubman Gill, Rashid Khan, Noor Ahmad, and Mohammed Shami)—for his second career IPL five-for?
 
-Give the complete IPL 2009 championship result: winner, runner-up, venue, and winning margin.
-
 Answer:
-
-Winner: Deccan Chargers
-Runner-up: Royal Challengers Bangalore
-Venue: Wanderers Stadium, Johannesburg
-Winning margin: 6 runs
+Bhuvneshwar Kumar.
 
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Bhuvneshwar had previously taken 5/19 for SRH against Kings XI Punjab in 2017, making him one of the few Indian pacers with multiple IPL five-wicket hauls.
 
 Additional fact check:
-Verified against the IPL season table.
+In that 20th over, Bhuvneshwar missed a hat-trick only because Noor Ahmad was run out on the fourth ball of the over.
 
-Q567. Level 4 — Final: IPL 2009 Winner + Runner-up
+Q568. Level 3 — Yash Thakur's 5/30 Against Gujarat Titans in Lucknow (2024)
+In April 2024 at the Ekana Cricket Stadium, Lucknow Super Giants defended 163/5 to defeat Gujarat Titans by 33 runs—LSG's first-ever IPL victory over Gujarat. Which Vidarbha right-arm fast bowler claimed the first five-wicket haul of the 2024 season with figures of 3.5-1-30-5 (dismissing Shubman Gill, Vijay Shankar, Rahul Tewatia, Rashid Khan, and Noor Ahmad)?
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
-
 Answer:
-
-Winner: Deccan Chargers
-Runner-up: Royal Challengers Bangalore
+Yash Thakur.
 
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Thakur bowled Shubman Gill on the final ball of the powerplay before wiping out GT's lower order to bowl them out for 130.
 
 Additional fact check:
-Verified against the IPL season table.
+Mark Wood had previously taken 5/14 for LSG in 2023, making Thakur the second bowler to record a five-for for Lucknow Super Giants.
 
-Q568. Level 4 — Final: IPL 2009 Winner + Venue
+Q569. Level 4 — Sandeep Sharma's 5/18 Against Mumbai Indians in Jaipur (2024)
+Having earlier earned acclaim for dismissing Virat Kohli seven times in the IPL—more than any other bowler—which Punjab-born swing bowler returned career-best IPL figures of 4-0-18-5 for Rajasthan Royals against Mumbai Indians at Jaipur in April 2024 (dismissing Ishan Kishan, Suryakumar Yadav, Tilak Varma, Gerald Coetzee, and Tim David) in a nine-wicket win?
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, ground.
-
 Answer:
-
-Winner: Deccan Chargers
-Venue: Wanderers Stadium, Johannesburg
+Sandeep Sharma.
 
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Purchased as a replacement player by RR after going unsold in 2023, Sandeep Sharma's 5/18 restricted MI to 179/9 before Yashasvi Jaiswal's 104\* sealed a dominant victory.
 
 Additional fact check:
-Verified against the IPL season table.
+Sandeep Sharma was subsequently retained by Rajasthan Royals as an uncapped player for ₹4 crore ahead of the 2025 mega auction.
 
-Q569. Level 4 — Final: IPL 2009 Winner + Winning margin
+Q570. Level 3 — Yuzvendra Chahal's Fourth Career IPL Hat-Trick (2025)
+Having previously taken a famous hat-trick for Rajasthan Royals against KKR at Brabourne Stadium in 2022 (dismissing Shreyas Iyer, Shivam Mavi, and Pat Cummins on his way to 5/40), which Indian leg-spinner claimed another IPL hat-trick for Punjab Kings against Chennai Super Kings in April 2025—moving further clear atop the all-time IPL wicket charts?
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, margin.
-
 Answer:
+Yuzvendra Chahal.
 
-Winner: Deccan Chargers
-Winning margin: 6 runs
-
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Chahal dismantled CSK's lower order in the 19th over at Chepauk, adding to his status as the tournament's all-time leading wicket-taker.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q570. Level 4 — Final: IPL 2009 Runner-up + Venue
+Chahal had become the first bowler in IPL history to pass 200 career wickets in April 2024.
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q571. Level 3 — The Bowlers Who Dismissed Virat Kohli Most Often
+Across the 2008–2024 era, two right-arm Indian seamers shared the top tier for dismissing Virat Kohli most frequently in IPL matches—a Chandigarh-born swing specialist who dismissed him seven times across 15 innings, and a veteran Indian left-arm quick who removed him six times. Identify both bowlers.
 
 Answer:
+Sandeep Sharma (7 times) and Ashish Nehra (6 times).
 
-Runner-up: Royal Challengers Bangalore
-Venue: Wanderers Stadium, Johannesburg
-
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Sandeep Sharma's subtle inward swing in the powerplay troubled Kohli consistently across his stints with KXIP, SRH, and RR.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q571. Level 4 — Final: IPL 2009 Runner-up + Winning margin
+Among spinners, Sunil Narine and Ravindra Jadeja have been Kohli's most persistent middle-overs rivals.
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q572. Level 4 — Makhaya Ntini's 2008 Hat-Trick at Eden Gardens
+On May 18, 2008, at Eden Gardens, Chennai Super Kings defeated Kolkata Knight Riders by 3 runs via the Duckworth-Lewis method in a rain-truncated contest. Which South African fast-bowling legend claimed the third hat-trick of the inaugural 2008 season—dismissing Sourav Ganguly, Debabrata Das, and David Hussey across overs 17 and 19 to finish with 4/21?
 
 Answer:
+Makhaya Ntini.
 
-Runner-up: Royal Challengers Bangalore
-Winning margin: 6 runs
-
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Ntini bowled Ganguly on the final ball of the 17th over and then bowled Debabrata Das and David Hussey on the first two balls of the 19th over to complete a two-over hat-trick.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q572. Level 4 — Final: IPL 2009 Venue + Winning margin
+Ntini and Lakshmipathy Balaji gave CSK two hat-trick bowlers in the inaugural 2008 campaign.
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: ground, margin.
+Q573. Level 3 — Ajit Chandila's 2012 Hat-Trick in Jaipur Before Infamy
+One year before his arrest in the 2013 spot-fixing scandal, a Haryana off-spinner playing for Rajasthan Royals claimed the sole hat-trick of the 2012 IPL season against Pune Warriors India at Jaipur—dismissing Jesse Ryder, Sourav Ganguly, and Robin Uthappa across his first two overs to finish with 4/13 in a 45-run victory. Name him.
 
 Answer:
+Ajit Chandila.
 
-Venue: Wanderers Stadium, Johannesburg
-Winning margin: 6 runs
-
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Chandila dismissed Ryder and Ganguly off the last two balls of his first over and had Uthappa stumped by Shreevats Goswami off the first ball of his second over.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q573. Level 4 — Final: IPL 2009 Winner + Runner-up + Venue
+Chandila was handed a life ban by the BCCI in 2016 following the 2013 spot-fixing investigation.
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q574. Level 3 — Sunil Narine's 2013 Hat-Trick in Mohali
+In April 2013 at Mohali, Kolkata Knight Riders fell 4 runs short chasing Kings XI Punjab's 157/9—yet KKR's Trinidadian mystery spinner claimed a hat-trick in the 15th over by dismissing David Hussey, Azhar Mahmood, and Gurkeerat Singh Mann off consecutive deliveries (finishing with 3/33). Identify him.
 
 Answer:
+Sunil Narine.
 
-Winner: Deccan Chargers
-Runner-up: Royal Challengers Bangalore
-Venue: Wanderers Stadium, Johannesburg
-
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Narine dismissed Hussey caught behind, induced a return catch from Azhar Mahmood, and bowled Gurkeerat Singh Mann for a golden duck to record KKR's first-ever IPL hat-trick.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q574. Level 4 — Final: IPL 2009 Winner + Runner-up + Winning margin
+Narine later added an IPL century in 2024 to join Rohit Sharma and Shane Watson in the career century-plus-hat-trick club.
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q575. Level 4 — Shane Watson's 2014 Two-Over Hat-Trick in Ahmedabad
+In May 2014 at Ahmedabad's Sardar Patel Stadium, Rajasthan Royals captain Shane Watson claimed a hat-trick against Sunrisers Hyderabad—dismissing Shikhar Dhawan on the final ball of the first over of the innings, and then removing Moises Henriques and Karn Sharma on the first two deliveries of the 17th over (finishing with 3/13 in 2 overs). Despite his hat-trick, how did Rajasthan still lose the match?
 
 Answer:
+Rajasthan Royals collapsed to 102 all out chasing SRH's 134/9, losing by 32 runs (with Bhuvneshwar Kumar taking 4/14).
 
-Winner: Deccan Chargers
-Runner-up: Royal Challengers Bangalore
-Winning margin: 6 runs
-
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Watson's hat-trick spanned a 15-over gap between his opening spell and his return at the death, making it the longest over-interval between the first and second balls of an IPL hat-trick.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q575. Level 4 — Final: IPL 2009 Winner + Venue + Winning margin
+This hat-trick combined with Watson's four IPL centuries to place him in the exclusive century-plus-hat-trick club alongside Rohit Sharma and Sunil Narine.
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q576. Level 3 — Axar Patel's Five-Ball Hat-Trick in Rajkot (2016)
+In May 2016 at Rajkot, Kings XI Punjab defeated table-toppers Gujarat Lions by 23 runs after defending 154. Which Indian left-arm spinning all-rounder claimed the only hat-trick of the 2016 IPL season—dismissing Dinesh Karthik, Dwayne Bravo, Ravindra Jadeja, and Ishan Kishan across five deliveries in the 7th and 11th overs to finish with 4/21?
 
 Answer:
+Axar Patel.
 
-Winner: Deccan Chargers
-Venue: Wanderers Stadium, Johannesburg
-Winning margin: 6 runs
-
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Axar dismissed Karthik and Bravo on the last two balls of the 7th over, returned in the 11th over to remove Jadeja first ball for his hat-trick, and added Ishan Kishan two balls later.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q576. Level 4 — Final: IPL 2009 Runner-up + Venue + Winning margin
+Axar Patel later captained Delhi Capitals across the 2025 and 2026 seasons.
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+Q577. Level 3 — Shreyas Gopal's Star-Studded Hat-Trick in Bengaluru (2019)
+In April 2019 at the M. Chinnaswamy Stadium, during a rain-curtailed five-overs-per-side match between Royal Challengers Bangalore and Rajasthan Royals, which Karnataka leg-spinner dismissed Virat Kohli, AB de Villiers, and Marcus Stoinis on consecutive deliveries in the second over (finishing with 3/12 in 1 over) before rain washed out the chase?
 
 Answer:
+Shreyas Gopal.
 
-Runner-up: Royal Challengers Bangalore
-Venue: Wanderers Stadium, Johannesburg
-Winning margin: 6 runs
-
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Gopal removed Kohli and de Villiers—two of modern cricket's greatest batters—plus Stoinis in three balls, earning Player of the Match honors despite the no-result.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q577. Level 4 — Final: IPL 2009 Winner + Runner-up + Venue + Winning margin
+Sam Curran had earlier claimed the first hat-trick of the 2019 season for Kings XI Punjab against Delhi Capitals in Mohali.
 
-For the IPL 2009 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+Q578. Level 4 — Sam Curran's 4/11 and Hat-Trick in Mohali: 8 Wickets for 8 Runs Collapse (2019)
+In April 2019 at Mohali, Delhi Capitals seemed certain to chase down Kings XI Punjab's 166/9 at 144/3 in the 17th over before collapsing to 152 all out—losing their last seven wickets for just 8 runs in 17 deliveries. Which 20-year-old English left-arm all-rounder triggered the collapse with 4/11, claiming a hat-trick across the 18th and 20th overs by dismissing Harshal Patel, Kagiso Rabada, and Sandeep Lamichhane?
 
 Answer:
+Sam Curran.
 
-Winner: Deccan Chargers
-Runner-up: Royal Challengers Bangalore
-Venue: Wanderers Stadium, Johannesburg
-Winning margin: 6 runs
-
 Why:
-IPL 2009: Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Curran had Harshal Patel caught behind off delivery 17.6 and clean bowled Rabada and Lamichhane off balls 19.1 and 19.2 to seal an improbable 14-run victory.
 
 Additional fact check:
-Verified against the IPL season table.
+Curran later returned to Punjab Kings in 2023 for a then-record ₹18.50 crore auction fee before being traded from CSK to Rajasthan Royals in November 2025.
 
-Q578. Level 4 — Final: IPL 2010 Complete Result
+Q579. Level 3 — Rashid Khan's Stand-In Captaincy Hat-Trick in Ahmedabad (2023)
+In April 2023 at Narendra Modi Stadium, standing in as Gujarat Titans captain in place of an unwell Hardik Pandya, which Afghan leg-spinner claimed the first hat-trick of the 2023 season against Kolkata Knight Riders—dismissing Andre Russell, Sunil Narine, and Shardul Thakur on the first three balls of the 17th over—only for Rinku Singh to hit five consecutive sixes in the 20th over to steal the match?
 
-Give the complete IPL 2010 championship result: winner, runner-up, venue, and winning margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Mumbai Indians
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 22 runs
+Rashid Khan.
 
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Rashid's hat-trick appeared to have sealed the contest for Gujarat Titans before Rinku Singh's historic 28-run assault off Yash Dayal overturned the game.
 
 Additional fact check:
-Verified against the IPL season table.
+Rashid Khan became the first stand-in captain in IPL history to take a hat-trick while leading his side.
 
-Q579. Level 4 — Final: IPL 2010 Winner + Runner-up
+Q580. Level 3 — Trent Boult's First-Over Double Strikes: Football Score Starts
+Across the 2020–2024 era, New Zealand left-arm swing bowler Trent Boult became famous for dismissing batters in the opening over of IPL innings—collecting more first-over wickets than any bowler in tournament history (over 25 first-over scalps), including removing Marcus Stoinis off the very first ball of the 2020 IPL final. Which three franchises did Boult reach or win IPL finals with between 2018 and 2024?
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Mumbai Indians
+Mumbai Indians (2020 champions), Rajasthan Royals (2022 runners-up), and Delhi Capitals (2018–2019, prior to 2020 trade).
 
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Boult took 25 wickets in MI's 2020 championship run, formed an iconic new-ball partnership with Jasprit Bumrah, and later spearheaded Rajasthan Royals' attack from 2022 to 2024.
 
 Additional fact check:
-Verified against the IPL season table.
+In April 2024 at Wankhede Stadium, Boult dismantled his former team Mumbai Indians with 3/22—including three ducks in the first three overs as MI slumped to 20/4.
 
-Q580. Level 4 — Final: IPL 2010 Winner + Venue
+PART 16: AUCTION DYNAMICS, RETENTION STRATEGY, AND FINANCIAL RECORDS (Q581–Q630)
+Q581. Level 3 — The 2009 Auction Joint Top-Earners: Pietersen and Flintoff at \$1.55 Million
+At the second IPL player auction held in Goa in February 2009, two England teammates shattered MS Dhoni's inaugural $1.5 million record by commanding identical $1.55 million (\~₹7.5 crore) bids from Royal Challengers Bangalore and Chennai Super Kings respectively. Identify both English stars.
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, ground.
-
 Answer:
-
-Winner: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
+Kevin Pietersen (RCB — \$1.55 million) and Andrew Flintoff (CSK — $1.55 million).
 
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Both England stars were capped at \$1.55 million due to the $2 million purse limit per franchise in 2009, though injury and international schedules limited Flintoff to just three IPL appearances.
 
 Additional fact check:
-Verified against the IPL season table.
+Pietersen captained RCB in six matches in South Africa in 2009 before Anil Kumble took over and guided RCB to the final.
 
-Q581. Level 4 — Final: IPL 2010 Winner + Winning margin
+Q582. Level 4 — The Inaugural 2011 Retention Rules: Who Kept Four Players?
+Ahead of the January 2011 mega-auction—the first major squad reset in IPL history—franchises were allowed to retain up to four existing players (with a maximum of three Indians), incurring purse deductions of \$1.8m, $1.3m, $900k, and $500k from their $9 million salary cap. Only two franchises exercised all four retention slots: Chennai Super Kings and Mumbai Indians. Name the four players retained by each of those two franchises in 2011.
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, margin.
-
 Answer:
+
+Chennai Super Kings: MS Dhoni, Suresh Raina, Murali Vijay, and Albie Morkel.
 
-Winner: Chennai Super Kings
-Winning margin: 22 runs
+Mumbai Indians: Sachin Tendulkar, Harbhajan Singh, Kieron Pollard, and Lasith Malinga.
 
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Retaining their core quartets enabled CSK to win the 2011 title and laid the foundation for Mumbai Indians' decade-long dynasty.
 
 Additional fact check:
-Verified against the IPL season table.
+Royal Challengers Bangalore retained only one player (Virat Kohli), while Kolkata Knight Riders and Kings XI Punjab retained zero players.
 
-Q582. Level 4 — Final: IPL 2010 Runner-up + Venue
+Q583. Level 3 — The 2014 Mega-Auction RTM Debut: KKR's Sunil Narine & Robin Uthappa Masterstrokes
+Ahead of the February 2014 mega-auction in Bengaluru, the IPL introduced Right to Match (RTM) cards alongside up to five retentions. Kolkata Knight Riders retained Gautam Gambhir (₹12.5 crore) and Sunil Narine (₹9.5 crore), and used RTM cards in the auction room to secure three players who formed the backbone of their 2014 title triumph. Identify those three RTM acquisitions.
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: losing franchise, ground.
-
 Answer:
+Robin Uthappa (₹5 crore), Shakib Al Hasan (₹2.8 crore), and Yusuf Pathan (₹3.25 crore).
 
-Runner-up: Mumbai Indians
-Venue: DY Patil Stadium, Mumbai
-
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Retaining that championship nucleus propelled KKR on their nine-match winning streak to lift the 2014 trophy.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q583. Level 4 — Final: IPL 2010 Runner-up + Winning margin
+Dinesh Karthik was the second-most expensive buy of the 2014 auction at ₹12.5 crore (to Delhi Daredevils), trailing only Yuvraj Singh (₹14 crore to RCB).
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q584. Level 3 — Tymal Mills's ₹12 Crore Auction Surge (2017)
+At the February 2017 player auction in Bengaluru, an English left-arm fast bowler who bowled exclusively T20 cricket due to a congenital spinal condition triggered a fierce bidding war between Royal Challengers Bangalore and Mumbai Indians, signing with RCB for ₹12 crore (\~\$1.8 million)—making him the second-most expensive buy of the 2017 sale behind Ben Stokes (₹14.5 crore). Name him.
 
 Answer:
+Tymal Mills.
 
-Runner-up: Mumbai Indians
-Winning margin: 22 runs
-
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Mills took 5 wickets in 5 matches for RCB in 2017 before injury ended his campaign, returning briefly to the IPL with Mumbai Indians in 2022.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q584. Level 4 — Final: IPL 2010 Venue + Winning margin
+Afghan teenagers Rashid Khan (₹4 crore to SRH) and Mohammad Nabi (₹30 lakh to SRH) were also bought at the same 2017 auction, becoming the first Afghan cricketers in IPL history.
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: ground, margin.
+Q585. Level 4 — Jaydev Unadkat's ₹11.5 Crore Payday: Top Indian Buy of 2018
+At the January 2018 mega-auction in Bengaluru, returning champions Rajasthan Royals paid ₹11.5 crore for a Saurashtra left-arm fast bowler—making him the most expensive Indian player sold at the 2018 mega-auction (ahead of KL Rahul and Manish Pandey at ₹11 crore each). Identify this bowler.
 
 Answer:
+Jaydev Unadkat.
 
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 22 runs
-
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Unadkat's 24-wicket season for Rising Pune Supergiant in 2017 sparked an intense bidding war between RR, CSK, and KXIP.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q585. Level 4 — Final: IPL 2010 Winner + Runner-up + Venue
+Rajasthan Royals subsequently released Unadkat ahead of 2019 and re-signed him for ₹8.4 crore, making him the top Indian auction buy in consecutive years.
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q586. Level 3 — Varun Chakaravarthy's ₹8.4 Crore Uncapped Windfall (2019)
+Entering the December 2018 auction in Jaipur at a base price of ₹20 lakh after starring in the Tamil Nadu Premier League (TNPL), which mystery spinner sparked a bidding war between Delhi Capitals, KKR, and Kings XI Punjab—signing with KXIP for ₹8.4 crore (42 times his base price) to become the joint-most expensive player of the 2019 auction alongside Jaydev Unadkat?
 
 Answer:
+Varun Chakaravarthy.
 
-Winner: Chennai Super Kings
-Runner-up: Mumbai Indians
-Venue: DY Patil Stadium, Mumbai
-
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Chakaravarthy played only one match for Punjab in 2019 (conceding 35 runs in three overs against KKR, including 25 in his first over to Sunil Narine) before KKR signed him for ₹4 crore in 2020, where he became their premier spinner.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q586. Level 4 — Final: IPL 2010 Winner + Runner-up + Winning margin
+Shivam Dube also fetched ₹5 crore from RCB as an uncapped player at that same 2019 auction.
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q587. Level 3 — Pat Cummins's ₹15.5 Crore Record in Kolkata (2020)
+At the December 2019 auction in Kolkata, Kolkata Knight Riders outbid Royal Challengers Bangalore and Delhi Capitals to sign an Australian Test fast bowler for ₹15.5 crore—making him the most expensive overseas player in IPL auction history at the time (surpassing Ben Stokes's ₹14.5 crore). Name him.
 
 Answer:
+Pat Cummins.
 
-Winner: Chennai Super Kings
-Runner-up: Mumbai Indians
-Winning margin: 22 runs
-
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Cummins stayed with KKR across 2020–2022 (famously hitting a 14-ball fifty in 2022) before Sunrisers Hyderabad broke the ₹20 crore barrier to sign him for ₹20.50 crore in December 2023.
 
 Additional fact check:
-Verified against the IPL season table.
+Cummins became the first IPL auction signing in history to exceed ₹15 crore as an overseas player.
 
-Q587. Level 4 — Final: IPL 2010 Winner + Venue + Winning margin
+Q588. Level 4 — Krishnappa Gowtham's ₹9.25 Crore Uncapped Record (2021)
+At the February 2021 mini-auction in Chennai—the same afternoon Chris Morris fetched ₹16.25 crore—Chennai Super Kings paid ₹9.25 crore for a Karnataka off-spinning all-rounder (base price ₹20 lakh), setting a new auction record for an uncapped Indian player (surpassing Pawan Negi's ₹8.5 crore), though he did not play a single match during CSK's 2021 title run. Identify him.
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 22 runs
+Krishnappa Gowtham.
 
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Gowtham's ₹9.25 crore price tag stood as the highest auction bid for an uncapped Indian until Avesh Khan fetched ₹10 crore from Lucknow Super Giants in 2022.
 
 Additional fact check:
-Verified against the IPL season table.
+Shahrukh Khan also fetched ₹5.25 crore from Punjab Kings as an uncapped finisher at that 2021 auction.
 
-Q588. Level 4 — Final: IPL 2010 Runner-up + Venue + Winning margin
+Q589. Level 3 — Avesh Khan's ₹10 Crore Uncapped Milestone (2022)
+At the February 2022 mega-auction in Bengaluru, expansion franchise Lucknow Super Giants broke the ₹10 crore barrier for an uncapped Indian player for the first time in IPL history by signing a Madhya Pradesh right-arm fast bowler (who had taken 24 wickets for Delhi Capitals in 2021) for ₹10 crore. Name him.
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
-
 Answer:
-
-Runner-up: Mumbai Indians
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 22 runs
+Avesh Khan.
 
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Avesh Khan surpassed Krishnappa Gowtham's ₹9.25 crore record, though he made his India T20I debut days after the auction.
 
 Additional fact check:
-Verified against the IPL season table.
+Deepak Chahar (₹14 crore to CSK) and Shreyas Iyer (₹12.25 crore to KKR) were the most expensive capped Indian buys at that 2022 mega-auction, behind Ishan Kishan (₹15.25 crore to MI).
 
-Q589. Level 4 — Final: IPL 2010 Winner + Runner-up + Venue + Winning margin
+Q590. Level 3 — Sam Curran's ₹18.50 Crore Record in Kochi (2023)
+Fresh off winning Player of the Tournament at the 2022 ICC Men's T20 World Cup in Australia, which English left-arm seam-bowling all-rounder shattered Chris Morris's ₹16.25 crore record at the December 2022 mini-auction in Kochi—signing with Punjab Kings for ₹18.50 crore before Cameron Green (₹17.5 crore to MI) and Ben Stokes (₹16.25 crore to CSK) followed minutes later?
 
-For the IPL 2010 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Mumbai Indians
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 22 runs
+Sam Curran.
 
 Why:
-IPL 2010: Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Curran's ₹18.50 crore fee stood as the all-time IPL auction record for twelve months until Pat Cummins (₹20.50 crore) and Mitchell Starc (₹24.75 crore) eclipsed it in Dubai in December 2023.
 
 Additional fact check:
-Verified against the IPL season table.
+Curran also captained Punjab Kings in several matches across the 2023 and 2024 seasons during Shikhar Dhawan's injury absences.
 
-Q590. Level 4 — Final: IPL 2011 Complete Result
+Q591. Level 3 — Sameer Rizvi's ₹8.40 Crore Uncapped Surge (2024)
+At the December 2023 auction in Dubai, Chennai Super Kings outbid Gujarat Titans to sign a 20-year-old right-handed batter from Meerut—dubbed the "right-handed Suresh Raina" in the UP T20 League—for ₹8.40 crore (42 times his ₹20 lakh base price), making him the most expensive uncapped player of that auction. Name him.
 
-Give the complete IPL 2011 championship result: winner, runner-up, venue, and winning margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Royal Challengers Bangalore
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 58 runs
+Sameer Rizvi.
 
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Rizvi announced his arrival in March 2024 by smashing Rashid Khan for a six off the very first delivery he faced in the IPL at Chepauk.
 
 Additional fact check:
-Verified against the IPL season table.
+In that same 2024 auction, uncapped Gujarat wicketkeeper-batter Robin Minz was bought by Gujarat Titans for ₹3.60 crore—becoming the first Adivasi cricketer ever picked at an IPL auction.
 
-Q591. Level 4 — Final: IPL 2011 Winner + Runner-up
+Q592. Level 4 — The Currency Shift: Dollars to Rupees (2014)
+From the inaugural 2008 auction through the 2013 auction, all player bids, retention slabs, and franchise salary caps in the IPL were denominated in US Dollars (\$5 million cap in 2008, rising to $12.5 million in 2013). Ahead of which mega-auction did the BCCI permanently switch all IPL auction purses and player contracts to Indian Rupees (₹), starting with a ₹60 crore team purse?
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
-
 Answer:
+The 2014 mega-auction (held in Bengaluru in February 2014).
 
-Winner: Chennai Super Kings
-Runner-up: Royal Challengers Bangalore
-
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Sharp volatility in the USD–INR exchange rate during 2013 created severe financial discrepancies for franchises paying overseas and Indian players in dollars, prompting the BCCI to standardize all contracts in Indian Rupees from 2014 onward.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q592. Level 4 — Final: IPL 2011 Winner + Venue
+From ₹60 crore in 2014, the franchise salary purse grew steadily to ₹80 crore (2018), ₹90 crore (2022), ₹100 crore (2024), ₹120 crore (2025), and ₹125 crore (2026).
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q593. Level 3 — The 2022 Mega-Auction Medical Emergency: Hugh Edmeades's Collapse
+During the first afternoon of the February 2022 mega-auction in Bengaluru, veteran British auctioneer Hugh Edmeades suffered a sudden postural hypotension fainting spell on stage while taking bids for Sri Lankan leg-spinner Wanindu Hasaranga at ₹10.75 crore. Who stepped in on short notice to conduct the remainder of the two-day auction—and who later became the permanent IPL auctioneer from 2024 onward?
 
 Answer:
+Charu Sharma (stepped in for the rest of the 2022 auction), while Mallika Sagar became permanent auctioneer from the December 2023 auction onward.
 
-Winner: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Veteran sports broadcaster Charu Sharma took over the gavel within hours in Bengaluru so the 2022 auction could proceed smoothly, with Edmeades returning briefly on Day 2 for the final accelerated rounds.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q593. Level 4 — Final: IPL 2011 Winner + Winning margin
+Mallika Sagar later conducted the 2024 (Dubai), 2025 (Jeddah), and 2026 (Abu Dhabi) auctions.
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+Q594. Level 3 — The 2025 Match-Fee Innovation: ₹7.5 Lakh per Game
+Ahead of the 2025 IPL season, BCCI Secretary Jay Shah announced a landmark player-compensation reform operating alongside the ₹120 crore auction purse: every cricketer selected in a playing XI (including the Impact Player) received an additional match fee of ₹7.5 lakh per match, amounting to ₹1.05 crore for playing all 14 league games. What was the dedicated per-franchise annual pool allocated for these match fees?
 
 Answer:
+₹12.60 crore per franchise per season (separate from the ₹120 crore auction purse).
 
-Winner: Chennai Super Kings
-Winning margin: 58 runs
-
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+The initiative ensured that uncapped players signed at base prices of ₹30 lakh could earn over ₹1.35 crore across a full season, rewarding on-field participation.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q594. Level 4 — Final: IPL 2011 Runner-up + Venue
+This reform was rolled out for the 2025–2027 cycle alongside the ₹120 crore (2025) and ₹125 crore (2026) auction purses.
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q595. Level 4 — The 2018–2021 Retention Slab Structure vs. Actual Salary Deduction
+When the IPL Governing Council set retention deductions ahead of the 2018 mega-auction at ₹15 crore (Player 1), ₹11 crore (Player 2), and ₹7 crore (Player 3) for three retained capped players, what happened if a franchise agreed to pay a retained player more than the fixed slab—as RCB did when paying Virat Kohli ₹17 crore?
 
 Answer:
+The higher actual salary (₹17 crore) was deducted from the franchise's auction purse rather than the ₹15 crore base slab.
 
-Runner-up: Royal Challengers Bangalore
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Conversely, if a retained player agreed to a salary lower than the slab, the fixed slab figure was still deducted from the team's purse to prevent under-the-table cap circumvention.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q595. Level 4 — Final: IPL 2011 Runner-up + Winning margin
+Ahead of the 2025 mega-auction, the five capped retention slabs were raised to ₹18 crore, ₹14 crore, ₹11 crore, ₹18 crore, and ₹14 crore (totaling ₹75 crore for five capped players).
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q596. Level 3 — The 2022 Retention Rule That Forced Mega-Auction Churn
+Ahead of the February 2022 mega-auction—which introduced Lucknow Super Giants and Gujarat Titans—existing franchises were permitted to retain a maximum of how many players (with no Right to Match cards allowed), forcing stars like Hardik Pandya, Rashid Khan, KL Rahul, Shreyas Iyer, and Yuzvendra Chahal into the open market?
 
 Answer:
+Maximum four players (at most three Indians and at most two overseas players), with zero RTM cards.
 
-Runner-up: Royal Challengers Bangalore
-Winning margin: 58 runs
-
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Limiting existing teams to four retentions and banning RTM cards ensured enough marquee Indian and overseas stars entered the pool for expansion teams GT and LSG to build competitive rosters.
 
 Additional fact check:
-Verified against the IPL season table.
+By contrast, ahead of the 2025 mega-auction, the retention limit was expanded to six players (with RTM cards restored).
 
-Q596. Level 4 — Final: IPL 2011 Venue + Winning margin
+Q597. Level 3 — The 2012 Special Tie-Breaker Auction for Ravindra Jadeja
+After the BCCI terminated Kochi Tuskers Kerala in September 2011, their players were placed into a special mini-auction in February 2012. When both Chennai Super Kings and Deccan Chargers bid the maximum \$2 million cap for Saurashtra all-rounder Ravindra Jadeja, how did CSK win his signature?
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: ground, margin.
-
 Answer:
-
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 58 runs
+Via a secret tie-breaker bid submitted in a sealed envelope, with CSK's undisclosed premium going directly to the BCCI.
 
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Jadeja went on to represent CSK across 2012–2015 and 2018–2025, winning three championships before his November 2025 trade back to Rajasthan Royals.
 
 Additional fact check:
-Verified against the IPL season table.
+In that same 2012 Kochi dispersal auction, Brendon McCullum returned to KKR for \$900,000 and Mahela Jayawardene joined Delhi Daredevils for $1.4 million.
 
-Q597. Level 4 — Final: IPL 2011 Winner + Runner-up + Venue
+Q598. Level 4 — The Base Price Tiers: From \$20,000 in 2008 to ₹30 Lakh in 2025
+In the inaugural 2008 player auction, uncapped domestic players were signed outside the auction floor on fixed annual tiers ranging from ₹10 lakh to ₹30 lakh based on domestic experience, while the lowest overseas auction base price was \$50,000. Ahead of the November 2024 Jeddah mega auction, what did the BCCI raise the minimum base price for uncapped players to (up from ₹20 lakh)?
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Royal Challengers Bangalore
-Venue: M. A. Chidambaram Stadium, Chennai
+₹30 lakh (with the highest marquee base price set at ₹2 crore).
 
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Raising the uncapped floor from ₹20 lakh to ₹30 lakh—combined with the new ₹7.5 lakh per-match fee—substantially increased minimum earnings for domestic prospects.
 
 Additional fact check:
-Verified against the IPL season table.
+Vaibhav Sooryavanshi entered the Jeddah auction in the ₹30 lakh uncapped bracket before Rajasthan Royals signed him for ₹1.10 crore.
 
-Q598. Level 4 — Final: IPL 2011 Winner + Runner-up + Winning margin
+Q599. Level 3 — The 2008 Franchise Bid Leaderboard: Most and Least Expensive Founding Teams
+On January 24, 2008, the BCCI auctioned the ownership rights to the eight founding IPL franchises for a combined \$723.59 million over ten years. Mukesh Ambani's Reliance Industries submitted the highest bid at $111.9 million for Mumbai, narrowly edging Vijay Mallya's UB Group ($111.6 million for Bangalore). Which consortium submitted the lowest winning bid at $67 million to acquire the Jaipur franchise?
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Royal Challengers Bangalore
-Winning margin: 58 runs
+Emerging Media (led by Manoj Badale, purchasing Rajasthan Royals for \$67 million).
 
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Despite operating on the smallest franchise acquisition price and lowest player payroll in 2008, Rajasthan Royals won the inaugural IPL championship four months later.
 
 Additional fact check:
-Verified against the IPL season table.
+By 2026, Rajasthan Royals' valuation had multiplied more than 24-fold, selling to RedBird Capital Partners for \$1.65 billion.
 
-Q599. Level 4 — Final: IPL 2011 Winner + Venue + Winning margin
+Q600. Level 3 — The Mid-Season Loan Window Experiment (2020)
+During the 2020 IPL edition in the UAE, the IPL Governing Council introduced a five-day mid-season loan window at the halfway mark of the tournament (after each team had played seven matches), allowing franchises to loan out players who had featured in two or fewer matches. How many players were actually loaned between franchises during that 2020 window?
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 58 runs
+Zero — no franchise completed a mid-season loan during the 2020 UAE bubble despite the rule's introduction.
 
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Franchises proved reluctant to strengthen playoff rivals mid-tournament during the 2020 UAE bubble, rendering the inaugural mid-season loan window unused.
 
 Additional fact check:
-Verified against the IPL season table.
+Ahead of the 2021 season, Delhi Capitals traded Harshal Patel and Daniel Sams to RCB—a pre-season trade that immediately paid off when Harshal won the 2021 Purple Cap with 32 wickets.
 
-Q600. Level 4 — Final: IPL 2011 Runner-up + Venue + Winning margin
+PART 17: VENUE RECORDS, STADIUM PECULIARITIES, AND GEOGRAPHICAL MILESTONES (Q601–Q650)
+Q601. Level 3 — The Altitude Advantage: Sixes in the Thin Air of Chinnaswamy
+Located at roughly 920 metres above sea level with compact boundary dimensions (55 to 65 metres) and a true red-soil pitch, Bengaluru's M. Chinnaswamy Stadium has produced more sixes and 200-plus totals than any other IPL ground. Which visiting franchise posted the highest-ever IPL team total of 287/3 at this venue in April 2024?
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
-
 Answer:
+Sunrisers Hyderabad (against Royal Challengers Bengaluru).
 
-Runner-up: Royal Challengers Bangalore
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 58 runs
-
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+SRH's 287/3 surpassed their own 277/3 record set weeks earlier in Hyderabad, while RCB's 262/7 in reply produced a world-record 549-run T20 match aggregate.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q601. Level 4 — Final: IPL 2011 Winner + Runner-up + Venue + Winning margin
+Chinnaswamy also witnessed Chris Gayle's 175\* (263/5) in 2013, whereas RCB's lowest score at Chinnaswamy was 82 all out in the 2008 opener.
 
-For the IPL 2011 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+Q602. Level 3 — The Dew Factor and Sea Breeze at Wankhede Stadium
+Situated adjacent to the Arabian Sea in South Mumbai, the Wankhede Stadium is renowned for evening sea breezes that offer early swing before heavy dew transforms second-innings batting into a batter's paradise. Which franchise completed its 100th IPL match at Wankhede Stadium first in league history?
 
 Answer:
+Mumbai Indians.
 
-Winner: Chennai Super Kings
-Runner-up: Royal Challengers Bangalore
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 58 runs
-
 Why:
-IPL 2011: Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Mumbai Indians became the first franchise in IPL history to play 100 matches at a single home venue, ahead of Kolkata Knight Riders reaching 100 matches at Eden Gardens on 16 May 2026.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q602. Level 4 — Final: IPL 2012 Complete Result
+Wankhede Stadium also hosted the 2011 ICC Cricket World Cup final, the 2018 IPL final, and the historic 2014 MI–RR 14.4-over NRR thriller.
 
-Give the complete IPL 2012 championship result: winner, runner-up, venue, and winning margin.
+Q603. Level 3 — The Spin Fortress of Chepauk: M. A. Chidambaram Stadium
+Constructed in 1916 and named after former BCCI President M. A. Chidambaram, Chennai's Chepauk stadium has served as Chennai Super Kings' fortress, hosting the 2011, 2012, and 2024 IPL finals. Which visiting franchise broke a 16-year losing streak at Chepauk in March 2025—winning there for the first time since the inaugural 2008 season?
 
 Answer:
+Royal Challengers Bengaluru (who had not won at Chepauk since May 2008).
 
-Winner: Kolkata Knight Riders
-Runner-up: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 5 wickets
-
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Between May 2008 and 2024, RCB lost eight consecutive matches at Chepauk before finally snapping the drought in 2025 en route to their maiden championship.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q603. Level 4 — Final: IPL 2012 Winner + Runner-up
+Mumbai Indians have historically enjoyed the strongest visiting record at Chepauk, winning multiple encounters including the 2019 Qualifier 1.
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q604. Level 3 — Eden Gardens: Hosting the 2013 & 2015 Finals and the 49 All-Out Collapse
+Established in 1864 as the oldest cricket ground in India, Kolkata's Eden Gardens hosted the 2013 and 2015 IPL finals (both won by Mumbai Indians over CSK) and won the ₹50 lakh Best Pitch and Ground award in 2026. Which match at Eden Gardens produced the lowest completed team total in IPL history (49 all out)?
 
 Answer:
+Kolkata Knight Riders vs Royal Challengers Bangalore on April 23, 2017 (KKR 131 beat RCB 49 by 82 runs).
 
-Winner: Kolkata Knight Riders
-Runner-up: Chennai Super Kings
-
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Nathan Coulter-Nile (3/21), Chris Woakes (3/6), and Colin de Grandhomme (3/4) bowled RCB out in 9.4 overs—still the lowest total in IPL history.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q604. Level 4 — Final: IPL 2012 Winner + Venue
+Eden Gardens also witnessed Punjab Kings' 262-run chase against KKR in April 2024, featuring a world-record 42 match sixes.
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q605. Level 4 — The Largest Cricket Stadium in the World: Narendra Modi Stadium, Ahmedabad
+Rebuilt on the site of the former Sardar Patel Stadium (Motera) and reopened in 2020–2021 with a seating capacity of 132,000 spectators, Ahmedabad's Narendra Modi Stadium hosted four IPL finals in five seasons (2022, 2023, 2025, and 2026). What was the official stadium attendance recorded when Gujarat Titans defeated Rajasthan Royals in the 2022 IPL final—setting a Guinness World Record for a T20 cricket match?
 
 Answer:
+101,566 spectators.
 
-Winner: Kolkata Knight Riders
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+The 2022 IPL final attendance surpassed the 93,013 crowd at the Melbourne Cricket Ground for the 2015 ODI World Cup final to earn Guinness World Record recognition.
 
 Additional fact check:
-Verified against the IPL season table.
+In 2025, the stadium also drew 91,419 spectators for RCB's maiden IPL title triumph on 3 June.
 
-Q605. Level 4 — Final: IPL 2012 Winner + Winning margin
+Q606. Level 3 — Rajiv Gandhi International Stadium, Uppal: Twin One-Run Final Thrillers
+Located in the Uppal suburb of Hyderabad, the Rajiv Gandhi International Cricket Stadium has hosted two IPL finals in league history—2017 and 2019. What remarkable statistical coincidence connects both finals staged at this venue?
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, margin.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Winning margin: 5 wickets
+Both finals were won by Mumbai Indians by the exact same margin of 1 run (beating Rising Pune Supergiant in 2017 and Chennai Super Kings in 2019).
 
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Uppal remains the only IPL final venue where every championship decider played at the ground has been decided by a single run.
 
 Additional fact check:
-Verified against the IPL season table.
+In March 2024, this venue also witnessed Sunrisers Hyderabad post 277/3 against Mumbai Indians in a 523-run aggregate thriller.
 
-Q606. Level 4 — Final: IPL 2012 Runner-up + Venue
+Q607. Level 3 — Sawai Mansingh Stadium, Jaipur: Fortress of the Inaugural Champions
+Named after Maharaja Sawai Man Singh II of Jaipur, this venue witnessed Rajasthan Royals win all seven of their home league matches in the inaugural 2008 season—a feat matched by RR again in 2013 when they went unbeaten at home across the entire campaign. Who took the tournament's first-ever five-wicket haul (6/14) at this stadium in May 2008?
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: losing franchise, ground.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
+Sohail Tanvir (for Rajasthan Royals against Chennai Super Kings).
 
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Jaipur also hosted 14-year-old Vaibhav Sooryavanshi's historic 35-ball century (101 off 38 balls) against Gujarat Titans in April 2025.
 
 Additional fact check:
-Verified against the IPL season table.
+Sawai Mansingh Stadium hosted the IPL's first-ever Women's T20 Challenge exhibition fixtures in 2019.
 
-Q607. Level 4 — Final: IPL 2012 Runner-up + Winning margin
+Q608. Level 3 — Arun Jaitley Stadium (Feroz Shah Kotla), Delhi: From Sluggishness to 250+ Totals
+Renamed in 2019 in honor of former DDCA President and Union Finance Minister Arun Jaitley, New Delhi's historic ground underwent pitch relaying ahead of the 2024–2026 cycle, transforming into a high-scoring venue that won the ₹50 lakh Best Pitch award in 2025. Which match at this venue produced KL Rahul's 152\* and Punjab Kings' record 265-run chase in April 2026?
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: losing franchise, margin.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Winning margin: 5 wickets
+Delhi Capitals vs Punjab Kings on 25 April 2026.
 
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Arun Jaitley Stadium also hosted Sunrisers Hyderabad's world-record 125/0 powerplay blitz against Delhi Capitals in April 2024.
 
 Additional fact check:
-Verified against the IPL season table.
+The stadium originally opened in 1883 as Feroz Shah Kotla Ground, making it the second-oldest active international cricket venue in India after Eden Gardens.
 
-Q608. Level 4 — Final: IPL 2012 Venue + Winning margin
+Q609. Level 3 — Ekana Cricket Stadium, Lucknow: Home of the Super Giants
+Inaugurated in 2017 and officially named Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, this 50,000-capacity venue became Lucknow Super Giants' home ground in 2023 (after LSG played their inaugural 2022 season in Mumbai/Pune due to COVID-19 restrictions). Which Australian fast bowler claimed 5/14 on LSG's home debut at Ekana in April 2023?
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: ground, margin.
-
 Answer:
-
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 5 wickets
+Mark Wood (against Delhi Capitals).
 
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Wood's express pace (clocking over 150 km/h) dismantled Delhi Capitals in LSG's first-ever home fixture in Lucknow.
 
 Additional fact check:
-Verified against the IPL season table.
+Ekana Stadium hosted five matches of the 2023 ICC Men's Cricket World Cup before hosting the rescheduled May 2025 IPL restart matches.
 
-Q609. Level 4 — Final: IPL 2012 Winner + Runner-up + Venue
+Q610. Level 4 — The Neutral Secondary Venues of the Early IPL: Cuttack and Nagpur
+Between 2008 and 2014, before every franchise established fixed secondary bases, the IPL frequently scheduled neutral-site or secondary home games at venues without permanent franchises. Which three franchises used Cuttack's Barabati Stadium as an adopted home ground during the 2010–2014 era?
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Runner-up: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
+Deccan Chargers (2010, 2012), Kings XI Punjab (2014), and Kolkata Knight Riders (2014).
 
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Barabati Stadium hosted seven IPL matches across those editions, including Amit Mishra's third IPL hat-trick in April 2013 (for SRH against Pune Warriors India).
 
 Additional fact check:
-Verified against the IPL season table.
+Nagpur's VCA Stadium (Jamtha) also hosted three adopted home matches for Deccan Chargers in 2010.
 
-Q610. Level 4 — Final: IPL 2012 Winner + Runner-up + Winning margin
+Q611. Level 3 — Brabourne Stadium, Mumbai: The Overlooked Fourth Mumbai Venue
+While Wankhede Stadium and DY Patil Stadium hosted the bulk of Mumbai's IPL matches, the Cricket Club of India's historic Brabourne Stadium in Churchgate hosted Mumbai Indians' home fixtures in 2010 and staged 15 league matches during the 2022 Maharashtra bio-bubble. Which historic 37-ball century was struck at Brabourne Stadium in March 2010?
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Runner-up: Chennai Super Kings
-Winning margin: 5 wickets
+Yusuf Pathan's 100 off 37 balls for Rajasthan Royals against Mumbai Indians.
 
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Brabourne Stadium also hosted Yuzvendra Chahal's hat-trick and 5/40 for Rajasthan Royals against KKR in April 2022.
 
 Additional fact check:
-Verified against the IPL season table.
+Including Wankhede, DY Patil, Brabourne, and Pune's MCA Stadium, Maharashtra staged all 70 league matches of the 2022 IPL season due to COVID-19 travel restrictions.
 
-Q611. Level 4 — Final: IPL 2012 Winner + Venue + Winning margin
+Q612. Level 3 — Sharjah Cricket Stadium: The Six-Hitting Cauldron of 2020
+Holding the Guinness World Record for hosting the most One-Day Internationals in cricket history, Sharjah Cricket Stadium transformed into a boundary factory during the 2020 IPL in the UAE, producing three consecutive 200-plus matches—including Rajasthan Royals chasing down 224 against Kings XI Punjab. How many sixes were struck in that RR–KXIP match in September 2020?
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 5 wickets
+29 sixes (15 by KXIP, 14 by RR—including Rahul Tewatia's five sixes in one over off Sheldon Cottrell).
 
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Sharjah's short square boundaries (under 60 metres) saw Mayank Agarwal hit 106 and Sanju Samson hit 85 before Tewatia's 18th-over eruption sealed the chase.
 
 Additional fact check:
-Verified against the IPL season table.
+Sharjah also hosted the 2014 UAE leg and the second phase of the 2021 season.
 
-Q612. Level 4 — Final: IPL 2012 Runner-up + Venue + Winning margin
+Q613. Level 4 — Sheikh Zayed Cricket Stadium, Abu Dhabi: Host of the 2025 Mini-Auction and Double Super Over Day
+Located in the capital of the United Arab Emirates, Abu Dhabi's Sheikh Zayed Cricket Stadium hosted the opening match of the 2014 IPL, the opener of the 2020 season (where CSK defeated MI behind Ambati Rayudu's 71), and the December 2025 IPL mini-auction in Abu Dhabi. Which bowler took 3/15 and 2/2 in a three-ball Super Over at this stadium in October 2020?
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 5 wickets
+Lockie Ferguson (for Kolkata Knight Riders against Sunrisers Hyderabad).
 
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Abu Dhabi also witnessed Mohammed Siraj's historic back-to-back wicket-maiden overs (4-2-8-3) for RCB against KKR in October 2020.
 
 Additional fact check:
-Verified against the IPL season table.
+The 2026 mini-auction on 16 December 2025 marked the third consecutive IPL player auction staged in the Middle East (following Dubai in 2023 and Jeddah in 2024).
 
-Q613. Level 4 — Final: IPL 2012 Winner + Runner-up + Venue + Winning margin
+Q614. Level 3 — JSCA International Stadium Complex, Ranchi: MS Dhoni's Home Turf
+Inaugurated in 2013 in MS Dhoni's hometown of Ranchi, the JSCA International Stadium Complex served as a secondary home venue for Chennai Super Kings in 2013, 2014, and 2015—and hosted the 2015 Qualifier 2 in which CSK defeated Royal Challengers Bangalore by three wickets. Which CSK veteran opened the batting and scored 56 off 46 balls in that 2015 Qualifier 2 in Ranchi?
 
-For the IPL 2012 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
-
 Answer:
+Michael Hussey.
 
-Winner: Kolkata Knight Riders
-Runner-up: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 5 wickets
-
 Why:
-IPL 2012: Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Chasing RCB's 139/8 (Chris Gayle 41, Ashish Nehra 3/28), Hussey anchored CSK's chase before MS Dhoni (26) and Ravichandran Ashwin guided CSK into the 2015 final.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q614. Level 4 — Final: IPL 2013 Complete Result
+Kolkata Knight Riders also played two adopted home fixtures in Ranchi during the 2013 season.
 
-Give the complete IPL 2013 championship result: winner, runner-up, venue, and winning margin.
+Q615. Level 3 — Holkar Cricket Stadium, Indore: Adopted Home of Kochi and Punjab
+Indore's Holkar Cricket Stadium hosted two adopted home fixtures for Kochi Tuskers Kerala in 2011 and later served as a secondary home base for Kings XI Punjab in 2017 and 2018. Which Kings XI Punjab batter smashed 104\* off 63 balls against Sunrisers Hyderabad at Indore in April 2018?
 
 Answer:
+Chris Gayle (his sixth and final IPL century, and his only century in KXIP colours).
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-Winning margin: 23 runs
-
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Gayle hit 11 sixes—including four consecutive sixes off Rashid Khan—to power KXIP to 193/3 and a 15-run victory.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q615. Level 4 — Final: IPL 2013 Winner + Runner-up
+Indore also witnessed Mumbai Indians chase down 199 against Kings XI Punjab in just 15.3 overs in April 2017 behind Jos Buttler's 77 off 37 balls and Nitish Rana's 62\* off 34.
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q616. Level 4 — Buffalo Park, East London and Diamond Oval, Kimberley (2009)
+During the 2009 IPL relocation to South Africa, matches were played across eight cities—including smaller provincial grounds in East London and Kimberley. Which Mumbai Indians legendary Sri Lankan opener scored 84\* off 54 balls at Buffalo Park in East London against Royal Challengers Bangalore in May 2009?
 
 Answer:
+Sanath Jayasuriya (leading Mumbai Indians to a 16-run victory).
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+East London hosted four matches and Kimberley hosted three matches during the 2009 South African odyssey, giving regional South African crowds their first taste of franchise T20 cricket.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q616. Level 4 — Final: IPL 2013 Winner + Venue
+St George's Park in Port Elizabeth, Mangaung Oval in Bloemfontein, and Kingsmead in Durban completed the eight-venue roster alongside Johannesburg, Centurion, and Cape Town.
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q617. Level 3 — Subrata Roy Sahara Stadium / MCA Stadium, Pune: Two Franchises and Two Adopted Homes
+Located in Gahunje on the outskirts of Pune, the Maharashtra Cricket Association Stadium has served as the home ground for Pune Warriors India (2012–2013) and Rising Pune Supergiant (2016–2017), as well as the adopted home ground for Kings XI Punjab (2015) and Chennai Super Kings (2018). Which Indian batter scored an unbeaten 100 for CSK at this venue in May 2018?
 
 Answer:
+Ambati Rayudu (100\* off 62 balls against Sunrisers Hyderabad).
 
-Winner: Mumbai Indians
-Venue: Eden Gardens, Kolkata
-
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Shane Watson also scored 106 off 57 balls for CSK against Rajasthan Royals at this exact ground in April 2018 during CSK's Pune exile.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q617. Level 4 — Final: IPL 2013 Winner + Winning margin
+In 2022, the MCA Stadium also hosted 15 league matches during the Maharashtra bio-bubble season.
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+Q618. Level 3 — Green Park Stadium, Kanpur: Secondary Base of the Gujarat Lions
+During the two-year existence of Gujarat Lions (2016–2017), the franchise played its primary home matches in Rajkot while adopting Green Park Stadium in Kanpur as its secondary home ground for four fixtures. Which Gujarat Lions captain scored 58 and 53\* in Kanpur in May 2016 to seal consecutive wins over KKR and Mumbai Indians?
 
 Answer:
+Suresh Raina.
 
-Winner: Mumbai Indians
-Winning margin: 23 runs
-
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+A native of Uttar Pradesh, Raina drew capacity crowds in Kanpur as Gujarat Lions topped the 2016 regular-season points table.
 
 Additional fact check:
-Verified against the IPL season table.
+In May 2017 at Kanpur, Shreyas Iyer smashed 96 off 57 balls to guide Delhi Daredevils to a two-wicket chase of 196 against Gujarat Lions.
 
-Q618. Level 4 — Final: IPL 2013 Runner-up + Venue
+Q619. Level 4 — DY Patil Stadium, Navi Mumbai: Host of Two Finals and the 2022 Bubble
+Inaugurated in March 2008 just weeks before the inaugural IPL season, Navi Mumbai's DY Patil Stadium hosted the 2008 final (won by Rajasthan Royals), the 2010 final (won by Chennai Super Kings), and 20 league matches during the 2022 Maharashtra bio-bubble. Which franchise defeated Mumbai Indians at DY Patil Stadium in the 2010 final?
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: losing franchise, ground.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
+Chennai Super Kings (winning by 22 runs).
 
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+DY Patil Stadium was the only venue to host two of the first three IPL championship deciders.
 
 Additional fact check:
-Verified against the IPL season table.
+In 2023, DY Patil Stadium also hosted the opening match of the inaugural Women's Premier League (WPL).
 
-Q619. Level 4 — Final: IPL 2013 Runner-up + Winning margin
+Q620. Level 3 — Maharaja Yadavindra Singh Stadium, Mullanpur: From 2024 Debut to 2025–2026 Playoff Hub
+Opened in March 2024 in New Chandigarh to succeed Mohali's I.S. Bindra PCA Stadium as Punjab Kings' primary home venue, Mullanpur hosted Qualifier 1 and the Eliminator in 2025, followed by the Eliminator and Qualifier 2 in 2026. Which founding franchise won the very first IPL match played at Mullanpur on 23 March 2024?
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: losing franchise, margin.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Winning margin: 23 runs
+Punjab Kings (defeating Delhi Capitals by 4 wickets behind Sam Curran's 63 and Liam Livingstone's 38\*).
 
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+That fixture also marked Rishabh Pant's competitive return to cricket 14 months after his near-fatal December 2022 car accident.
 
 Additional fact check:
-Verified against the IPL season table.
+In April 2025, Mullanpur also witnessed Punjab Kings defend the lowest total in IPL history—111 all out against Kolkata Knight Riders, bowling KKR out for 95!
 
-Q620. Level 4 — Final: IPL 2013 Venue + Winning margin
+PART 18: RECORD DEFENSES, LOW-SCORING THRILLERS, AND LAST-BALL FINISHES (Q621–Q670)
+Q621. Level 4 — Defending 111 in Mullanpur: The Lowest Total Defended in IPL History (2025)
+In April 2025 at the Maharaja Yadavindra Singh Stadium in Mullanpur, Punjab Kings were bowled out for just 111 in 15.3 overs against defending champions Kolkata Knight Riders—yet pulled off an astonishing 16-run victory by bowling KKR out for 95 in 15.1 overs! Which Haryana leg-spinner took 4/28 to shatter Chennai Super Kings' 16-year-old record (116/9 in 2009) for the lowest total defended in IPL history?
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: ground, margin.
-
 Answer:
-
-Venue: Eden Gardens, Kolkata
-Winning margin: 23 runs
+Yuzvendra Chahal.
 
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+With KKR cruising at 62/2 in the eighth over, Chahal dismissed Ajinkya Rahane, Angkrish Raghuvanshi, Rinku Singh, and Ramandeep Singh to spark an eight-wicket collapse for 33 runs.
 
 Additional fact check:
-Verified against the IPL season table.
+Prior to April 2025, CSK's 116/9 against KXIP in Durban in 2009 had stood as the lowest total ever defended in an IPL match.
 
-Q621. Level 4 — Final: IPL 2013 Winner + Runner-up + Venue
+Q622. Level 3 — MS Dhoni's 23-Run Final Over Off Axar Patel in Visakhapatnam (2016)
+In May 2016 at Visakhapatnam, Rising Pune Supergiants needed 23 runs off the final over bowled by left-arm spinner Axar Patel to chase Kings XI Punjab's 172/7. Finishing unbeaten on 64 off 32 balls, how did MS Dhoni score the required runs off Axar's six legal deliveries (plus a wide)?
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
+0, Wide, 6, 0, 4, 6, 6 (scoring 12 runs off the final two deliveries to seal a four-wicket win).
 
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+With 12 needed off two balls, Dhoni launched Axar over midwicket for six and flat-batted the final ball straight down the ground for another six.
 
 Additional fact check:
-Verified against the IPL season table.
+This remained the highest successful 20th-over chase in IPL history until Rinku Singh chased 29 off Yash Dayal in April 2023.
 
-Q622. Level 4 — Final: IPL 2013 Winner + Runner-up + Winning margin
+Q623. Level 3 — Dwayne Bravo's Final-Ball Six Off Rajat Bhatia in Kolkata (2012)
+In May 2012 at Eden Gardens, Chennai Super Kings needed 15 runs off the final over bowled by Kolkata Knight Riders medium-pacer Rajat Bhatia—and 5 runs off the final ball—to chase 159. Which West Indian all-rounder struck Bhatia's final delivery over long-on for six to snatch a five-wicket victory?
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
-
 Answer:
+Dwayne Bravo (35\* off 16 balls).
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Winning margin: 23 runs
-
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Bravo's last-ball six kept CSK's playoff hopes alive in 2012, setting up their charge to the final.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q623. Level 4 — Final: IPL 2013 Winner + Venue + Winning margin
+Eleven days later in the 2012 final at Chepauk, KKR avenged that defeat by chasing 191 against CSK in the final over.
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q624. Level 3 — Rohit Sharma's Last-Ball Six Off Mashrafe Mortaza at Eden Gardens (2009)
+In May 2009 at Eden Gardens, Deccan Chargers needed 21 runs off the final over bowled by Kolkata Knight Riders fast bowler Mashrafe Mortaza (on his IPL debut) to chase 161. Which 22-year-old Mumbai batter—who finished on 32\* off 13 balls—smashed two sixes and two fours in that over, including a final-ball six over midwicket to seal a six-wicket win?
 
 Answer:
+Rohit Sharma.
 
-Winner: Mumbai Indians
-Venue: Eden Gardens, Kolkata
-Winning margin: 23 runs
-
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Mortaza bowled a no-ball and conceded 26 runs in the 20th over, propelling Deccan Chargers toward the 2009 semi-finals.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q624. Level 4 — Final: IPL 2013 Runner-up + Venue + Winning margin
+This match remained Mashrafe Mortaza's sole career appearance in the Indian Premier League.
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+Q625. Level 3 — R. Vinay Kumar's Super Over Defense at Chinnaswamy (2013)
+In April 2013 at Bengaluru, Royal Challengers Bangalore and Delhi Daredevils tied on 152 in regulation time. After AB de Villiers and Chris Gayle hammered Umesh Yadav for 15 runs in the Super Over, which Karnataka medium-pacer defended 16 for RCB—clean bowling David Warner on the first ball and dismissing Ben Rohrer on the final delivery to win by four runs?
 
 Answer:
+R. Vinay Kumar.
 
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-Winning margin: 23 runs
-
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Vinay Kumar finished the 2013 season with 23 wickets for RCB, ranking among the top Indian fast bowlers of the edition.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q625. Level 4 — Final: IPL 2013 Winner + Runner-up + Venue + Winning margin
+Earlier in that same week (April 7, 2013), Sunrisers Hyderabad had also defeated RCB in a Super Over in Hyderabad via Dale Steyn and Cameron White.
 
-For the IPL 2013 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+Q626. Level 4 — The 2014 Abu Dhabi Boundary-Count Super Over: Rajasthan Royals vs KKR
+In April 2014 at Abu Dhabi's Sheikh Zayed Stadium, Rajasthan Royals and Kolkata Knight Riders tied on 152 in regulation—and then tied the Super Over on 11 runs apiece! Under the 2014 tournament playing conditions (before the ICC abolished boundary-count tiebreakers in 2019), how was Rajasthan Royals declared the winner?
 
 Answer:
+By boundary count in the match (Rajasthan Royals hit 18 boundaries—12 fours and 6 sixes—compared to KKR's 13 boundaries).
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-Winning margin: 23 runs
-
 Why:
-IPL 2013: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+James Faulkner defended 11 in the Super Over (despite Manish Pandey hitting a six), and Steve Smith and Shane Watson matched KKR's 11 runs before boundary count decided the result.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q626. Level 4 — Final: IPL 2014 Complete Result
+Coincidentally, the IPL's very first Super Over in Cape Town in 2009 had also been contested between Rajasthan Royals and Kolkata Knight Riders.
 
-Give the complete IPL 2014 championship result: winner, runner-up, venue, and winning margin.
+Q627. Level 3 — Jasprit Bumrah's 6-Run Super Over Defense Against Gujarat Lions (2017)
+In April 2017 at Rajkot, Mumbai Indians and Gujarat Lions tied on 153 in regulation before Kieron Pollard and Jos Buttler scored 11 runs off James Faulkner in the Super Over. Tasked with defending 12 against Brendon McCullum and Aaron Finch, which 23-year-old Mumbai fast bowler conceded just 6 runs (including a wide and a no-ball) without conceding a single boundary?
 
 Answer:
+Jasprit Bumrah.
 
-Winner: Kolkata Knight Riders
-Runner-up: Kings XI Punjab
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 3 wickets
-
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Bumrah nailed six pinpoint yorkers at the blockhole to neutralize two of T20 cricket's most destructive openers, sealing a 5-run Super Over win.
 
 Additional fact check:
-Verified against the IPL season table.
+This performance cemented Bumrah's reputation as the premier death bowler in world T20 cricket.
 
-Q627. Level 4 — Final: IPL 2014 Winner + Runner-up
+Q628. Level 3 — Kagiso Rabada's Toe-Crushing Yorker to Andre Russell in the 2019 Super Over
+In March 2019 at New Delhi's Feroz Shah Kotla, Delhi Capitals and Kolkata Knight Riders tied on 185 (Prithvi Shaw 99) before Delhi scored 10 runs off Prasidh Krishna in the Super Over. Defending 11 against Andre Russell—who had smashed 62 off 28 balls in regulation—which South African quick clean bowled Russell on the third ball with a 148 km/h yorker to win by 3 runs?
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Runner-up: Kings XI Punjab
+Kagiso Rabada.
 
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+After Russell hit Rabada's first ball for four, Rabada slipped a full yorker beneath Russell's bat on ball three and conceded just two singles off the remaining deliveries.
 
 Additional fact check:
-Verified against the IPL season table.
+Prithvi Shaw's 99 off 55 balls earlier in the match made him the youngest batter in IPL history to be dismissed on 99 (aged 19 years and 141 days).
 
-Q628. Level 4 — Final: IPL 2014 Winner + Venue
+Q629. Level 3 — Jasprit Bumrah's 8-Run Super Over Defense Against SRH at Wankhede (2019)
+In May 2019 at the Wankhede Stadium, Mumbai Indians and Sunrisers Hyderabad tied on 162 after Manish Pandey (71\*) hit a final-ball six off Hardik Pandya. In the Super Over, which Mumbai fast bowler dismissed Manish Pandey (run out) and Mohammad Nabi (bowled) inside four deliveries to restrict SRH to just 8 runs—allowing Hardik Pandya to hit Rashid Khan for six on the first ball of the chase?
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, ground.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Venue: M. Chinnaswamy Stadium, Bangalore
+Jasprit Bumrah.
 
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Bumrah's mastery in Super Overs saw him restrict opponents to 6 runs (2017 vs GL), 8 runs (2019 vs SRH), and 5 runs (2020 vs KXIP).
 
 Additional fact check:
-Verified against the IPL season table.
+Quinton de Kock had top-scored for Mumbai Indians in regulation with 69\* off 58 balls.
 
-Q629. Level 4 — Final: IPL 2014 Winner + Winning margin
+Q630. Level 4 — The Triple-Super-Over Sunday of October 18, 2020
+On Sunday, October 18, 2020, during the UAE edition, fans witnessed an unprecedented three Super Overs in a single day: first, Lockie Ferguson bowled KKR to a Super Over win over SRH in Abu Dhabi; hours later in Dubai, Mumbai Indians and Kings XI Punjab played the first Double Super Over in IPL history. Which franchise won the afternoon match and which franchise won the evening Double Super Over?
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, margin.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Winning margin: 3 wickets
+Kolkata Knight Riders won the afternoon match (vs SRH), and Kings XI Punjab won the evening Double Super Over (vs MI).
 
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Between Lockie Ferguson's 2/2 Super Over in Abu Dhabi and Chris Gayle/Mayank Agarwal's second Super Over chase against Trent Boult in Dubai, October 18, 2020 remains the most dramatic single day in IPL regular-season history.
 
 Additional fact check:
-Verified against the IPL season table.
+Only four Super Overs were played across the entire 2020 season, with three occurring on that single Sunday.
 
-Q630. Level 4 — Final: IPL 2014 Runner-up + Venue
+Q631. Level 3 — Axar Patel's 7-Run Super Over Defense Against SRH in Chennai (2021)
+In April 2021 at Chepauk, Delhi Capitals and Sunrisers Hyderabad tied on 159 after Kane Williamson's 66\* dragged SRH level. Bowling the Super Over for Delhi against David Warner and Kane Williamson, which left-arm spinner conceded just 7 runs—allowing Rishabh Pant and Shikhar Dhawan to chase 8 off Rashid Khan on the final ball?
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: losing franchise, ground.
-
 Answer:
-
-Runner-up: Kings XI Punjab
-Venue: M. Chinnaswamy Stadium, Bangalore
+Axar Patel.
 
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Axar's accuracy on a gripping Chennai pitch neutralized two of SRH's greatest overseas batters, securing Delhi's lone Super Over appearance of 2021.
 
 Additional fact check:
-Verified against the IPL season table.
+Prithvi Shaw had earlier set up Delhi's 159/4 with 53 off 39 balls.
 
-Q631. Level 4 — Final: IPL 2014 Runner-up + Winning margin
+Q632. Level 3 — Tim David's Three Consecutive Full-Toss Sixes at Wankhede (2023)
+In April 2023 at the Wankhede Stadium, celebrating Sachin Tendulkar's 50th birthday week, Rajasthan Royals posted 212/7 behind Yashasvi Jaiswal's maiden IPL century (124 off 62 balls). Needing 17 runs off the final over bowled by Jason Holder, which Singapore-born Australian power-hitter smashed three consecutive sixes (balls 19.1, 19.2, and 19.3) off full tosses to seal a six-wicket win for Mumbai Indians?
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: losing franchise, margin.
-
 Answer:
+Tim David (45\* off 14 balls).
 
-Runner-up: Kings XI Punjab
-Winning margin: 3 wickets
-
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+David's 14-ball cameo eclipsed Yashasvi Jaiswal's 124—the highest score by an uncapped player in IPL history at the time.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q632. Level 4 — Final: IPL 2014 Venue + Winning margin
+Jaiswal's 124 off 62 balls broke Paul Valthaty's 12-year-old record (120\* in 2011) for the highest IPL innings by an uncapped Indian batter.
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: ground, margin.
+Q633. Level 4 — Romario Shepherd's 32-Run Final Over Off Anrich Nortje (2024)
+In April 2024 at the Wankhede Stadium, Mumbai Indians stood at 202/5 after 19 overs against Delhi Capitals before a Guyanese all-rounder unleashed an extraordinary final-over assault against South African express pacer Anrich Nortje—scoring 32 runs off his own bat (4, 6, 6, 6, 4, 6) to finish on 39\* off 10 deliveries and lift MI to 234/5 in a 29-run victory. Identify him.
 
 Answer:
+Romario Shepherd.
 
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 3 wickets
-
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Shepherd's strike rate of 390.00 (39 off 10 balls) is the highest for any 35-plus innings in IPL history.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q633. Level 4 — Final: IPL 2014 Winner + Runner-up + Venue
+Shepherd later joined Royal Challengers Bengaluru for the 2025–2026 championship cycle, contributing to RCB's maiden title run.
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q634. Level 3 — Nicholas Pooran and Ravi Bishnoi's Final-Ball Chase in Bengaluru (2023)
+In April 2023 at the M. Chinnaswamy Stadium, Royal Challengers Bangalore posted 212/2 behind Virat Kohli (61), Faf du Plessis (79\*), and Glenn Maxwell (59). Chasing 213 after collapsing to 23/3, Lucknow Super Giants rode Marcus Stoinis (65) and Nicholas Pooran (62 off 19 balls, including a 15-ball fifty) before sealing a one-wicket victory off the final delivery via a bye run by Ravi Bishnoi and Avesh Khan. Who bowled that final over for RCB?
 
 Answer:
+Harshal Patel.
 
-Winner: Kolkata Knight Riders
-Runner-up: Kings XI Punjab
-Venue: M. Chinnaswamy Stadium, Bangalore
-
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Harshal dismissed Mark Wood and Jaydev Unadkat in the final over and attempted a non-striker run-out on Ravi Bishnoi before Dinesh Karthik fumbled the final ball, allowing Bishnoi to scramble the winning bye.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q634. Level 4 — Final: IPL 2014 Winner + Runner-up + Winning margin
+Nicholas Pooran's 15-ball fifty was the fastest half-century of the 2023 IPL at the time until Yashasvi Jaiswal hit a 13-ball fifty a month later.
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q635. Level 3 — Rinku Singh's Final-Ball Four at Eden Gardens Against LSG (2023)
+In May 2023 at Eden Gardens, Kolkata Knight Riders fell 1 run short chasing Lucknow Super Giants' 176/8 despite Rinku Singh blasting 67\* off 33 balls—including hitting 4, 6, 6 off the final three deliveries from Yash Thakur after needing 21 off the last over. Which LSG wicketkeeper-batter had top-scored with 58 off 30 balls in the first innings?
 
 Answer:
+Nicholas Pooran.
 
-Winner: Kolkata Knight Riders
-Runner-up: Kings XI Punjab
-Winning margin: 3 wickets
-
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Rinku Singh's near-miracle repeat left KKR just one run shy on 175/7, securing LSG's playoff berth.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q635. Level 4 — Final: IPL 2014 Winner + Venue + Winning margin
+Across the 2023 season, Rinku Singh scored 474 runs at an average of 59.25 and a strike rate of 149.52, finishing every KKR chase with remarkable consistency.
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q636. Level 4 — Abdul Samad's No-Ball Six Reprieve in Jaipur (2023)
+In May 2023 at Jaipur, Sunrisers Hyderabad needed 17 runs off the final over bowled by Rajasthan Royals pacer Sandeep Sharma to chase 215—and 5 runs off the final delivery. When Abdul Samad holed out to long-off on ball 19.6, Rajasthan began celebrating before the third umpire intervened to call a front-foot no-ball! What did Samad do on the resulting free-hit delivery?
 
 Answer:
+He launched Sandeep Sharma straight down the ground over long-off for six to seal a four-wicket victory.
 
-Winner: Kolkata Knight Riders
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 3 wickets
-
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+With 4 runs needed off the free-hit ball, Samad's clean strike overturned a certain defeat into one of the most dramatic finishes of the 2023 season.
 
 Additional fact check:
-Verified against the IPL season table.
+Glenn Phillips had set up the chase in the 19th over by hitting Kuldip Yadav for three consecutive sixes (25 off 7 balls).
 
-Q636. Level 4 — Final: IPL 2014 Runner-up + Venue + Winning margin
+Q637. Level 3 — MS Dhoni's Last-Ball Four Off Jaydev Unadkat in Navi Mumbai (2022)
+In April 2022 at DY Patil Stadium, Chennai Super Kings needed 17 runs off the final over bowled by Mumbai Indians left-arm seamer Jaydev Unadkat—and 16 runs off the last four balls after Dwaine Pretorius fell LBW. Which 40-year-old CSK finisher smashed 6, 4, 2, 4 off the final four deliveries (finishing on 28\* off 13 balls) to seal a three-wicket victory?
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
-
 Answer:
-
-Runner-up: Kings XI Punjab
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 3 wickets
+MS Dhoni.
 
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Dhoni launched a six over deep square leg, carved a four through short fine leg, ran two, and whipped a full toss past short fine leg for four off the final delivery.
 
 Additional fact check:
-Verified against the IPL season table.
+This match marked the first time in IPL history that both CSK and MI entered a clash having lost each of their opening six matches.
 
-Q637. Level 4 — Final: IPL 2014 Winner + Runner-up + Venue + Winning margin
+Q638. Level 3 — Ravindra Jadeja's Final-Ball No-Ball Escape Off RP Singh at Chepauk (2013)
+In April 2013 at Chepauk, Chennai Super Kings needed 16 runs off the final over bowled by Royal Challengers Bangalore left-arm pacer RP Singh—and 2 runs off the final delivery. When Ravindra Jadeja top-edged the final ball straight to third man, Ravi Rampaul held the catch, only for umpire Anil Chaudhary to signal a front-foot no-ball! How many runs did CSK score off that delivery?
 
-For the IPL 2014 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Runner-up: Kings XI Punjab
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 3 wickets
+One run (the no-ball penalty run itself immediately won the match for CSK by four wickets).
 
 Why:
-IPL 2014: Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Jadeja finished unbeaten on 38 off 20 balls, while Virat Kohli's 58 and AB de Villiers's 64 (off 32 balls) went in vain for RCB.
 
 Additional fact check:
-Verified against the IPL season table.
+Earlier in that final over, Jadeja had struck RP Singh for 6, 4, 4 to bring the equation down.
 
-Q638. Level 4 — Final: IPL 2015 Complete Result
+Q639. Level 4 — Dwayne Bravo's 19th-Over Rampage at Wankhede: 68 off 30 Balls (2018)
+During Chennai Super Kings' miraculous one-wicket chase of 166 against Mumbai Indians in the 2018 season opener at Wankhede Stadium—before injured No. 11 Kedar Jadhav hit the winning scoop and four—which West Indian all-rounder blasted 68 off 30 balls (3 fours, 7 sixes), taking 20 runs off Mitchell McClenaghan's 18th over and 20 runs off Jasprit Bumrah's 19th over?
 
-Give the complete IPL 2015 championship result: winner, runner-up, venue, and winning margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-Winning margin: 41 runs
+Dwayne Bravo.
 
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Bravo single-handedly dragged CSK from 118/8 to 159/9 before falling on the final ball of the 19th over, setting the stage for Jadhav's one-legged heroics.
 
 Additional fact check:
-Verified against the IPL season table.
+Bravo's 68 off 30 balls remains his highest individual score in IPL cricket.
 
-Q639. Level 4 — Final: IPL 2015 Winner + Runner-up
+Q640. Level 3 — Ben Stokes's Unbeaten 103 From 10/3 in Pune (2017)
+In May 2017 at Pune, Rising Pune Supergiant collapsed to 10/3 in the second over chasing Gujarat Lions' 161. Which English all-rounder—the ₹14.5 crore top buy of the 2017 auction—rescued the innings with an unbeaten 103 off 63 balls (7 fours, 6 sixes), partnering MS Dhoni (26) and Dan Christian (17\*) to seal a five-wicket chase with a ball to spare?
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
+Ben Stokes.
 
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Stokes's maiden T20 century propelled RPSG into the playoffs and anchored his 2017 Most Valuable Player campaign.
 
 Additional fact check:
-Verified against the IPL season table.
+Stokes also bowled four disciplined overs earlier in the match, taking 1/31.
 
-Q640. Level 4 — Final: IPL 2015 Winner + Venue
+Q641. Level 3 — Chris Morris's 36\* off 18 Balls: Redeeming His ₹16.25 Crore Price Tag (2021)
+Four days after Sanju Samson famously turned down a single off the final delivery against Punjab Kings in April 2021 (scoring 119 in a 4-run loss), which South African all-rounder—signed by Rajasthan Royals for ₹16.25 crore—smashed 36\* off 18 balls (four sixes off Kagiso Rabada and Tom Curran) to chase down Delhi Capitals' 147/8 with two balls to spare?
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, ground.
-
 Answer:
+Chris Morris.
 
-Winner: Mumbai Indians
-Venue: Eden Gardens, Kolkata
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+With Rajasthan reeling at 42/5, David Miller (62) and Chris Morris engineered a three-wicket recovery at the Wankhede Stadium.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q641. Level 4 — Final: IPL 2015 Winner + Winning margin
+Jaydev Unadkat had earlier set up the win with 3/15 in four overs, dismissing Prithvi Shaw, Shikhar Dhawan, and Ajinkya Rahane inside the powerplay.
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+Q642. Level 3 — Shardul Thakur's 68 off 29 Balls at Eden Gardens: KKR's Crisis Anchor (2023)
+In April 2023 at Eden Gardens, Kolkata Knight Riders slumped to 89/5 in the 12th over against Royal Challengers Bangalore before a Palghar-born bowling all-rounder promoted ahead of Rinku Singh blasted 68 off 29 balls (9 fours, 3 sixes)—sharing a 103-run sixth-wicket stand with Rinku (46)—to lift KKR to 204/7 in an 81-run rout. Identify him.
 
 Answer:
+Shardul Thakur.
 
-Winner: Mumbai Indians
-Winning margin: 41 runs
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Thakur reached his half-century in 20 balls—equalling the fastest fifty of the 2023 season at the time—before Varun Chakaravarthy (4/15) and Suyash Sharma (3/30) bowled RCB out for 123.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q642. Level 4 — Final: IPL 2015 Runner-up + Venue
+This match marked mystery spinner Suyash Sharma's IPL debut as an Impact Player for KKR.
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q643. Level 4 — Rahul Tewatia and David Miller's Unbroken 79-Run Chase Stand in Pune (2022)
+During Gujarat Titans' debut championship campaign in April 2022, GT slumped to 87/5 chasing Royal Challengers Bangalore's 170/6 (Virat Kohli 58, Rajat Patidar 52) at Pune's MCA Stadium. Which two left-handed middle-order finishers added an unbroken 79 runs in 40 deliveries—with the Haryana all-rounder scoring 43\* off 25 balls and the South African scoring 39\* off 24—to seal a six-wicket win with three balls to spare?
 
 Answer:
+Rahul Tewatia and David Miller.
 
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Tewatia and Miller became the defining closing pair of Gujarat Titans' 2022 title run, rescuing multiple chases from seemingly impossible positions.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q643. Level 4 — Final: IPL 2015 Runner-up + Winning margin
+Earlier that same month at Brabourne Stadium, Tewatia had also hit Odean Smith for two sixes off the final two balls when GT needed 12 off 2 deliveries against Punjab Kings.
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q644. Level 3 — Sanju Samson's 119 on Captaincy Debut in Mumbai (2021)
+In April 2021 at the Wankhede Stadium, making his debut as full-time captain of Rajasthan Royals, which Kerala wicketkeeper-batter smashed 119 off 63 balls (12 fours, 7 sixes) chasing Punjab Kings' 221/6 (KL Rahul 91, Deepak Hooda 64)—becoming the first player in IPL history to score a century in his maiden match as captain, though RR fell four runs short after Samson declined a single off the penultimate ball?
 
 Answer:
+Sanju Samson.
 
-Runner-up: Chennai Super Kings
-Winning margin: 41 runs
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Needing 5 runs off 2 balls from Arshdeep Singh, Samson hit a firm drive to deep extra cover and sent non-striker Chris Morris back so he could retain strike for the final ball, only to hole out to Deepak Hooda at deep cover on 217/7.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q644. Level 4 — Final: IPL 2015 Venue + Winning margin
+Samson's 119 stood as his highest IPL score across his entire Rajasthan Royals career.
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: ground, margin.
+Q645. Level 3 — Jos Buttler's 107\* Off the Final Ball at Eden Gardens (2024)
+In April 2024 at Eden Gardens, chasing Kolkata Knight Riders' 223/6 (built on Sunil Narine's 109 off 56 balls), Rajasthan Royals collapsed to 121/6 in the 13th over before an English opener—battling illness and unable to field earlier in the evening—carried his bat for 107\* off 60 balls (9 fours, 6 sixes), taking 28 runs off the final two overs from Harshit Rana and Varun Chakaravarthy to seal a two-wicket win off the final ball. Name him.
 
 Answer:
+Jos Buttler.
 
-Venue: Eden Gardens, Kolkata
-Winning margin: 41 runs
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Buttler's seventh career IPL century equalled Rajasthan Royals' own 2020 record (224 vs KXIP) for the highest successful run chase in franchise history.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q645. Level 4 — Final: IPL 2015 Winner + Runner-up + Venue
+Rovman Powell also contributed a vital 26 off 13 balls before Buttler farmed the strike across the final three overs.
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q646. Level 3 — Ambati Rayudu's Last-Ball Six Off Lakshmipathy Balaji at Eden Gardens (2011)
+At Eden Gardens on May 22, 2011, Mumbai Indians needed 21 runs off the final over bowled by KKR's Lakshmipathy Balaji and 4 runs off the final ball to chase 176. Which MI batter launched Balaji's final ball over deep midwicket for six (finishing on 10\* off 3 balls) alongside James Franklin (45\* off 23) to seal a five-wicket victory?
 
 Answer:
+Ambati Rayudu.
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+After James Franklin struck four consecutive fours off Balaji's first four deliveries and took a single off the fifth, Rayudu hit the final ball for six to seal a five-wicket victory.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q646. Level 4 — Final: IPL 2015 Winner + Runner-up + Winning margin
+That win lifted Mumbai Indians into third place on the 2011 table ahead of KKR.
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q647. Level 4 — Defending 112 in Pune: Mumbai Indians' Lowest Successful Defense (2013)
+In May 2013 at Pune, Mumbai Indians defended 112/8 against Pune Warriors India—the lowest total MI ever defended in IPL history—restricting Yuvraj Singh and Angelo Mathews's side to 107/8 for a five-run victory. Which Australian left-arm fast bowler took 2/8 in four overs (including two maidens) to win Player of the Match?
 
 Answer:
+Mitchell Johnson.
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Winning margin: 41 runs
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Johnson, Lasith Malinga (2/19), and Abu Nechim (2/27) strangled Pune Warriors' chase on a sluggish Subrata Roy Sahara Stadium pitch.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q647. Level 4 — Final: IPL 2015 Winner + Venue + Winning margin
+This victory gave Mumbai Indians their first win under newly appointed mid-season captain Rohit Sharma after Ricky Ponting stepped down.
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q648. Level 3 — Dale Steyn's 3/8 in Four Overs Against RCB in Hyderabad (2012)
+In May 2012 at Hyderabad, Deccan Chargers defended 132/7 to defeat Royal Challengers Bangalore by 9 runs, eliminating RCB from the playoff race. Which South African fast-bowling icon delivered a spell of 4-1-8-3 (dismissing Tillakaratne Dilshan, Virat Kohli, and Asad Pathan, including 18 dot balls) to win Player of the Match?
 
 Answer:
+Dale Steyn.
 
-Winner: Mumbai Indians
-Venue: Eden Gardens, Kolkata
-Winning margin: 41 runs
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Despite Chris Gayle hitting three sixes in a single over off Veer Pratap Singh, Steyn's hostility at the other end restricted RCB to 123/9.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q648. Level 4 — Final: IPL 2015 Runner-up + Venue + Winning margin
+This match was Deccan Chargers' final home fixture in Hyderabad before the franchise was terminated later that year.
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+Q649. Level 3 — Kieron Pollard's 87\* off 34 Balls Against CSK in Delhi (2021)
+In May 2021 at New Delhi's Arun Jaitley Stadium, Chennai Super Kings piled up 218/4 behind Moeen Ali (58), Faf du Plessis (50), and Ambati Rayudu (72\* off 27 balls). In reply, Mumbai Indians chased down 219 off the final delivery—then the highest successful run chase in MI franchise history—courtesy of a Trinidadian all-rounder's 87\* off 34 balls (6 fours, 8 sixes). Name him.
 
 Answer:
+Kieron Pollard.
 
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-Winning margin: 41 runs
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Pollard also claimed 2/12 with the ball earlier in the match (dismissing du Plessis and Suresh Raina) before hitting a 17-ball fifty and scrambling two runs off Lungi Ngidi on the final delivery.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q649. Level 4 — Final: IPL 2015 Winner + Runner-up + Venue + Winning margin
+This remained Mumbai Indians' highest successful IPL run chase until they chased 221 against KKR at Wankhede Stadium on 29 March 2026.
 
-For the IPL 2015 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+Q650. Level 3 — Rashid Khan's Final-Ball Six Off Marco Jansen at Wankhede (2022)
+In April 2022 at the Wankhede Stadium, Gujarat Titans needed 22 runs off the final over bowled by Sunrisers Hyderabad left-arm quick Marco Jansen to chase 196—after Rahul Tewatia (40\* off 21) and an Afghan leg-spinner launched an astonishing assault. Who struck Jansen for three sixes in that final over, including a flat-batted six over extra cover off the final ball to finish on 31\* off 11 balls?
 
 Answer:
+Rashid Khan.
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-Winning margin: 41 runs
-
 Why:
-IPL 2015: Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Tewatia hit the first ball for six before Rashid Khan struck three sixes off the last four balls (6, 0, 6, 6) to seal a five-wicket win and spoil Umran Malik's career-best 5/25.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q650. Level 4 — Final: IPL 2016 Complete Result
+All five of Umran Malik's wickets in the first innings were bowled, yet Rashid Khan's last-over heroics still handed GT victory.
 
-Give the complete IPL 2016 championship result: winner, runner-up, venue, and winning margin.
+PART 19: CAPTAINCY CHRONICLES, DUGOUT ARCHITECTS, AND LEADERSHIP SHIFTS (Q651–Q700)
+Q651. Level 3 — Four Captains in One Season: The 2012 Pune Warriors India Carousel
+During the 2012 IPL season, Pune Warriors India finished dead last (9th) with just four wins and cycled through four different captains across their 16 league fixtures—including their primary Indian icon, an Australian former national captain, an Australian white-ball batter, and a Sri Lankan all-rounder. Identify all four captains who led Pune Warriors India in 2012.
 
 Answer:
+Sourav Ganguly, Michael Clarke, Steven Smith, and Angelo Mathews.
 
-Winner: Sunrisers Hyderabad
-Runner-up: Royal Challengers Bangalore
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 8 runs
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Sourav Ganguly captained the majority of the campaign before stepping aside late in the season as PWI experimented with Clarke, Smith, and Mathews.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q651. Level 4 — Final: IPL 2016 Winner + Runner-up
+Across their three-year existence (2011–2013), Pune Warriors India used six different captains in total (adding Yuvraj Singh in 2011 and Aaron Finch/Ross Taylor in 2013).
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q652. Level 3 — Stepping Down Mid-Season: Gautam Gambhir's 2018 Delhi Farewell
+Returning to his home franchise Delhi Daredevils ahead of the 2018 season for ₹2.8 crore after winning two titles with KKR, Gautam Gambhir stepped down from the captaincy after Delhi lost five of their first six matches—voluntarily forfeiting his entire remaining season salary—and handed the reins to which 23-year-old Mumbai batter?
 
 Answer:
+Shreyas Iyer.
 
-Winner: Sunrisers Hyderabad
-Runner-up: Royal Challengers Bangalore
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Iyer celebrated his captaincy debut on April 27, 2018, by blasting 93\* off 40 balls against KKR to lift Delhi to 219/4 and a 55-run victory.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q652. Level 4 — Final: IPL 2016 Winner + Venue
+Gambhir never played another IPL match after stepping down in April 2018, transitioning into mentorship roles with LSG (2022–2023) and KKR (2024).
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q653. Level 4 — The 2022 CSK Mid-Season Captaincy Reversal: Jadeja Back to Dhoni
+Two days before the start of the 2022 IPL season, MS Dhoni handed over the Chennai Super Kings captaincy to Ravindra Jadeja. However, after CSK lost six of their first eight matches and Jadeja's individual batting and bowling form dipped, Jadeja relinquished the captaincy midway through the tournament so Dhoni could resume leadership. How many matches did Jadeja captain CSK in 2022?
 
 Answer:
+Eight matches (winning two and losing six).
 
-Winner: Sunrisers Hyderabad
-Venue: M. Chinnaswamy Stadium, Bangalore
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Dhoni resumed the captaincy from Match 9 onward and led CSK to their fifth championship the following year in 2023.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q653. Level 4 — Final: IPL 2016 Winner + Winning margin
+Jadeja subsequently missed the final stages of the 2022 season due to a rib injury before returning as CSK's match-winner in the 2023 final.
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+Q654. Level 3 — Sunrisers Hyderabad's 2021 Leadership Turmoil: Warner to Williamson
+During the first half of the 2021 IPL season in India, Sunrisers Hyderabad won just one of their opening six matches—prompting team management to strip three-time Orange Cap winner David Warner of the captaincy (and drop him from the playing XI) ahead of their seventh match, reappointing which New Zealand batter as skipper?
 
 Answer:
+Kane Williamson.
 
-Winner: Sunrisers Hyderabad
-Winning margin: 8 runs
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Despite Warner having captained SRH to their lone title in 2016 and six consecutive playoff appearances (2016–2020), SRH moved on from him permanently ahead of the 2022 mega auction.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q654. Level 4 — Final: IPL 2016 Runner-up + Venue
+Warner responded in November 2021 by winning Player of the Tournament as Australia won the 2021 ICC Men's T20 World Cup in Dubai.
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q655. Level 3 — Ricky Ponting's 2013 Self-Benchement at Mumbai Indians
+Appointed captain of Mumbai Indians ahead of the 2013 season after retiring from Test cricket, Australian legend Ricky Ponting managed just 52 runs in six innings while MI won three and lost three. Stepping aside after six games to free up an overseas slot for Dwayne Smith, Ponting handed the captaincy to 26-year-old Rohit Sharma—and Mumbai immediately won the 2013 title. Who coached Mumbai Indians during that 2013 transition?
 
 Answer:
+John Wright (former India head coach).
 
-Runner-up: Royal Challengers Bangalore
-Venue: M. Chinnaswamy Stadium, Bangalore
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Ponting remained with Mumbai Indians as an advisor/head coach from 2014 to 2016 (winning the 2015 title as head coach) before moving to Delhi Capitals (2018–2024) and Punjab Kings (2025–2026).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q655. Level 4 — Final: IPL 2016 Runner-up + Winning margin
+Ponting and Mahela Jayawardene are two of the most accomplished overseas head coaches in Mumbai Indians' history.
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q656. Level 3 — Anil Kumble's Mid-Season Takeover in South Africa (2009)
+Royal Challengers Bangalore began the 2009 IPL season in South Africa under \$1.55 million signing Kevin Pietersen, winning just two of their first six fixtures before Pietersen departed for England Test duty against the West Indies. Who took over the RCB captaincy for the remainder of the 2009 tournament, guiding them from seventh place all the way to the Johannesburg final?
 
 Answer:
+Anil Kumble.
 
-Runner-up: Royal Challengers Bangalore
-Winning margin: 8 runs
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Under Kumble's astute leadership, RCB won seven of their remaining ten matches, knocked out CSK in the semi-final, and fell just six runs short in the final where Kumble took 4/16.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q656. Level 4 — Final: IPL 2016 Venue + Winning margin
+Kumble also captained RCB to the semi-finals in 2010 before retiring as a player and serving as mentor/head coach for MI and PBKS.
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: ground, margin.
+Q657. Level 4 — Daniel Vettori's 2011 Transition from Player to RCB Captain-Coach
+After Anil Kumble retired following the 2010 season, Royal Challengers Bangalore signed former New Zealand captain Daniel Vettori at the January 2011 mega-auction and appointed him skipper—leading RCB to the 2011 final against CSK. After retiring as an active IPL player in 2012, Vettori served as RCB head coach (2014–2018) and later returned to the IPL as head coach of which southern franchise from 2024 onward?
 
 Answer:
+Sunrisers Hyderabad (guiding SRH to the 2024 IPL final alongside Pat Cummins).
 
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 8 runs
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Vettori's aggressive tactical blueprint in 2024 saw SRH post record totals of 277/3 and 287/3.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q657. Level 4 — Final: IPL 2016 Winner + Runner-up + Venue
+Vettori also coached Birmingham Phoenix in The Hundred and served as Australia's assistant coach alongside Pat Cummins and Travis Head.
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q658. Level 3 — Shane Warne: The First Captain-Coach in IPL History (2008)
+In the inaugural 2008 season, Rajasthan Royals saved salary-cap resources and forged an unmatched dressing-room culture by appointing retired Australian leg-spinner Shane Warne in what dual capacity?
 
 Answer:
+Captain and Head Coach (player-coach).
 
-Winner: Sunrisers Hyderabad
-Runner-up: Royal Challengers Bangalore
-Venue: M. Chinnaswamy Stadium, Bangalore
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Warne served as both on-field skipper and head coach throughout Rajasthan's 2008 championship campaign—remaining the only person in IPL history to win a title in a formal captain-coach role.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q658. Level 4 — Final: IPL 2016 Winner + Runner-up + Winning margin
+Warne captained Rajasthan Royals across the first four IPL editions (2008–2011) before retiring from all professional cricket in May 2011.
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q659. Level 3 — Ashish Nehra: The First Indian Head Coach to Win an IPL Title (2022)
+Across the first fourteen editions of the IPL (2008–2021), every single championship-winning head coach was an overseas specialist (Shane Warne, Darren Lehmann, Stephen Fleming, Trevor Bayliss, John Wright, Ricky Ponting, Tom Moody, and Mahela Jayawardene). Which former Indian left-arm fast bowler broke that streak in 2022 by guiding debutants Gujarat Titans to the title?
 
 Answer:
+Ashish Nehra.
 
-Winner: Sunrisers Hyderabad
-Runner-up: Royal Challengers Bangalore
-Winning margin: 8 runs
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Working alongside captain Hardik Pandya and mentor Gary Kirsten, Nehra led Gujarat Titans to the 2022 championship and subsequent final appearances in 2023 and 2026.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q659. Level 4 — Final: IPL 2016 Winner + Venue + Winning margin
+As a player, Nehra had represented five IPL franchises (MI, DD, PWI, CSK, and SRH) and won the 2016 IPL trophy with Sunrisers Hyderabad.
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q660. Level 3 — Chandrakant Pandit: Domestic Coaching Giant Wins the 2024 IPL
+Having won multiple Ranji Trophy championships as head coach of Mumbai, Vidarbha, and Madhya Pradesh, which disciplinarian Indian domestic coach partnered with mentor Gautam Gambhir and captain Shreyas Iyer to guide Kolkata Knight Riders to their third IPL championship in 2024?
 
 Answer:
+Chandrakant Pandit.
 
-Winner: Sunrisers Hyderabad
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 8 runs
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Appointed KKR head coach ahead of the 2023 season to succeed Brendon McCullum, Pandit became the second Indian head coach (after Ashish Nehra) to lift the IPL trophy.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q660. Level 4 — Final: IPL 2016 Runner-up + Venue + Winning margin
+Pandit continued as KKR head coach in 2025 alongside newly appointed captain Ajinkya Rahane.
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+Q661. Level 4 — Rahul Dravid's Three-Franchise Leadership Arc: Player, Captain, Mentor, Head Coach
+Debuting as Royal Challengers Bangalore's Icon Player in 2008, Rahul Dravid captained Rajasthan Royals from 2011 to 2013, served as RR's mentor in 2014–2015, became Delhi Daredevils' mentor in 2016–2017 before taking over India's NCA and senior national head coach roles (winning the 2024 T20 World Cup), and returned to the IPL in 2025 as head coach of which franchise?
 
 Answer:
+Rajasthan Royals.
 
-Runner-up: Royal Challengers Bangalore
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 8 runs
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Dravid rejoined Rajasthan Royals ahead of the November 2024 Jeddah mega auction—overseeing the signing of 13-year-old prodigy Vaibhav Sooryavanshi for ₹1.1 crore.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q661. Level 4 — Final: IPL 2016 Winner + Runner-up + Venue + Winning margin
+Dravid scored 2,174 runs across 89 IPL matches as a player for RCB and RR.
 
-For the IPL 2016 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+Q662. Level 3 — Andy Flower: From Lucknow Playoffs to Bengaluru's First Two Titles
+Former Zimbabwe captain and England Ashes-winning coach Andy Flower served as head coach of Punjab Kings' assistant setup before leading expansion franchise Lucknow Super Giants to back-to-back playoff appearances in 2022 and 2023. Appointed head coach of Royal Challengers Bengaluru ahead of 2024, what historic drought did Flower end alongside captain Rajat Patidar?
 
 Answer:
+RCB's 18-season IPL championship drought—winning back-to-back titles in 2025 and 2026.
 
-Winner: Sunrisers Hyderabad
-Runner-up: Royal Challengers Bangalore
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 8 runs
-
 Why:
-IPL 2016: Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Flower orchestrated RCB's six-match winning streak to reach the 2024 playoffs before delivering consecutive trophies in Ahmedabad in 2025 and 2026.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q662. Level 4 — Final: IPL 2017 Complete Result
+Flower also coached Trent Rockets (The Hundred) and Gulf Giants (ILT20) to championship titles, making him one of global T20 cricket's most decorated coaches.
 
-Give the complete IPL 2017 championship result: winner, runner-up, venue, and winning margin.
+Q663. Level 3 — George Bailey: Leading Kings XI Punjab to Their First Final (2014)
+Signed by Kings XI Punjab at the 2014 mega-auction after playing for Chennai Super Kings, which smiling Australian white-ball captain led KXIP to the top of the 2014 regular-season table (winning 11 of 14 league matches) and their maiden IPL final appearance against KKR?
 
 Answer:
+George Bailey.
 
-Winner: Mumbai Indians
-Runner-up: Rising Pune Supergiant
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Bailey's calm leadership balanced the explosive batting of Glenn Maxwell, David Miller, and Virender Sehwag throughout Punjab's finest campaign of the 2010s.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q663. Level 4 — Final: IPL 2017 Winner + Runner-up
+Bailey later returned to the IPL as a batting/fielding consultant before becoming Australia's Chair of National Selectors.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q664. Level 4 — Eoin Morgan's 2020 Mid-Season Takeover and 2021 Final Run with KKR
+Midway through the 2020 IPL season in the UAE, Dinesh Karthik stepped down as Kolkata Knight Riders captain to focus on his batting, handing leadership to England's 2019 ODI World Cup-winning captain. In 2021, despite KKR winning only two of their first seven matches in India, that English skipper guided them on a remarkable UAE surge into the 2021 final against CSK. Name him.
 
 Answer:
+Eoin Morgan.
 
-Winner: Mumbai Indians
-Runner-up: Rising Pune Supergiant
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Morgan led KKR past RCB in the Eliminator and Delhi Capitals in Qualifier 2 in 2021 before falling by 27 runs to Chennai Super Kings in the Dubai final.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q664. Level 4 — Final: IPL 2017 Winner + Venue
+Morgan retired from professional cricket in early 2023 after representing RCB, KKR, SRH, and KXIP across his IPL career.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q665. Level 3 — Kieron Pollard's Stand-In Captaincy Record for Mumbai Indians
+While Rohit Sharma captained Mumbai Indians from 2013 to 2023, his Trinidadian deputy stepped in whenever Rohit was sidelined with hamstring or calf injuries—leading MI in eight IPL matches across 2019, 2020, and 2021. Which franchise did Pollard famously defeat while captaining MI in April 2019 at Wankhede Stadium after smashing 83 off 31 balls (10 sixes) to chase 198?
 
 Answer:
+Kings XI Punjab (winning by 3 wickets off the final ball).
 
-Winner: Mumbai Indians
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Pollard's 83 off 31 balls rescued Mumbai from 62/3 against KL Rahul's 100\* and Chris Gayle's 63.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q665. Level 4 — Final: IPL 2017 Winner + Winning margin
+Pollard also captained MI in their 2020 victory over CSK in Sharjah when Trent Boult (4/18) and Jasprit Bumrah reduced CSK to 3/4.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+Q666. Level 3 — Suresh Raina: "Mr. IPL" and CSK's Dependable Vice-Captain
+Across his tenure with Chennai Super Kings (2008–2015, 2018–2021), Suresh Raina served as MS Dhoni's long-time vice-captain, captained Gujarat Lions during CSK's two-year suspension (2016–2017), and led CSK in six matches during Dhoni's absences. Which milestone made Raina the first cricketer in IPL history to cross 5,000 career runs?
 
 Answer:
+Reaching 5,000 IPL runs during the 2019 season opener against RCB at Chepauk (ahead of Virat Kohli, who crossed 5,000 runs days later).
 
-Winner: Mumbai Indians
-Winning margin: 1 run
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Raina retired with 5,528 IPL runs in 205 matches—including a century and 39 half-centuries—and won four championships with CSK.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q666. Level 4 — Final: IPL 2017 Runner-up + Venue
+Raina missed only a handful of games across 13 active seasons, earning the nickname "Mr. IPL" for his unmatched consistency at No. 3.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q667. Level 4 — Ajinkya Rahane's Three-Franchise Captaincy Club
+By captaining Kolkata Knight Riders across the 2025 and 2026 seasons—having previously captained Rajasthan Royals (2018–2019) and stood in as captain for Rising Pune Supergiant (2017)—Ajinkya Rahane joined a select group of Indian cricketers to lead three different IPL franchises. Which other Indian batter captained Punjab Kings, Lucknow Super Giants, and Delhi Capitals?
 
 Answer:
+KL Rahul (joining Shreyas Iyer, who captained DC, KKR, and PBKS).
 
-Runner-up: Rising Pune Supergiant
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Rahane, Rahul, and Iyer exemplify the modern mobility of senior Indian leadership figures across the ten-team IPL ecosystem.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q667. Level 4 — Final: IPL 2017 Runner-up + Winning margin
+Mahela Jayawardene (KXIP, Kochi Tuskers Kerala, Delhi Daredevils) and Steve Smith (PWI, RPS, RR) are among the overseas players who captained three distinct IPL franchises.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q668. Level 3 — Pat Cummins: World Cup Captaincy Pedigree Brings SRH to the 2024 Final
+Bought by Sunrisers Hyderabad for ₹20.50 crore in December 2023—months after captaining Australia to both the 2023 World Test Championship and 2023 ODI World Cup titles—Pat Cummins transformed SRH's batting philosophy in 2024, taking them from bottom of the table in 2023 to the 2024 championship final. Who stood in as SRH captain for the first seven matches of 2026 when Cummins was unavailable?
 
 Answer:
+Ishan Kishan.
 
-Runner-up: Rising Pune Supergiant
-Winning margin: 1 run
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Cummins returned for the second half of the 2026 season as SRH tied for first on 18 points before exiting in the Eliminator.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q668. Level 4 — Final: IPL 2017 Venue + Winning margin
+In 2024, Cummins also led Sunrisers Hyderabad to the IPL Team Fair Play Award.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: ground, margin.
+Q669. Level 3 — Stephen Fleming: Longest-Serving Head Coach in IPL History
+Appointed head coach of Chennai Super Kings ahead of the 2009 season after playing 10 matches for the franchise as an opener in 2008, which former New Zealand captain holds the all-time IPL longevity record as the longest-serving head coach of a single franchise (2009–2015 and 2018–2026, winning five championships)?
 
 Answer:
+Stephen Fleming.
 
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Fleming also coached Rising Pune Supergiant alongside MS Dhoni during CSK's 2016–2017 suspension, maintaining an unbroken 18-season coaching partnership with Dhoni through 2026.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q669. Level 4 — Final: IPL 2017 Winner + Runner-up + Venue
+Fleming's 130-plus coaching victories in the IPL far surpass every other coach in league history.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q670. Level 4 — Gary Kirsten: World Cup Coach to Dual IPL Trophy Winner
+Coach of India's 2011 ODI World Cup-winning team, South African batting legend Gary Kirsten previously served as head coach of Delhi Daredevils (2014–2015) and Royal Challengers Bangalore (2018–2019) before joining Gujarat Titans as batting coach and mentor in 2022—helping guide GT to the 2022 title and 2023 final. Which international national team did Kirsten briefly coach in 2024 after leaving Gujarat Titans?
 
 Answer:
+Pakistan (appointed white-ball head coach in April 2024 before resigning in October 2024).
 
-Winner: Mumbai Indians
-Runner-up: Rising Pune Supergiant
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Kirsten's calm tactical influence alongside Ashish Nehra was widely credited for Gujarat Titans' seamless transition into a powerhouse franchise in 2022.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q670. Level 4 — Final: IPL 2017 Winner + Runner-up + Winning margin
+Vikram Solanki served as Gujarat Titans' Director of Cricket throughout that same successful period.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+PART 20: MILESTONES, DEBUTANTS, OVERSEAS PIONEERS, AND STATISTICAL ANOMALIES (Q671–Q700)
+Q671. Level 3 — Prayas Ray Barman: Youngest Debutant Record Holder Before 2025
+On March 31, 2019, at Hyderabad, a 16-year-old Bengal leg-spinner made his IPL debut for Royal Challengers Bangalore against Sunrisers Hyderabad at age 16 years and 157 days—breaking Mujeeb Ur Rahman's mark (17 years and 11 days) to stand as the youngest debutant in IPL history for six years until 14-year-old Vaibhav Sooryavanshi shattered it in April 2025. Name him.
 
 Answer:
+Prayas Ray Barman.
 
-Winner: Mumbai Indians
-Runner-up: Rising Pune Supergiant
-Winning margin: 1 run
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Barman bowled four overs for 56 runs on debut against Jonny Bairstow and David Warner, remaining his lone IPL appearance.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q671. Level 4 — Final: IPL 2017 Winner + Venue + Winning margin
+Riyan Parag (debuted at 17 years and 152 days in 2019) and Pradeep Sangwan (17 years and 179 days in 2008) also ranked among the youngest teenagers in IPL history.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q672. Level 3 — Brad Hogg: Oldest Player to Appear in an IPL Match
+While Pravin Tambe debuted at age 41 years and 211 days in 2013 and played until age 44 in May 2016 (44 years and 219 days), which Australian left-arm wrist-spinner—representing Rajasthan Royals (2012–2013) and Kolkata Knight Riders (2015–2016)—became the oldest player ever to appear in an IPL match at age 45 years and 92 days in May 2016?
 
 Answer:
+Brad Hogg.
 
-Winner: Mumbai Indians
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Hogg played his final IPL match for KKR against Gujarat Lions at Eden Gardens on May 8, 2016, claiming 34 wickets across 21 career IPL appearances at an economy rate of 7.47.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q672. Level 4 — Final: IPL 2017 Runner-up + Venue + Winning margin
+MS Dhoni (playing through May 2026 at age 44 years and 10 months) joined Hogg and Tambe as the only players aged 44 or older to appear in the IPL.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+Q673. Level 4 — Dirk Nannes and David Wiese: Representing Two Countries in International Cricket After IPL Stints
+In IPL history, several overseas players have represented two different national teams in international cricket during or after their IPL careers—including Eoin Morgan (Ireland & England), Luke Ronchi (Australia & New Zealand), Corey Anderson (New Zealand & USA), and a Dutch-Australian left-arm fast bowler who starred for Delhi Daredevils and RCB (2009–2011). Name that left-arm pacer.
 
 Answer:
+Dirk Nannes (who played T20Is for the Netherlands in 2009 before representing Australia in 2009–2010).
 
-Runner-up: Rising Pune Supergiant
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Nannes took 15 wickets for Delhi Daredevils in 2009 before joining RCB in 2010 and suffering the 2011 side strain that brought Chris Gayle into RCB's squad as his replacement.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q673. Level 4 — Final: IPL 2017 Winner + Runner-up + Venue + Winning margin
+South African-born all-rounder David Wiese (who played for RCB in 2015–2016 and KKR in 2023) also represented both South Africa and Namibia in international cricket.
 
-For the IPL 2017 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+Q674. Level 3 — Ryan ten Doeschate: First Associate Nation Cricketer to Win an IPL Title
+Representing Kolkata Knight Riders between 2011 and 2015 (winning championships in 2012 and 2014), which Netherlands all-rounder became the first cricketer from an ICC Associate nation to play in and win an Indian Premier League title?
 
 Answer:
+Ryan ten Doeschate.
 
-Winner: Mumbai Indians
-Runner-up: Rising Pune Supergiant
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2017: Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Ten Doeschate played 29 matches for KKR, scoring 326 runs at a strike rate of 140.51, before later returning to KKR as fielding coach in 2024 and joining India's national coaching staff under Gautam Gambhir.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q674. Level 4 — Final: IPL 2018 Complete Result
+Nepal leg-spinner Sandeep Lamichhane (Delhi Daredevils/Capitals, 2018–2019) and Canadian-born batters/bowlers later expanded Associate representation.
 
-Give the complete IPL 2018 championship result: winner, runner-up, venue, and winning margin.
+Q675. Level 3 — Ali Khan: First USA Cricketer Signed by an IPL Franchise (2020)
+In September 2020, Kolkata Knight Riders signed an Ohio-based, Pakistan-born fast bowler—who had starred for Trinbago Knight Riders in the Caribbean Premier League—as an injury replacement for English seamer Harry Gurney, making him the first United States cricketer ever signed to an IPL contract. Name him.
 
 Answer:
+Ali Khan.
 
-Winner: Chennai Super Kings
-Runner-up: Sunrisers Hyderabad
-Venue: Wankhede Stadium, Mumbai
-Winning margin: 8 wickets
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Although a side strain prevented Ali Khan from making an on-field appearance for KKR in 2020, his signing marked a milestone for American cricket.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q675. Level 4 — Final: IPL 2018 Winner + Runner-up
+Former India U-19 World Cup-winning captain Unmukt Chand later emigrated to the USA after playing IPL cricket for DD, MI, and RR.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q676. Level 3 — First Bangladeshi Cricketer in the IPL: Abdur Razzak (2008)
+While Shakib Al Hasan (two-time champion with KKR in 2012 and 2014) and Mustafizur Rahman (2016 Emerging Player with SRH) achieved sustained IPL stardom, who was the very first Bangladeshi cricketer to play in an IPL match, appearing for Royal Challengers Bangalore in May 2008?
 
 Answer:
+Abdur Razzak (left-arm orthodox spinner, playing one match for RCB in 2008).
 
-Winner: Chennai Super Kings
-Runner-up: Sunrisers Hyderabad
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Mohammad Ashraful (Mumbai Indians, 2009) and Mashrafe Mortaza (Kolkata Knight Riders, 2009) followed Razzak in the league's second season.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q676. Level 4 — Final: IPL 2018 Winner + Venue
+Shakib Al Hasan remains the most successful Bangladeshi player in IPL history with 793 runs and 63 wickets across 71 matches.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q677. Level 4 — First Player to Score 6,000, 7,000, and 8,000 IPL Runs
+Across the IPL's statistical milestones, Adam Gilchrist was first to 1,000 runs (2010), while Suresh Raina was first to 2,000 (2012), 3,000 (2014), 4,000 (2016), and 5,000 runs (2019). Which cricketer was the first to breach 6,000 (2021), 7,000 (2023), and 8,000 (2024) IPL runs?
 
 Answer:
+Virat Kohli.
 
-Winner: Chennai Super Kings
-Venue: Wankhede Stadium, Mumbai
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Kohli passed 6,000 runs against Rajasthan Royals in April 2021, 7,000 against Delhi Capitals in May 2023, and 8,000 in the 2024 Eliminator against RR, before surpassing 8,600 runs during RCB's 2026 title-retaining run.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q677. Level 4 — Final: IPL 2018 Winner + Winning margin
+In 2026, 15-year-old Vaibhav Sooryavanshi became the fastest Indian batter by innings (23) to reach 1,000 IPL runs.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+Q678. Level 3 — First Bowler to Reach 100 and 150 IPL Wickets
+Before Yuzvendra Chahal became the first bowler to reach 200 IPL wickets in April 2024, which Sri Lankan fast-bowling legend became the first bowler in IPL history to reach both 100 wickets (in 2013) and 150 wickets (in 2017), finishing his career with 170 scalps?
 
 Answer:
+Lasith Malinga.
 
-Winner: Chennai Super Kings
-Winning margin: 8 wickets
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Malinga reached 100 wickets in his 70th IPL match—a speed record that stood for a decade until Kagiso Rabada reached 100 wickets in 64 matches in April 2023.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q678. Level 4 — Final: IPL 2018 Runner-up + Venue
+Dwayne Bravo later broke Malinga's 170-wicket all-time record in 2022 (finishing with 183) before Chahal surpassed Bravo in 2023.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q679. Level 3 — Most Consecutive IPL Matches Played Without Missing a Game
+Ironman durability in the IPL is exemplified by one Indian left-handed batter who played 158 consecutive matches for his franchise between 2008 and 2018 without missing a single fixture—before finally sitting out a game due to a calf injury in April 2018. Identify him.
 
 Answer:
+Suresh Raina (Chennai Super Kings / Gujarat Lions).
 
-Runner-up: Sunrisers Hyderabad
-Venue: Wankhede Stadium, Mumbai
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Raina played every single match for CSK from 2008 to 2015 and every match for Gujarat Lions in 2016–2017, missing his first IPL match only in April 2018.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q679. Level 4 — Final: IPL 2018 Runner-up + Winning margin
+Virat Kohli also maintained an unbroken streak of over 250 matches for RCB without ever being dropped from the starting XI when fit.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q680. Level 4 — Rain Abandonments and Playoff Tiebreakers
+Due to Bengaluru's pre-monsoon afternoon thunderstorms in May, the M. Chinnaswamy Stadium has recorded more rain-affected and abandoned IPL matches than any other venue—including the 17 May 2025 resumption opener between RCB and KKR. How many points does each team receive when an IPL league match is abandoned with no result, and who advances if a playoff match is completely washed out?
 
 Answer:
+1 point each in the league stage; in the playoffs, the team that finished higher on the regular-season league table advances if a Super Over cannot be completed.
 
-Runner-up: Sunrisers Hyderabad
-Winning margin: 8 wickets
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+In both 2025 (RCB and PBKS on 19 points) and 2026 (DC finishing fifth on 15 points), single no-result points directly determined top-two seeding and playoff qualification.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q680. Level 4 — Final: IPL 2018 Venue + Winning margin
+No IPL playoff match has ever been decided by league-table standing alone, though the 2023 final required its reserve day.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: ground, margin.
+Q681. Level 3 — The 2023 Final Reserve-Day Rule
+During the rain-hit 2023 IPL final in Ahmedabad between Gujarat Titans and Chennai Super Kings—which spilled over into a reserve day on May 29—what would have happened under IPL playing conditions if rain had completely washed out the reserve day as well without even a Super Over?
 
 Answer:
+Gujarat Titans would have been declared IPL champions because they finished higher (1st) on the regular-season league table than Chennai Super Kings (2nd).
 
-Venue: Wankhede Stadium, Mumbai
-Winning margin: 8 wickets
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Fortunately, groundstaff dried the Narendra Modi Stadium outfield sufficiently for a 15-over second innings, allowing CSK to win off the final ball at 3:00 AM.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q681. Level 4 — Final: IPL 2018 Winner + Runner-up + Venue
+The 2023 final remains the only IPL championship decider ever completed on a reserve day.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q682. Level 3 — The "Super Striker of the Season" Car Award
+Introduced in 2018 to reward the batter with the highest seasonal batting strike rate (minimum 100 balls faced), the Super Striker of the Season trophy awards ₹10 lakh and a brand-new car. Name the first three winners of this award in 2018, 2019, and 2020.
 
 Answer:
+Sunil Narine (2018 — SR 189.89), Andre Russell (2019 — SR 204.81), and Kieron Pollard (2020 — SR 191.42).
 
-Winner: Chennai Super Kings
-Runner-up: Sunrisers Hyderabad
-Venue: Wankhede Stadium, Mumbai
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Remarkably, Trinidadian power-hitters swept the first three editions of the Super Striker award!
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q682. Level 4 — Final: IPL 2018 Winner + Runner-up + Winning margin
+In 2025 and 2026, 15-year-old Vaibhav Sooryavanshi became the first player to win the Super Striker award in consecutive seasons (reaching a record 237.30 strike rate in 2026).
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q683. Level 4 — The "Obstructing the Field" Dismissals in IPL History
+One of the rarest dismissals in cricket, "Obstructing the Field" (Law 37) has occurred only three times in IPL history: Yusuf Pathan for KKR against Pune Warriors India in 2013 (kicking the ball away while running), Amit Mishra for Delhi Capitals against Sunrisers Hyderabad in 2019 (changing direction to block a throw), and which Chennai Super Kings all-rounder against Rajasthan Royals at Chepauk in May 2024?
 
 Answer:
+Ravindra Jadeja.
 
-Winner: Chennai Super Kings
-Runner-up: Sunrisers Hyderabad
-Winning margin: 8 wickets
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Running back for a second run after Sanju Samson threw toward the striker's end, Jadeja angled his path across the ball, becoming the third batter in IPL history dismissed obstructing the field.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q683. Level 4 — Final: IPL 2018 Winner + Venue + Winning margin
+Yusuf Pathan (2013) was the very first cricketer in IPL history to be given out obstructing the field.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q684. Level 3 — The "Hit Wicket" Club in the IPL
+Dismissals via "Hit Wicket" (Law 35) occur when a batter breaks their own stumps with bat or body while playing a shot or setting off for a first run. Which Mumbai Indians captain was dismissed hit wicket against Sunrisers Hyderabad in Sharjah in October 2020 when his back-swing dislodged the bails?
 
 Answer:
+Hardik Pandya.
 
-Winner: Chennai Super Kings
-Venue: Wankhede Stadium, Mumbai
-Winning margin: 8 wickets
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Standing deep in his crease to maximize leverage against short deliveries makes power-hitters particularly vulnerable to hit-wicket dismissals.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q684. Level 4 — Final: IPL 2018 Runner-up + Venue + Winning margin
+Musavir Khote (Mumbai Indians, 2008) was the very first batter dismissed hit wicket in IPL history, while Riyan Parag (2020) and Sai Sudharsan (2023) also suffered notable hit-wicket dismissals.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+Q685. Level 3 — First Bowler to Concede 70 Runs in an IPL Innings: Basil Thampi (2018)
+In May 2018 at Bengaluru, Royal Challengers Bangalore piled up 218/6 against Sunrisers Hyderabad behind AB de Villiers (69) and Moeen Ali (65). Which Kerala right-arm fast bowler—the 2017 Emerging Player winner—conceded 0/70 in four overs for SRH, setting an unwanted record that lasted six years until Mohit Sharma's 0/73 in April 2024?
 
 Answer:
+Basil Thampi.
 
-Runner-up: Sunrisers Hyderabad
-Venue: Wankhede Stadium, Mumbai
-Winning margin: 8 wickets
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Thampi conceded 19, 14, 18, and 19 runs across his four overs as RCB won by 14 runs.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q685. Level 4 — Final: IPL 2018 Winner + Runner-up + Venue + Winning margin
+Ishant Sharma (0/66 for SRH vs CSK in 2013) and Yash Dayal (0/69 for GT vs KKR in 2023, conceding five sixes to Rinku Singh) held the prior marks.
 
-For the IPL 2018 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+Q686. Level 4 — Most Player of the Match Awards in IPL History
+Across the 2008–2026 era, which South African batting virtuoso holds the all-time overseas record with 25 Player of the Match awards across 184 appearances for Delhi Daredevils and Royal Challengers Bangalore?
 
 Answer:
+AB de Villiers (25 Player of the Match awards, ahead of Chris Gayle's 22 and Rohit Sharma/Virat Kohli/MS Dhoni).
 
-Winner: Chennai Super Kings
-Runner-up: Sunrisers Hyderabad
-Venue: Wankhede Stadium, Mumbai
-Winning margin: 8 wickets
-
 Why:
-IPL 2018: Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+De Villiers won 23 of his 25 Player of the Match trophies in RCB colours, reflecting his unmatched match-winning impact from No. 3 and No. 4.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q686. Level 4 — Final: IPL 2019 Complete Result
+Despite winning 25 POTM awards, de Villiers retired in November 2021 without winning an IPL championship trophy.
 
-Give the complete IPL 2019 championship result: winner, runner-up, venue, and winning margin.
+Q687. Level 3 — Fastest to 5,000 IPL Runs by Innings: KL Rahul's Consistency Benchmark
+In April 2025, playing for Delhi Capitals against his former franchise Lucknow Super Giants in Lucknow, which Indian opener-wicketkeeper reached 5,000 career IPL runs in just 130 innings—shattering David Warner's previous record of 135 innings to become the fastest batter in IPL history to the 5,000-run milestone?
 
 Answer:
+KL Rahul.
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Rahul's career average exceeding 45.00 allowed him to reach 5,000 runs five innings faster than Warner and 27 innings faster than Virat Kohli (157 innings).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q687. Level 4 — Final: IPL 2019 Winner + Runner-up
+In that very same match in Lucknow in April 2025, Rahul hit an unbeaten 57\* to guide Delhi Capitals to an eight-wicket victory over his former team.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q688. Level 3 — Fastest to 100 Sixes and 200 Sixes in IPL History: Andre Russell
+While Chris Gayle hit the most total sixes in IPL history (357), which Jamaican all-rounder holds the all-time tournament speed records for reaching both 100 sixes (in just 657 balls) and 200 sixes (in just 1,322 balls), clearing the ropes once every 6.6 deliveries across his career?
 
 Answer:
+Andre Russell.
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Russell's career IPL strike rate exceeding 174.00 (minimum 1,000 runs) stands as the highest in tournament history among established middle-order batters.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q688. Level 4 — Final: IPL 2019 Winner + Venue
+Russell retired from the IPL on 30 November 2025 after 12 seasons with Kolkata Knight Riders.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q689. Level 3 — Most Consecutive Wins by a Franchise Across Seasons: KKR's 10-Match Streak
+Between May 2014 and April 2015, Kolkata Knight Riders won ten consecutive IPL matches—closing out their 2014 championship run with nine straight victories before winning their 2015 season opener against Mumbai Indians at Eden Gardens. Which franchise snapped KKR's 10-match IPL winning streak in April 2015?
 
 Answer:
+Royal Challengers Bangalore (winning by 3 wickets at Eden Gardens behind Chris Gayle's 96).
 
-Winner: Mumbai Indians
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+KKR's 10-match streak remains the longest continuous winning streak by any franchise in IPL history.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q689. Level 4 — Final: IPL 2019 Winner + Winning margin
+Chennai Super Kings (7 consecutive wins in 2013) and Rajasthan Royals (7 consecutive wins in 2008) rank next on the all-time streak list.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+Q690. Level 4 — Most Consecutive Defeats in a Single Season: 2013 Pune Warriors & 2014–15 Delhi Daredevils
+While KKR strung together ten straight victories, two franchises share the unwanted IPL record for the longest losing streak in tournament history—suffering 11 consecutive defeats across 2013 (Pune Warriors India) and 2014–2015 (Delhi Daredevils, who lost their final nine games of 2014 and first two of 2015). Which franchise ended Delhi Daredevils' 11-match losing skid in April 2015?
 
 Answer:
+Kings XI Punjab (Delhi chased 166 in Pune behind Mayank Agarwal's 52 and Yuvraj Singh's 55).
 
-Winner: Mumbai Indians
-Winning margin: 1 run
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Delhi Daredevils went nearly 11 full months without an IPL victory between May 2014 and April 2015.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q690. Level 4 — Final: IPL 2019 Runner-up + Venue
+Mumbai Indians (2022) and Royal Challengers Bangalore (2019) both began seasons with six consecutive defeats—the worst season starts in IPL history.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q691. Level 3 — Rohit Sharma's Two Unbeaten IPL Centuries (2012 & 2024)
+In May 2012 at Eden Gardens, Rohit Sharma struck 109\* off 60 balls (12 fours, 5 sixes) against Kolkata Knight Riders—remaining his highest IPL score across a 19-year career. Twelve years later, in April 2024 at Wankhede Stadium, against which arch-rival franchise did Rohit record his second career IPL century (105\* off 63 balls) in a 20-run defeat?
 
 Answer:
+Chennai Super Kings.
 
-Runner-up: Chennai Super Kings
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Despite Rohit's unbeaten 105, CSK defended 206/4 behind Matheesha Pathirana's 4/28 and MS Dhoni's 20\* off 4 balls.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q691. Level 4 — Final: IPL 2019 Runner-up + Winning margin
+Both of Rohit Sharma's IPL centuries (109\* in 2012 and 105\* in 2024) were unbeaten knocks.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q692. Level 3 — Sachin Tendulkar's Lone IPL Century: 100\* Against Kochi Tuskers Kerala (2011)
+Across 78 IPL appearances between 2008 and 2013, Sachin Tendulkar scored 2,334 runs—registering his lone career IPL century in April 2011 at the Wankhede Stadium with an unbeaten 100 off 66 balls (12 fours, 3 sixes). Despite Tendulkar's milestone lifting Mumbai Indians to 182/2, how did debutants Kochi Tuskers Kerala still spoil the party?
 
 Answer:
+Brendon McCullum (81 off 60 balls) and Mahela Jayawardene (56 off 36) shared a 128-run opening stand to chase 183 in 19 overs for an eight-wicket upset.
 
-Runner-up: Chennai Super Kings
-Winning margin: 1 run
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Ravindra Jadeja (25\* off 11) hit the winning runs for Kochi Tuskers Kerala in one of the signature victories of their solitary IPL season.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q692. Level 4 — Final: IPL 2019 Venue + Winning margin
+Tendulkar reached his century off the final ball of Mumbai's innings with a single off R. P. Singh.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: ground, margin.
+Q693. Level 4 — Shubman Gill's Three Centuries in Four Innings (May 2023)
+Scoring centuries in back-to-back IPL matches has been achieved by only four cricketers in league history: Shikhar Dhawan (2020), Jos Buttler (2022), Virat Kohli (2023), and Shubman Gill (2023). Which two teams did Shubman Gill score his consecutive league-stage centuries against in May 2023 before adding a third hundred (129 vs MI) four days later in Qualifier 2?
 
 Answer:
+Sunrisers Hyderabad (101 off 58 balls in Ahmedabad) and Royal Challengers Bangalore (104\* off 52 balls in Bengaluru).
 
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Gill's 104\* at Chinnaswamy eliminated RCB on the final day of the 2023 league stage before he hit 129 in Qualifier 2—scoring three hundreds in four innings!
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q693. Level 4 — Final: IPL 2019 Winner + Runner-up + Venue
+Gill finished the 2023 campaign with 890 runs, winning both the Orange Cap and MVP trophies.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q694. Level 3 — Jos Buttler's Four-Century Rampage of 2022: Matching Kohli's 2016 Benchmark
+During his 863-run Orange Cap campaign for Rajasthan Royals in 2022, Jos Buttler struck four centuries—equalling Virat Kohli's 2016 single-season record. Which franchise did Buttler hit 116 off 65 balls against at the Wankhede Stadium in April 2022, sharing a 155-run opening stand with Devdutt Padikkal (54)?
 
 Answer:
+Delhi Capitals (as Rajasthan posted 222/2 and won by 15 runs despite Rovman Powell's three final-over sixes).
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Buttler's other three centuries in 2022 came against Mumbai Indians (100), Kolkata Knight Riders (103), and Royal Challengers Bangalore in Qualifier 2 (106\*).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q694. Level 4 — Final: IPL 2019 Winner + Runner-up + Winning margin
+Buttler reached seven career IPL centuries in 2024 (hitting two hundreds in successful chases against RCB and KKR), trailing only Virat Kohli's eight centuries all-time.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q695. Level 3 — Chris Gayle's Six IPL Centuries: Five for RCB, One for Punjab
+Before Virat Kohli and Jos Buttler surpassed him, Chris Gayle held the all-time IPL century record with six hundreds. Name the four franchises against whom Gayle scored his five centuries in Royal Challengers Bangalore colours between 2011 and 2015 (he scored two against one of them).
 
 Answer:
+Kolkata Knight Riders (2011), Kings XI Punjab (2011 and 2015), Delhi Daredevils (2012), and Pune Warriors India (2013 — 175\*).
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Winning margin: 1 run
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Gayle struck two centuries in 2011 (102\* vs KKR and 107 vs KXIP), one in 2012 (128\* vs DD), one in 2013 (175\* vs PWI), and one in 2015 (117 vs KXIP), before hitting his sixth (104\* vs SRH) for KXIP in 2018.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q695. Level 4 — Final: IPL 2019 Winner + Venue + Winning margin
+In all six of Chris Gayle's IPL centuries, his team won the match comfortably.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q696. Level 4 — Four Wickets in One Over: Amit Mishra's Cuttack Chaos (2013)
+While bowlers like Amit Mishra, Yuzvendra Chahal, and Andre Russell have claimed three wickets in a single over, four dismissals in one over has occurred when combining bowling wickets and run-outs—including Amit Mishra's 2013 hat-trick over for SRH against Pune Warriors India, where Angelo Mathews was run out on ball one before Bhuvneshwar Kumar, Rahul Sharma, and Ashoke Dinda fell to Mishra. At which neutral stadium did this four-wicket over take place?
 
 Answer:
+Barabati Stadium, Cuttack (on April 17, 2013).
 
-Winner: Mumbai Indians
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Angelo Mathews was run out on ball 19.1, followed by Mishra dismissing Bhuvneshwar Kumar (19.4), Rahul Sharma (19.5), and Ashoke Dinda (19.6) to bowl Pune Warriors out for 108.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q696. Level 4 — Final: IPL 2019 Runner-up + Venue + Winning margin
+Shreyas Gopal and Yuzvendra Chahal also orchestrated four-wicket overs in IPL history.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+Q697. Level 3 — Most Runs Scored in a Single Over: 37 Runs Twice (2011 & 2021)
+The all-time IPL record for the most runs scored off a single over stands at 37 runs—achieved first by Chris Gayle off Kochi Tuskers Kerala's Prasanth Parameswaran in May 2011 (6, 6+nb, 4, 4, 6, 6, 4), and equalled ten years later by Ravindra Jadeja off RCB's Harshal Patel in April 2021. Who was the only other batter to score 35 runs in a single IPL over?
 
 Answer:
+Pat Cummins (who smashed Mumbai Indians left-arm pacer Daniel Sams for 35 runs in the 16th over in Pune in April 2022: 4, 6, 6, 6, 2+nb, 4, 6).
 
-Runner-up: Chennai Super Kings
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Both 37-run overs and Cummins's 35-run over included a no-ball hit for boundary, yielding seven deliveries in the over.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q697. Level 4 — Final: IPL 2019 Winner + Runner-up + Venue + Winning margin
+In May 2025, Romario Shepherd also smashed Khaleel Ahmed for 33 runs in an over (including four sixes and a no-ball) at Chinnaswamy Stadium.
 
-For the IPL 2019 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+Q698. Level 3 — The All-Time Leading Run-Scorers Top Five (Through 2026)
+Across nineteen IPL seasons from 2008 through 2026, Virat Kohli stood clear atop the all-time run-scoring leaderboard with over 8,600 runs. Name the four batters who completed the top five all-time IPL run-scorers alongside Kohli through the 2026 season.
 
 Answer:
+Rohit Sharma, Shikhar Dhawan, David Warner, and Suresh Raina.
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
-
 Why:
-IPL 2019: Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Kohli (8,600+), Rohit Sharma (6,900+), Shikhar Dhawan (6,769), David Warner (6,565), and Suresh Raina (5,528) occupied the top five positions ahead of MS Dhoni and AB de Villiers.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q698. Level 4 — Final: IPL 2020 Complete Result
+Virat Kohli and Rohit Sharma are the only cricketers to surpass 6,800 runs in IPL history.
 
-Give the complete IPL 2020 championship result: winner, runner-up, venue, and winning margin.
+Q699. Level 3 — The All-Time Leading Wicket-Takers Top Five (Through 2026)
+Topped by Yuzvendra Chahal (the first bowler to cross 200 IPL wickets), name the four bowlers who joined Chahal in the top five all-time IPL wicket-takers through the 2026 season.
 
 Answer:
+Bhuvneshwar Kumar, Piyush Chawla, Sunil Narine, and Ravichandran Ashwin (with Dwayne Bravo sixth on 183).
 
-Winner: Mumbai Indians
-Runner-up: Delhi Capitals
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 5 wickets
-
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Chahal (220+), Bhuvneshwar Kumar (209 after his 28-wicket 2026 season with RCB), Piyush Chawla (192), Sunil Narine (195+), and Ravichandran Ashwin (187) all surpassed Dwayne Bravo's 183-wicket mark.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q699. Level 4 — Final: IPL 2020 Winner + Runner-up
+Bhuvneshwar Kumar's 28 wickets for RCB in 2026 propelled him past both Dwayne Bravo and Piyush Chawla into second place on the all-time wicket chart behind Chahal.
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q700. Level 4 — The 200-Appearance Club in the IPL (Through 2026)
+Across nineteen IPL seasons from 2008 through 2026, only a select group of cricketers reached the milestone of 200 career IPL appearances—led by MS Dhoni (275+), Rohit Sharma (270+), Virat Kohli (265+), Dinesh Karthik (257), Ravindra Jadeja (250+), and Shikhar Dhawan (222). Which two players joined the 200-match club during the 2026 IPL season?
 
 Answer:
+Ajinkya Rahane (played his 200th match on 29 March 2026 for KKR vs MI) and Sunil Narine (played his 200th match on 16 May 2026 for KKR vs GT, becoming the first overseas player to reach 200 appearances).
 
-Winner: Mumbai Indians
-Runner-up: Delhi Capitals
-
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Suresh Raina (205), Robin Uthappa (205), Ambati Rayudu (204), and Ravichandran Ashwin (221) also belong to this exclusive 200-appearance club.
 
 Additional fact check:
-Verified against the IPL season table.
+Sunil Narine remains the sole overseas cricketer to have played 200 or more IPL matches.
 
-Q700. Level 4 — Final: IPL 2020 Winner + Venue
+PART 21: ICONIC RIVALRIES, HEAD-TO-HEAD FLASHPOINTS, AND DERBY CLASSICS (Q701–Q750)
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q701. Level 3 — "El Clasico" of the IPL: Chennai Super Kings vs Mumbai Indians
+Contested in four championship finals (2010, 2013, 2015, and 2019), the rivalry between Chennai Super Kings and Mumbai Indians is the fiercest in IPL history—with Mumbai holding a slight overall head-to-head edge (including winning three of their four final meetings). Which franchise won their inaugural meeting in April 2008 at Chepauk by 6 runs after Matthew Hayden smashed 81 off 46 balls?
 
 Answer:
-
-Winner: Mumbai Indians
-Venue: Dubai International Cricket Stadium, Dubai
+Chennai Super Kings (CSK 208/5 beat MI 202/7).
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Suresh Raina (53) and MS Dhoni (30) supported Hayden before Joginder Sharma held off Abhishek Nayar (45\* off 20) in the final over.
 
 Additional fact check:
-Verified against the IPL season table.
+Mumbai Indians avenged that loss three weeks later at Wankhede Stadium behind Sanath Jayasuriya's 114\* off 48 balls.
 
-Q701. Level 4 — Final: IPL 2020 Winner + Winning margin
+Q702. Level 3 — The Southern Derby: Royal Challengers Bengaluru vs Chennai Super Kings
+Pitting Virat Kohli against MS Dhoni across nearly two decades, the Southern Derby produced classic finishes—including Dhoni's 84\* in a 1-run defeat in 2019, Albie Morkel's 28-run over off Kohli in 2012, and RCB's famous May 2024 league finale at Chinnaswamy where RCB needed to win by 18 runs to overtake CSK on Net Run Rate for the fourth playoff spot. By what exact margin did RCB win that May 2024 thriller?
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Winning margin: 5 wickets
+27 runs (RCB 218/5 beat CSK 191/7).
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+With CSK needing 17 runs off Yash Dayal's final over to qualify on NRR, MS Dhoni hit a 110-metre six off the first ball before Dayal dismissed Dhoni on the second delivery and conceded just one run off the last four balls.
 
 Additional fact check:
-Verified against the IPL season table.
+That victory capped RCB's six-match winning streak from eighth place into the 2024 playoffs.
 
-Q702. Level 4 — Final: IPL 2020 Runner-up + Venue
+Q703. Level 3 — The Eastern-Southern Clash: KKR vs RCB
+From Brendon McCullum's 158\* on opening night in 2008 to RCB's 49 all-out in 2017, fixtures between Kolkata Knight Riders and Royal Challengers Bengaluru have produced the most extreme scorelines in IPL history. Which franchise defeated KKR by seven wickets at Eden Gardens in the opening match of the 2025 season on 22 March 2025?
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: losing franchise, ground.
-
 Answer:
-
-Runner-up: Delhi Capitals
-Venue: Dubai International Cricket Stadium, Dubai
+Royal Challengers Bengaluru (chasing 175 in 16.2 overs behind Virat Kohli's 59\* and Phil Salt's 56).
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+RCB's opening-night victory in Kolkata launched their championship-winning 2025 campaign under new captain Rajat Patidar.
 
 Additional fact check:
-Verified against the IPL season table.
+Krunal Pandya took 3/29 in that 2025 opener before going on to win Player of the Match in the 2025 final.
 
-Q703. Level 4 — Final: IPL 2020 Runner-up + Winning margin
+Q704. Level 3 — The Royal Derby: Rajasthan Royals vs Royal Challengers Bengaluru
+Often decided by razor-thin margins, the clash between Rajasthan Royals and RCB saw Rajasthan eliminate RCB in both the 2022 Qualifier 2 (Jos Buttler 106\*) and the 2024 Eliminator (Ravichandran Ashwin 2/19). In April 2024 at Jaipur, despite Virat Kohli scoring an unbeaten 113\* off 72 balls for RCB, which Rajasthan Royals opener hit 100\* off 58 balls—reaching his century with a six off the final delivery—to seal a six-wicket chase?
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: losing franchise, margin.
-
 Answer:
-
-Runner-up: Delhi Capitals
-Winning margin: 5 wickets
+Jos Buttler.
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Buttler's unbeaten hundred on his 100th IPL appearance spoiled Kohli's eighth career IPL century.
 
 Additional fact check:
-Verified against the IPL season table.
+Buttler's knock made him the first batter to score an IPL century on his 100th appearance in the tournament.
 
-Q704. Level 4 — Final: IPL 2020 Venue + Winning margin
+Q705. Level 4 — The Deccan / Hyderabad Rivalry with Mumbai Indians
+Hyderabad franchises (Deccan Chargers and Sunrisers Hyderabad) have repeatedly pulled off improbable low-scoring defenses against Mumbai Indians—including SRH defending 118 at Wankhede in 2018 (bowling MI out for 87) and Alzarri Joseph taking 6/12 for MI in Hyderabad in 2019 (bowling SRH out for 96). In May 2010 at DY Patil Stadium, which Mumbai off-spinner took 4/21 and scored 49\* off 18 balls to defeat defending champions Deccan Chargers?
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: ground, margin.
-
 Answer:
-
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 5 wickets
+Harbhajan Singh.
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Harbhajan's all-round masterclass carried Mumbai Indians to a 63-run victory in Navi Mumbai.
 
 Additional fact check:
-Verified against the IPL season table.
+Fourteen years later in March 2024, SRH and MI flipped the script entirely in Hyderabad, combining for 523 runs (SRH 277/3 vs MI 246/5).
 
-Q705. Level 4 — Final: IPL 2020 Winner + Runner-up + Venue
+Q706. Level 3 — The Northern Rivalry: Delhi Capitals vs Punjab Kings
+Before Punjab Kings pulled off their all-time record 265-run chase against Delhi Capitals in April 2026, their rivalry had produced multiple Super Overs—including September 2020 in Dubai, where Kagiso Rabada took 2/2 in the Super Over after Marcus Stoinis (53 off 21) tied the game, and Chris Jordan was ruled short of a run by umpire Nitin Menon. Which Delhi batter hit the winning Super Over runs against Mohammed Shami in that September 2020 clash?
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Delhi Capitals
-Venue: Dubai International Cricket Stadium, Dubai
+Rishabh Pant (hitting a two and a wide to chase 3 runs).
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Nitin Menon's "one-short" call on Chris Jordan proved decisive as KXIP fell one run shy in regulation before Rabada dominated the Super Over.
 
 Additional fact check:
-Verified against the IPL season table.
+Mayank Agarwal had scored 89 off 60 balls for KXIP in that match before falling with scores tied.
 
-Q706. Level 4 — Final: IPL 2020 Winner + Runner-up + Winning margin
+Q707. Level 3 — The Gujarat Derby: Gujarat Titans vs Rajasthan Royals (2022–2026)
+Since Gujarat Titans' debut in 2022, their clashes with Rajasthan Royals have produced high-stakes drama—including the 2022 Qualifier 1, the 2022 IPL Final (won by GT by 7 wickets), and Vaibhav Sooryavanshi's 35-ball century in April 2025. Who hit 104 off 53 balls for Gujarat Titans to eliminate Rajasthan Royals in the 2026 Qualifier 2 at Mullanpur?
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Delhi Capitals
-Winning margin: 5 wickets
+Shubman Gill.
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Gill's century powered GT to a seven-wicket chase of 215, propelling them into the 2026 final against RCB.
 
 Additional fact check:
-Verified against the IPL season table.
+In April 2024 at Jaipur, Rashid Khan had also hit a final-ball four off Avesh Khan (24\* off 11) alongside Rahul Tewatia to hand RR their first defeat of the 2024 season.
 
-Q707. Level 4 — Final: IPL 2020 Winner + Venue + Winning margin
+Q708. Level 4 — The RPSG Group Derby: Lucknow Super Giants vs Kolkata Knight Riders
+Owned by Sanjiv Goenka's RPSG Group—headquartered in Kolkata—Lucknow Super Giants' clashes with Kolkata Knight Riders carry intense local pride in Bengal, even prompting LSG to wear a special maroon-and-green Mohun Bagan-inspired jersey at Eden Gardens in 2023 and 2024. Which KKR opener blasted 81 off 39 balls in Lucknow in May 2024 to power KKR to 235/6 and a 98-run victory?
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 5 wickets
+Sunil Narine.
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+KKR swept LSG in both 2024 meetings after LSG had won their first three encounters in 2022–2023 (including a 2-run thriller at DY Patil Stadium in 2022 where Quinton de Kock hit 140\* and KL Rahul hit 68\*).
 
 Additional fact check:
-Verified against the IPL season table.
+Quinton de Kock's 140\* off 70 balls against KKR in May 2022—sharing an unbroken 210-run opening stand with KL Rahul—remains the highest individual score in Lucknow Super Giants franchise history.
 
-Q708. Level 4 — Final: IPL 2020 Runner-up + Venue + Winning margin
+Q709. Level 3 — The 2008–2011 KKR vs Deccan Chargers "Gilchrist vs Ganguly" Battles
+During the IPL's opening four seasons, clashes between Sourav Ganguly's Kolkata Knight Riders and Adam Gilchrist's Deccan Chargers were marquee television events. In April 2008 at Eden Gardens, Deccan Chargers were bowled out for 110 before KKR chased it down by five wickets. Who top-scored with 44\* off 34 balls for KKR in that rain-interrupted Eden Gardens opener?
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
-
 Answer:
-
-Runner-up: Delhi Capitals
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 5 wickets
+David Hussey (while Murali Kartik took 3/17).
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+In May 2009 in Johannesburg, Deccan Chargers avenged that defeat off the final delivery when Rohit Sharma (32\*) hit Mashrafe Mortaza for a last-ball six.
 
 Additional fact check:
-Verified against the IPL season table.
+In 2010, Deccan Chargers also defeated KKR in the opening match of the third edition at DY Patil Stadium despite Angelo Mathews and Owais Shah's fightback.
 
-Q709. Level 4 — Final: IPL 2020 Winner + Runner-up + Venue + Winning margin
+Q710. Level 3 — The 2016–2017 Gujarat Lions vs Rising Pune Supergiant Expansion Rivalry
+During the two seasons when CSK and RR were suspended, temporary rivals Gujarat Lions and Rising Pune Supergiant met four times—with Gujarat Lions winning their first three encounters in 2016 and April 2017 (highlighted by Andrew Tye's debut hat-trick and 5/17) before Ben Stokes's 103\* gave Pune their lone victory in May 2017. Which Gujarat Lions opener scored 85 off 49 balls in their April 2016 chase at Rajkot?
 
-For the IPL 2020 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Delhi Capitals
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 5 wickets
+Aaron Finch (partnering Brendon McCullum's 43 to chase 164).
 
 Why:
-IPL 2020: Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Both temporary franchises dissolved immediately after the 2017 season when CSK and RR returned.
 
 Additional fact check:
-Verified against the IPL season table.
+In their April 2017 meeting in Rajkot, Dwayne Smith (47) and Brendon McCullum (45) helped Gujarat chase 172 despite Steve Smith's 43 for Pune.
 
-Q710. Level 4 — Final: IPL 2021 Complete Result
+PART 22: STATISTICAL QUIRKS, RARE DISMISSALS, AND UNBROKEN RECORDS (Q711–Q760)
 
-Give the complete IPL 2021 championship result: winner, runner-up, venue, and winning margin.
+Q711. Level 4 — Adam Gilchrist's One-Ball Bowling Career: Wicket on the Only Ball Bowled (2013)
+In his final IPL appearance in May 2013 at Dharamshala, Kings XI Punjab captain Adam Gilchrist handed his wicketkeeping gloves to Gurkeerat Singh Mann, removed his pads, and walked up to bowl the final over of Mumbai Indians' innings—dismissing Harbhajan Singh caught at midwicket off his very first delivery before immediately ending his bowling spell! What were Gilchrist's official career IPL bowling figures?
 
 Answer:
+0.1 overs, 0 maidens, 0 runs, 1 wicket (economy rate 0.00, average 0.00, strike rate 1.0).
 
-Winner: Chennai Super Kings
-Runner-up: Kolkata Knight Riders
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 27 runs
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Gilchrist celebrated the wicket by doing "Gangnam Style" dance steps with his KXIP teammates as Punjab won by 50 runs.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q711. Level 4 — Final: IPL 2021 Winner + Runner-up
+Gilchrist remains the only player in IPL history to take a wicket with the only ball he ever bowled in the tournament.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q712. Level 3 — Most IPL Matches Played Without Scoring a Half-Century
+Which veteran Indian leg-spinner—who played 192 IPL matches across 16 seasons (2008–2024) for Kings XI Punjab, Kolkata Knight Riders, Chennai Super Kings, and Mumbai Indians—holds the record for playing the most IPL matches without ever registering an individual half-century (highest score 24\*)?
 
 Answer:
+Piyush Chawla.
 
-Winner: Chennai Super Kings
-Runner-up: Kolkata Knight Riders
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Chawla scored 624 career IPL runs across 192 appearances without ever reaching 50 in an innings.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q712. Level 4 — Final: IPL 2021 Winner + Venue
+Among specialist batters, every player with 75 or more IPL appearances has recorded at least one half-century.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q713. Level 3 — Virat Kohli vs. MS Dhoni: Unusual Career Bowling Footnotes
+Across their legendary careers, both Virat Kohli and MS Dhoni occasionally rolled their arm over with the ball in the IPL. While Virat Kohli claimed four career IPL wickets (including dismissing Kevin Pietersen), how many deliveries did MS Dhoni bowl across his entire 19-season IPL career—and how many wickets did he take?
 
 Answer:
+12 deliveries (2 overs) and 0 wickets (conceding 25 runs).
 
-Winner: Chennai Super Kings
-Venue: Dubai International Cricket Stadium, Dubai
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Kohli famously bowled the 19th over at Chepauk in 2012 where Albie Morkel hit him for 28 runs, after which Kohli phased out his medium pace in the IPL.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q713. Level 4 — Final: IPL 2021 Winner + Winning margin
+Rohit Sharma, by contrast, claimed 15 career IPL wickets—including a famous hat-trick for Deccan Chargers against Mumbai Indians in 2009.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+Q714. Level 4 — Most Runs Scored in an IPL Career Without Winning a Trophy (Through 2026)
+After Virat Kohli finally ended his 18-season title drought with Royal Challengers Bengaluru in 2025 and 2026, which Indian wicketkeeper-batter—who has captained Punjab Kings, Lucknow Super Giants, and Delhi Capitals while amassing over 5,200 career IPL runs—holds the distinction of scoring the most career IPL runs without winning an IPL championship through 2026?
 
 Answer:
+KL Rahul (edging AB de Villiers's 5,162 runs).
 
-Winner: Chennai Super Kings
-Winning margin: 27 runs
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Shikhar Dhawan won the 2016 IPL with SRH, David Warner won in 2016, Virat Kohli won in 2025 and 2026, and Rohit Sharma/Suresh Raina/MS Dhoni/Robin Uthappa/Gautam Gambhir all won multiple titles—leaving KL Rahul and AB de Villiers atop the trophyless run charts.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q714. Level 4 — Final: IPL 2021 Runner-up + Venue
+Rahul holds the all-time record for the highest individual score by an Indian in IPL history (152\* in 2026).
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q715. Level 3 — Most Sixes in a Single IPL Innings: Chris Gayle's 17 Maximums (2013)
+During his unbeaten 175 off 66 balls against Pune Warriors India in April 2013, Chris Gayle cleared the boundary 17 times—accounting for 102 runs in sixes alone. Which four Indian batters share the Indian single-innings record of 11 sixes in an IPL knock?
 
 Answer:
+Murali Vijay (127 vs RR, 2010), Sanju Samson (102\* vs RCB, 2018), Shreyas Iyer (93\* vs KKR, 2018), and Vaibhav Sooryavanshi (101 vs GT, 2025).
 
-Runner-up: Kolkata Knight Riders
-Venue: Dubai International Cricket Stadium, Dubai
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+No Indian batter has yet hit 12 sixes in a single IPL innings, leaving 11 sixes as the shared Indian benchmark.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q715. Level 4 — Final: IPL 2021 Runner-up + Winning margin
+Brendon McCullum hit 13 sixes in his 158\* in the very first IPL match in April 2008—the second-highest overseas tally behind Gayle's 17.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q716. Level 3 — Highest Percentage of Team Runs in a Completed IPL Innings: Brendon McCullum's 71.17%
+In the very first match of IPL history on April 18, 2008, Brendon McCullum scored 158\* out of Kolkata Knight Riders' team total of 222/3—accounting for 71.17% of KKR's runs. Which batter ranks second all-time in percentage of team runs in a completed 20-over IPL innings, scoring 128\* out of Delhi Daredevils' 187/5 (68.44%) in May 2018?
 
 Answer:
+Rishabh Pant.
 
-Runner-up: Kolkata Knight Riders
-Winning margin: 27 runs
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Chris Gayle's 175\* out of RCB's 263/5 in 2013 accounted for 66.53%, placing third behind McCullum (71.17%) and Pant (68.44%).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q716. Level 4 — Final: IPL 2021 Venue + Winning margin
+In shortened/all-out innings, Manish Pandey's 114\* out of RCB's 170/4 in 2009 accounted for 67.05%.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: ground, margin.
+Q717. Level 4 — Identical Twins in the IPL: Marco and Duan Jansen (2023)
+While brothers like Hardik and Krunal Pandya, Yusuf and Irfan Pathan, and Albie and Morne Morkel have long been fixtures of the IPL, a historic first occurred in April 2023 at the Wankhede Stadium during a match between Mumbai Indians and Sunrisers Hyderabad. What sibling milestone did South African cricketers Marco Jansen and Duan Jansen achieve that afternoon?
 
 Answer:
+They became the first identical twins to play against each other in an IPL match (Marco playing for SRH and Duan debuting for MI).
 
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 27 runs
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Duan Jansen bowled four overs for Mumbai Indians while Marco Jansen featured for Sunrisers Hyderabad in MI's 14-run victory.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q717. Level 4 — Final: IPL 2021 Winner + Runner-up + Venue
+Steve and Mark Waugh never played in the IPL, making the Jansens the pioneering twin duo in league history.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q718. Level 3 — Most Consecutive 50+ Scores in IPL History: Five in a Row
+Three batters share the all-time IPL record for scoring half-centuries in five consecutive innings: Virender Sehwag (for Delhi Daredevils in 2012), Jos Buttler (for Rajasthan Royals in 2018), and which Australian left-handed opener who matched the streak for Sunrisers Hyderabad across 2018–2019?
 
 Answer:
+David Warner.
 
-Winner: Chennai Super Kings
-Runner-up: Kolkata Knight Riders
-Venue: Dubai International Cricket Stadium, Dubai
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Buttler's five consecutive fifties in May 2018 (67, 51, 82, 95\*, 94\*) single-handedly dragged Rajasthan Royals into the playoffs after he was promoted to open.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q718. Level 4 — Final: IPL 2021 Winner + Runner-up + Winning margin
+Virat Kohli (four consecutive fifties in 2016) and KL Rahul (four in 2018) sit just behind the five-in-a-row trio.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q719. Level 3 — Most Catches in a Single IPL Season by a Non-Wicketkeeper: 19 Catches
+During the 2015 IPL season, which South African middle-order batter—representing Royal Challengers Bangalore—set the all-time single-season IPL record for the most outfield catches taken by a non-wicketkeeper with 19 catches in 16 matches?
 
 Answer:
+AB de Villiers.
 
-Winner: Chennai Super Kings
-Runner-up: Kolkata Knight Riders
-Winning margin: 27 runs
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+De Villiers held 19 catches at long-on, deep midwicket, and cover—ahead of Riyan Parag (17 catches in 2022) and Kieron Pollard (15 catches in 2017).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q719. Level 4 — Final: IPL 2021 Winner + Venue + Winning margin
+In 2022, Riyan Parag took 17 outfield catches for Rajasthan Royals, the highest single-season tally by an Indian non-wicketkeeper.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
+Q720. Level 3 — Most Dismissals in a Single IPL Season by a Wicketkeeper: 26 Dismissals
+During the 2013 IPL season, which Tamil Nadu wicketkeeper-batter representing Mumbai Indians set the all-time single-season IPL record for the most wicketkeeping dismissals with 26 dismissals (19 catches and 7 stumpings) in 19 matches—helping MI win their maiden championship?
 
 Answer:
+Dinesh Karthik.
 
-Winner: Chennai Super Kings
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 27 runs
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Karthik's 26 dismissals in 2013 surpassed Adam Gilchrist's 18 dismissals (2009) and Rishabh Pant's 24 dismissals (2019).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q720. Level 4 — Final: IPL 2021 Runner-up + Venue + Winning margin
+Karthik also scored 510 runs in that 2013 championship campaign.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
+Q721. Level 4 — Most Wickets in Powerplay Overs in a Single IPL Season: Mohammed Shami's 17 Scalps (2023)
+During his 28-wicket Purple Cap campaign for Gujarat Titans in 2023, Mohammed Shami claimed 17 wickets inside the mandatory six-over powerplay—breaking Trent Boult's 2020 record (16 powerplay wickets) and Mitchell Johnson's 2013 mark (16). Against which franchise did Shami take 4/11 entirely inside the powerplay in Ahmedabad in May 2023?
 
 Answer:
+Delhi Capitals (dismissing Phil Salt first ball, Rilee Rossouw, Manish Pandey, and Priyam Garg inside six overs).
 
-Runner-up: Kolkata Knight Riders
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 27 runs
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Shami reduced Delhi Capitals to 23/4 inside the powerplay, though DC still defended 130/8 by five runs.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q721. Level 4 — Final: IPL 2021 Winner + Runner-up + Venue + Winning margin
+Shami's 17 powerplay wickets in 2023 remain the single-season powerplay benchmark in IPL history.
 
-For the IPL 2021 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
+Q722. Level 3 — Highest Team Total Without a Single Individual Fifty: Mumbai Indians' 234/5 (2024)
+In April 2024 at the Wankhede Stadium, Mumbai Indians piled up 234/5 against Delhi Capitals—with Rohit Sharma top-scoring on 49 off 27 balls, supported by Ishan Kishan (42), Tim David (45\*), and Romario Shepherd (39\* off 10 balls). What unique T20 statistical record did this innings set?
 
 Answer:
+The highest team total in IPL (and men's T20) history without a single individual batter scoring a half-century.
 
-Winner: Chennai Super Kings
-Runner-up: Kolkata Knight Riders
-Venue: Dubai International Cricket Stadium, Dubai
-Winning margin: 27 runs
-
 Why:
-IPL 2021: Chennai Super Kings beat Kolkata Knight Riders at Dubai International Cricket Stadium, Dubai by 27 runs.
+Every top-order and lower-order Mumbai batter struck at over 180 without anyone passing 49, yielding 234/5 in a 29-run victory.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q722. Level 4 — Final: IPL 2022 Complete Result
+Tristan Stubbs hit 71\* off 25 balls for Delhi Capitals in reply, yet MI's collective depth proved decisive.
 
-Give the complete IPL 2022 championship result: winner, runner-up, venue, and winning margin.
+Q723. Level 3 — Lowest All-Out Team Totals in IPL History: The Sub-60 Club
+Excluding rain-curtailed matches, only three innings in IPL history have ended all out below 60 runs: Royal Challengers Bangalore's 49 vs KKR (2017), Rajasthan Royals' 58 vs RCB (2009), and Rajasthan Royals' 59 vs RCB in Jaipur in May 2023. What remarkable common denominator links all three sub-60 totals?
 
 Answer:
+Royal Challengers Bengaluru were involved in every single one of them—once as the batting victims (49) and twice as the bowling destroyers (58 and 59).
 
-Winner: Gujarat Titans
-Runner-up: Rajasthan Royals
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 7 wickets
-
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+In May 2023 at Jaipur, Wayne Parnell (3/10), Michael Bracewell (2/16), and Karn Sharma (2/19) bowled Rajasthan Royals out for 59 in 10.3 overs for a 112-run victory.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q723. Level 4 — Final: IPL 2022 Winner + Runner-up
+Delhi Daredevils' 66 vs MI (2017) and 67 vs KXIP (2017) sit directly above the sub-60 trio.
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
+Q724. Level 4 — Largest Victory Margins by Runs in IPL History: The 140+ Run Club
+Only three IPL matches have been decided by a margin of 140 or more runs: Mumbai Indians' 146-run win over Delhi Daredevils in May 2017 (MI 212/3 vs DD 66 all out), RCB's 144-run win over Gujarat Lions in May 2016 (RCB 248/3 vs GL 104 all out), and which historic opening-night match decided by 140 runs?
 
 Answer:
+Kolkata Knight Riders' 140-run win over Royal Challengers Bangalore on April 18, 2008 (KKR 222/3 vs RCB 82 all out).
 
-Winner: Gujarat Titans
-Runner-up: Rajasthan Royals
-
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+In Mumbai Indians' 146-run win in May 2017 at Feroz Shah Kotla—the largest victory margin by runs in IPL history—Lendl Simmons (66) and Kieron Pollard (63\*) powered MI to 212/3 before Harbhajan Singh (3/22) and Karn Sharma (3/11) skittled Delhi for 66.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q724. Level 4 — Final: IPL 2022 Winner + Venue
+Delhi Daredevils suffered two sub-70 all-out collapses in a seven-day span in May 2017 (67 vs KXIP and 66 vs MI).
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, ground.
+Q725. Level 3 — Fastest Chase of a 150+ Target: Chasing 166 in 9.4 Overs (2024)
+In May 2024 at Hyderabad, Lucknow Super Giants posted 165/4 against Sunrisers Hyderabad. In reply, Travis Head (89\* off 30 balls) and Abhishek Sharma (75\* off 28 balls) chased down 167/0 in just 9.4 overs (58 legal deliveries)—winning by 10 wickets with 62 balls remaining! What all-time IPL record did this chase establish?
 
 Answer:
+The fastest successful chase of a 150-plus target in IPL history (9.4 overs), and the largest victory margin by balls remaining (62 balls) in a 150+ chase.
 
-Winner: Gujarat Titans
-Venue: Narendra Modi Stadium, Ahmedabad
-
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+SRH raced to 107/0 inside the 6-over powerplay and never lost a wicket, finishing the game before the halfway mark of the innings.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q725. Level 4 — Final: IPL 2022 Winner + Winning margin
+Overall, Mumbai Indians' 8-wicket chase of KKR's 67 all out in 5.3 overs (87 balls remaining) at Wankhede in May 2008 holds the all-time record for most balls remaining in any IPL chase.
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, margin.
+Q726. Level 3 — The 10-Wicket Victory Club: Highest Target Chased Without Losing a Wicket (184)
+Among all 10-wicket victories in IPL history, the highest target ever chased without losing a wicket stands at 184—achieved by Kolkata Knight Riders against Gujarat Lions in Rajkot in April 2017 (184/0 in 14.5 overs) behind Chris Lynn (93\* off 41) and which KKR opening captain who scored 76\* off 48 balls?
 
 Answer:
+Gautam Gambhir.
 
-Winner: Gujarat Titans
-Winning margin: 7 wickets
-
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+Lynn and Gambhir broke the previous 10-wicket chase record of 163 (set by Adam Gilchrist and V.V.S. Laxman for Deccan Chargers against Mumbai Indians in 2008).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q726. Level 4 — Final: IPL 2022 Runner-up + Venue
+Other iconic 10-wicket chases include Devdutt Padikkal (101\*) and Virat Kohli (72\*) chasing 178 for RCB against Rajasthan Royals at Wankhede in April 2021, and Quinton de Kock (70\*) and Ishan Kishan (68\*) chasing 115 for MI against CSK in Sharjah in 2020.
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q727. Level 4 — Andre Russell's 48\* off 13 Balls at Chinnaswamy (2019)
+Between 2015 and 2024, Kolkata Knight Riders dominated their head-to-head series against Royal Challengers Bengaluru, winning 12 of 16 encounters. In April 2019 at Bengaluru, with KKR needing 53 runs off the final three overs chasing RCB's 205/3 (Virat Kohli 84, AB de Villiers 63), which Jamaican all-rounder blasted 48\* off 13 balls (1 four, 7 sixes) to seal a five-wicket chase with five balls to spare?
 
 Answer:
+Andre Russell.
 
-Runner-up: Rajasthan Royals
-Venue: Narendra Modi Stadium, Ahmedabad
-
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+Russell dismantled Mohammed Siraj, Marcus Stoinis, and Tim Southee in the death overs, launching seven maximums in 13 deliveries.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q727. Level 4 — Final: IPL 2022 Runner-up + Winning margin
+This innings anchored Russell's 2019 MVP campaign in which he scored 510 runs at a strike rate of 204.81.
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: losing franchise, margin.
+Q728. Level 3 — Virat Kohli's Championship-Winning Run Tallies (2025 & 2026)
+Across the 19 IPL editions from 2008 through 2026, only two batters ever won the Orange Cap and lifted the championship trophy in the exact same season: Robin Uthappa (2014, KKR) and Ruturaj Gaikwad (2021, CSK)—since in 2025 (Sai Sudharsan, GT) and 2026 (Vaibhav Sooryavanshi, RR), RCB won both titles while Virat Kohli finished outside the Orange Cap top spot. What were Virat Kohli's exact run tallies in RCB's 2025 and 2026 title-winning campaigns?
 
 Answer:
+657 runs in 2025 and 675 runs in 2026.
 
-Runner-up: Rajasthan Royals
-Winning margin: 7 wickets
-
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+Kohli's consistency (exceeding 650 runs in both championship seasons, plus 75\* in the 2026 final) allowed Rajat Patidar's squad to capture back-to-back trophies.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q728. Level 4 — Final: IPL 2022 Venue + Winning margin
+In 2016, when Kohli scored a record 973 runs and won the Orange Cap, RCB lost the final by 8 runs to SRH.
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: ground, margin.
+Q729. Level 3 — Purple Cap Winners Who Lifted the Trophy in the Same Season
+Winning the Purple Cap and the IPL championship in the exact same season has occurred only three times across nineteen editions (2008–2026)—never once between 2017 and 2026, when runners-up Kagiso Rabada (2020, 2026), Yuzvendra Chahal (2022), and Mohammed Shami (2023) all fell short in the final. Name all three bowlers who won both the Purple Cap and the IPL title in the same year.
 
 Answer:
+Sohail Tanvir (2008, Rajasthan Royals), R. P. Singh (2009, Deccan Chargers), and Bhuvneshwar Kumar (2016, Sunrisers Hyderabad).
 
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 7 wickets
-
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+Remarkably, five-time champions Mumbai Indians and Chennai Super Kings never housed a Purple Cap winner during any of their ten combined title-winning seasons!
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q729. Level 4 — Final: IPL 2022 Winner + Runner-up + Venue
+Dwayne Bravo won Purple Caps for CSK in 2013 (32 wickets) and 2015 (26 wickets), but CSK finished runners-up to Mumbai Indians in both finals.
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
+Q730. Level 4 — Most Runs Conceded in a Single IPL Season by a Bowler: Tushar Deshpande's 564 Runs (2023)
+During Chennai Super Kings' 2023 championship run, which Mumbai right-arm fast bowler finished as CSK's leading wicket-taker (21 wickets) while simultaneously setting an all-time IPL record for conceding the most runs in a single season (564 runs in 16 matches)?
 
 Answer:
+Tushar Deshpande.
 
-Winner: Gujarat Titans
-Runner-up: Rajasthan Royals
-Venue: Narendra Modi Stadium, Ahmedabad
-
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+Despite conceding 564 runs at an economy of 9.92, Deshpande's 21 wickets proved vital to CSK's fifth title triumph.
 
 Additional fact check:
-Verified against the IPL season table.
+Deshpande also holds the distinction of being the very first Impact Player in IPL history (March 31, 2023).
 
-Q730. Level 4 — Final: IPL 2022 Winner + Runner-up + Winning margin
+PART 23: PLAYER CAREER ARCS, TRADE STORIES, AND UNHERALDED HEROES (Q731–Q790)
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
+Q731. Level 3 — Suryakumar Yadav's Three Championships Across KKR and MI
+Debuting for Mumbai Indians in a single appearance in 2012 before spending four transformative seasons as Kolkata Knight Riders' vice-captain and finisher (2014–2017, winning the 2014 title), Suryakumar Yadav returned to Mumbai Indians at the 2018 mega-auction for ₹3.2 crore—immediately blossoming into a prolific No. 3 batter and winning two IPL MVP awards (2023 and 2025). List the three seasons in which Suryakumar won IPL titles.
 
 Answer:
-
-Winner: Gujarat Titans
-Runner-up: Rajasthan Royals
-Winning margin: 7 wickets
+2014 (with Kolkata Knight Riders), 2019 (with Mumbai Indians), and 2020 (with Mumbai Indians).
 
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+In 2020, Suryakumar scored 480 runs at a strike rate of 145.01 to anchor Mumbai's title defence.
 
 Additional fact check:
-Verified against the IPL season table.
+Suryakumar also captained India to victory in the 2026 ICC Men's T20 World Cup before handing over India's T20I captaincy to Shreyas Iyer in June 2026.
 
-Q731. Level 4 — Final: IPL 2022 Winner + Venue + Winning margin
+Q732. Level 3 — Jasprit Bumrah's 2013 Debut: First Career Wicket in Bengaluru
+Scouted by Mumbai Indians' John Wright during the 2012–13 Syed Mushtaq Ali Trophy for Gujarat, a 19-year-old Jasprit Bumrah made his IPL debut on April 4, 2013, at the M. Chinnaswamy Stadium against Royal Challengers Bangalore, returning 3/32 in four overs. Who was the very first IPL wicket of Jasprit Bumrah's career?
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
-
 Answer:
-
-Winner: Gujarat Titans
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 7 wickets
+Virat Kohli (trapped LBW in Bumrah's opening over after Kohli had struck him for three consecutive fours).
 
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+Bumrah also dismissed Mayank Agarwal and Karun Nair on debut, initiating an iconic one-franchise career that yielded five IPL titles and a maiden MI captaincy stint in 2026.
 
 Additional fact check:
-Verified against the IPL season table.
+Bumrah's 2024 IPL campaign (20 wickets in 13 matches at an extraordinary economy rate of 6.48 amidst a 250+ scoring boom) stands among the finest seasons by a fast bowler in T20 history.
 
-Q732. Level 4 — Final: IPL 2022 Runner-up + Venue + Winning margin
+Q733. Level 4 — Ravindra Jadeja's Full-Circle Jaipur Return (2008 to 2026)
+Starting his IPL career as Shane Warne's "Rockstar" in Rajasthan Royals' 2008 title triumph, serving a 2010 contract ban, playing for Kochi Tuskers Kerala in 2011, becoming a three-time champion with CSK (2018, 2021, 2023), and turning out for Gujarat Lions in 2016–2017, Ravindra Jadeja completed a full career circle in November 2025 when he was traded back to Rajasthan Royals. Which player moved from Rajasthan Royals to CSK in that exact trade?
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
-
 Answer:
-
-Runner-up: Rajasthan Royals
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 7 wickets
+Sanju Samson (traded to CSK for ₹18 crore, with Jadeja at ₹14 crore and Sam Curran at ₹2.4 crore moving to RR).
 
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+Across his career, Jadeja became the first player in IPL history to achieve the double of 2,500+ runs and 150+ wickets, alongside taking over 100 outfield catches.
 
 Additional fact check:
-Verified against the IPL season table.
+Jadeja's final-two-ball 6 and 4 off Mohit Sharma in the 2023 final remains one of the most iconic finishes in IPL history.
 
-Q733. Level 4 — Final: IPL 2022 Winner + Runner-up + Venue + Winning margin
+Q734. Level 3 — Yuzvendra Chahal's Record ₹18 Crore Jeddah Signing
+Originally signed by Mumbai Indians in 2011 (playing just one IPL match for MI in 2013), Yuzvendra Chahal became Royal Challengers Bangalore's all-time leading wicket-taker across eight seasons (2014–2021, taking 139 wickets), won the 2022 Purple Cap with Rajasthan Royals (27 wickets), and joined Punjab Kings in the November 2024 Jeddah mega auction—where he claimed a hat-trick against CSK in April 2025. For what record sum did Punjab Kings sign Chahal in Jeddah?
 
-For the IPL 2022 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
-
 Answer:
-
-Winner: Gujarat Titans
-Runner-up: Rajasthan Royals
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 7 wickets
+₹18 crore (making him the most expensive spin bowler in IPL auction history).
 
 Why:
-IPL 2022: Gujarat Titans beat Rajasthan Royals at Narendra Modi Stadium, Ahmedabad by 7 wickets.
+Chahal surpassed Wanindu Hasaranga's ₹10.75 crore mark by over ₹7 crore, reinforcing his status as the IPL's all-time highest wicket-taker.
 
 Additional fact check:
-Verified against the IPL season table.
+Chahal had also won the 2011 and 2013 Champions League T20 titles with Mumbai Indians earlier in his career.
 
-Q734. Level 4 — Final: IPL 2023 Complete Result
+Q735. Level 3 — Bhuvneshwar Kumar's Three Championships Across Hyderabad and Bengaluru
+After representing Pune Warriors India (2011–2013) and spending eleven seasons as Sunrisers Hyderabad's swing spearhead (2014–2024, winning back-to-back Purple Caps in 2016 and 2017 and the 2016 title), Bhuvneshwar Kumar joined Royal Challengers Bengaluru at the Jeddah mega auction—helping RCB win back-to-back titles in 2025 and 2026 and finishing second on the 2026 Purple Cap table with 28 wickets. List the three years in which Bhuvneshwar won IPL titles.
 
-Give the complete IPL 2023 championship result: winner, runner-up, venue, and winning margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Gujarat Titans
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 5 wickets (DLS)
+2016 (with Sunrisers Hyderabad), 2025 (with Royal Challengers Bengaluru), and 2026 (with Royal Challengers Bengaluru).
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+In the 2026 final against Gujarat Titans in Ahmedabad, Bhuvneshwar removed Orange Cap contender Sai Sudharsan early in the powerplay to set up RCB's five-wicket victory.
 
 Additional fact check:
-Verified against the IPL season table.
+Bhuvneshwar's 28 wickets in 2026 represented his highest single-season wicket tally across his entire 16-year IPL career.
 
-Q735. Level 4 — Final: IPL 2023 Winner + Runner-up
+Q736. Level 4 — Trent Boult's Powerplay Mastery Across Franchises
+Debuting with Sunrisers Hyderabad in 2015, playing for KKR in 2017 and Delhi in 2018–2019, winning the 2020 title with Mumbai Indians (taking 25 wickets and winning Final POTM), starring for Rajasthan Royals from 2022 to 2024, and returning to Mumbai Indians at the Jeddah mega auction in 2025, how many wickets did Boult take in his 2020 championship season for MI?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Gujarat Titans
+25 wickets (finishing third behind Kagiso Rabada's 30 and Jasprit Bumrah's 27).
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+Boult's new-ball swing inside the powerplay made him the highest powerplay wicket-taker across the 2020–2024 IPL cycle.
 
 Additional fact check:
-Verified against the IPL season table.
+Boult's first-ball dismissal of Marcus Stoinis in the 2020 final remains the only first-ball wicket in IPL final history.
 
-Q736. Level 4 — Final: IPL 2023 Winner + Venue
+Q737. Level 3 — Faf du Plessis's Two-Run Orange Cap Near-Miss in 2021
+Winning two IPL titles with Chennai Super Kings (2018 and 2021, scoring 86 in the 2021 final), turning out for Rising Pune Supergiant in 2016–2017, captaining Royal Challengers Bengaluru from 2022 to 2024 (scoring 730 runs in 2023), and deputising as captain for Delhi Capitals against Mumbai Indians in 2025, how many runs did du Plessis score in his runner-up 2021 Orange Cap race behind Ruturaj Gaikwad?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, ground.
-
 Answer:
-
-Winner: Chennai Super Kings
-Venue: Narendra Modi Stadium, Ahmedabad
+633 runs (finishing just 2 runs behind CSK opening partner Ruturaj Gaikwad's 635 runs).
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+Gaikwad and du Plessis shared 756 opening partnership runs in 2021 to power CSK to their fourth IPL title.
 
 Additional fact check:
-Verified against the IPL season table.
+In 2023, du Plessis won the IPL Maximum Sixes award with 36 maximums for RCB.
 
-Q737. Level 4 — Final: IPL 2023 Winner + Winning margin
+Q738. Level 3 — Sanju Samson's Five-Season Captaincy Tenure in Jaipur (2021–2025)
+Representing Rajasthan Royals across 2013–2015 and 2018–2025 (with two seasons at Delhi Daredevils during RR's suspension), Sanju Samson became Rajasthan's all-time leading run-scorer (over 4,000 runs for RR) and captained them to the 2022 IPL final before his ₹18 crore trade to Chennai Super Kings in November 2025. Which Australian captain did Samson succeed as RR skipper in 2021?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Winning margin: 5 wickets (DLS)
+Steve Smith (who was released by RR ahead of the 2021 auction after finishing last in 2020).
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+Samson captained RR across five seasons (2021–2025) before Riyan Parag assumed full-time leadership in 2026.
 
 Additional fact check:
-Verified against the IPL season table.
+Samson won the 2013 IPL Emerging Player award at age 18 after scoring 206 runs in 11 matches for Rajasthan.
 
-Q738. Level 4 — Final: IPL 2023 Runner-up + Venue
+Q739. Level 4 — Ajinkya Rahane's 2023 CSK Renaissance and 200th IPL Appearance (2026)
+After scoring just 133 runs in 7 matches for KKR in 2022, Ajinkya Rahane was signed by Chennai Super Kings for ₹50 lakh at the 2023 auction—where he reinvented himself as an ultra-aggressive No. 3 batter (326 runs at a strike rate of 172.48, including a 19-ball fifty against MI at Wankhede) to win his first IPL title, before returning to captain KKR in 2025–2026. Which match marked his 200th IPL appearance in March 2026?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: losing franchise, ground.
-
 Answer:
-
-Runner-up: Gujarat Titans
-Venue: Narendra Modi Stadium, Ahmedabad
+KKR vs Mumbai Indians at Wankhede Stadium on 29 March 2026 (where Rahane scored 67).
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+Rahane retired from all forms of cricket in July 2026 after representing six IPL franchises (MI, RR, RPS, DC, CSK, and KKR).
 
 Additional fact check:
-Verified against the IPL season table.
+Rahane scored two IPL centuries in his career—both for Rajasthan Royals (103\* vs RCB in 2012, and 105\* vs Delhi Capitals in 2019).
 
-Q739. Level 4 — Final: IPL 2023 Runner-up + Winning margin
+Q740. Level 3 — Ravichandran Ashwin's 2025 Chepauk Homecoming Before Retirement
+Retiring from the IPL on 27 August 2025 with 187 wickets across 221 appearances, Ravichandran Ashwin began his career at Chennai Super Kings (2009–2015, winning titles in 2010 and 2011), represented Rising Pune Supergiant (2016), captained Kings XI Punjab (2018–2019), played for Delhi Capitals (2020–2021) and Rajasthan Royals (2022–2024), and concluded his playing career back at CSK in 2025. For how much did CSK re-sign Ashwin at the Jeddah mega auction?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: losing franchise, margin.
-
 Answer:
-
-Runner-up: Gujarat Titans
-Winning margin: 5 wickets (DLS)
+₹9.75 crore.
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+Ashwin's emotional homecoming to Chepauk in 2025 reunited him with MS Dhoni and Ravindra Jadeja for one final season before his retirement.
 
 Additional fact check:
-Verified against the IPL season table.
+Ashwin remains the only bowler in IPL history to win two championships with CSK while also captaining another IPL franchise (KXIP).
 
-Q740. Level 4 — Final: IPL 2023 Venue + Winning margin
+Q741. Level 3 — Pravin Tambe's 2013 Champions League T20 Golden Wicket
+Working as a liaison officer at DY Patil Stadium during the early editions of the IPL without ever playing first-class cricket, Mumbai leg-spinner Pravin Tambe was spotted in local club tournaments by Rahul Dravid and signed by Rajasthan Royals in 2013—debuting at age 41 years and 211 days. Which tournament immediately after IPL 2013 saw Tambe win the Golden Wicket as leading wicket-taker?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: ground, margin.
-
 Answer:
-
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 5 wickets (DLS)
+The 2013 Champions League T20 (CLT20), where Tambe took 12 wickets at an economy rate of 4.42 to carry Rajasthan Royals to the final.
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+Tambe's late-blooming rise inspired the 2022 biographical film *Kaun Pravin Tambe?*.
 
 Additional fact check:
-Verified against the IPL season table.
+Tambe claimed 28 wickets across 33 IPL matches for Rajasthan Royals, Gujarat Lions, and Sunrisers Hyderabad.
 
-Q741. Level 4 — Final: IPL 2023 Winner + Runner-up + Venue
+Q742. Level 3 — Swapnil Asnodkar: The "Goa Cannon" of Rajasthan Royals' 2008 Title Run
+Picked up on a ₹10 lakh domestic contract in 2008 without ever playing for India, Goan opening batter Swapnil Asnodkar formed an explosive opening partnership with South African captain Graeme Smith during Rajasthan Royals' inaugural title triumph—scoring 311 runs in 9 matches at a strike rate of 133.47, including 60 off 34 balls against KKR at Eden Gardens. Who nicknamed Asnodkar the "Goa Cannon"?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Gujarat Titans
-Venue: Narendra Modi Stadium, Ahmedabad
+Rajasthan Royals captain-coach Shane Warne.
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+Asnodkar also faced the very first maiden over in IPL history, bowled by Glenn McGrath in April 2008.
 
 Additional fact check:
-Verified against the IPL season table.
+Asnodkar played 20 IPL matches for Rajasthan Royals between 2008 and 2011, scoring 423 runs.
 
-Q742. Level 4 — Final: IPL 2023 Winner + Runner-up + Winning margin
+Q743. Level 4 — Manpreet Gony: From Uncapped 2008 CSK Spearhead to 18-Ball 42 in Mohali
+Drafted by Chennai Super Kings on an uncapped domestic contract in 2008, Punjab right-arm fast-medium bowler Manpreet Gony took 17 wickets in 16 matches during CSK's run to the inaugural final—earning an immediate India ODI call-up for the 2008 Asia Cup. Which other three franchises did Gony represent later in his IPL career?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Gujarat Titans
-Winning margin: 5 wickets (DLS)
+Deccan Chargers (2011–2012), Kings XI Punjab (2013), and Gujarat Lions (2017).
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+In April 2013 at Mohali, Gony famously smashed 42 off 18 balls (4 fours, 3 sixes) for Kings XI Punjab against KKR to win Player of the Match in a 4-run thriller.
 
 Additional fact check:
-Verified against the IPL season table.
+Gony took 37 wickets across 44 career IPL appearances.
 
-Q743. Level 4 — Final: IPL 2023 Winner + Venue + Winning margin
+Q744. Level 3 — Shadab Jakati: The Goan Left-Arm Spinner of CSK's 2010–2011 Title Double
+Another unheralded domestic star unearthed by MS Dhoni at Chennai Super Kings, Goan left-arm orthodox spinner Shadab Jakati claimed 13 wickets in 2010 (including 2/26 in the final against Mumbai Indians, dismissing Sachin Tendulkar and Saurabh Tiwary) and 10 wickets in 2011 to help CSK achieve back-to-back titles. Which franchise did Jakati debut for in South Africa in 2009 with back-to-back four-wicket hauls?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, ground, margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 5 wickets (DLS)
+Chennai Super Kings (taking 4/24 against Delhi Daredevils and 4/22 against Deccan Chargers in May 2009).
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+Jakati claimed 47 wickets across 59 IPL matches for CSK, RCB, and Gujarat Lions.
 
 Additional fact check:
-Verified against the IPL season table.
+In the 2010 final at DY Patil Stadium, Jakati's dismissal of Orange Cap winner Sachin Tendulkar (48) turned the match decisively in CSK's favor.
 
-Q744. Level 4 — Final: IPL 2023 Runner-up + Venue + Winning margin
+Q745. Level 3 — Rahul Sharma: Pune Warriors India's 5.46 Economy Leg-Spinner (2011)
+Diagnosed with Bell's palsy (facial paralysis) shortly before the 2011 season, a 6-foot-4 Punjab leg-spinner delivered a breakout campaign for debutants Pune Warriors India—taking 16 wickets in 14 matches at an extraordinary economy rate of 5.46 (including 2/7 in four overs against Mumbai Indians at Wankhede), earning selection for India's ODI and T20I squads. Identify him.
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: losing franchise, ground, margin.
-
 Answer:
-
-Runner-up: Gujarat Titans
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 5 wickets (DLS)
+Rahul Sharma.
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+His economy rate of 5.46 in 2011 remains one of the lowest single-season economy rates ever recorded by a leg-spinner in IPL history.
 
 Additional fact check:
-Verified against the IPL season table.
+Rahul Sharma took 40 wickets across 44 IPL appearances for Deccan Chargers, Pune Warriors India, Delhi Daredevils, and Chennai Super Kings.
 
-Q745. Level 4 — Final: IPL 2023 Winner + Runner-up + Venue + Winning margin
+Q746. Level 4 — Karn Sharma's 4/16 in the 2017 Qualifier 2 at Chinnaswamy
+Winning consecutive IPL championships in 2016 (Sunrisers Hyderabad), 2017 (Mumbai Indians), and 2018 (Chennai Super Kings), leg-spinner Karn Sharma delivered his finest playoff spell in the 2017 Qualifier 2 at Bengaluru—returning 4/16 in four overs to help bowl Kolkata Knight Riders out for 107. Which four KKR batters did Karn Sharma dismiss in that 2017 Qualifier 2?
 
-For the IPL 2023 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise, ground, margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Gujarat Titans
-Venue: Narendra Modi Stadium, Ahmedabad
-Winning margin: 5 wickets (DLS)
+Sunil Narine, Gautam Gambhir, Colin de Grandhomme, and Ishank Jaggi.
 
 Why:
-IPL 2023: Chennai Super Kings beat Gujarat Titans at Narendra Modi Stadium, Ahmedabad by 5 wickets (DLS).
+Karn Sharma's 4/16 won Player of the Match and carried Mumbai Indians into the 2017 final in Hyderabad, where MI defeated Rising Pune Supergiant by 1 run.
 
 Additional fact check:
-Verified against the IPL season table.
+Karn Sharma remains the only cricketer in IPL history to win three consecutive titles with three different franchises.
 
-Q746. Level 4 — Final: IPL 2024 Complete Result
+Q747. Level 3 — Suryakumar Yadav vs. Shreyas Iyer: Mumbai Teammates to Rival Final Captains
+Both hailing from Mumbai's domestic cricket circuit and debuting in the IPL for Mumbai Indians (Suryakumar in 2012) and Delhi Daredevils (Shreyas Iyer in 2015), these two right-handers both won IPL Emerging Player / MVP honours and captained India in T20Is in 2026. Which franchise did Shreyas Iyer captain to the 2024 IPL title before leading Punjab Kings to the 2025 final?
 
-Give the complete IPL 2024 championship result: winner, runner-up, venue, and winning margin.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Runner-up: Sunrisers Hyderabad
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 8 wickets
+Kolkata Knight Riders.
 
 Why:
-IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+Iyer became the first captain to lead three different franchises into IPL finals: Delhi Capitals (2020), Kolkata Knight Riders (2024), and Punjab Kings (2025).
 
 Additional fact check:
-Verified against the IPL season table.
+Suryakumar Yadav won his two IPL MVP awards in 2023 and 2025—both in Mumbai Indians colours.
 
-Q747. Level 4 — Final: IPL 2024 Winner + Runner-up
+Q748. Level 3 — Tilak Varma's Rise at Mumbai Indians: Retained at ₹8 Crore, Centurion in 2026
+Signed by Mumbai Indians at the 2022 mega-auction for ₹1.70 crore after representing India at the 2020 U-19 World Cup, Hyderabad left-hander Tilak Varma scored 397 runs in 2022 and 84\* off 46 balls in his debut match against RCB in 2023, earning an ₹8 crore retention ahead of 2025. Against which franchise did Tilak smash his maiden IPL century (101\* off 45 balls) on 20 April 2026?
 
-For the IPL 2024 title decider between two named franchises at a known ground, supply: winning franchise, losing franchise.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Runner-up: Sunrisers Hyderabad
+Gujarat Titans (in Mumbai Indians' 99-run win at Narendra Modi Stadium).
 
 Why:
-IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+Tilak's maiden IPL hundred paired with Ashwani Kumar's 4/24 to hand Gujarat Titans one of their heaviest home defeats.
 
 Additional fact check:
-Verified against the IPL season table.
+Tilak Varma was the youngest of Mumbai Indians' five capped Indian retentions ahead of the 2025 mega auction.
 
-Q748. Level 4 — Final: IPL 2024 Winner + Venue
+Q749. Level 3 — Sai Sudharsan's Meteoric Rise: 96 in 2023 Final to 2025 Orange Cap
+Initially drafted by Gujarat Titans in 2022 for ₹20 lakh, Chennai left-hander Sai Sudharsan announced his big-match temperament with 96 off 47 balls in the 2023 IPL final against CSK, hit his maiden IPL century (103 vs CSK) in 2024, and won the 2025 Orange Cap with 759 runs before finishing third in 2026 with 722 runs. Who was his opening partner in all 11 of their record-breaking men's T20 century stands?
 
-For the IPL 2024 title decider between two named franchises at a known ground, supply: winning franchise, ground.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Venue: M. A. Chidambaram Stadium, Chennai
+Shubman Gill.
 
 Why:
-IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+During the 2026 season, Gill and Sudharsan surpassed Virat Kohli and AB de Villiers (10) to become the first pair in men's T20 history with 11 century partnerships.
 
 Additional fact check:
-Verified against the IPL season table.
+Sudharsan also won the IPL Most Fours trophy in both 2025 (88 fours) and 2026 (75 fours).
 
-Q749. Level 4 — Final: IPL 2024 Winner + Winning margin
+Q750. Level 4 — Vaibhav Sooryavanshi: Complete Timeline of a Teenage Phenomenon (2024–2026)
+Born on 27 March 2011 in Samastipur, Bihar, Vaibhav Sooryavanshi rewrote cricket history between November 2024 and November 2026: signed by Rajasthan Royals at age 13 for ₹1.1 crore (Nov 2024), debuting with a first-ball six at age 14y 23d (19 April 2025), hitting a 35-ball 101 vs GT at age 14y 32d (28 April 2025), hitting a 37-ball 103 vs SRH (25 April 2026), breaking Chris Gayle's season sixes record with 72 sixes in the 2026 Eliminator, and sweeping five major awards in 2026. How many runs did Sooryavanshi score to win the 2026 Orange Cap?
 
-For the IPL 2024 title decider between two named franchises at a known ground, supply: winning franchise, margin.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Winning margin: 8 wickets
+776 runs (alongside 436.5 MVP points, 72 sixes, and a 237.30 strike rate).
 
 Why:
-IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+Sooryavanshi became the youngest Orange Cap winner in IPL history (aged 15) and the first player ever to sweep five major awards in a single IPL campaign.
 
 Additional fact check:
-Verified against the IPL season table.
+He also reached 1,000 career T20 runs in 473 balls (fastest ever by balls faced) and 1,000 IPL runs in 23 innings (fastest Indian by innings).
 
-Q750. Level 4 — Final: IPL 2024 Runner-up + Venue
+PART 24: REGULATORY EVOLUTION, BROADCASTING, GOVERNANCE, AND GLOBAL IMPACT (Q751–Q800)
 
-For the IPL 2024 title decider between two named franchises at a known ground, supply: losing franchise, ground.
+Q751. Level 3 — The IPL's Global Franchise Footprint: Sister Teams Across Four Continents
+Beginning with Kolkata Knight Riders' acquisition of Trinbago Knight Riders in the Caribbean Premier League in 2015, IPL franchise owners expanded globally into South Africa's SA20 (where all six franchises are owned by IPL parent groups), the UAE's ILT20, and Major League Cricket (MLC) in the United States. Which IPL franchise group owns MI Cape Town (SA20), MI Emirates (ILT20), and MI New York (MLC)?
 
 Answer:
+Reliance Industries / Indiawin Sports (owners of Mumbai Indians).
 
-Runner-up: Sunrisers Hyderabad
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-IPL 2024: Kolkata Knight Riders beat Sunrisers Hyderabad at M. A. Chidambaram Stadium, Chennai by 8 wickets.
+Mumbai Indians' global network won the inaugural 2023 MLC title (MI New York), the 2024 ILT20 title (MI Emirates), and the 2025 SA20 title (MI Cape Town), making them the first ownership group to win titles across four continents' T20 leagues.
 
 Additional fact check:
-Verified against the IPL season table.
-
+Chennai Super Kings (Joburg Super Kings, Texas Super Kings), Rajasthan Royals (Paarl Royals, Barbados Royals), Delhi Capitals (Pretoria Capitals, Dubai Capitals, Seattle Orcas), and Sunrisers Hyderabad (Sunrisers Eastern Cape) also operate multi-league global portfolios.
 
-Q751. Level 4 — Final: IPL 2008 who-won
+Q752. Level 3 — The Official IPL Trumpet Fanfare: Sonic Identity Since 2008
+When the IPL launched in 2008, its inaugural promotional anthem—"Manoranjan Ka Baap"—featured Bollywood icons and set the template for sports-entertainment marketing in India. Which composer duo composed the iconic IPL stadium trumpet fanfare played between overs and after boundaries across every IPL ground since 2008?
 
-IPL 2008 championship decider: supply the winning franchise.
-
 Answer:
-
-Winner: Rajasthan Royals
+Salim–Sulaiman (Salim Merchant and Sulaiman Merchant).
 
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+The instantly recognizable brass-and-percussion IPL bugle/trumpet theme has remained the signature sonic identity of the league across all 19 editions.
 
 Additional fact check:
-Verified against the IPL season table.
+In the 2026 IPL final at Ahmedabad, playback singer Kailash Kher headlined the innings-break laser-and-fireworks closing ceremony.
 
-Q752. Level 4 — Final: IPL 2008 who-lost
+Q753. Level 4 — The Title Sponsorship Timeline: DLF to TATA (2008–2028)
+Across the IPL's nineteen seasons, corporate giants have held the league's title sponsorship rights: real estate developer DLF (2008–2012), beverage giant PepsiCo (2013–2015), smartphone maker Vivo (2016–2019 and 2021), fantasy sports platform Dream11 (for the 2020 UAE edition after Vivo paused), and Indian conglomerate Tata Group (from 2022 onward). For what record sum did Tata Group renew the IPL title sponsorship for the 2024–2028 cycle?
 
-IPL 2008 championship decider: supply the runner-up franchise.
-
 Answer:
-
-Runner-up: Chennai Super Kings
+₹2,500 crore (₹500 crore per season for five years—the highest title sponsorship deal in cricket history).
 
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Tata Group exercised its right-to-match option in January 2024 to match Aditya Birla Group's ₹2,500 crore bid.
 
 Additional fact check:
-Verified against the IPL season table.
+By comparison, DLF had originally acquired the inaugural 2008–2012 title rights for ₹200 crore total (₹40 crore per year)—a 12.5-fold increase over sixteen years.
 
-Q753. Level 4 — Final: IPL 2008 where
+Q754. Level 3 — The Broadcast Revolution: Sony MAX to Star Sports to JioStar (2008–2027)
+For its first ten seasons (2008–2017), the IPL was broadcast in India on Sony Pictures Networks (Sony MAX / Sony SIX), before Star India acquired global media rights for 2018–2022 at ₹16,347.50 crore, and the 2023–2027 cycle fetched ₹48,390 crore across Star Sports (TV) and Viacom18/JioCinema (Digital). Following the November 2024 merger of Reliance's Viacom18 and Disney Star, what unified streaming platform broadcast TATA IPL 2025 and 2026?
 
-IPL 2008 championship decider: supply the venue.
-
 Answer:
-
-Venue: DY Patil Stadium, Mumbai
+JioHotstar (operated by the JioStar joint venture).
 
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+The merger consolidated linear television (Star Sports) and digital streaming (JioHotstar) under a single corporate entity for the remainder of the 2023–2027 rights cycle.
 
 Additional fact check:
-Verified against the IPL season table.
+The 2023–2027 media rights valuation of ₹48,390 crore made each IPL match worth roughly ₹118 crore (\$14.5 million)—second globally only to the NFL.
 
-Q754. Level 4 — Final: IPL 2008 margin
+Q755. Level 3 — The Champions League T20 (CLT20): The IPL's Global Spin-Off (2009–2014)
+Launched jointly by the BCCI, Cricket Australia, and Cricket South Africa in 2009, the Champions League Twenty20 pitted the top franchises from the IPL against domestic T20 champions from Australia, South Africa, England, the Caribbean, and New Zealand across six editions before being discontinued after 2014. Which two IPL franchises won two CLT20 titles each?
 
-IPL 2008 championship decider: supply the winning margin.
-
 Answer:
-
-Winning margin: 3 wickets
+Chennai Super Kings (2010 and 2014) and Mumbai Indians (2011 and 2013).
 
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+IPL teams won four of the six CLT20 tournaments, with New South Wales Blues (2009) and Sydney Sixers (2012) winning the other two editions.
 
 Additional fact check:
-Verified against the IPL season table.
+In the 2014 CLT20 final in Bengaluru, Suresh Raina smashed 109\* off 62 balls to lead CSK past KKR by eight wickets.
 
-Q755. Level 4 — Final: IPL 2008 winner-runner
+Q756. Level 4 — The 2017–2019 Supreme Court Committee of Administrators (CoA) Era
+Following the 2013 spot-fixing scandal and the July 2015 Justice Lodha Committee verdict suspending CSK and RR, the Supreme Court of India appointed a four-member Committee of Administrators (CoA) in January 2017—headed by former Comptroller and Auditor General Vinod Rai—to oversee BCCI and IPL governance until elections were held in October 2019. Which former India women's cricket captain served on that four-member CoA?
 
-IPL 2008 championship decider: supply winner and runner-up.
-
 Answer:
-
-Winner: Rajasthan Royals
-Runner-up: Chennai Super Kings
+Diana Edulji (alongside Vinod Rai, Ramachandra Guha, and Vikram Limaye).
 
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+During the CoA's tenure, the BCCI introduced standardized conflict-of-interest rules, preventing active national coaches (such as Rahul Dravid) from simultaneously holding IPL franchise roles.
 
 Additional fact check:
-Verified against the IPL season table.
+Former India captain Sourav Ganguly was elected BCCI President in October 2019, concluding the CoA's mandate.
 
-Q756. Level 4 — Final: IPL 2008 winner-venue
+Q757. Level 3 — The DRS Introduction in the IPL: Ten Seasons Without Reviews (2008–2017)
+While international Test and ODI cricket adopted the Decision Review System (DRS) in 2008–2009, the IPL operated for its first ten editions (2008–2017) without any player reviews—relying solely on on-field umpires and third-umpire run-out/boundary checks. In which IPL season was player DRS finally introduced (with one review per team per innings, later expanded to two in 2022)?
 
-IPL 2008 championship decider: supply winner and venue.
-
 Answer:
-
-Winner: Rajasthan Royals
-Venue: DY Patil Stadium, Mumbai
+2018 (the 11th edition of the IPL).
 
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+In 2022, alongside the expansion to ten teams, the IPL increased the allocation to two unsuccessful reviews per innings, and in 2023 expanded DRS to cover wides and waist-high no-balls.
 
 Additional fact check:
-Verified against the IPL season table.
+The IPL's 2023 introduction of wide and no-ball reviews was later adopted by other major T20 leagues globally.
 
-Q757. Level 4 — Final: IPL 2008 winner-margin
+Q758. Level 3 — The Concussion Substitute Rule vs. The Impact Player Rule
+Adopted by the ICC in 2019 and introduced into the IPL ahead of the 2020 UAE edition, the concussion substitute rule allows a like-for-like replacement if a player suffers a head or neck injury during a match. How does the concussion substitute regulation differ fundamentally from the tactical Impact Player rule introduced in 2023?
 
-IPL 2008 championship decider: supply winner and margin.
-
 Answer:
-
-Winner: Rajasthan Royals
-Winning margin: 3 wickets
+A concussion substitute is strictly a medical safety replacement requiring match doctor and match referee approval for a like-for-like role replacement, whereas an Impact Player is an unrestricted tactical substitution chosen from five pre-named substitutes at any natural break in play.
 
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+In 2023, the IPL also introduced post-toss playing XI nominations, allowing captains to finalize their starting XI and five Impact Player substitutes after learning the toss outcome.
 
 Additional fact check:
-Verified against the IPL season table.
+Crucially, an Impact Player can bat and bowl a full four-over quota regardless of whether the player they replaced had already batted or bowled.
 
-Q758. Level 4 — Final: IPL 2008 runner-venue
+Q759. Level 4 — Slow Over-Rate In-Game Fielding Penalty (Introduced 2022)
+To curb slow over-rates without suspending marquee captains from crucial fixtures, the IPL enforced an immediate in-game fielding restriction starting in 2022 whenever a bowling team fails to start the 20th over within the allotted 85-minute innings cut-off time. What is that in-game fielding penalty?
 
-IPL 2008 championship decider: supply runner-up and venue.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
+The fielding team is permitted only four fielders outside the 30-yard circle (instead of five) for the remaining overs of the innings.
 
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+The extra-fielder-inside-the-circle penalty directly punishes slow over-rates during the high-scoring death overs.
 
 Additional fact check:
-Verified against the IPL season table.
+In 2025, adopting the ICC Code of Conduct for T20Is further shifted individual over-rate sanctions toward demerit points rather than automatic carryover match bans.
 
-Q759. Level 4 — Final: IPL 2008 runner-margin
+Q760. Level 3 — The COVID-19 Bio-Bubble Era (2020–2022): Three Seasons Under Strict Protocols
+Across three consecutive editions—2020 (staged entirely in the UAE), 2021 (split between India and the UAE), and 2022 (league stage staged across four venues in Mumbai and Pune)—the IPL operated inside strict bio-secure bubbles with daily RT-PCR testing and charter-flight travel. Which franchise won the 2020 title in the empty Dubai stadium?
 
-IPL 2008 championship decider: supply runner-up and margin.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Winning margin: 3 wickets
+Mumbai Indians (defeating Delhi Capitals by 5 wickets).
 
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Despite playing in front of empty stands in 2020, television viewership surged by 23% to over 400 million viewers during the pandemic lockdown.
 
 Additional fact check:
-Verified against the IPL season table.
+Full stadium crowds returned for the 2022 playoffs in Kolkata and Ahmedabad, culminating in 101,566 spectators at the 2022 final.
 
-Q760. Level 4 — Final: IPL 2008 venue-margin
+PART 25: HISTORIC SEASON-BY-SEASON SYNTHESIS AND CROSS-ERA COMPARISONS (Q761–Q830)
 
-IPL 2008 championship decider: supply venue and margin.
+Q761. Level 3 — Comparing the Two Inaugural-Season Champions: Rajasthan Royals (2008) vs. Gujarat Titans (2022)
+Only two franchises in IPL history have won the championship in their very first season of existence: Rajasthan Royals in 2008 (under Shane Warne) and Gujarat Titans in 2022 (under Hardik Pandya). By what exact winning margin did each debut champion win its final?
 
 Answer:
+Rajasthan Royals won by 3 wickets (in 2008 vs CSK), and Gujarat Titans won by 7 wickets (in 2022 vs RR).
 
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 3 wickets
-
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Ironically, Gujarat Titans defeated the original debut champions, Rajasthan Royals, in Ahmedabad on 29 May 2022 to replicate their feat.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q761. Level 4 — Final: IPL 2008 triple-winner
+Both franchises also topped the regular-season league table in their respective debut championship campaigns.
 
-IPL 2008 championship decider: supply winner, runner-up and venue.
+Q762. Level 3 — Comparing the Three Back-to-Back Champions: CSK (2010–11), MI (2019–20), and RCB (2025–26)
+Only three franchises in IPL history have successfully defended their championship crown: Chennai Super Kings (2010 and 2011), Mumbai Indians (2019 and 2020), and Royal Challengers Bengaluru (2025 and 2026). What unique distinction unites all three back-to-back title runs regarding their captains and head coaches?
 
 Answer:
+Every back-to-back champion retained the exact same captain and head coach across both title-winning seasons: MS Dhoni & Stephen Fleming (CSK), Rohit Sharma & Mahela Jayawardene (MI), and Rajat Patidar & Andy Flower (RCB).
 
-Winner: Rajasthan Royals
-Runner-up: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
-
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+Continuity of leadership proved decisive in overcoming the post-title complacency that derailed every other champion in IPL history.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q762. Level 4 — Final: IPL 2008 triple-margin
+RCB (2025–2026) became the first back-to-back champion to win both of its consecutive finals at the exact same stadium (Narendra Modi Stadium, Ahmedabad).
 
-IPL 2008 championship decider: supply winner, runner-up and margin.
+Q763. Level 4 — KKR's Even-Year Championship Symmetry (2012, 2014, 2024)
+Between 2012 and 2024, Kolkata Knight Riders captured three IPL championships (2012, 2014, and 2024) while finishing runners-up once (2021). What calendar-year pattern unites all three of KKR's championship victories—contrasting with Mumbai Indians' four odd-year titles between 2013 and 2019?
 
 Answer:
+All three of KKR's IPL championships (2012, 2014, and 2024) were won in even-numbered calendar years.
 
-Winner: Rajasthan Royals
-Runner-up: Chennai Super Kings
-Winning margin: 3 wickets
-
 Why:
-Rajasthan Royals beat Chennai Super Kings at DY Patil Stadium, Mumbai by 3 wickets.
+By contrast, Chennai Super Kings have won titles in both even years (2010, 2018) and odd years (2011, 2021, 2023).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q763. Level 4 — Final: IPL 2009 who-won
+Sunil Narine is the only cricketer to have played in all three of KKR's championship triumphs (2012, 2014, and 2024).
 
-IPL 2009 championship decider: supply the winning franchise.
+Q764. Level 3 — Lowest First-Innings Totals in IPL Finals: 129/8 (2017) and 130/9 (2022)
+Across the nineteen IPL finals contested from 2008 through 2026, only two teams batting first have failed to cross 135: Mumbai Indians' 129/8 in Hyderabad in 2017, and Rajasthan Royals' 130/9 in Ahmedabad in 2022. How did the outcomes of those two low-scoring finals differ?
 
 Answer:
+In 2017, Mumbai Indians successfully defended 129/8 to win by 1 run (against RPS); in 2022, Gujarat Titans comfortably chased down 130/9 in 18.1 overs to win by 7 wickets (against RR).
 
-Winner: Deccan Chargers
-
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Hardik Pandya's 3/17 (dismissing Jos Buttler, Sanju Samson, and Shimron Hetmyer) dismantled Rajasthan's batting in 2022 before Shubman Gill (45\* off 43) and David Miller (32\* off 19) steered GT home.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q764. Level 4 — Final: IPL 2009 who-lost
+In 2024, Sunrisers Hyderabad were bowled out for 113 in the Chennai final—the lowest all-out total in an IPL final—as KKR chased 114 in 10.3 overs.
 
-IPL 2009 championship decider: supply the runner-up franchise.
+Q765. Level 3 — Highest First-Innings Totals in IPL Finals: 214/4 (2023) and 208/7 (2016)
+Across nineteen IPL championship deciders, only three teams batting first have crossed 205 in a final: Chennai Super Kings (205/5 in 2011), Sunrisers Hyderabad (208/7 in 2016), and Gujarat Titans (214/4 in 2023). Which of those three teams ended on the losing side despite posting the highest-ever innings total in an IPL final?
 
 Answer:
+Gujarat Titans (in 2023, posting 214/4 behind Sai Sudharsan's 96 and Wriddhiman Saha's 54 before rain reduced CSK's target to 171 in 15 overs).
 
-Runner-up: Royal Challengers Bangalore
-
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Rain intervened after three balls of CSK's chase, compressing the target and enabling Ravindra Jadeja's final-two-ball heroics at 3:00 AM.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q765. Level 4 — Final: IPL 2009 where
+Prior to 2023, both 205/5 (CSK in 2011) and 208/7 (SRH in 2016) resulted in victories for the team batting first.
 
-IPL 2009 championship decider: supply the venue.
+Q766. Level 4 — The Complete List of IPL Final Venues (2008–2026)
+Across the nineteen IPL finals staged between 2008 and 2026, eight different stadiums across India, South Africa, and the UAE have hosted the title decider. Which stadium hosted the 2016 final—the only IPL final ever played in Bengaluru?
 
 Answer:
+M. Chinnaswamy Stadium, Bengaluru (where Sunrisers Hyderabad defeated Royal Challengers Bangalore by 8 runs).
 
-Venue: Wanderers Stadium, Johannesburg
-
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+The 2016 final was originally scheduled for Mumbai's Wankhede Stadium before the Bombay High Court ordered all May 2016 matches shifted out of Maharashtra due to severe drought.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q766. Level 4 — Final: IPL 2009 margin
+Similarly, Wankhede Stadium in Mumbai has hosted only one IPL final—the 2018 decider between CSK and SRH.
 
-IPL 2009 championship decider: supply the winning margin.
+Q767. Level 3 — Wooden Spoonists Across Modern Seasons: CSK (2025) and LSG (2026)
+Finishing last (wooden spoon) on the IPL points table has spared almost no franchise: Deccan Chargers finished 8th in 2008, Mumbai Indians finished 10th in 2022 and 2024, Chennai Super Kings suffered their first-ever wooden spoon (10th) in 2025, and which expansion franchise finished 10th for the first time in 2026?
 
 Answer:
+Lucknow Super Giants (finishing on 8 points with an NRR of −0.740 behind ninth-placed Mumbai Indians at −0.584).
 
-Winning margin: 6 runs
-
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+LSG's 2026 wooden spoon followed three consecutive playoff appearances (2022–2024) and a seventh-place finish in 2025.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q767. Level 4 — Final: IPL 2009 winner-runner
+Within weeks of that 10th-place finish, LSG traded captain Rishabh Pant back to Delhi Capitals in exchange for Kuldeep Yadav.
 
-IPL 2009 championship decider: supply winner and runner-up.
+Q768. Level 3 — Franchises That Have Never Won an IPL Title Through 2026
+After Royal Challengers Bengaluru ended their 18-season title drought with back-to-back championships in 2025 and 2026, only three active franchises in the ten-team IPL have yet to lift the trophy. Name all three active titleless franchises.
 
 Answer:
+Delhi Capitals, Punjab Kings, and Lucknow Super Giants.
 
-Winner: Deccan Chargers
-Runner-up: Royal Challengers Bangalore
-
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Both Delhi Capitals (2020) and Punjab Kings (2014, 2025) have reached IPL finals without winning, whereas Lucknow Super Giants (founded in 2022) have reached the Eliminator three times (2022, 2023, 2024) without advancing to a final.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q768. Level 4 — Final: IPL 2009 winner-venue
+Among defunct franchises, Pune Warriors India (2011–2013), Kochi Tuskers Kerala (2011), and Gujarat Lions (2016–2017) never won a title, while Rising Pune Supergiant finished runners-up in 2017.
 
-IPL 2009 championship decider: supply winner and venue.
+Q769. Level 4 — Longest Playoff Qualification Streaks in IPL History
+Which franchise holds the all-time IPL record for the most consecutive playoff appearances, qualifying for the postseason in every single active season from 2008 through 2019 (ten consecutive active editions, missing only 2016–2017 due to suspension, and reaching eight finals in that span)?
 
 Answer:
+Chennai Super Kings.
 
-Winner: Deccan Chargers
-Venue: Wanderers Stadium, Johannesburg
-
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+CSK missed the playoffs for the very first time in franchise history in 2020 (finishing 7th in the UAE).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q769. Level 4 — Final: IPL 2009 winner-margin
+Sunrisers Hyderabad (5 consecutive playoffs from 2016 to 2020) and Mumbai Indians (5 consecutive playoffs from 2010 to 2014) rank next on the all-time streak chart.
 
-IPL 2009 championship decider: supply winner and margin.
+Q770. Level 3 — Most Consecutive Seasons Missing the Playoffs: Punjab's 2015–2024 Drought
+Between reaching their first IPL final in 2014 (under George Bailey) and finally returning to the playoffs and topping the league table in 2025 (under Shreyas Iyer and Ricky Ponting), how many consecutive IPL seasons did Punjab Kings (formerly Kings XI Punjab) miss the playoffs—an all-time league record?
 
 Answer:
+Ten consecutive seasons (2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, and 2024).
 
-Winner: Deccan Chargers
-Winning margin: 6 runs
-
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+During that ten-year drought, Punjab finished sixth four times and eighth twice before Shreyas Iyer's ₹26.75 crore arrival transformed the franchise in 2025.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q770. Level 4 — Final: IPL 2009 runner-venue
+Delhi Daredevils/Capitals previously endured a six-season playoff drought between 2013 and 2018.
 
-IPL 2009 championship decider: supply runner-up and venue.
+Q771. Level 3 — Most Runs in a Single IPL Season: Top Five Leaderboard (Through 2026)
+Virat Kohli's 973 runs in 2016 stands as the all-time single-season run benchmark in IPL history. Name the four batters who occupy spots 2 through 5 on the all-time single-season run leaderboard through 2026.
 
 Answer:
+Shubman Gill (890 in 2023), Jos Buttler (863 in 2022), David Warner (848 in 2016), and Vaibhav Sooryavanshi (776 in 2026 — ahead of Sai Sudharsan's 759 in 2025).
 
-Runner-up: Royal Challengers Bangalore
-Venue: Wanderers Stadium, Johannesburg
-
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+All five of the highest single-season run aggregates in IPL history exceed 775 runs, with Kohli (973) and Warner (848) achieving their totals in the exact same 2016 season!
 
 Additional fact check:
-Verified against the IPL season table.
+Remarkably, none of the top five single-season run-scorers won the IPL championship in those record-breaking years.
 
-Q771. Level 4 — Final: IPL 2009 runner-margin
+Q772. Level 3 — Most Wickets in a Single IPL Season: Top Five Leaderboard (Through 2026)
+Dwayne Bravo (32 wickets in 2013) and Harshal Patel (32 wickets in 2021) share the all-time single-season wicket record. Name the bowlers who round out the top five single-season wicket hauls in IPL history through 2026.
 
-IPL 2009 championship decider: supply runner-up and margin.
-
 Answer:
-
-Runner-up: Royal Challengers Bangalore
-Winning margin: 6 runs
+Kagiso Rabada (30 wickets in 2020), Kagiso Rabada (29 wickets in 2026), and Lasith Malinga / James Faulkner / Mohammed Shami / Bhuvneshwar Kumar (tied at 28 wickets in 2011, 2013, 2023, and 2026 respectively).
 
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Kagiso Rabada is the only bowler in IPL history to feature twice in the top four single-season wicket hauls (30 in 2020 and 29 in 2026).
 
 Additional fact check:
-Verified against the IPL season table.
+Bhuvneshwar Kumar's 28 wickets for RCB in 2026 matched his career-best season tally alongside Malinga (2011), Faulkner (2013), and Shami (2023).
 
-Q772. Level 4 — Final: IPL 2009 venue-margin
+Q773. Level 4 — Best Economy Rate in a Single IPL Season (Minimum 50 Overs Bowled)
+Amidst modern T20 boundary explosions, maintaining an economy rate under 5.50 across an entire IPL season is extraordinary. Which Afghan leg-spinner—representing Sunrisers Hyderabad in the 2020 UAE edition—set the all-time single-season economy benchmark of 5.37 across 64 overs (claiming 20 wickets), edging Sunil Narine's 5.47 in 2012?
 
-IPL 2009 championship decider: supply venue and margin.
-
 Answer:
-
-Venue: Wanderers Stadium, Johannesburg
-Winning margin: 6 runs
+Rashid Khan.
 
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+In the 2020 UAE season, Rashid Khan conceded just 344 runs across 16 matches, stifling middle-order scoring throughout the tournament.
 
 Additional fact check:
-Verified against the IPL season table.
+No bowler in IPL history has conceded fewer than 5.35 runs per over across a minimum of 50 overs bowled in a single edition.
 
-Q773. Level 4 — Final: IPL 2009 triple-winner
+Q774. Level 3 — Highest Strike Rate in a Single IPL Season (Minimum 100 Balls Faced)
+During the 2026 IPL season, 15-year-old Rajasthan Royals opener Vaibhav Sooryavanshi won the Highest Strike Rate award with a seasonal strike rate of 237.30—shattering which Australian opener's 2024 tournament record of 234.04?
 
-IPL 2009 championship decider: supply winner, runner-up and venue.
-
 Answer:
-
-Winner: Deccan Chargers
-Runner-up: Royal Challengers Bangalore
-Venue: Wanderers Stadium, Johannesburg
+Jake Fraser-McGurk (who struck 330 runs off 141 balls for Delhi Capitals in 2024).
 
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Prior to 2024, Andre Russell's 204.81 in 2019 (510 runs off 249 balls) had stood as the gold standard for full-season batting velocity.
 
 Additional fact check:
-Verified against the IPL season table.
+Sooryavanshi's 237.30 strike rate in 2026 came across an entire 776-run Orange Cap season, making it the highest-volume explosive campaign in T20 history.
 
-Q774. Level 4 — Final: IPL 2009 triple-margin
+Q775. Level 3 — Most Sixes in a Single IPL Season: Top Four Leaderboard (Through 2026)
+Breaking Chris Gayle's 14-year-old record of 59 sixes (set in 2012), Vaibhav Sooryavanshi hit 72 sixes in 2026. Which three batters occupy spots 3, 4, and 5 behind Sooryavanshi (72) and Gayle (59)?
 
-IPL 2009 championship decider: supply winner, runner-up and margin.
-
 Answer:
-
-Winner: Deccan Chargers
-Runner-up: Royal Challengers Bangalore
-Winning margin: 6 runs
+Andre Russell (52 sixes in 2019), Chris Gayle (51 sixes in 2013), and Jos Buttler (45 sixes in 2022, ahead of Virat Kohli's 44 in 2011 and Abhishek Sharma's 42 in 2024).
 
 Why:
-Deccan Chargers beat Royal Challengers Bangalore at Wanderers Stadium, Johannesburg by 6 runs.
+Chris Gayle holds two of the top four single-season six-hitting tallies in tournament history (59 in 2012 and 51 in 2013).
 
 Additional fact check:
-Verified against the IPL season table.
+In 2025, Nicholas Pooran led the tournament with 40 sixes for Lucknow Super Giants.
 
-Q775. Level 4 — Final: IPL 2010 who-won
+Q776. Level 3 — Most Fours in a Single IPL Season: Top Four Leaderboard (Through 2026)
+Which Australian left-handed opener holds the all-time single-season IPL record for the most fours hit in a single edition—smashing 88 fours during his 848-run campaign for Sunrisers Hyderabad in 2016, a mark equalled in 2025 by Gujarat Titans' Sai Sudharsan (88 fours)?
 
-IPL 2010 championship decider: supply the winning franchise.
-
 Answer:
-
-Winner: Chennai Super Kings
+David Warner (88 fours in 2016) and Sai Sudharsan (88 fours in 2025), ahead of Sachin Tendulkar (86 fours in 2010) and Shubman Gill (85 fours in 2023).
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Jos Buttler (83 fours in 2022) rounds out the top five single-season four-hitters in IPL history.
 
 Additional fact check:
-Verified against the IPL season table.
+Sai Sudharsan followed his 88 fours in 2025 with 75 fours in 2026 to become the first back-to-back winner of the Most Fours trophy.
 
-Q776. Level 4 — Final: IPL 2010 who-lost
+Q777. Level 4 — Most Dot Balls Bowled in a Single IPL Season: Dale Steyn's 212 Dots (2013)
+Introduced as an official end-of-season award in 2022 (won by Prasidh Krishna, followed by Mohammed Shami in 2023, Jasprit Bumrah in 2024, and Mohammed Siraj in 2025 and 2026), which South African fast bowler holds the all-time single-season IPL record for the most dot balls bowled in one campaign (212 dot balls in 2013)?
 
-IPL 2010 championship decider: supply the runner-up franchise.
-
 Answer:
-
-Runner-up: Mumbai Indians
+Dale Steyn (representing Sunrisers Hyderabad in 2013).
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Steyn bowled over 35 overs' worth of dot balls across 17 matches in 2013 at an economy rate of 5.66, carrying SRH into the playoffs in their debut season.
 
 Additional fact check:
-Verified against the IPL season table.
+Jofra Archer bowled 175 dot balls in 14 matches during his 2020 MVP campaign for Rajasthan Royals.
 
-Q777. Level 4 — Final: IPL 2010 where
+Q778. Level 3 — Highest Opening Partnership in IPL History: 210 Runs Twice (2022 & 2024)
+While Virat Kohli and AB de Villiers hold the overall IPL partnership record (229 runs for the 2nd wicket in 2016), two different opening pairs share the all-time IPL record for the highest first-wicket partnership at 210 runs: Quinton de Kock and KL Rahul (LSG vs KKR, 2022), and which Gujarat Titans opening duo who matched 210 against CSK in Ahmedabad in May 2024?
 
-IPL 2010 championship decider: supply the venue.
-
 Answer:
-
-Venue: DY Patil Stadium, Mumbai
+Shubman Gill (104) and Sai Sudharsan (103).
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Both Gill and Sudharsan scored centuries in that 210-run opening stand at Narendra Modi Stadium, powering GT to 231/3 and a 35-run victory over CSK.
 
 Additional fact check:
-Verified against the IPL season table.
+This was the third time in IPL history (after Kohli/de Villiers in 2016 and Bairstow/Warner in 2019) that two batters from the same team scored centuries in the same innings.
 
-Q778. Level 4 — Final: IPL 2010 margin
+Q779. Level 3 — Devdutt Padikkal's 101\* in the 181/0 Unbroken Chase at Wankhede (2021)
+In April 2021 at the Wankhede Stadium, Royal Challengers Bangalore chased down Rajasthan Royals' 177/9 in 16.3 overs without losing a wicket (181/0)—with Devdutt Padikkal scoring 101\* off 52 balls and Virat Kohli scoring 72\* off 47 balls. What milestone did Padikkal achieve with that innings?
 
-IPL 2010 championship decider: supply the winning margin.
-
 Answer:
-
-Winning margin: 22 runs
+He became the third uncapped Indian batter in IPL history (after Manish Pandey in 2009 and Paul Valthaty in 2011) to score an IPL century.
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Padikkal's 51-ball hundred powered RCB to their fourth consecutive win at the start of the 2021 season.
 
 Additional fact check:
-Verified against the IPL season table.
+Rajat Patidar (2022), Yashasvi Jaiswal (2023), Prabhsimran Singh (2023), and Vaibhav Sooryavanshi (2025) later expanded the uncapped Indian centurion club.
 
-Q779. Level 4 — Final: IPL 2010 winner-runner
+Q780. Level 4 — Lowest First-Innings Totals Defended in IPL Playoffs
+Across the IPL playoff era (2011–2026), bowling attacks have repeatedly defended modest totals under knockout pressure: in an IPL Final, Mumbai Indians defended 129/8 against Rising Pune Supergiant in 2017 (winning by 1 run); in the 2010 semi-final, CSK defended 142/7 against Deccan Chargers. What is the lowest total ever defended in an IPL Eliminator?
 
-IPL 2010 championship decider: supply winner and runner-up.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Mumbai Indians
+162/8 (defended by Sunrisers Hyderabad against Kolkata Knight Riders in the 2016 Eliminator at Feroz Shah Kotla, winning by 22 runs).
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Bhuvneshwar Kumar (3/19) and Moises Henriques (2/17 and 31) strangled KKR's chase to launch SRH's historic title run from third place.
 
 Additional fact check:
-Verified against the IPL season table.
+Across all 19 IPL finals, no team batting first with fewer than 129 runs has ever won the championship.
 
-Q780. Level 4 — Final: IPL 2010 winner-venue
+Q781. Level 3 — The Rare "Hat-Trick + Five-Wicket Haul" in the Same Match
+Taking both a five-wicket haul and a hat-trick in the exact same IPL match is one of the rarest feats in T20 cricket, achieved by only four bowlers in IPL history: Lakshmipathy Balaji (5/24 in 2008), Andrew Tye (5/17 in 2017), Jaydev Unadkat (5/30 in 2017), and which Indian leg-spinner who returned 5/40 with a hat-trick for Rajasthan Royals against KKR at Brabourne Stadium in April 2022?
 
-IPL 2010 championship decider: supply winner and venue.
-
 Answer:
-
-Winner: Chennai Super Kings
-Venue: DY Patil Stadium, Mumbai
+Yuzvendra Chahal.
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Chahal took four wickets in the 17th over (dismissing Venkatesh Iyer, Shreyas Iyer, Shivam Mavi, and Pat Cummins—the last three on consecutive balls) to seal a 7-run win in a 217-run thriller.
 
 Additional fact check:
-Verified against the IPL season table.
+Wanindu Hasaranga also took 5/18 in 2022, making Chahal and Hasaranga the two five-wicket bowlers of the 15th IPL edition.
 
-Q781. Level 4 — Final: IPL 2010 winner-margin
+Q782. Level 3 — The 250+ Team Total Explosion of 2024
+During the 2024 IPL season, Sunrisers Hyderabad redefined T20 batting aggression by posting 277/3 (vs MI), 287/3 (vs RCB), and 266/7 (vs DC)—becoming the first franchise in T20 history to score 250 or more runs three times in a single tournament. How many times total was the 250-run mark breached across all teams in the 2024 IPL season?
 
-IPL 2010 championship decider: supply winner and margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Winning margin: 22 runs
+Eight times (SRH 287/3, SRH 277/3, KKR 272/7, SRH 266/7, RCB 262/7, PBKS 262/2, KKR 261/6, and DC 257/4).
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Prior to 2024, the 250-run barrier had been crossed only twice in the first sixteen years of the IPL (RCB's 263/5 in 2013 and LSG's 257/5 in 2023).
 
 Additional fact check:
-Verified against the IPL season table.
+The combination of the Impact Player rule, two bouncers per over, and flat pitches drove the 2024 scoring explosion.
 
-Q782. Level 4 — Final: IPL 2010 runner-venue
+Q783. Level 4 — Fastest Team Fifty and Team Hundred in IPL History
+During their 125/0 powerplay onslaught against Delhi Capitals at the Arun Jaitley Stadium on 20 April 2024, Sunrisers Hyderabad openers Travis Head and Abhishek Sharma reached the team 50 in 2.4 overs (16 balls) and the team 100 in 5.0 overs (30 balls)—the fastest team hundred in IPL history. Which franchise holds the record for the fastest team 50 in IPL history (15 balls, set in 2017)?
 
-IPL 2010 championship decider: supply runner-up and venue.
-
 Answer:
-
-Runner-up: Mumbai Indians
-Venue: DY Patil Stadium, Mumbai
+Kolkata Knight Riders (reaching 50 in 2.3 overs / 15 balls via Sunil Narine and Chris Lynn against RCB at Chinnaswamy in May 2017, finishing the powerplay on 105/0).
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Sunil Narine's 15-ball half-century powered KKR to the fastest 50-run team launch in IPL history.
 
 Additional fact check:
-Verified against the IPL season table.
+Rajasthan Royals also matched the 15-ball team fifty against KKR at Eden Gardens in May 2023 when Yashasvi Jaiswal hit 26 off Nitish Rana's first over.
 
-Q783. Level 4 — Final: IPL 2010 runner-margin
+Q784. Level 3 — Most Consecutive Seasons Scoring 400+ Runs: Suresh Raina's Seven-Year Streak
+Consistency across eras in the IPL is measured by crossing 400 runs season after season. Which left-handed Chennai Super Kings stalwart became the first player in IPL history to score 400 or more runs in seven consecutive seasons (2008 through 2014)?
 
-IPL 2010 championship decider: supply runner-up and margin.
-
 Answer:
-
-Runner-up: Mumbai Indians
-Winning margin: 22 runs
+Suresh Raina (scoring 421, 434, 520, 438, 441, 548, and 523 runs from 2008 to 2014).
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Raina crossed 400 runs in nine of his first eleven IPL campaigns, anchoring CSK's top order for over a decade.
 
 Additional fact check:
-Verified against the IPL season table.
+David Warner (2014–2020) and Shikhar Dhawan (2016–2022) also compiled seven consecutive 400-plus run seasons.
 
-Q784. Level 4 — Final: IPL 2010 venue-margin
+Q785. Level 3 — Most Wickets Taken Against a Single Franchise in IPL History
+Across the 2008–2026 era, which Trinidadian mystery spinner holds the all-time IPL record for taking the most career wickets against a single opponent—claiming over 35 wickets against Punjab Kings (formerly Kings XI Punjab), including his 2012 5/19 and 2013 hat-trick?
 
-IPL 2010 championship decider: supply venue and margin.
-
 Answer:
-
-Venue: DY Patil Stadium, Mumbai
-Winning margin: 22 runs
+Sunil Narine (36+ wickets against Punjab Kings, ahead of Yuzvendra Chahal and Bhuvneshwar Kumar).
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Narine consistently dominated Punjab's middle order across 15 seasons with Kolkata Knight Riders.
 
 Additional fact check:
-Verified against the IPL season table.
+Similarly, Dwayne Bravo claimed 32 wickets against Mumbai Indians—the highest tally by a fast bowler against a single IPL opponent.
 
-Q785. Level 4 — Final: IPL 2010 triple-winner
+Q786. Level 4 — Most Runs Scored Against a Single Franchise in IPL History
+Which two iconic openers—one an Australian southpaw who dominated Kolkata Knight Riders and Punjab Kings, and the other an Indian right-hander who surpassed 1,100 career IPL runs against both Delhi Capitals and Chennai Super Kings—sit atop the all-time IPL charts for most runs against a single opponent?
 
-IPL 2010 championship decider: supply winner, runner-up and venue.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Mumbai Indians
-Venue: DY Patil Stadium, Mumbai
+David Warner (1,134+ runs against Punjab Kings and 1,093+ runs against KKR) and Virat Kohli (1,100+ runs against Chennai Super Kings and Delhi Capitals).
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Rohit Sharma also crossed 1,000 career IPL runs against Kolkata Knight Riders, making Warner, Kohli, and Rohit the first batters in the 1,000-run-vs-one-opponent club.
 
 Additional fact check:
-Verified against the IPL season table.
+Shikhar Dhawan also surpassed 1,000 career runs against Chennai Super Kings.
 
-Q786. Level 4 — Final: IPL 2010 triple-margin
+Q787. Level 3 — The 2023 Emerging Player Award: Yashasvi Jaiswal's Breakout Campaign
+From inaugural winner Shreevats Goswami (2008) and Rohit Sharma (2009) to Nitish Kumar Reddy (2024), Sai Sudharsan (2025), and Vaibhav Sooryavanshi (2026), the Emerging Player award has served as a springboard to international stardom. Which Rajasthan Royals left-handed opener won the Emerging Player award in 2023 after scoring 625 runs?
 
-IPL 2010 championship decider: supply winner, runner-up and margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Mumbai Indians
-Winning margin: 22 runs
+Yashasvi Jaiswal.
 
 Why:
-Chennai Super Kings beat Mumbai Indians at DY Patil Stadium, Mumbai by 22 runs.
+Jaiswal's 625 runs in 2023—highlighted by a 13-ball fifty and a 62-ball 124—earned him the Emerging Player trophy and immediate India Test and T20I selection.
 
 Additional fact check:
-Verified against the IPL season table.
+Saurabh Tiwary (2010), Iqbal Abdulla (2011), Mandeep Singh (2012), Axar Patel (2014), Shreyas Iyer (2015), Basil Thampi (2017), Rishabh Pant (2018), Shubman Gill (2019), Devdutt Padikkal (2020), Ruturaj Gaikwad (2021), and Umran Malik (2022) complete the roll of honour.
 
-Q787. Level 4 — Final: IPL 2011 who-won
+Q788. Level 3 — Five-Time MVP / Player of the Tournament Franchise: Kolkata Knight Riders
+Across the nineteen IPL seasons from 2008 through 2026, one franchise has housed the tournament's Most Valuable Player / Player of the Tournament five times—more than any other team—courtesy of Sunil Narine (2012, 2018, 2024) and Andre Russell (2015, 2019). Identify this franchise.
 
-IPL 2011 championship decider: supply the winning franchise.
-
 Answer:
-
-Winner: Chennai Super Kings
+Kolkata Knight Riders (five MVP winners across 2012–2024).
 
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Rajasthan Royals rank second with four MVP winners: Shane Watson (2008, 2013), Jofra Archer (2020), Jos Buttler (2022), and Vaibhav Sooryavanshi (2026).
 
 Additional fact check:
-Verified against the IPL season table.
+Remarkably, Chennai Super Kings—despite winning five championships and reaching ten finals—have never had a player win the seasonal MVP / Player of the Tournament award!
 
-Q788. Level 4 — Final: IPL 2011 who-lost
+Q789. Level 4 — The Orange Cap Franchise Leaderboard (2008–2026)
+Despite Chennai Super Kings winning five IPL championships (2010, 2011, 2018, 2021, 2023), zero CSK players have ever won the seasonal Most Valuable Player / Player of the Tournament award. Conversely, which two franchises share the all-time record for housing the most Orange Cap winners (four each) across 2008–2026?
 
-IPL 2011 championship decider: supply the runner-up franchise.
-
 Answer:
-
-Runner-up: Royal Challengers Bangalore
+Sunrisers Hyderabad (four Orange Caps: David Warner in 2015, 2017, and 2019, plus Kane Williamson in 2018) and Royal Challengers Bengaluru (four Orange Caps: Chris Gayle in 2011 and 2012, plus Virat Kohli in 2016 and 2024).
 
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+SRH and RCB share the all-time Orange Cap franchise record with four apiece, ahead of CSK (3: Matthew Hayden 2009, Michael Hussey 2013, Ruturaj Gaikwad 2021).
 
 Additional fact check:
-Verified against the IPL season table.
+On the Purple Cap leaderboard, Sunrisers Hyderabad / Deccan Chargers (4 combined: RP Singh, Pragyan Ojha, Bhuvneshwar Kumar x2) and Gujarat Titans (3: Mohammed Shami 2023, Prasidh Krishna 2025, Kagiso Rabada 2026) lead the modern era.
 
-Q789. Level 4 — Final: IPL 2011 where
+Q790. Level 3 — The 2024 IPL Season Opener at Chepauk: Ruturaj Gaikwad's Captaincy Debut
+Since the 2011 season, IPL scheduling convention has typically awarded the tournament's curtain-raiser to the defending champions—such as KKR hosting RCB in the 2025 opener (22 March) and RCB hosting SRH in the 2026 opener (28 March). Which two franchises contested the opening match of the 2024 IPL season at Chepauk on 22 March 2024?
 
-IPL 2011 championship decider: supply the venue.
-
 Answer:
-
-Venue: M. A. Chidambaram Stadium, Chennai
+Chennai Super Kings vs Royal Challengers Bengaluru (won by CSK by 6 wickets behind Mustafizur Rahman's 4/29).
 
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+That 2024 curtain-raiser also marked Ruturaj Gaikwad's debut as full-time CSK captain after MS Dhoni handed over the reins the day before.
 
 Additional fact check:
-Verified against the IPL season table.
+Mustafizur Rahman dismissed Faf du Plessis, Rajat Patidar, Virat Kohli, and Cameron Green in his first two overs to win Player of the Match.
 
-Q790. Level 4 — Final: IPL 2011 margin
+PART 26: HISTORIC FINALS & ICONIC MOMENTS DEEP DIVE (Q791–Q850)
 
-IPL 2011 championship decider: supply the winning margin.
+Q791. Level 4 — Reconstructing the 2008 IPL Final Scorecard (1 June 2008, Navi Mumbai)
+In the inaugural IPL final at DY Patil Stadium, Chennai Super Kings batted first and posted 163/5 behind Suresh Raina (43) and Parthiv Patel (38). In reply, Rajasthan Royals slumped to 42/3 before Yusuf Pathan (56 off 39) and Shane Watson (28) engineered a chase that ended at 164/7 off the final ball. Who bowled the final over for CSK, and which two RR batters were at the crease when the winning run was scored?
 
 Answer:
+Lakshmipathy Balaji bowled the 20th over; Shane Warne and Sohail Tanvir were at the crease (scoring a bye/single off ball 19.6 with 1 run needed).
 
-Winning margin: 58 runs
-
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+With 8 runs required off the final over, Sohail Tanvir hit a four off delivery 19.3 and scrambled the winning run with captain Shane Warne off the final delivery.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q791. Level 4 — Final: IPL 2011 winner-runner
+Yusuf Pathan (3/22 and 56) won Player of the Match, while Shane Watson won Player of the Tournament.
 
-IPL 2011 championship decider: supply winner and runner-up.
+Q792. Level 4 — Reconstructing the 2009 IPL Final Scorecard (24 May 2009, Johannesburg)
+At the Wanderers Stadium in Johannesburg, Deccan Chargers posted 143/6 after losing Adam Gilchrist for a third-ball duck to Anil Kumble (4/16). Which two batters top-scored for Deccan Chargers—a South African opener who carried his bat for 53\* off 48 balls, and an Australian all-rounder who hit 33 off 17 balls?
 
 Answer:
+Herschelle Gibbs (53\* off 48 balls) and Andrew Symonds (33 off 17 balls).
 
-Winner: Chennai Super Kings
-Runner-up: Royal Challengers Bangalore
-
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Symonds hit two sixes and two fours to inject late momentum before RP Singh (1/16) and Pragyan Ojha (3/28) restricted RCB to 137/9 for a 6-run win.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q792. Level 4 — Final: IPL 2011 winner-venue
+Anil Kumble remains the only player in IPL history to win Player of the Match in an IPL final on the losing team.
 
-IPL 2011 championship decider: supply winner and venue.
+Q793. Level 4 — Reconstructing the 2010 IPL Final Scorecard (25 April 2010, Navi Mumbai)
+Batting first against Mumbai Indians at DY Patil Stadium, Chennai Super Kings recovered from 67/3 to post 168/5 behind Suresh Raina's 57\* off 35 balls and MS Dhoni's 22 off 15. In reply, Mumbai Indians finished on 146/9 despite Sachin Tendulkar's 48 off 45 balls and Kieron Pollard's 27 off 10 balls. Which CSK bowler dismissed Pollard via MS Dhoni's bespoke straight mid-off field placement?
 
 Answer:
+Albie Morkel (caught by Matthew Hayden at straight mid-off).
 
-Winner: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Pollard was held back until No. 8 in Mumbai's batting order—a tactical decision widely debated for years afterward—leaving him too much to do in the final two overs.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q793. Level 4 — Final: IPL 2011 winner-margin
+Suresh Raina won Player of the Match for his 57\* and 1/21.
 
-IPL 2011 championship decider: supply winner and margin.
+Q794. Level 4 — Reconstructing the 2011 IPL Final Scorecard (28 May 2011, Chennai)
+At Chepauk, Chennai Super Kings piled up 205/5 against Royal Challengers Bangalore behind a 159-run opening stand between Murali Vijay (95 off 52) and Michael Hussey (63 off 45). In reply, RCB collapsed to 147/8—losing by 58 runs—despite Saurabh Tiwary's 42\*. Which CSK off-spinner took 3/16 in four overs, including dismissing Orange Cap winner Chris Gayle for a duck in the opening over?
 
 Answer:
+Ravichandran Ashwin.
 
-Winner: Chennai Super Kings
-Winning margin: 58 runs
-
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Ashwin's opening-over dismissal of Gayle extinguished RCB's chase, securing the first successful title defence in IPL history.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q794. Level 4 — Final: IPL 2011 runner-venue
+Murali Vijay won Player of the Match for his 95 off 52 balls.
 
-IPL 2011 championship decider: supply runner-up and venue.
+Q795. Level 4 — Reconstructing the 2012 IPL Final Scorecard (27 May 2012, Chennai)
+Chasing Chennai Super Kings' 190/3 (Suresh Raina 73 off 38, Michael Hussey 54) at Chepauk, Kolkata Knight Riders lost captain Gautam Gambhir for 2 in the first over before Manvinder Bisla (89 off 48) and Jacques Kallis (69 off 49) added 136 runs. Which KKR middle-order batter struck Dwayne Bravo for two consecutive fours in the final over (off deliveries 19.3 and 19.4) to seal KKR's maiden championship by 5 wickets?
 
 Answer:
+Manoj Tiwary (9\* off 3 balls, alongside Shakib Al Hasan 11\*).
 
-Runner-up: Royal Challengers Bangalore
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+With 9 runs needed off the final over, Tiwary pulled Bravo behind square for four and drove the next ball through extra cover for four to spark wild celebrations from co-owner Shah Rukh Khan.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q795. Level 4 — Final: IPL 2011 runner-margin
+Manvinder Bisla won Player of the Match, while Sunil Narine won Player of the Tournament.
 
-IPL 2011 championship decider: supply runner-up and margin.
+Q796. Level 4 — Reconstructing the 2013 IPL Final Scorecard (26 May 2013, Kolkata)
+At Eden Gardens, Mumbai Indians slumped to 52/4 before Kieron Pollard's 60\* off 32 balls lifted them to 148/9 against Chennai Super Kings. In reply, CSK collapsed to 58/8 before MS Dhoni smashed an unbeaten 63 off 45 balls (3 fours, 5 sixes) in a lone-handed fightback that still fell 23 runs short (125/9). Which three MI bowlers took two wickets apiece in that final?
 
 Answer:
+Lasith Malinga (2/22), Mitchell Johnson (2/19), and Harbhajan Singh (2/14).
 
-Runner-up: Royal Challengers Bangalore
-Winning margin: 58 runs
-
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Malinga bowled Michael Hussey and bounced out Suresh Raina on consecutive deliveries in the opening over, while Kieron Pollard won Player of the Match.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q796. Level 4 — Final: IPL 2011 venue-margin
+This victory gave Mumbai Indians their first IPL title and Rohit Sharma his first championship as captain.
 
-IPL 2011 championship decider: supply venue and margin.
+Q797. Level 4 — Reconstructing the 2014 IPL Final Scorecard (1 June 2014, Bengaluru)
+At M. Chinnaswamy Stadium, Kings XI Punjab posted 199/4 behind Wriddhiman Saha's 115\* off 55 balls (the first century in an IPL final) and Manan Vohra's 67. In reply, Kolkata Knight Riders chased 200/7 in 19.3 overs behind Manish Pandey's 94 off 50 balls. Which KKR leg-spinner hit Mitchell Johnson over backward point for four off delivery 19.3 to seal the 3-wicket win?
 
 Answer:
+Piyush Chawla (13\* off 5 balls).
 
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 58 runs
-
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Manish Pandey won Player of the Match for anchoring KKR's chase, while Glenn Maxwell won the 2014 MVP award.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q797. Level 4 — Final: IPL 2011 triple-winner
+Chawla had also launched a crucial six off Parvinder Awana in the 19th over to swing the momentum decisively.
 
-IPL 2011 championship decider: supply winner, runner-up and venue.
+Q798. Level 4 — Reconstructing the 2015 IPL Final Scorecard (24 May 2015, Kolkata)
+Returning to Eden Gardens for the 2015 final, Mumbai Indians posted 202/5 against Chennai Super Kings behind Lendl Simmons (68 off 45), Rohit Sharma (50 off 26), Kieron Pollard (36 off 18), and Ambati Rayudu (36\* off 24). In reply, CSK were restricted to 161/8—losing by 41 runs. Which New Zealand left-arm fast bowler took 3/25 in four overs for Mumbai Indians alongside Lasith Malinga (2/25) and Harbhajan Singh (2/34)?
 
 Answer:
+Mitchell McClenaghan.
 
-Winner: Chennai Super Kings
-Runner-up: Royal Challengers Bangalore
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Rohit Sharma won Player of the Match for his 26-ball fifty, guiding Mumbai Indians to their second IPL championship.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q798. Level 4 — Final: IPL 2011 triple-margin
+Dwayne Bravo took 2/36 for CSK in that final to finish the 2015 season with 26 wickets and his second Purple Cap.
 
-IPL 2011 championship decider: supply winner, runner-up and margin.
+Q799. Level 4 — Reconstructing the 2016 IPL Final Scorecard (29 May 2016, Bengaluru)
+At M. Chinnaswamy Stadium, Sunrisers Hyderabad posted 208/7 behind David Warner (69 off 38), Yuvraj Singh (38 off 23), and Ben Cutting (39\* off 15). In reply, Royal Challengers Bangalore raced to 114/0 in 10.2 overs via Chris Gayle (76 off 38) and Virat Kohli (54 off 35) before collapsing to 200/7—falling 8 runs short. Which Australian all-rounder won Player of the Match for SRH?
 
 Answer:
+Ben Cutting (39\* off 15 balls and 2/35 in 4 overs, dismissing Chris Gayle and KL Rahul).
 
-Winner: Chennai Super Kings
-Runner-up: Royal Challengers Bangalore
-Winning margin: 58 runs
-
 Why:
-Chennai Super Kings beat Royal Challengers Bangalore at M. A. Chidambaram Stadium, Chennai by 58 runs.
+Mustafizur Rahman (1/37) and Bhuvneshwar Kumar (0/25 in 4 economical death overs) closed out the final two overs to deliver SRH's maiden championship.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q799. Level 4 — Final: IPL 2012 who-won
+Virat Kohli swept both the 2016 Orange Cap (973 runs) and MVP trophy despite the 8-run final heartbreak.
 
-IPL 2012 championship decider: supply the winning franchise.
+Q800. Level 4 — Reconstructing the 2017 IPL Final Scorecard (21 May 2017, Hyderabad)
+In Hyderabad, Mumbai Indians struggled to 129/8 against Rising Pune Supergiant—rescued from 79/7 by Krunal Pandya's 47 off 38 balls—before defending the total by 1 run (128/6) despite Ajinkya Rahane (44) and Steve Smith (51). Which two MI fast bowlers conceded just 14 runs combined across the 18th and 19th overs before Mitchell Johnson defended 11 in the 20th over?
 
 Answer:
+Jasprit Bumrah (2/26 in 4 overs) and Lasith Malinga (0/21 in 4 overs).
 
-Winner: Kolkata Knight Riders
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Bumrah dismissed MS Dhoni (10) in the 17th over and conceded just 7 runs in the 19th, setting up Johnson's two-wicket final over and Parthiv Patel's final-ball run-out of Dan Christian.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q800. Level 4 — Final: IPL 2012 who-lost
+Krunal Pandya won Player of the Match, making Mumbai Indians the first three-time IPL champions.
 
-IPL 2012 championship decider: supply the runner-up franchise.
+Q801. Level 4 — Reconstructing the 2018 IPL Final Scorecard (27 May 2018, Mumbai)
+At the Wankhede Stadium, Sunrisers Hyderabad posted 178/6 against Chennai Super Kings behind Kane Williamson (47) and Yusuf Pathan (45\* off 25). In reply, CSK chased 181/2 in 18.3 overs for an 8-wicket victory—anchored by Shane Watson's 117\* off 57 balls and Suresh Raina's 32 off 24, with Ambati Rayudu hitting the winning boundary off Carlos Brathwaite. How many dot balls did Shane Watson face at the start of his innings before scoring his first run?
 
 Answer:
+Ten consecutive dot balls (0 off 10 balls before accelerating to reach his century in 51 deliveries).
 
-Runner-up: Chennai Super Kings
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Watson won Player of the Match for scoring the first-ever century in a winning IPL final chase.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q801. Level 4 — Final: IPL 2012 where
+The victory marked CSK's third IPL championship, coming immediately upon their return from a two-year suspension.
 
-IPL 2012 championship decider: supply the venue.
+Q802. Level 4 — Reconstructing the 2019 IPL Final Scorecard (12 May 2019, Hyderabad)
+In Hyderabad, Mumbai Indians posted 149/8 behind Kieron Pollard's 41\* off 25 balls (while Deepak Chahar took 3/26 for CSK). In reply, Chennai Super Kings needed 9 runs off the final over bowled by Lasith Malinga with Shane Watson on 80 off 58 balls—before Watson was run out off delivery 19.4 and Malinga trapped Shardul Thakur LBW off the final delivery to win by 1 run (148/7). Which MI fast bowler won Player of the Match with 2/14 in four overs?
 
 Answer:
+Jasprit Bumrah (dismissing Ambati Rayudu and Dwayne Bravo).
 
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Despite leaking 42 runs in his first three overs, Malinga conceded just 7 in the 20th over to deliver Mumbai Indians' record fourth title.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q802. Level 4 — Final: IPL 2012 margin
+Watson batted with a heavily bleeding left knee that required six stitches immediately after the match.
 
-IPL 2012 championship decider: supply the winning margin.
+Q803. Level 4 — Reconstructing the 2020 IPL Final Scorecard (10 November 2020, Dubai)
+In Dubai, Delhi Capitals recovered from 22/3 to post 156/7 against Mumbai Indians behind Shreyas Iyer (65\*) and Rishabh Pant (56). In reply, Mumbai chased 157/5 in 18.4 overs behind captain Rohit Sharma's 68 off 51 balls and Ishan Kishan's 33\* off 19 balls to win by 5 wickets. Which New Zealand left-arm fast bowler won Player of the Match with 3/30 in four overs (dismissing Marcus Stoinis first ball, Ajinkya Rahane, and Shimron Hetmyer)?
 
 Answer:
+Trent Boult.
 
-Winning margin: 5 wickets
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Boult's triple strike inside the powerplay and middle overs crippled Delhi's top order, sealing Mumbai's fifth championship and first back-to-back title defence.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q803. Level 4 — Final: IPL 2012 winner-runner
+Mumbai Indians defeated Delhi Capitals in all four of their meetings during the 2020 edition.
 
-IPL 2012 championship decider: supply winner and runner-up.
+Q804. Level 4 — Reconstructing the 2021 IPL Final Scorecard (15 October 2021, Dubai)
+In Dubai, Chennai Super Kings posted 192/3 against Kolkata Knight Riders behind Faf du Plessis (86 off 59 balls), Moeen Ali (37\* off 20), and Robin Uthappa (31 off 15). In reply, KKR raced to 91/0 via Shubman Gill (51) and Venkatesh Iyer (50) before collapsing to 165/9—losing by 27 runs. Which CSK fast bowler took 3/38 (dismissing Venkatesh Iyer, Nitish Rana, and Sunil Narine) alongside Ravindra Jadeja (2/37) and Josh Hazlewood (2/29)?
 
 Answer:
+Shardul Thakur.
 
-Winner: Kolkata Knight Riders
-Runner-up: Chennai Super Kings
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Faf du Plessis won Player of the Match for his 86, while Ruturaj Gaikwad (32 in the final) edged du Plessis by two runs (635 vs 633) to win the 2021 Orange Cap.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q804. Level 4 — Final: IPL 2012 winner-venue
+This victory gave CSK their fourth IPL title under MS Dhoni.
 
-IPL 2012 championship decider: supply winner and venue.
+Q805. Level 4 — Reconstructing the 2022 IPL Final Scorecard (29 May 2022, Ahmedabad)
+Before 101,566 spectators in Ahmedabad, Rajasthan Royals batted first and were restricted to 130/9 by Gujarat Titans captain Hardik Pandya (3/17 in 4 overs) and R. Sai Kishore (2/20). In reply, Gujarat chased 133/3 in 18.1 overs behind Shubman Gill (45\* off 43), Hardik Pandya (34 off 30), and David Miller (32\* off 19)—with Gill hitting Obed McCoy for six over deep square leg to win by 7 wickets. Who won Player of the Match?
 
 Answer:
+Hardik Pandya (3/17 and 34).
 
-Winner: Kolkata Knight Riders
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Gujarat Titans became only the second franchise in IPL history (after Rajasthan Royals in 2008) to win the championship in their debut season.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q805. Level 4 — Final: IPL 2012 winner-margin
+Jos Buttler (39 in the final) finished the 2022 campaign with 863 runs, winning the Orange Cap and MVP awards.
 
-IPL 2012 championship decider: supply winner and margin.
+Q806. Level 4 — Reconstructing the 2023 IPL Final Scorecard (29–30 May 2023, Ahmedabad)
+Completed on a Monday reserve day after Sunday rain, Gujarat Titans posted 214/4 behind Sai Sudharsan's 96 off 47 balls and Wriddhiman Saha's 54. Rain revised CSK's target to 171 in 15 overs; Devon Conway (47 off 25) and Shivam Dube (32\* off 21) kept CSK in the hunt before Ravindra Jadeja (15\* off 6) hit Mohit Sharma for a six and a four off the final two deliveries to seal a 5-wicket DLS win at 3:00 AM. Who won Player of the Match?
 
 Answer:
+Devon Conway (47 off 25 balls).
 
-Winner: Kolkata Knight Riders
-Winning margin: 5 wickets
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+The victory gave Chennai Super Kings their fifth IPL championship, equalling Mumbai Indians' all-time record.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q806. Level 4 — Final: IPL 2012 runner-venue
+Ambati Rayudu (19 off 8 balls) retired immediately after the match as a six-time IPL champion.
 
-IPL 2012 championship decider: supply runner-up and venue.
+Q807. Level 4 — Reconstructing the 2024 IPL Final Scorecard (26 May 2024, Chennai)
+At Chepauk, Sunrisers Hyderabad were bowled out for 113 in 18.3 overs—the lowest total in IPL final history—dismantled by Mitchell Starc (2/14), Andre Russell (3/19), and Harshit Rana (2/24). In reply, Kolkata Knight Riders chased 114/2 in just 10.3 overs (57 balls remaining) behind Venkatesh Iyer's 52\* off 26 balls and Rahmanullah Gurbaz's 39 to win by 8 wickets. Who won Player of the Match?
 
 Answer:
+Mitchell Starc (2/14 in 3 overs).
 
-Runner-up: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Starc claimed Player of the Match in both Qualifier 1 and the Final, delivering KKR their third IPL championship after a ten-year wait.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q807. Level 4 — Final: IPL 2012 runner-margin
+Sunil Narine (1/16 in 4 overs) claimed his record third career IPL MVP award at the post-match presentation.
 
-IPL 2012 championship decider: supply runner-up and margin.
+Q808. Level 4 — Reconstructing the 2025 IPL Final Scorecard (3 June 2025, Ahmedabad)
+Relocated from Kolkata to Ahmedabad after the May suspension, Royal Challengers Bengaluru posted 190/9 against Punjab Kings (Virat Kohli 43, Liam Livingstone 25, Jitesh Sharma 24; Arshdeep Singh 3/30, Kyle Jamieson 3/48). In reply, despite Shashank Singh's unbeaten 61 off 30 balls, Punjab Kings closed on 184/7—falling 6 runs short as RCB ended their 18-season title drought. Who won Player of the Match?
 
 Answer:
+Krunal Pandya (2/17 in 4 overs, dismissing Prabhsimran Singh and Josh Inglis).
 
-Runner-up: Chennai Super Kings
-Winning margin: 5 wickets
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Krunal Pandya became the first cricketer in IPL history to win Player of the Match in two IPL finals (2017 and 2025).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q808. Level 4 — Final: IPL 2012 venue-margin
+RCB earned ₹20 crore in prize money before 91,419 spectators at Narendra Modi Stadium.
 
-IPL 2012 championship decider: supply venue and margin.
+Q809. Level 4 — Reconstructing the 2026 IPL Final Scorecard (31 May 2026, Ahmedabad)
+At Narendra Modi Stadium—officiated by the first all-Indian five-person match-officials panel in final history—Royal Challengers Bengaluru restricted Gujarat Titans to 155/8 (Washington Sundar 50\* off 37; Rasikh Salam 3/27) before chasing 161/5 in 18 overs behind Virat Kohli's 75\* off 42 balls and Impact opener Venkatesh Iyer's 32 off 16 balls to retain their crown by 5 wickets. Who won Player of the Match?
 
 Answer:
+Virat Kohli (75\* off 42 balls, 9 fours, 3 sixes).
 
-Venue: M. A. Chidambaram Stadium, Chennai
-Winning margin: 5 wickets
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+It was Virat Kohli's first career Player of the Match award in an IPL final across five final appearances (2009, 2011, 2016, 2025, 2026), sealing RCB's back-to-back titles and historic 2026 WPL–IPL calendar double.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q809. Level 4 — Final: IPL 2012 triple-winner
+Narendra Modi Stadium became the first ground in IPL history to host four finals in five seasons (2022, 2023, 2025, 2026).
 
-IPL 2012 championship decider: supply winner, runner-up and venue.
+Q810. Level 3 — The 2008 Inaugural Final Over: Shane Warne and Sohail Tanvir vs. Balaji
+In the final over of the 2008 IPL final in Navi Mumbai, Rajasthan Royals needed 8 runs off 6 balls from Lakshmipathy Balaji to chase Chennai Super Kings' 163/5. After Shane Warne took a single off ball one and Sohail Tanvir hit a four off ball three, how many runs were needed off the final delivery—and how did Warne and Tanvir complete the chase?
 
 Answer:
+1 run needed off the final ball; Tanvir drove to long-on and scrambled the winning single with Warne to win by 3 wickets.
 
-Winner: Kolkata Knight Riders
-Runner-up: Chennai Super Kings
-Venue: M. A. Chidambaram Stadium, Chennai
-
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+Shane Warne's captain-coach fairytale concluded with Rajasthan Royals lifting the inaugural trophy on the league's smallest payroll.
 
 Additional fact check:
-Verified against the IPL season table.
+Sohail Tanvir also finished as the inaugural Purple Cap winner with 22 wickets in 11 matches.
 
-Q810. Level 4 — Final: IPL 2012 triple-margin
+PART 27: MASTER SYNTHESIS, MULTI-ERA COMPARISONS, AND GRAND FINALE (Q811–Q900)
 
-IPL 2012 championship decider: supply winner, runner-up and margin.
+Q811. Level 3 — Comparing the Two Highest Individual Scores in IPL History: Gayle 175\* vs McCullum 158\*
+Chris Gayle's 175\* off 66 balls (2013) and Brendon McCullum's 158\* off 73 balls (2008) stand as the two highest individual scores in IPL history. Which stadium hosted both of those historic innings?
 
 Answer:
-
-Winner: Kolkata Knight Riders
-Runner-up: Chennai Super Kings
-Winning margin: 5 wickets
+M. Chinnaswamy Stadium, Bengaluru.
 
 Why:
-Kolkata Knight Riders beat Chennai Super Kings at M. A. Chidambaram Stadium, Chennai by 5 wickets.
+McCullum set the benchmark in the very first match of the IPL on April 18, 2008, and Gayle shattered it five years later on April 23, 2013, at the exact same venue.
 
 Additional fact check:
-Verified against the IPL season table.
+KL Rahul's 152\* off 67 balls for Delhi Capitals against Punjab Kings in April 2026 ranks third all-time (and first among Indian batters).
 
-Q811. Level 4 — Final: IPL 2013 who-won
+Q812. Level 3 — Comparing the Three Fastest Centuries in IPL History: 30, 35, and 37 Balls
+Chris Gayle (30 balls in 2013), 14-year-old Vaibhav Sooryavanshi (35 balls in 2025), and Yusuf Pathan (37 balls in 2010 — later matched by Sooryavanshi's 37-ball 103 in 2026) hold the top three spots for fastest IPL centuries. Which two of those four innings occurred in losing causes?
 
-IPL 2013 championship decider: supply the winning franchise.
-
 Answer:
-
-Winner: Mumbai Indians
+Yusuf Pathan's 37-ball 100 (RR vs MI at Brabourne in 2010, lost by 4 runs) and Vaibhav Sooryavanshi's 37-ball 103 (RR vs SRH in Jaipur in April 2026, lost by 5 wickets).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Both Gayle's 30-ball ton (2013) and Sooryavanshi's 35-ball ton (2025) propelled their sides to dominant victories.
 
 Additional fact check:
-Verified against the IPL season table.
+David Miller's 38-ball 101\* (2013) and Travis Head's 39-ball 102 (2024) complete the sub-40-ball IPL century club.
 
-Q812. Level 4 — Final: IPL 2013 who-lost
+Q813. Level 4 — Comparing the Three Best Bowling Figures in IPL History: 6/12, 6/14, and 6/19
+Alzarri Joseph (6/12 for MI vs SRH in 2019), Sohail Tanvir (6/14 for RR vs CSK in 2008), and Adam Zampa (6/19 for RPS vs SRH in 2016) hold the top three bowling figures in IPL history. Which two of those three six-wicket hauls occurred against Hyderabad-based franchises?
 
-IPL 2013 championship decider: supply the runner-up franchise.
-
 Answer:
-
-Runner-up: Chennai Super Kings
+Alzarri Joseph's 6/12 (against Sunrisers Hyderabad in Hyderabad, 2019) and Adam Zampa's 6/19 (against Sunrisers Hyderabad in Visakhapatnam, 2016).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+All three six-wicket hauls in IPL history were taken by overseas bowlers (West Indian, Pakistani, and Australian).
 
 Additional fact check:
-Verified against the IPL season table.
+Anil Kumble (5/5 in 2009) and Akash Madhwal (5/5 in 2023) hold the top figures among Indian bowlers.
 
-Q813. Level 4 — Final: IPL 2013 where
+Q814. Level 3 — Comparing the Multi-Cap Legends and the 2026 Five-Trophy Sweep
+Across nineteen seasons (2008–2026), Sunil Narine (3 MVPs: 2012, 2018, 2024), David Warner (3 Orange Caps: 2015, 2017, 2019), and Kagiso Rabada / Bhuvneshwar Kumar / Dwayne Bravo (2 Purple Caps each) define individual seasonal excellence. Which player in 2026 achieved the unprecedented feat of winning five major end-of-season awards in a single campaign?
 
-IPL 2013 championship decider: supply the venue.
-
 Answer:
-
-Venue: Eden Gardens, Kolkata
+Vaibhav Sooryavanshi (winning Orange Cap, MVP, Emerging Player, Most Sixes, and Highest Strike Rate in 2026 for Rajasthan Royals).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Sooryavanshi's five-trophy sweep surpassed Sai Sudharsan's four-trophy haul from 2025 and Jos Buttler's four-trophy sweep from 2022.
 
 Additional fact check:
-Verified against the IPL season table.
+At age 15, Sooryavanshi became the youngest winner of every single one of those five awards.
 
-Q814. Level 4 — Final: IPL 2013 margin
+Q815. Level 3 — Captains Who Won Both an IPL Title and an ICC World Cup / WTC Title
+Several international captains have lifted both an IPL championship trophy and an ICC global trophy (ODI World Cup, T20 World Cup, or World Test Championship)—including MS Dhoni, Shane Warne, Adam Gilchrist, Rohit Sharma, and Hardik Pandya. Which Australian captain won the 2023 WTC and 2023 ODI World Cup before leading Sunrisers Hyderabad to the 2024 IPL final?
 
-IPL 2013 championship decider: supply the winning margin.
-
 Answer:
-
-Winning margin: 23 runs
+Pat Cummins.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Cummins was signed by SRH for ₹20.50 crore in December 2023 immediately after his twin ICC title triumphs.
 
 Additional fact check:
-Verified against the IPL season table.
+In 2026, Royal Challengers Bengaluru also became the first franchise to win both the WPL (Smriti Mandhana) and IPL (Rajat Patidar) titles in the same calendar year.
 
-Q815. Level 4 — Final: IPL 2013 winner-runner
+Q816. Level 3 — The 2008 U-19 World Cup Alumni Who Won IPL Titles
+From India's victorious 2008 ICC Under-19 World Cup squad in Kuala Lumpur, captain Virat Kohli (RCB 2025, 2026), vice-captain Ravindra Jadeja (RR 2008; CSK 2018, 2021, 2023), Manish Pandey (KKR 2014, 2024), Saurabh Tiwary (MI 2017, 2020), and Siddarth Kaul (SRH 2016) all won IPL championships. Which wicketkeeper from that 2008 U-19 squad won the inaugural IPL Emerging Player award with RCB?
 
-IPL 2013 championship decider: supply winner and runner-up.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
+Shreevats Goswami.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Goswami played for RCB, KKR, RR, and SRH across a decade-long IPL career.
 
 Additional fact check:
-Verified against the IPL season table.
+Pradeep Sangwan, the left-arm pacer selected ahead of Virat Kohli in the 2008 U-19 draft by Delhi Daredevils, later won an IPL title as a squad member with Gujarat Titans in 2022.
 
-Q816. Level 4 — Final: IPL 2013 winner-venue
+Q817. Level 4 — The 2018 U-19 World Cup Alumni Who Became IPL Captains and Record-Breakers
+Ten years later, India won the 2018 ICC Under-19 World Cup in New Zealand under Prithvi Shaw and coach Rahul Dravid. Four core members of that 2018 U-19 squad became marquee IPL stars: Shubman Gill (GT captain, 2023 Orange Cap), Abhishek Sharma (SRH opener), Arshdeep Singh (PBKS pace spearhead), and which Assam all-rounder who became full-time captain of Rajasthan Royals in 2026?
 
-IPL 2013 championship decider: supply winner and venue.
-
 Answer:
-
-Winner: Mumbai Indians
-Venue: Eden Gardens, Kolkata
+Riyan Parag.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Parag debuted for Rajasthan Royals in 2019 at age 17, deputised as captain in 2025, and took over permanently in 2026 following Sanju Samson's trade to CSK.
 
 Additional fact check:
-Verified against the IPL season table.
+Kamlesh Nagarkoti and Shivam Mavi were the express fast bowlers of that 2018 U-19 squad who both debuted for Kolkata Knight Riders.
 
-Q817. Level 4 — Final: IPL 2013 winner-margin
+Q818. Level 3 — The 2020 U-19 World Cup Alumni: Jaiswal, Bishnoi, and Tilak Varma
+From India's 2020 ICC Under-19 World Cup runner-up squad in South Africa, three players emerged as pillars of the modern IPL: Yashasvi Jaiswal (RR opener, 13-ball fifty), Ravi Bishnoi (LSG leg-spinner, retained for ₹11 crore), and which Hyderabad left-hander who hit his maiden IPL century (101\* off 45 balls) for Mumbai Indians in April 2026?
 
-IPL 2013 championship decider: supply winner and margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Winning margin: 23 runs
+Tilak Varma.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+All three earned senior Indian national caps across formats after starring in the IPL.
 
 Additional fact check:
-Verified against the IPL season table.
+Kartik Tyagi and Akash Singh were also drafted into IPL squads from that 2020 U-19 batch.
 
-Q818. Level 4 — Final: IPL 2013 runner-venue
+Q819. Level 3 — The 2022 U-19 World Cup Alumni: Raj Bawa, Yash Dhull, and Hangargekar
+Following India's 2022 ICC Under-19 World Cup triumph in the West Indies under Yash Dhull, all-rounder Raj Bawa was signed by Punjab Kings for ₹2 crore, Yash Dhull joined Delhi Capitals, and which Maharashtra pace-bowling all-rounder debuted for Chennai Super Kings in 2023 (taking 3/36 against GT) during CSK's fifth title campaign?
 
-IPL 2013 championship decider: supply runner-up and venue.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
+Rajvardhan Hangargekar.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Hangargekar bowled 140+ km/h and hit lower-order sixes under MS Dhoni's mentorship at CSK.
 
 Additional fact check:
-Verified against the IPL season table.
+South African batter Dewald Brevis ("Baby AB"), who broke the run-scoring record at that 2022 U-19 World Cup, played for Mumbai Indians before joining CSK in the 2025–2026 cycle.
 
-Q819. Level 4 — Final: IPL 2013 runner-margin
+Q820. Level 4 — Franchise Valuation Explosion: From \$723.59 Million in 2008 to $1.78 Billion for One Team in 2026
+In January 2008, all eight founding IPL franchises combined were sold by the BCCI for US\$723.59 million (led by Mumbai Indians at $111.9 million and Royal Challengers Bangalore at $111.6 million). By 2026, two founding franchises alone—Rajasthan Royals ($1.65 billion to RedBird Capital Partners) and Royal Challengers Bengaluru ($1.78 billion to the Aditya Birla–Times Group–Blackstone consortium)—sold for a combined US$3.43 billion. By approximately what multiple did RCB's valuation grow between 2008 and 2026?
 
-IPL 2013 championship decider: supply runner-up and margin.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Winning margin: 23 runs
+Nearly 16-fold (from \$111.6 million in 2008 to $1.78 billion in 2026—a 15.95x increase).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Back-to-back IPL championships in 2025 and 2026, combined with the 2026 WPL title and the ₹48,390 crore media rights cycle, propelled RCB to the highest valuation in franchise cricket history.
 
 Additional fact check:
-Verified against the IPL season table.
+Rajasthan Royals' growth from \$67 million (2008) to $1.65 billion (2026) represented a 24.6-fold increase over 18 years.
 
-Q820. Level 4 — Final: IPL 2013 venue-margin
+Q821. Level 3 — The Only Two Franchises to Win Both the IPL and WPL Titles
+By defeating Gujarat Titans on 31 May 2026 after winning the WPL earlier in the year, Royal Challengers Bengaluru became the first franchise to win both trophies in the same calendar year. Which is the only other franchise organization to have won championships in both the IPL and the Women's Premier League (WPL)?
 
-IPL 2013 championship decider: supply venue and margin.
-
 Answer:
-
-Venue: Eden Gardens, Kolkata
-Winning margin: 23 runs
+Mumbai Indians (5 IPL titles: 2013, 2015, 2017, 2019, 2020; and 2 WPL titles: 2023 and 2025 under Harmanpreet Kaur).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Across the first four WPL seasons (2023–2026), Mumbai Indians (2023, 2025) and Royal Challengers Bengaluru (2024, 2026) split all four championships.
 
 Additional fact check:
-Verified against the IPL season table.
+Delhi Capitals finished runners-up in each of the first three WPL finals (2023, 2024, 2025) under Meg Lanning.
 
-Q821. Level 4 — Final: IPL 2013 triple-winner
+Q822. Level 3 — The Complete Roll of IPL Champions (2008–2026): Chronological Verification
+Across the nineteen editions of the Indian Premier League from 2008 through 2026, eight different franchises have won the championship. Which franchise won the 2016 edition—the sole title won by its current corporate identity—by defeating Royal Challengers Bangalore by 8 runs in Bengaluru?
 
-IPL 2013 championship decider: supply winner, runner-up and venue.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
+Sunrisers Hyderabad (captained by David Warner and coached by Tom Moody).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+Counting RR (2008), Deccan Chargers (2009), CSK (2010, 2011, 2018, 2021, 2023), KKR (2012, 2014, 2024), MI (2013, 2015, 2017, 2019, 2020), SRH (2016), GT (2022), and RCB (2025, 2026) completes the 19-season ledger.
 
 Additional fact check:
-Verified against the IPL season table.
+Every single season from 2008 through 2026 has been completed without cancellation, despite two general-election relocations (2009, 2014), two COVID-disrupted editions (2020, 2021), and an eight-day mid-season suspension in May 2025.
 
-Q822. Level 4 — Final: IPL 2013 triple-margin
+Q823. Level 4 — The Complete Roll of IPL Runners-Up (2008–2026): Who Lost the Most Finals?
+Which franchise holds the bittersweet distinction of finishing as IPL runners-up the most times—losing five championship finals between 2008 and 2026 (2008, 2012, 2013, 2015, and 2019) alongside its five championship victories?
 
-IPL 2013 championship decider: supply winner, runner-up and margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Winning margin: 23 runs
+Chennai Super Kings (10 finals total: 5 wins, 5 losses), ahead of Royal Challengers Bengaluru (3 runner-up finishes: 2009, 2011, 2016) and Sunrisers Hyderabad (2018, 2024), Gujarat Titans (2023, 2026), and Punjab Kings (2014, 2025) with 2 runner-up finishes each.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 23 runs.
+CSK's ten final appearances in 17 active seasons remain unmatched in franchise cricket.
 
 Additional fact check:
-Verified against the IPL season table.
+Mumbai Indians have lost only one IPL final across six appearances (2010 vs CSK), winning all five finals under Rohit Sharma (2013, 2015, 2017, 2019, 2020).
 
-Q823. Level 4 — Final: IPL 2014 who-won
+Q824. Level 3 — The Unbeaten Final Record of Mumbai Indians Under Rohit Sharma (5–0)
+In championship finals, Mumbai Indians lost their maiden decider in 2010 under Sachin Tendulkar before winning five consecutive finals under Rohit Sharma (2013, 2015, 2017, 2019, and 2020). Which franchise was Mumbai Indians' opponent in three of those five championship victories?
 
-IPL 2014 championship decider: supply the winning franchise.
-
 Answer:
-
-Winner: Kolkata Knight Riders
+Chennai Super Kings (2013, 2015, and 2019).
 
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Mumbai's other two final victories came against Rising Pune Supergiant (2017) and Delhi Capitals (2020).
 
 Additional fact check:
-Verified against the IPL season table.
+Kolkata Knight Riders (3–1 in finals: won 2012, 2014, 2024; lost 2021) and Rajat Patidar's RCB (2–0 in 2025–2026) also boast elite final conversion rates.
 
-Q824. Level 4 — Final: IPL 2014 who-lost
+Q825. Level 3 — The 2026 All-Indian Final Officiating Milestone
+Across the first eighteen IPL finals (2008–2025), at least one overseas ICC Elite Panel umpire or match referee always officiated the title decider. Which historic officiating milestone occurred in the 2026 IPL final at Narendra Modi Stadium on 31 May 2026?
 
-IPL 2014 championship decider: supply the runner-up franchise.
-
 Answer:
-
-Runner-up: Kings XI Punjab
+Every single member of the five-person match-officials panel was Indian for the first time in IPL final history (on-field umpires Nitin Menon and K. N. Ananthapadmanabhan, third umpire Jayaraman Madanagopal, reserve umpire Virender Sharma, and match referee Javagal Srinath).
 
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+The milestone highlighted the depth of BCCI's domestic officiating pathway developed over nineteen IPL seasons.
 
 Additional fact check:
-Verified against the IPL season table.
+Nitin Menon had previously officiated multiple IPL finals alongside overseas colleagues such as Rod Tucker, Chris Gaffaney, and Richard Illingworth.
 
-Q825. Level 4 — Final: IPL 2014 where
+Q826. Level 4 — The Most Frequent On-Field Umpire in IPL Finals: Kumar Dharmasena
+Before Nitin Menon led the all-Indian officiating panel in the 2026 final, which former Sri Lankan off-spinner and 1996 ODI World Cup winner officiated five consecutive IPL championship finals as an on-field umpire between 2012 and 2016?
 
-IPL 2014 championship decider: supply the venue.
-
 Answer:
-
-Venue: M. Chinnaswamy Stadium, Bangalore
+Kumar Dharmasena.
 
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Dharmasena stood in the 2012, 2013, 2014, 2015, and 2016 deciders, making him the most frequent on-field umpire in IPL final history.
 
 Additional fact check:
-Verified against the IPL season table.
+Rudi Koertzen (2008, 2009, 2010) and Simon Taufel (2009, 2011, 2012) officiated the early championship deciders.
 
-Q826. Level 4 — Final: IPL 2014 margin
+Q827. Level 3 — The Evolution of the IPL Logo: Who Inspired the Batter Silhouette?
+Featured on every jersey sleeve, boundary rope, and broadcast graphic since 2008, the iconic IPL logo depicts a batter playing an airborne lofted shot inside a blue-and-orange oval. According to former IPL Chairman Lalit Modi and the league's design team, which Bangladeshi cricketer's batting silhouette inspired the famous IPL logo?
 
-IPL 2014 championship decider: supply the winning margin.
-
 Answer:
-
-Winning margin: 3 wickets
+Mashrafe Mortaza (specifically a photograph of Mortaza playing a lofted shot during the 2007 ICC World Cup).
 
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Though widely assumed to be AB de Villiers or Virender Sehwag, the silhouette was traced from an action shot of Mashrafe Mortaza.
 
 Additional fact check:
-Verified against the IPL season table.
+Mashrafe Mortaza later played one IPL match for Kolkata Knight Riders in 2009.
 
-Q827. Level 4 — Final: IPL 2014 winner-runner
+Q828. Level 3 — The Sanskrit Motto on the IPL Trophy: Yatra Pratibha Avsara Prapnotihi
+Introduced in 2011 when the current gold-and-silver IPL trophy replaced the original 2008–2010 design, what does the Sanskrit inscription *"Yatra Pratibha Avsara Prapnotihi"* engraved around the trophy's rim translate to in English?
 
-IPL 2014 championship decider: supply winner and runner-up.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Runner-up: Kings XI Punjab
+"Where talent meets opportunity."
 
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+The motto encapsulates the league's core mission of providing a global stage for uncapped domestic cricketers—from Shaun Marsh and Swapnil Asnodkar in 2008 to Yashasvi Jaiswal, Rinku Singh, Sai Sudharsan, and Vaibhav Sooryavanshi in the modern era.
 
 Additional fact check:
-Verified against the IPL season table.
+The names of all nineteen winning franchises (2008–2026) are engraved vertically down the central column of the trophy.
 
-Q828. Level 4 — Final: IPL 2014 winner-venue
+Q829. Level 4 — The 2028 Expansion Horizon: From 74 Matches to 94 Matches
+Having operated on a 10-team, 74-match schedule (70 league + 4 playoff) for five consecutive seasons from 2022 through 2026 (after deferring a planned 84-match expansion in 2026), what full-round-robin match count is projected when the next IPL media-rights cycle begins in 2028?
 
-IPL 2014 championship decider: supply winner and venue.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Venue: M. Chinnaswamy Stadium, Bangalore
+94 matches (90 league matches—18 per team in a full home-and-away double round-robin—plus 4 playoff matches).
 
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+A 94-match schedule will restore complete schedule symmetry among all ten franchises for the first time since the eight-team era ended in 2021.
 
 Additional fact check:
-Verified against the IPL season table.
+In 2026, the ten teams were seeded into two virtual five-team groups based on historical championships won so that each side played 14 league fixtures.
 
-Q829. Level 4 — Final: IPL 2014 winner-margin
+Q830. Level 3 — The Unbroken Thread: Nineteen Seasons of the Indian Premier League
+From Brendon McCullum's 158\* under the Bengaluru floodlights on 18 April 2008 to Virat Kohli's 75\* and Royal Challengers Bengaluru's back-to-back title triumph in Ahmedabad on 31 May 2026, the Indian Premier League transformed global cricket. Which cricketer stands alone as the ONLY player in history to appear in all nineteen IPL editions (2008–2026) while representing a single franchise across every match of his career?
 
-IPL 2014 championship decider: supply winner and margin.
-
 Answer:
-
-Winner: Kolkata Knight Riders
-Winning margin: 3 wickets
+Virat Kohli (Royal Challengers Bangalore / Royal Challengers Bengaluru — 2008–2026).
 
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+While MS Dhoni also appeared in all nineteen editions (2008–2026) before retiring after the 2026 season, he spent two seasons with Rising Pune Supergiant (2016–2017) during Chennai Super Kings' suspension—leaving Virat Kohli as the sole unbroken one-club icon across the entire 19-year history of the IPL.
 
 Additional fact check:
-Verified against the IPL season table.
+Across those 19 seasons, Kohli amassed over 8,600 runs, 8 centuries, 4 consecutive 600-run seasons (2023–2026), 2 Orange Caps (2016, 2024), and 2 IPL titles (2025, 2026).
 
-Q830. Level 4 — Final: IPL 2014 runner-venue
+PART 28: FINAL RAPID-FIRE SYNTHESIS & DEEP RECALL BENCHMARKS (Q831–Q900)
 
-IPL 2014 championship decider: supply runner-up and venue.
+Q831. Level 3 — The 2008 Inaugural Auction Top Three Buys
+At the February 2008 inaugural auction in New Delhi, MS Dhoni fetched \$1.5 million (CSK) and Andrew Symonds fetched $1.35 million (Deccan Chargers). Which Sri Lankan opener and which Indian fast bowler fetched the next-highest open auction bids at $975,000 and $950,000?
 
 Answer:
+Sanath Jayasuriya (\$975,000 to Mumbai Indians) and Ishant Sharma ($950,000 to Kolkata Knight Riders — ahead of Brett Lee at $900,000 to KXIP and Jacques Kallis at $900,000 to RCB).
 
-Runner-up: Kings XI Punjab
-Venue: M. Chinnaswamy Stadium, Bangalore
-
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Ishant Sharma's \$950,000 fee automatically set KKR Icon Player Sourav Ganguly's salary at $1,092,500 under the 15% top-up formula.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q831. Level 4 — Final: IPL 2014 runner-margin
+Shane Warne was the very first player sold in the 2008 auction at his base price of \$450,000 to Rajasthan Royals.
 
-IPL 2014 championship decider: supply runner-up and margin.
+Q832. Level 3 — The 2009 South Africa Top Run-Scorer and Mongoose Bat Pioneer
+During the 2009 IPL season in South Africa, which burly Australian left-handed opener won the Orange Cap with 572 runs for Chennai Super Kings—and later introduced the controversial long-handled, short-bladed "Mongoose" bat in 2010 (smashing 93 off 43 balls against Delhi Daredevils)?
 
 Answer:
+Matthew Hayden.
 
-Runner-up: Kings XI Punjab
-Winning margin: 3 wickets
-
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Hayden's 572 runs in 12 innings (average 52.00, strike rate 144.81) powered CSK to the 2009 semi-finals.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q832. Level 4 — Final: IPL 2014 venue-margin
+Hayden was the second consecutive Australian opener to win the Orange Cap after Shaun Marsh in 2008.
 
-IPL 2014 championship decider: supply venue and margin.
+Q833. Level 3 — The 2010 Third-Place Playoff Match in Navi Mumbai
+In the 2010 IPL season—the final edition played under the eight-team, straight semi-final knockout format before the Page playoff system was introduced in 2011—which two losing semi-finalists contested the only third-place playoff match in IPL history (to determine India's third qualifier for the 2010 Champions League T20)?
 
 Answer:
+Royal Challengers Bangalore and Deccan Chargers (RCB won by 9 wickets after bowling Deccan out for 82 behind Anil Kumble's 4/16).
 
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 3 wickets
-
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Because India had three slots in the 2010 Champions League T20, the losing semi-finalists played a third-place decider—the only time in IPL history such a match was staged.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q833. Level 4 — Final: IPL 2014 triple-winner
+Anil Kumble took 4/16 in both the 2009 final and the 2010 third-place playoff against Deccan Chargers!
 
-IPL 2014 championship decider: supply winner, runner-up and venue.
+Q834. Level 4 — The 2011 Kochi Tuskers Kerala Upset Victories Over Heavyweights
+In their solitary 2011 IPL season under Mahela Jayawardene and Parthiv Patel, Kochi Tuskers Kerala finished eighth with six wins—yet remarkably defeated Mumbai Indians (chasing 183 at Wankhede), defending champions Chennai Super Kings (by 7 wickets via DLS in Kochi), and Kolkata Knight Riders (twice). Who won Player of the Match in Kochi's April 2011 DLS upset over CSK?
 
 Answer:
+Brendon McCullum (47 off 33 balls, leading Kochi's chase of 135 in 17 overs).
 
-Winner: Kolkata Knight Riders
-Runner-up: Kings XI Punjab
-Venue: M. Chinnaswamy Stadium, Bangalore
-
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Kochi Tuskers Kerala swept KKR home and away in 2011, preventing KKR from finishing in the top two.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q834. Level 4 — Final: IPL 2014 triple-margin
+Kochi Tuskers were terminated by the BCCI in September 2011 over a bank guarantee dispute.
 
-IPL 2014 championship decider: supply winner, runner-up and margin.
+Q835. Level 3 — The 2012 Kolkata Knight Riders Spin Trio
+Gautam Gambhir's 2012 championship-winning Kolkata Knight Riders side revolutionized T20 strategy at Eden Gardens by routinely fielding three specialist spinners in their XI. Alongside Sunil Narine (24 wickets), which Bangladeshi left-arm spinning all-rounder and which domestic Indian left-arm spinner formed KKR's title-winning spin web?
 
 Answer:
+Shakib Al Hasan and Iqbal Abdulla (supported by Yusuf Pathan's off-spin).
 
-Winner: Kolkata Knight Riders
-Runner-up: Kings XI Punjab
-Winning margin: 3 wickets
-
 Why:
-Kolkata Knight Riders beat Kings XI Punjab at M. Chinnaswamy Stadium, Bangalore by 3 wickets.
+Shakib took 12 wickets at an economy of 6.50 in 2012 and played a decisive knock in the final against CSK.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q835. Level 4 — Final: IPL 2015 who-won
+Iqbal Abdulla had previously won the 2011 IPL Emerging Player award with KKR.
 
-IPL 2015 championship decider: supply the winning franchise.
+Q836. Level 3 — The 2013 Rajasthan Royals Unbeaten Home Fortress
+In the 2013 IPL season under captain Rahul Dravid and mentor Paddy Upton, Rajasthan Royals won all eight of their home fixtures at Jaipur's Sawai Mansingh Stadium—becoming the first franchise in IPL history to win every single home match across a full 16-game season. Which Australian all-rounder won his second career Player of the Tournament / MVP award for RR in 2013?
 
 Answer:
+Shane Watson (543 runs and 13 wickets).
 
-Winner: Mumbai Indians
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Watson joined Sunil Narine (3), Andre Russell (2), and Suryakumar Yadav (2) in the exclusive multi-time IPL MVP club.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q836. Level 4 — Final: IPL 2015 who-lost
+Rajasthan Royals' 2013 season was later overshadowed by the May 16 spot-fixing arrests of S. Sreesanth, Ankeet Chavan, and Ajit Chandila.
 
-IPL 2015 championship decider: supply the runner-up franchise.
+Q837. Level 4 — The 2014 Kings XI Punjab Overseas Core: Maxwell, Miller, Bailey, and Johnson
+During Kings XI Punjab's run to the 2014 IPL final under coach Sanjay Bangar, the franchise deployed an unchanged four-overseas combination across almost the entire tournament: captain George Bailey, MVP Glenn Maxwell, finisher David Miller, and which Australian left-arm fast bowler signed from Mumbai Indians who took 17 wickets in 2014?
 
 Answer:
+Mitchell Johnson.
 
-Runner-up: Chennai Super Kings
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Johnson had just come off destroying England in the 2013–14 Ashes (37 wickets) and led Punjab's new-ball attack alongside Sandeep Sharma (18 wickets).
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q837. Level 4 — Final: IPL 2015 where
+Three years later in 2017, Mitchell Johnson returned to Mumbai Indians and bowled the championship-winning final over in Hyderabad.
 
-IPL 2015 championship decider: supply the venue.
+Q838. Level 3 — The 2015 Mumbai Indians Mid-Season Turnaround Architects
+After starting the 2015 season with four consecutive losses and sitting last after six games, Mumbai Indians won nine of their next ten fixtures to capture their second IPL title. Alongside Rohit Sharma, Lendl Simmons, and Kieron Pollard, which two Indian all-rounder brothers debuted for Mumbai Indians in 2015 and 2016 respectively?
 
 Answer:
+Hardik Pandya (debuted in 2015, smashing 21\* off 8 balls vs CSK and 61\* off 31 vs KKR) and Krunal Pandya (debuted in 2016).
 
-Venue: Eden Gardens, Kolkata
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Scouted by Mumbai Indians' talent network led by John Wright and Kiran More, the Pandya brothers formed the core of MI's 2017, 2019, and 2020 title triumphs.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q838. Level 4 — Final: IPL 2015 margin
+Both brothers later won IPL final Player of the Match awards—Krunal in 2017 and 2025, and Hardik in 2022.
 
-IPL 2015 championship decider: supply the winning margin.
+Q839. Level 3 — The 2016 Sunrisers Hyderabad Title-Winning XI
+In the 2016 final at Bengaluru, Sunrisers Hyderabad defeated RCB by 8 runs without injured veteran left-arm pacer Ashish Nehra—relying instead on David Warner, Shikhar Dhawan, Moises Henriques, Yuvraj Singh, Deepak Hooda, Ben Cutting, Naman Ojha, Bipul Sharma, Bhuvneshwar Kumar, Barinder Sran, and Mustafizur Rahman. How many overseas players featured in that SRH final XI?
 
 Answer:
+Four (David Warner, Moises Henriques, Ben Cutting, and Mustafizur Rahman).
 
-Winning margin: 41 runs
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Warner (848 runs), Bhuvneshwar (23 wickets, Purple Cap), and Mustafizur (17 wickets, Emerging Player) anchored SRH's lone championship triumph.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q839. Level 4 — Final: IPL 2015 winner-runner
+Barinder Sran took 1/41 in the final, removing Virat Kohli (54) with an inside edge onto his stumps in the 13th over to spark RCB's collapse.
 
-IPL 2015 championship decider: supply winner and runner-up.
+Q840. Level 4 — The 2017 Rising Pune Supergiant Finalists: Youngest Finalist in History
+Ahead of the 2017 season, Rising Pune Supergiant owner Sanjiv Goenka replaced MS Dhoni with Australian captain Steve Smith—and signed Ben Stokes for ₹14.5 crore, Imran Tahir, and Jaydev Unadkat. Which 17-year-old Tamil Nadu off-spinner bowled four economical overs (0/13) in the 2017 final for Pune—becoming the youngest player to appear in an IPL final?
 
 Answer:
+Washington Sundar (aged 17 years and 228 days).
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Nine years later, in the 2026 IPL final in Ahmedabad, Washington Sundar top-scored for Gujarat Titans with 50\* off 37 balls against RCB.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q840. Level 4 — Final: IPL 2015 winner-venue
+Sundar also took 3/16 in the 2017 Qualifier 1 against Mumbai Indians at Wankhede Stadium to win Player of the Match.
 
-IPL 2015 championship decider: supply winner and venue.
+Q841. Level 3 — The 2018 Chennai Super Kings "Dad's Army" Triumph
+Returning after a two-year ban in 2018 with a squad featuring MS Dhoni (36), Shane Watson (36), Dwayne Bravo (34), Ambati Rayudu (32), Faf du Plessis (33), Harbhajan Singh (37), and Imran Tahir (39), Chennai Super Kings silenced critics by winning their third title. Which Indian medium-pacer emerged as CSK's leading powerplay wicket-taker in 2018 (10 wickets) and went on to fetch ₹14 crore from CSK in 2022?
 
 Answer:
+Deepak Chahar.
 
-Winner: Mumbai Indians
-Venue: Eden Gardens, Kolkata
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Chahar's ability to swing the new ball in the first six overs became MS Dhoni's primary powerplay weapon across 2018–2024.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q841. Level 4 — Final: IPL 2015 winner-margin
+In 2019, Deepak Chahar bowled an extraordinary spell of 4-1-13-3 against KKR at Chepauk that included 20 dot balls in a single four-over spell—an IPL record!
 
-IPL 2015 championship decider: supply winner and margin.
+Q842. Level 3 — The 2019 Mumbai Indians One-Run Dynasty Peak
+Winning their fourth IPL title in 2019 via a 1-run final win over CSK in Hyderabad, Mumbai Indians fielded a balanced squad led by Rohit Sharma, Quinton de Kock (529 runs), Suryakumar Yadav (424 runs), Hardik Pandya (402 runs at SR 191.42 and 14 wickets), Kieron Pollard, Jasprit Bumrah, and Lasith Malinga. Which teenage leg-spinner took 13 wickets at an economy of 6.55 in 2019 to spearhead MI's spin attack?
 
 Answer:
+Rahul Chahar.
 
-Winner: Mumbai Indians
-Winning margin: 41 runs
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Rahul Chahar took 1/14 in four overs in the 2019 final, stifling CSK's middle order alongside Krunal Pandya.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q842. Level 4 — Final: IPL 2015 runner-venue
+Rahul Chahar's cousin, Deepak Chahar, played for opponents Chennai Super Kings in that exact same 2019 final!
 
-IPL 2015 championship decider: supply runner-up and venue.
+Q843. Level 4 — The 2020 Mumbai Indians Dominant UAE Juggernaut
+Widely considered the most complete single-season team in IPL history, Mumbai Indians' 2020 squad in the UAE boasted five batters who scored over 390 runs (Quinton de Kock 503, Suryakumar Yadav 480, Ishan Kishan 516, Rohit Sharma 332, Hardik Pandya 281 at SR 178.98) alongside three bowlers who took 15+ wickets each: Jasprit Bumrah (27), Trent Boult (25), and which leg-spinner who claimed 15 wickets?
 
 Answer:
+Rahul Chahar (15 wickets), alongside fast bowler James Pattinson (11 wickets) and Krunal Pandya.
 
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Mumbai Indians finished first on the table and defeated Delhi Capitals four times across the season to win back-to-back titles.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q843. Level 4 — Final: IPL 2015 runner-margin
+Ishan Kishan hit 30 sixes in 2020—more than any other batter in the tournament.
 
-IPL 2015 championship decider: supply runner-up and margin.
+Q844. Level 3 — The 2021 Chennai Super Kings Redemption After 2020's Seventh-Place Finish
+After missing the playoffs for the first time in franchise history in 2020, Chennai Super Kings bounced back in 2021 to win their fourth championship behind openers Ruturaj Gaikwad (635 runs, Orange Cap) and Faf du Plessis (633 runs). Which two overseas players signed ahead of 2021—an English left-hander/off-spinner and a veteran Australian quick—anchored CSK's middle overs and bowling attack?
 
 Answer:
+Moeen Ali (357 runs and 6 wickets) and Josh Hazlewood (11 wickets, including 2/29 in the final).
 
-Runner-up: Chennai Super Kings
-Winning margin: 41 runs
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Moeen Ali's promotion to No. 3 injected high-tempo strokeplay against spin, transforming CSK's batting tempo.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q844. Level 4 — Final: IPL 2015 venue-margin
+Ravindra Jadeja also contributed 227 runs at a strike rate of 145.51 (including his 37-run over off Harshal Patel) and 13 wickets in 2021.
 
-IPL 2015 championship decider: supply venue and margin.
+Q845. Level 3 — The 2022 Gujarat Titans Blueprint: Winning Without Superstar Batters
+Entering their debut 2022 season after being criticized by pundits for a seemingly light batting lineup at the mega auction, Gujarat Titans topped the table with 20 points and won the championship by winning close chases through collective contributions—with five different players winning multiple Player of the Match awards. Which South African left-hander top-scored for GT in the middle order with 481 runs at an average of 68.71 and strike rate of 142.72?
 
 Answer:
+David Miller (just behind captain Hardik Pandya's 487 runs and Shubman Gill's 483 runs).
 
-Venue: Eden Gardens, Kolkata
-Winning margin: 41 runs
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Combined with Mohammed Shami (20 wickets), Rashid Khan (19 wickets), and Lockie Ferguson (12 wickets), GT's bowling depth and finishing prowess proved unbeatable.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q845. Level 4 — Final: IPL 2015 triple-winner
+Gujarat Titans won 10 of their 14 league matches in 2022—the highest win tally of the ten-team debut season.
 
-IPL 2015 championship decider: supply winner, runner-up and venue.
+Q846. Level 4 — The 2023 Chennai Super Kings Fifth Title: Conway, Dube, Pathirana, and Jadeja
+Capturing their fifth championship in the rain-delayed 2023 final in Ahmedabad, Chennai Super Kings overcame injuries to Deepak Chahar, Ben Stokes, and Mukesh Choudhary by turning to a slingy Sri Lankan death bowler nicknamed "Baby Malinga" (19 wickets) and a towering Mumbai left-hander who smashed 35 sixes at No. 4 (418 runs at SR 158.33). Identify both players.
 
 Answer:
+Matheesha Pathirana and Shivam Dube.
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Eden Gardens, Kolkata
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+MS Dhoni utilized Pathirana exclusively in the death overs (overs 13–20), while Dube dismantled middle-overs spin across the tournament.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q846. Level 4 — Final: IPL 2015 triple-margin
+Ajinkya Rahane (326 runs at SR 172.48) and Devon Conway (672 runs) completed CSK's 2023 championship core.
 
-IPL 2015 championship decider: supply winner, runner-up and margin.
+Q847. Level 3 — The 2024 Kolkata Knight Riders Dominance: Highest Net Run Rate in IPL History
+Under mentor Gautam Gambhir and captain Shreyas Iyer, Kolkata Knight Riders dominated the 2024 season—winning 11 of 14 completed matches and finishing with an all-time IPL record regular-season Net Run Rate of +1.428 before sweeping through Qualifier 1 and the Final. Which English wicketkeeper-opener formed a devastating opening partnership with Sunil Narine (scoring 435 runs at SR 182.00) before departing early for international duty prior to the playoffs?
 
 Answer:
+Phil Salt (replaced in the playoffs by Rahmanullah Gurbaz).
 
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Winning margin: 41 runs
-
 Why:
-Mumbai Indians beat Chennai Super Kings at Eden Gardens, Kolkata by 41 runs.
+Phil Salt's powerplay aggression alongside Sunil Narine gave KKR explosive starts throughout the league stage, before Salt joined Royal Challengers Bengaluru in 2025 to win another IPL title.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q847. Level 4 — Final: IPL 2016 who-won
+Varun Chakaravarthy (21 wickets), Harshit Rana (19 wickets), Andre Russell (19 wickets), Mitchell Starc (17 wickets), and Sunil Narine (17 wickets) gave KKR five bowlers with 17 or more wickets in 2024.
 
-IPL 2016 championship decider: supply the winning franchise.
+Q848. Level 3 — The 2025 Royal Challengers Bengaluru Breakthrough: Ending the 18-Year Wait
+Captained by Rajat Patidar and coached by Andy Flower, Royal Challengers Bengaluru finally lifted their maiden IPL trophy on 3 June 2025 in Ahmedabad—defeating Punjab Kings by 6 runs behind Virat Kohli's 657-run season, Phil Salt's powerplay fireworks, Josh Hazlewood's pace, and Krunal Pandya's 2/17 in the final. Which former RCB wicketkeeper-batter served as RCB's batting coach and mentor during their 2025 and 2026 championship runs?
 
 Answer:
+Dinesh Karthik.
 
-Winner: Sunrisers Hyderabad
-
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Having retired from playing for RCB in May 2024, Karthik immediately transitioned into their coaching staff and helped guide the franchise to consecutive titles in 2025 and 2026.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q848. Level 4 — Final: IPL 2016 who-lost
+Leg-spinner Suyash Sharma (3/17 in Qualifier 1 vs PBKS) and finisher Jitesh Sharma also played pivotal roles in RCB's maiden title run.
 
-IPL 2016 championship decider: supply the runner-up franchise.
+Q849. Level 3 — The 2026 Royal Challengers Bengaluru Title Defence & Historic Calendar Double
+Retaining their crown on 31 May 2026 in Ahmedabad with a 5-wicket win over Gujarat Titans (Virat Kohli 75\*, Rasikh Salam 3/27, Venkatesh Iyer 32), Royal Challengers Bengaluru became only the third back-to-back IPL champion (after CSK and MI) and the first franchise in history to win both the WPL and IPL titles in the same calendar year. Which New Zealand fast bowler won Player of the Match on debut in RCB's 2026 season opener and took 3/39 in Qualifier 1?
 
 Answer:
+Jacob Duffy.
 
-Runner-up: Royal Challengers Bangalore
-
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Backed by Bhuvneshwar Kumar's 28 wickets, Josh Hazlewood's control, and Rajat Patidar's captaincy (including 93\* off 33 balls in Qualifier 1 at Dharamshala), RCB completed a dominant title defence.
 
 Additional fact check:
-Verified against the IPL season table.
-
-Q849. Level 4 — Final: IPL 2016 where
+Following their 2026 double, RCB were acquired for an IPL-record US\$1.78 billion by a consortium of Aditya Birla Group, The Times Group, and Blackstone.
 
-IPL 2016 championship decider: supply the venue.
+Q850. Level 4 — The Complete 2008–2026 IPL Title Leaderboard: Eight Champions, Nineteen Seasons
+Across nineteen completed editions of the Indian Premier League from April 2008 through May 2026, eight distinct franchises have lifted the championship trophy. List all eight championship-winning franchises along with their exact title counts and championship years through 2026.
 
 Answer:
 
-Venue: M. Chinnaswamy Stadium, Bangalore
+1. **Mumbai Indians — 5 titles** (2013, 2015, 2017, 2019, 2020)
 
-Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+2. **Chennai Super Kings — 5 titles** (2010, 2011, 2018, 2021, 2023)
 
-Additional fact check:
-Verified against the IPL season table.
+3. **Kolkata Knight Riders — 3 titles** (2012, 2014, 2024)
 
-Q850. Level 4 — Final: IPL 2016 margin
+4. **Royal Challengers Bengaluru — 2 titles** (2025, 2026)
 
-IPL 2016 championship decider: supply the winning margin.
+5. **Rajasthan Royals — 1 title** (2008)
 
-Answer:
+6. **Deccan Chargers — 1 title** (2009)
+
+7. **Sunrisers Hyderabad — 1 title** (2016)
 
-Winning margin: 8 runs
+8. **Gujarat Titans — 1 title** (2022)
 
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Together, these eight champions account for all 19 IPL seasons contested from 2008 through 2026.
 
 Additional fact check:
-Verified against the IPL season table.
+Among active franchises in the ten-team league, only Delhi Capitals, Punjab Kings, and Lucknow Super Giants remain in pursuit of their maiden IPL championship.
 
-Q851. Level 4 — Final: IPL 2016 winner-runner
+Q851. Level 3 — The 2008–2013 Orange Cap Complete Chronology
+Name the six batters who won the Orange Cap across the first six editions of the IPL (2008 through 2013) in chronological order.
 
-IPL 2016 championship decider: supply winner and runner-up.
-
 Answer:
-
-Winner: Sunrisers Hyderabad
-Runner-up: Royal Challengers Bangalore
+Shaun Marsh (2008 — 616), Matthew Hayden (2009 — 572), Sachin Tendulkar (2010 — 618), Chris Gayle (2011 — 608), Chris Gayle (2012 — 733), and Michael Hussey (2013 — 733).
 
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Australian and West Indian openers won five of the first six Orange Caps, with Sachin Tendulkar (2010) standing as the lone Indian winner in that initial era.
 
 Additional fact check:
-Verified against the IPL season table.
+Chris Gayle (2011–2012) remains the only batter in IPL history to win the Orange Cap in two consecutive seasons.
 
-Q852. Level 4 — Final: IPL 2016 winner-venue
+Q852. Level 3 — The 2014–2020 Orange Cap Complete Chronology
+Name the seven batters who won the Orange Cap from 2014 through 2020 in chronological order.
 
-IPL 2016 championship decider: supply winner and venue.
-
 Answer:
-
-Winner: Sunrisers Hyderabad
-Venue: M. Chinnaswamy Stadium, Bangalore
+Robin Uthappa (2014 — 660), David Warner (2015 — 562), Virat Kohli (2016 — 973), David Warner (2017 — 641), Kane Williamson (2018 — 735), David Warner (2019 — 692), and KL Rahul (2020 — 670).
 
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+David Warner won three Orange Caps in a five-year span (2015, 2017, 2019), sandwiched around Virat Kohli's all-time record 973-run season in 2016.
 
 Additional fact check:
-Verified against the IPL season table.
+In 2014, Robin Uthappa became the first Orange Cap winner to lift the IPL trophy in the same season.
 
-Q853. Level 4 — Final: IPL 2016 winner-margin
+Q853. Level 3 — The 2021–2026 Orange Cap Complete Chronology
+Name the six batters who won the Orange Cap from 2021 through 2026 in chronological order.
 
-IPL 2016 championship decider: supply winner and margin.
-
 Answer:
-
-Winner: Sunrisers Hyderabad
-Winning margin: 8 runs
+Ruturaj Gaikwad (2021 — 635), Jos Buttler (2022 — 863), Shubman Gill (2023 — 890), Virat Kohli (2024 — 741), Sai Sudharsan (2025 — 759), and Vaibhav Sooryavanshi (2026 — 776).
 
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Five of the six Orange Caps in this modern era were won by Indian batters, highlighted by teenage phenoms Sai Sudharsan (2025) and Vaibhav Sooryavanshi (2026).
 
 Additional fact check:
-Verified against the IPL season table.
+Virat Kohli (2016 and 2024) became the first Indian player to win multiple Orange Caps.
 
-Q854. Level 4 — Final: IPL 2016 runner-venue
+Q854. Level 3 — The 2008–2013 Purple Cap Complete Chronology
+Name the six bowlers who won the Purple Cap across the first six editions of the IPL (2008 through 2013) in chronological order.
 
-IPL 2016 championship decider: supply runner-up and venue.
-
 Answer:
-
-Runner-up: Royal Challengers Bangalore
-Venue: M. Chinnaswamy Stadium, Bangalore
+Sohail Tanvir (2008 — 22), R. P. Singh (2009 — 23), Pragyan Ojha (2010 — 21), Lasith Malinga (2011 — 28), Morne Morkel (2012 — 25), and Dwayne Bravo (2013 — 32).
 
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Six different bowlers from five different countries (Pakistan, India, Sri Lanka, South Africa, and West Indies) won the first six Purple Caps.
 
 Additional fact check:
-Verified against the IPL season table.
+Pragyan Ojha (2010) was the first spin bowler to win the Purple Cap.
 
-Q855. Level 4 — Final: IPL 2016 runner-margin
+Q855. Level 3 — The 2014–2020 Purple Cap Complete Chronology
+Name the seven bowlers who won the Purple Cap from 2014 through 2020 in chronological order.
 
-IPL 2016 championship decider: supply runner-up and margin.
-
 Answer:
-
-Runner-up: Royal Challengers Bangalore
-Winning margin: 8 runs
+Mohit Sharma (2014 — 23), Dwayne Bravo (2015 — 26), Bhuvneshwar Kumar (2016 — 23), Bhuvneshwar Kumar (2017 — 26), Andrew Tye (2018 — 24), Imran Tahir (2019 — 26), and Kagiso Rabada (2020 — 30).
 
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Bhuvneshwar Kumar (2016–2017) became the only bowler in IPL history to win back-to-back Purple Caps, while Imran Tahir (2019) became the oldest winner at age 40.
 
 Additional fact check:
-Verified against the IPL season table.
+Kagiso Rabada's 30 wickets in 2020 made him the first bowler since Dwayne Bravo (2013) to reach 30 scalps in a season.
 
-Q856. Level 4 — Final: IPL 2016 venue-margin
+Q856. Level 3 — The 2021–2026 Purple Cap Complete Chronology
+Name the six bowlers who won the Purple Cap from 2021 through 2026 in chronological order.
 
-IPL 2016 championship decider: supply venue and margin.
-
 Answer:
-
-Venue: M. Chinnaswamy Stadium, Bangalore
-Winning margin: 8 runs
+Harshal Patel (2021 — 32), Yuzvendra Chahal (2022 — 27), Mohammed Shami (2023 — 28), Harshal Patel (2024 — 24), Prasidh Krishna (2025 — 25), and Kagiso Rabada (2026 — 29).
 
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Indian fast bowlers won four of the six Purple Caps in this stretch, alongside wrist-spinner Yuzvendra Chahal (2022) and two-time winner Kagiso Rabada (2026).
 
 Additional fact check:
-Verified against the IPL season table.
+Gujarat Titans housed three Purple Cap winners in four seasons: Mohammed Shami (2023), Prasidh Krishna (2025), and Kagiso Rabada (2026).
 
-Q857. Level 4 — Final: IPL 2016 triple-winner
+Q857. Level 4 — The Most Expensive Auction Signings Timeline (2008–2026)
+Trace how the all-time IPL player auction record escalated across the league's history: MS Dhoni (\$1.5m in 2008), Pietersen & Flintoff ($1.55m in 2009), Gautam Gambhir ($2.4m in 2011), Yuvraj Singh (₹14 cr in 2014 and ₹16 cr in 2015), Chris Morris (₹16.25 cr in 2021), Sam Curran (₹18.50 cr in 2023), Pat Cummins (₹20.50 cr in 2024), Mitchell Starc (₹24.75 cr in 2024), Shreyas Iyer (₹26.75 cr in Nov 2024), and who set the all-time ₹27.00 crore benchmark hours after Shreyas Iyer?
 
-IPL 2016 championship decider: supply winner, runner-up and venue.
-
 Answer:
-
-Winner: Sunrisers Hyderabad
-Runner-up: Royal Challengers Bangalore
-Venue: M. Chinnaswamy Stadium, Bangalore
+Rishabh Pant (signed by Lucknow Super Giants for ₹27.00 crore in Jeddah in November 2024).
 
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+In December 2025 in Abu Dhabi, Cameron Green also set the all-time overseas auction record at ₹25.20 crore (bought by KKR).
 
 Additional fact check:
-Verified against the IPL season table.
+Among uncapped players, Prashant Veer and Kartik Sharma hold the joint all-time record at ₹14.20 crore each (bought by CSK in December 2025).
 
-Q858. Level 4 — Final: IPL 2016 triple-margin
+Q858. Level 3 — The Three-Time Champions vs. Five-Time Champions: KKR's Unique Place
+While Mumbai Indians and Chennai Super Kings share the top spot with five IPL titles apiece, Kolkata Knight Riders sit third all-time with three championships (2012, 2014, and 2024)—ahead of Royal Challengers Bengaluru (2 titles) and four single-title champions. Which two captains led KKR to those three championships?
 
-IPL 2016 championship decider: supply winner, runner-up and margin.
-
 Answer:
-
-Winner: Sunrisers Hyderabad
-Runner-up: Royal Challengers Bangalore
-Winning margin: 8 runs
+Gautam Gambhir (2012 and 2014) and Shreyas Iyer (2024, with Gautam Gambhir serving as Team Mentor).
 
 Why:
-Sunrisers Hyderabad beat Royal Challengers Bangalore at M. Chinnaswamy Stadium, Bangalore by 8 runs.
+Gautam Gambhir was directly involved in leadership roles across all three of Kolkata Knight Riders' IPL title triumphs.
 
 Additional fact check:
-Verified against the IPL season table.
+Trevor Bayliss coached KKR to their 2012 and 2014 titles, while Chandrakant Pandit coached them to their 2024 crown.
 
-Q859. Level 4 — Final: IPL 2017 who-won
+Q859. Level 3 — The 2008–2026 IPL "Grand Slam" Players: Title + Cap + MVP
+Across the entire 2008–2026 era, only a tiny handful of cricketers have won an IPL championship, an Orange or Purple Cap, AND a seasonal MVP / Player of the Tournament trophy across their careers—including Sachin Tendulkar (2013 title + 2010 Orange Cap + 2010 MVP). Which Chennai Super Kings opener achieved the same career triple across 2021 and 2023?
 
-IPL 2017 championship decider: supply the winning franchise.
-
 Answer:
-
-Winner: Mumbai Indians
+Ruturaj Gaikwad (2021 & 2023 titles + 2021 Orange Cap + 2021 Emerging Player), while Shane Watson and Sunil Narine both won multiple titles and multiple MVP awards without ever claiming an Orange or Purple Cap.
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Because individual caps and MVP awards are heavily contested across 10 franchises, combining seasonal statistical caps with team championships remains one of the rarest career achievements in the IPL.
 
 Additional fact check:
-Verified against the IPL season table.
+Bhuvneshwar Kumar won three IPL titles (2016, 2025, 2026) and back-to-back Purple Caps (2016, 2017).
 
-Q860. Level 4 — Final: IPL 2017 who-lost
+Q860. Level 4 — The Opening Night and 19th Final Bookend Venues (2008 to 2026)
+Summarizing nineteen seasons from April 2008 to May 2026—spanning 1,100+ matches, 8 championship franchises, and 13+ host cities across India (plus South Africa and the UAE)—which two stadiums hosted the very first IPL match (18 April 2008) and the 19th IPL final (31 May 2026) respectively?
 
-IPL 2017 championship decider: supply the runner-up franchise.
-
 Answer:
-
-Runner-up: Rising Pune Supergiant
+M. Chinnaswamy Stadium, Bengaluru (hosted the inaugural match on 18 April 2008) and Narendra Modi Stadium, Ahmedabad (hosted the 19th IPL final on 31 May 2026).
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Fittingly, Royal Challengers Bengaluru—who lost that inaugural opening night in Bengaluru by 140 runs—stood atop the podium in Ahmedabad nineteen editions later as back-to-back IPL champions.
 
 Additional fact check:
-Verified against the IPL season table.
+Narendra Modi Stadium hosted four IPL finals across five seasons (2022, 2023, 2025, and 2026).
 
-Q861. Level 4 — Final: IPL 2017 where
+Q861. Level 3 — The 2008 Rajasthan Royals Budget Miracle: Total Squad Spend vs. Dhoni's Fee
+At the inaugural 2008 player auction, Chennai Super Kings spent \$1.5 million on a single player—MS Dhoni. By contrast, approximately how much did Rajasthan Royals spend on their entire auction roster before winning the inaugural title under Shane Warne?
 
-IPL 2017 championship decider: supply the venue.
-
 Answer:
-
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Roughly \$2.9 million (well below the $5 million salary cap—the lowest payroll in the league, triggering a BCCI minimum-spend penalty rule in subsequent years).
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Warne built a cohesive unit around budget signings Shane Watson (\$125k), Sohail Tanvir ($100k), Graeme Smith ($250k), Yusuf Pathan ($475k), and uncapped domestic stars Swapnil Asnodkar and Ravindra Jadeja.
 
 Additional fact check:
-Verified against the IPL season table.
+Following Rajasthan's 2008 strategy, the IPL introduced a mandatory minimum purse spend requirement (typically 75% of the salary cap) in future auctions.
 
-Q862. Level 4 — Final: IPL 2017 margin
+Q862. Level 3 — The 2009 Deccan Chargers Kit & Identity Overhaul
+After finishing dead last in 2008 with just two wins in 14 matches, Deccan Chargers completely overhauled their branding ahead of the 2009 season in South Africa—replacing their original beige-and-black jersey and charging-bull crest with a sleek silver-and-blue kit, appointing Adam Gilchrist as captain, and winning the championship. Who coached Deccan Chargers during that 2009 turnaround?
 
-IPL 2017 championship decider: supply the winning margin.
-
 Answer:
-
-Winning margin: 1 run
+Darren Lehmann (former Australian middle-order batter, who later coached Australia's national team).
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Lehmann and Gilchrist transformed Deccan's team culture in just one off-season, achieving the only last-to-first championship turnaround in IPL history.
 
 Additional fact check:
-Verified against the IPL season table.
+Deccan Chargers also reached the semi-finals in 2010 before financial insolvency led to their termination in 2012.
 
-Q863. Level 4 — Final: IPL 2017 winner-runner
+Q863. Level 4 — The 2011–2013 Pune Warriors India All-Star Roster That Never Reached the Playoffs
+Despite signing marquee superstars including Yuvraj Singh, Sourav Ganguly, Robin Uthappa, Aaron Finch, Steve Smith, Angelo Mathews, Bhuvneshwar Kumar, Marlon Samuels, Mitchell Marsh, and Jesse Ryder between 2011 and 2013, Pune Warriors India finished 9th, 9th, and 8th across their three seasons—recording the lowest overall win percentage (26.66%, winning 12 of 45 completed matches) of any multi-season IPL franchise. Who coached Pune Warriors India in their inaugural 2011 season?
 
-IPL 2017 championship decider: supply winner and runner-up.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Rising Pune Supergiant
+Geoff Marsh (former Australian opener and father of Shaun and Mitchell Marsh).
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Frequent captaincy changes (six captains in three years) and off-field ownership disputes with the BCCI prevented Pune Warriors from ever reaching the postseason.
 
 Additional fact check:
-Verified against the IPL season table.
+Pune Warriors India conceded Chris Gayle's record 175\* (263/5) in April 2013, just weeks before terminating their franchise agreement with the BCCI.
 
-Q864. Level 4 — Final: IPL 2017 winner-venue
+Q864. Level 3 — The 2016–2017 Gujarat Lions Powerhouse Top Order
+In their debut 2016 campaign, Gujarat Lions topped the regular-season points table with 18 points (9 wins in 14 games) thanks to an explosive overseas opening trio rotated at the top of the order alongside captain Suresh Raina and Dinesh Karthik. Name the three overseas openers who powered Gujarat Lions' top order in 2016.
 
-IPL 2017 championship decider: supply winner and venue.
-
 Answer:
-
-Winner: Mumbai Indians
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Brendon McCullum, Aaron Finch, and Dwayne Smith.
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Together with Dwayne Bravo and Ravindra Jadeja, Gujarat Lions boasted one of the most experienced T20 rosters in the league before dissolving in 2017.
 
 Additional fact check:
-Verified against the IPL season table.
+Suresh Raina missed his first-ever IPL match in 2016 when he flew to the Netherlands for the birth of his daughter Gracia, with Brendon McCullum captaining Gujarat Lions in his absence.
 
-Q865. Level 4 — Final: IPL 2017 winner-margin
+Q865. Level 3 — The 2022–2023 Lucknow Super Giants Back-to-Back Eliminator Exits
+Entering the IPL in 2022 as the most expensive franchise purchase in Indian sports history (₹7,090 crore by RPSG Group), Lucknow Super Giants finished third on the league table in both 2022 and 2023 under KL Rahul and coach Andy Flower. Which two franchises eliminated LSG in the Eliminator in 2022 and 2023 respectively?
 
-IPL 2017 championship decider: supply winner and margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Winning margin: 1 run
+Royal Challengers Bangalore in 2022 (at Eden Gardens, Rajat Patidar 112\*) and Mumbai Indians in 2023 (at Chepauk, Akash Madhwal 5/5).
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+LSG subsequently missed the playoffs in 2024 (7th), 2025 (7th), and 2026 (10th), leading to Rishabh Pant's trade back to Delhi Capitals in June 2026.
 
 Additional fact check:
-Verified against the IPL season table.
+LSG's 2022 debut featured Quinton de Kock's 140\* and KL Rahul's 616-run campaign.
 
-Q866. Level 4 — Final: IPL 2017 runner-venue
+Q866. Level 4 — The 2024 Four-Way 14-Point Tie for Fourth Place
+At the conclusion of the 2024 regular season, four franchises finished locked on 14 points (7 wins, 7 losses each) behind KKR (20), SRH (17), and RR (17)—leaving the fourth and final playoff spot to be decided strictly by Net Run Rate. Which franchise claimed that fourth playoff spot on NRR (+0.459) ahead of CSK (+0.392), DC (−0.377), and LSG (−0.667)?
 
-IPL 2017 championship decider: supply runner-up and venue.
-
 Answer:
-
-Runner-up: Rising Pune Supergiant
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Royal Challengers Bengaluru (sealing qualification on the final weekend by defeating CSK by 27 runs at Chinnaswamy).
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+RCB had stood in 10th place with just one win from their first eight matches before winning six straight games to sneak into the playoffs on Net Run Rate.
 
 Additional fact check:
-Verified against the IPL season table.
+This set the stage for RCB's championship breakthrough the very next season in 2025.
 
-Q867. Level 4 — Final: IPL 2017 runner-margin
+Q867. Level 3 — The 2019 Three-Way 12-Point Tie for Fourth Place: SRH Qualifies with 12 Points!
+In the 2019 eight-team IPL season, three franchises finished tied on just 12 points (6 wins, 8 losses each)—Sunrisers Hyderabad, Kolkata Knight Riders, and Kings XI Punjab. Which franchise became the first team in IPL history to qualify for the playoffs with only 12 points (fewer wins than losses), advancing on Net Run Rate (+0.577 vs KKR's +0.028)?
 
-IPL 2017 championship decider: supply runner-up and margin.
-
 Answer:
-
-Runner-up: Rising Pune Supergiant
-Winning margin: 1 run
+Sunrisers Hyderabad.
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+SRH's dominant Net Run Rate—bolstered by big wins including their 118-run rout of RCB where Jonny Bairstow and David Warner both hit centuries—carried them into the Eliminator.
 
 Additional fact check:
-Verified against the IPL season table.
+No other franchise in the 14-match IPL era has ever reached the playoffs with as few as 12 points.
 
-Q868. Level 4 — Final: IPL 2017 venue-margin
+Q868. Level 3 — Most Points Accumulated in a 14-Match League Stage: 22 Points
+In the eight-team, 14-league-match era, only two dominant regular-season campaigns reached 22 points (11 wins, 3 losses): Rajasthan Royals in 2008 and Kings XI Punjab in 2014. Which franchise topped the 2022 ten-team league table with 20 points (10 wins, 4 losses) in its debut season?
 
-IPL 2017 championship decider: supply venue and margin.
-
 Answer:
-
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
+Gujarat Titans (followed by RR, LSG, and RCB).
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+In the 10-team era (2022–2026), 20 points (10 wins in 14 matches) stood as the highest regular-season points tally achieved (matched by GT in 2022 and 2023, and KKR in 2024).
 
 Additional fact check:
-Verified against the IPL season table.
+In 2025, 19 points topped the table (PBKS and RCB), while in 2026, 18 points topped the table (RCB, GT, and SRH).
 
-Q869. Level 4 — Final: IPL 2017 triple-winner
+Q869. Level 4 — The Lowest Points Tally by an Eventual IPL Champion (14-Match Era)
+While dominant champions like RR (22 points in 2008) and KKR (20 points in 2024) cruised through the league stage, two eventual IPL champions qualified for the playoffs with just 16 points (8 wins, 6 losses) before peaking in the knockouts. Name both franchises and their championship years.
 
-IPL 2017 championship decider: supply winner, runner-up and venue.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Rising Pune Supergiant
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Mumbai Indians (2015 — finished 2nd on 16 points after losing 5 of their first 6 games) and Sunrisers Hyderabad (2016 — finished 3rd on 16 points and won three straight knockout matches).
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Both teams demonstrated that peaking in May matters far more than early-season dominance.
 
 Additional fact check:
-Verified against the IPL season table.
+Chennai Super Kings also won the 2010 title after finishing third on 14 points (7 wins, 7 losses) in the regular league table!
 
-Q870. Level 4 — Final: IPL 2017 triple-margin
+Q870. Level 3 — The 2010 CSK Miracle: Winning the Championship After Winning Half Their League Games
+In the 2010 IPL season, Chennai Super Kings won only two of their first seven matches and squeaked into the semi-finals in third place on 14 points (7 wins, 7 losses) only after MS Dhoni hit 54\* off 29 balls in Dharamshala—before defeating Deccan Chargers and Mumbai Indians to win their maiden trophy. What unique distinction does CSK's 2010 campaign hold?
 
-IPL 2017 championship decider: supply winner, runner-up and margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Rising Pune Supergiant
-Winning margin: 1 run
+They are the only franchise in IPL history to win the championship after winning only half (7 of 14) of their regular-season league matches.
 
 Why:
-Mumbai Indians beat Rising Pune Supergiant at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+CSK's 2010 triumph initiated a golden decade in which they appeared in eight of the next eleven IPL finals.
 
 Additional fact check:
-Verified against the IPL season table.
+No other IPL champion has ever finished the regular league phase with fewer than 16 points.
 
-Q871. Level 4 — Final: IPL 2018 who-won
+Q871. Level 3 — The "Super Over" Career Leaders: Most Super Overs Won by a Franchise
+Across the 2008–2026 era, fifteen IPL matches ended in ties decided by Super Overs. Which franchise holds the all-time IPL record for winning the most Super Over tiebreakers (four Super Over victories, including wins in 2013, 2019, 2020, and 2025)?
 
-IPL 2018 championship decider: supply the winning franchise.
-
 Answer:
-
-Winner: Chennai Super Kings
+Delhi Capitals (defeating SRH in 2013, KKR in 2019, KXIP in 2020, and Rajasthan Royals on 16 April 2025).
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Led by bowlers like Kagiso Rabada and Mitchell Starc, Delhi Capitals have consistently thrived in one-over eliminators.
 
 Additional fact check:
-Verified against the IPL season table.
+Punjab Kings (three Super Over wins, including the 2020 Double Super Over vs MI) and Rajasthan Royals (three wins, including the 2009 inaugural Super Over and 2014 boundary-count tiebreaker) rank second.
 
-Q872. Level 4 — Final: IPL 2018 who-lost
+Q872. Level 4 — The IPL's Unused 2008 "Bowl-Out" Tiebreaker
+When the IPL launched in 2008, its playing conditions initially specified a five-bowler "bowl-out" (aiming at unguarded stumps, as used in the 2007 ICC World Twenty20 between India and Pakistan) to break tied matches. How many IPL matches were ever decided by a bowl-out before the Super Over replaced it in 2009?
 
-IPL 2018 championship decider: supply the runner-up franchise.
-
 Answer:
-
-Runner-up: Sunrisers Hyderabad
+Zero — not a single match ended in a tie during the inaugural 2008 season, meaning the bowl-out was retired unused when the Super Over was adopted in 2009.
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+The very first tied match in IPL history occurred in April 2009 in Cape Town between Rajasthan Royals and Kolkata Knight Riders, debuting the Super Over format.
 
 Additional fact check:
-Verified against the IPL season table.
+Since 2009, every tied IPL fixture has been resolved via Super Over (with consecutive Super Overs introduced in 2020 to replace boundary-count tiebreakers).
 
-Q873. Level 4 — Final: IPL 2018 where
+Q873. Level 3 — Most Dot Balls Bowled in a Single IPL Match: Deepak Chahar's 20 Dots (2019)
+During an April 2019 league fixture at Chepauk against Kolkata Knight Riders, which Chennai Super Kings right-arm swing bowler delivered 20 dot balls out of his 24 legal deliveries—finishing with figures of 4-1-13-3 (removing Chris Lynn, Robin Uthappa, and Nitish Rana inside the powerplay)?
 
-IPL 2018 championship decider: supply the venue.
-
 Answer:
-
-Venue: Wankhede Stadium, Mumbai
+Deepak Chahar.
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Chahar's 20 dot balls in a four-over spell set an all-time single-match IPL benchmark for dot-ball density.
 
 Additional fact check:
-Verified against the IPL season table.
+Munaf Patel (19 dot balls for MI vs RR in 2011) and Anil Kumble (19 dot balls in 2009) sit just behind Chahar's 20-dot-ball masterclass.
 
-Q874. Level 4 — Final: IPL 2018 margin
+Q874. Level 3 — Most Runs Scored in Boundaries (Fours + Sixes) in a Single IPL Innings: 154 Runs
+During his unbeaten 175 off 66 balls against Pune Warriors India in April 2013, Chris Gayle hit 13 fours (52 runs) and 17 sixes (102 runs). How many total runs did Gayle score strictly in boundaries in that innings—an all-time T20 world record?
 
-IPL 2018 championship decider: supply the winning margin.
-
 Answer:
-
-Winning margin: 8 wickets
+154 runs in boundaries (88% of his 175 runs came from fours and sixes, with only 21 runs scored via singles and twos).
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Gayle's boundary-to-total ratio remains unmatched in professional cricket.
 
 Additional fact check:
-Verified against the IPL season table.
+Brendon McCullum scored 118 runs in boundaries (10 fours, 13 sixes) during his 158\* in 2008, while KL Rahul scored 104 runs in boundaries during his 152\* in 2026.
 
-Q875. Level 4 — Final: IPL 2018 winner-runner
+Q875. Level 4 — The Fastest 50, 100, 150, and 200 Team Totals in IPL History
+Across the 2024–2026 high-scoring era, team scoring speed records tumbled repeatedly: Kolkata Knight Riders reached 50 in 2.3 overs (15 balls, 2017 vs RCB); Sunrisers Hyderabad reached 100 in 5.0 overs (30 balls, 2024 vs DC) and 150 in 8.3 overs (51 balls, 2024 vs DC); and which franchise reached the team 200 in the fewest overs in IPL history (14.1 overs, against RCB in April 2024)?
 
-IPL 2018 championship decider: supply winner and runner-up.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Sunrisers Hyderabad
+Sunrisers Hyderabad (reaching 200/2 in 14.1 overs on their way to 287/3 at Chinnaswamy on 15 April 2024).
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Powered by Travis Head's 39-ball hundred and Heinrich Klaasen's 67 off 31 balls, SRH shattered the previous fastest team 200 mark (14.4 overs by RCB in their 263/5 in 2013).
 
 Additional fact check:
-Verified against the IPL season table.
+In May 2024, SRH also chased 167 in 9.4 overs against LSG—averaging over 17 runs per over across nearly ten overs.
 
-Q876. Level 4 — Final: IPL 2018 winner-venue
+Q876. Level 3 — The 2025 & 2026 Catch of the Season Award Winners
+Awarded at the end-of-season presentation ceremony with a trophy and ₹10 lakh cheque, the IPL Catch of the Season prize celebrates the most athletic boundary-rope or infield catch of the tournament. Name the two players who won Catch of the Season in 2025 and 2026 respectively.
 
-IPL 2018 championship decider: supply winner and venue.
-
 Answer:
-
-Winner: Chennai Super Kings
-Venue: Wankhede Stadium, Mumbai
+Kamindu Mendis (2025 — Sunrisers Hyderabad) and Manish Pandey (2026 — Kolkata Knight Riders).
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Sri Lankan ambidextrous all-rounder Kamindu Mendis claimed the 2025 prize, while veteran Indian batter Manish Pandey won in 2026.
 
 Additional fact check:
-Verified against the IPL season table.
+Earlier notable Catch of the Season winners include Kieron Pollard, AB de Villiers, Trent Boult, Evin Lewis, Rashid Khan, and Ramandeep Singh (2024).
 
-Q877. Level 4 — Final: IPL 2018 winner-margin
+Q877. Level 3 — The Only Cricketer to Play for Both Pune Franchises AND Both Gujarat Franchises
+Across the IPL's expansion and suspension cycles, Pune had two franchises (Pune Warriors India 2011–2013; Rising Pune Supergiant 2016–2017) and Gujarat had two franchises (Gujarat Lions 2016–2017; Gujarat Titans 2022–present). Which Australian white-ball captain represented Pune Warriors India (2013), Gujarat Lions (2016–2017), and seven other franchises across his nine-team nomadic career?
 
-IPL 2018 championship decider: supply winner and margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Winning margin: 8 wickets
+Aaron Finch.
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Finch's nine franchises (RR, DD, PWI, SRH, MI, GL, KXIP, RCB, KKR) span every era of IPL expansion and realignment.
 
 Additional fact check:
-Verified against the IPL season table.
+Left-arm pacer Jaydev Unadkat ranks second all-time with eight distinct IPL franchises.
 
-Q878. Level 4 — Final: IPL 2018 runner-venue
+Q878. Level 4 — The IPL's All-Time Overseas Appearances Top Five (Through 2026)
+Topped by Sunil Narine (who became the first overseas cricketer to reach 200 IPL appearances in May 2026), name the four overseas stars who joined Narine in the top five all-time overseas IPL appearances leaderboard through 2026.
 
-IPL 2018 championship decider: supply runner-up and venue.
-
 Answer:
-
-Runner-up: Sunrisers Hyderabad
-Venue: Wankhede Stadium, Mumbai
+Kieron Pollard (189 matches), AB de Villiers (184 matches), David Warner (184 matches), and Dwayne Bravo (161 matches — alongside Faf du Plessis and Shane Watson).
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Sunil Narine (200+) and Kieron Pollard (189) achieved all of their appearances for a single franchise each (KKR and MI respectively).
 
 Additional fact check:
-Verified against the IPL season table.
+Rashid Khan also surged past 130+ IPL appearances by 2026, establishing himself as the premier overseas spinner of the modern era.
 
-Q879. Level 4 — Final: IPL 2018 runner-margin
+Q879. Level 3 — Most IPL Titles Won as a Head Coach: Stephen Fleming's Five Rings
+With five IPL championships as head coach of Chennai Super Kings (2010, 2011, 2018, 2021, 2023), Stephen Fleming sits clear atop the coaching leaderboard. Who ranks second all-time among IPL head coaches with three championships (2017, 2019, and 2020 with Mumbai Indians)?
 
-IPL 2018 championship decider: supply runner-up and margin.
-
 Answer:
-
-Runner-up: Sunrisers Hyderabad
-Winning margin: 8 wickets
+Mahela Jayawardene.
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Trevor Bayliss (2012, 2014 with KKR) and Andy Flower (2025, 2026 with RCB) sit joint-third with two IPL championships each.
 
 Additional fact check:
-Verified against the IPL season table.
+Ashish Nehra (2022 with GT) and Chandrakant Pandit (2024 with KKR) are the only two Indian head coaches to win an IPL title.
 
-Q880. Level 4 — Final: IPL 2018 venue-margin
+Q880. Level 3 — The 2008–2026 IPL Auctioneers: From Richard Madley to Mallika Sagar
+Across nineteen IPL seasons, only four auctioneers have wielded the hammer at official IPL player auctions: British auctioneer Richard Madley (2008–2018), British auctioneer Hugh Edmeades (2019–2022), Indian broadcaster Charu Sharma (who stepped in mid-auction in February 2022), and which Mumbai-based art collector who became the first woman to conduct three consecutive IPL auctions (2024 Dubai, 2025 Jeddah, and 2026 Abu Dhabi)?
 
-IPL 2018 championship decider: supply venue and margin.
-
 Answer:
-
-Venue: Wankhede Stadium, Mumbai
-Winning margin: 8 wickets
+Mallika Sagar.
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Sagar presided over the record-breaking ₹24.75 crore (Mitchell Starc), ₹26.75 crore (Shreyas Iyer), ₹27.00 crore (Rishabh Pant), and ₹25.20 crore (Cameron Green) bidding wars.
 
 Additional fact check:
-Verified against the IPL season table.
+Richard Madley conducted the very first IPL auction in New Delhi on February 20, 2008, selling Shane Warne as Lot 1.
 
-Q881. Level 4 — Final: IPL 2018 triple-winner
+Q881. Level 3 — Most Runs Scored in IPL Playoffs (Career): Suresh Raina's 714 Runs
+Across nineteen editions of the IPL, which left-handed Chennai Super Kings batter—nicknamed "Mr. IPL"—long held the all-time record for scoring the most career runs in IPL playoff matches (714 runs in 24 playoff innings, including 7 half-centuries and his famous 87 off 25 balls in 2014)?
 
-IPL 2018 championship decider: supply winner, runner-up and venue.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Sunrisers Hyderabad
-Venue: Wankhede Stadium, Mumbai
+Suresh Raina.
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Raina averaged 37.57 at a strike rate of 155.21 in knockout fixtures, ahead of MS Dhoni, Shane Watson, Faf du Plessis, Shubman Gill, and Virat Kohli.
 
 Additional fact check:
-Verified against the IPL season table.
+In IPL finals specifically, Shane Watson (236 runs across four finals, including 117\* in 2018 and 80 in 2019) and Suresh Raina (249 runs across eight finals) set the historical benchmarks.
 
-Q882. Level 4 — Final: IPL 2018 triple-margin
+Q882. Level 4 — Most Wickets Taken in IPL Playoffs (Career): Dwayne Bravo's 28 Knockout Scalps
+Which West Indian death-bowling specialist holds the all-time IPL record for claiming the most wickets in IPL playoff matches—taking 28 wickets across 22 playoff appearances for Mumbai Indians, Chennai Super Kings, and Gujarat Lions?
 
-IPL 2018 championship decider: supply winner, runner-up and margin.
-
 Answer:
-
-Winner: Chennai Super Kings
-Runner-up: Sunrisers Hyderabad
-Winning margin: 8 wickets
+Dwayne Bravo.
 
 Why:
-Chennai Super Kings beat Sunrisers Hyderabad at Wankhede Stadium, Mumbai by 8 wickets.
+Bravo's slower balls and wide yorkers proved lethal in high-pressure knockouts, finishing ahead of Ravichandran Ashwin, Lasith Malinga, Jasprit Bumrah, and Bhuvneshwar Kumar.
 
 Additional fact check:
-Verified against the IPL season table.
+Akash Madhwal's 5/5 in the 2023 Eliminator remains the best individual bowling spell in a single IPL playoff match.
 
-Q883. Level 4 — Final: IPL 2019 who-won
+Q883. Level 3 — The Only Cricketer to Score 50+ and Take 4+ Wickets in the Same IPL Match Twice
+Achieving the rare all-round double of scoring a half-century and taking four or more wickets in the exact same IPL match has occurred fewer than ten times in tournament history—including Yuvraj Singh (2011 and 2014), Paul Valthaty (2011), and Mitchell Marsh (2011). Which two franchises did Yuvraj Singh represent when he achieved both of his 50-plus and 4-wicket doubles?
 
-IPL 2019 championship decider: supply the winning franchise.
-
 Answer:
-
-Winner: Mumbai Indians
+Pune Warriors India (in 2011: 66\* and 4/29 vs DD) and Royal Challengers Bangalore (in 2014: 83 off 38 and 4/35 vs RR).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Yuvraj remains the only player in IPL history to register a 50-plus score and a four-wicket haul in the same match twice.
 
 Additional fact check:
-Verified against the IPL season table.
+Despite Yuvraj's 83 and 4/35 for RCB in May 2014, Rajasthan Royals still chased 191 behind Steve Smith and James Faulkner.
 
-Q884. Level 4 — Final: IPL 2019 who-lost
+Q884. Level 3 — Six Consecutive Seasons of 18+ Wickets: Yuzvendra Chahal's Consistency
+Sustained bowling excellence across a decade in the IPL is exemplified by which Indian leg-spinner—who claimed 18 or more wickets in six consecutive IPL seasons from 2019 through 2024 (18 in 2019, 21 in 2020, 18 in 2021, 27 in 2022, 21 in 2023, and 18 in 2024) across Royal Challengers Bangalore and Rajasthan Royals?
 
-IPL 2019 championship decider: supply the runner-up franchise.
-
 Answer:
-
-Runner-up: Chennai Super Kings
+Yuzvendra Chahal.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Chahal's metronomic wicket-taking consistency propelled him past Dwayne Bravo and Piyush Chawla to become the first bowler in IPL history to cross 200 career wickets.
 
 Additional fact check:
-Verified against the IPL season table.
+Bhuvneshwar Kumar also took 18 or more wickets in five consecutive seasons for Sunrisers Hyderabad between 2014 and 2018.
 
-Q885. Level 4 — Final: IPL 2019 where
+Q885. Level 4 — Dismissed on 99 in a Tied Match: Prithvi Shaw (2019) & Ishan Kishan (2020)
+Across the fifteen tied matches in IPL history (2009–2025), two young Indian batters experienced the rare heartbreak of being dismissed for 99 in regulation time—only for their matches to end tied after 40 overs and their teams to lose the ensuing Super Over! Name both batters.
 
-IPL 2019 championship decider: supply the venue.
-
 Answer:
-
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Prithvi Shaw (99 off 55 balls for Delhi Capitals vs KKR in March 2019) and Ishan Kishan (99 off 58 balls for Mumbai Indians vs RCB in September 2020).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Both Prithvi Shaw and Ishan Kishan fell one run short of a century in matches that went to Super Overs, and both ended on the losing side in the tiebreaker.
 
 Additional fact check:
-Verified against the IPL season table.
+Virat Kohli (99 vs Delhi Daredevils in 2013) and Ruturaj Gaikwad (99 vs SRH in 2022) also suffered famous 99-run dismissals in IPL history.
 
-Q886. Level 4 — Final: IPL 2019 margin
+Q886. Level 3 — The 2025 & 2026 Best Pitch and Ground Award Winners: Delhi and Kolkata
+Introduced to recognize the unsung curators and groundstaff who prepare high-quality sporting pitches across the season, the IPL Best Pitch and Ground award carries a ₹50 lakh cash prize—five times larger than any individual player trophy on awards night. Name the two stadiums that won this ₹50 lakh prize in 2025 and 2026 respectively.
 
-IPL 2019 championship decider: supply the winning margin.
-
 Answer:
-
-Winning margin: 1 run
+Arun Jaitley Cricket Stadium, New Delhi (2025) and Eden Gardens, Kolkata (2026).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Both venues produced thrilling, high-scoring cricket throughout their respective seasons, earning top marks from match referees and umpires.
 
 Additional fact check:
-Verified against the IPL season table.
+Previously, the Wankhede Stadium (Mumbai), Eden Gardens (Kolkata), and PCA Stadium (Mohali) had also won multiple Best Pitch awards.
 
-Q887. Level 4 — Final: IPL 2019 winner-runner
+Q887. Level 3 — The 2025 & 2026 Most Dot Balls Award Winner: Mohammed Siraj's Back-to-Back Double
+Introduced as an official end-of-season award in 2022 to recognize economical powerplay and death bowling, the Most Dot Balls trophy was won in both 2025 and 2026 by the exact same fast bowler after he moved from Royal Challengers Bengaluru to Gujarat Titans for ₹12.25 crore at the Jeddah mega auction. Identify him.
 
-IPL 2019 championship decider: supply winner and runner-up.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
+Mohammed Siraj.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Siraj became the first bowler to win the Most Dot Balls award in consecutive seasons, spearheading Gujarat Titans' new-ball attack.
 
 Additional fact check:
-Verified against the IPL season table.
+Prasidh Krishna (2022), Mohammed Shami (2023), and Jasprit Bumrah (2024) won the first three editions of the Most Dot Balls award.
 
-Q888. Level 4 — Final: IPL 2019 winner-venue
+Q888. Level 4 — The Complete Chronology of IPL Fair Play Award Winners (2024–2026)
+Evaluated after every match by on-field and third umpires on adherence to the Spirit of Cricket, respect for opponents, and respect for the laws of the game, Chennai Super Kings lead all franchises with seven Fair Play titles (2008, 2010, 2011, 2013, 2014, 2015, and 2025). Name the three franchises that won the Fair Play Award in 2024, 2025, and 2026 in chronological order.
 
-IPL 2019 championship decider: supply winner and venue.
-
 Answer:
-
-Winner: Mumbai Indians
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Sunrisers Hyderabad (2024), Chennai Super Kings (2025), and Punjab Kings (2026).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Punjab Kings' disciplined conduct under Ricky Ponting and Shreyas Iyer earned them their first Fair Play trophy since 2009.
 
 Additional fact check:
-Verified against the IPL season table.
+In 2025, Chennai Super Kings won the Fair Play Award despite finishing 10th (last) on the league table.
 
-Q889. Level 4 — Final: IPL 2019 winner-margin
+Q889. Level 3 — The 2026 Men's & Women's Calendar Double: Smriti Mandhana and Rajat Patidar
+When Royal Challengers Bengaluru defeated Gujarat Titans in Ahmedabad on 31 May 2026, they became the first franchise in Indian cricket history to hold both the Women's Premier League (WPL) and Indian Premier League (IPL) championships in the exact same calendar year. Name the two captains who lifted those two trophies for RCB in 2026.
 
-IPL 2019 championship decider: supply winner and margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Winning margin: 1 run
+Smriti Mandhana (captain of RCB Women, winning the 2026 WPL title) and Rajat Patidar (captain of RCB Men, winning the 2026 IPL title).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Between March 2024 and May 2026, RCB captured four major franchise championships (WPL 2024, IPL 2025, WPL 2026, and IPL 2026), transforming their historical narrative completely.
 
 Additional fact check:
-Verified against the IPL season table.
+Dinesh Karthik served as batting coach and mentor for RCB's men's squad during both of their IPL championship triumphs.
 
-Q890. Level 4 — Final: IPL 2019 runner-venue
+Q890. Level 3 — The November 2025 Pre-Auction Trade Landmark: Sanju Samson and Ravindra Jadeja
+Executed on 13 November 2025 ahead of the retention deadline for the 2026 IPL season, which landmark player-for-player trade between two founding franchises saw Sanju Samson (₹18 crore) move to Chennai Super Kings in exchange for Ravindra Jadeja (₹14 crore) and Sam Curran (₹2.4 crore)?
 
-IPL 2019 championship decider: supply runner-up and venue.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+Chennai Super Kings and Rajasthan Royals.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+The trade reunited Ravindra Jadeja with Rajasthan Royals—where he had won the inaugural 2008 IPL title—while giving CSK a long-term Indian top-order batter and wicketkeeper.
 
 Additional fact check:
-Verified against the IPL season table.
+Two days later (15 November 2025), Mohammed Shami moved from Sunrisers Hyderabad to Lucknow Super Giants (₹10 crore) and Shardul Thakur moved from LSG to Mumbai Indians (₹2 crore).
 
-Q891. Level 4 — Final: IPL 2019 runner-margin
+Q891. Level 3 — The June 2026 Mid-Year Blockbuster: Rishabh Pant Returns to Delhi Capitals
+On 23 June 2026, following Lucknow Super Giants' 10th-place finish in the 2026 season, Rishabh Pant—who had become the costliest player in IPL auction history at ₹27 crore in November 2024—was traded back to his original franchise Delhi Capitals at a reduced ₹15 crore salary. Which Indian left-arm wrist-spinner moved from Delhi Capitals to Lucknow Super Giants in that direct swap?
 
-IPL 2019 championship decider: supply runner-up and margin.
-
 Answer:
-
-Runner-up: Chennai Super Kings
-Winning margin: 1 run
+Kuldeep Yadav.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+The trade reunited Rishabh Pant with Delhi Capitals—where he had debuted in 2016 and captained from 2021 to 2024—while giving LSG a premier Indian wrist-spinner.
 
 Additional fact check:
-Verified against the IPL season table.
+Kuldeep Yadav had taken over 45 wickets for Delhi Capitals across the 2022–2024 cycle before his transfer to Lucknow.
 
-Q892. Level 4 — Final: IPL 2019 venue-margin
+Q892. Level 4 — The December 2025 Abu Dhabi Mini-Auction: Top Three Buys
+At the single-day mini-auction held in Abu Dhabi on 16 December 2025 ahead of the 19th IPL edition (where franchises operated with a record ₹125 crore purse and 77 players were sold), Cameron Green became the costliest overseas player in IPL history at ₹25.20 crore (KKR). Who were the joint-second most expensive purchases of that Abu Dhabi auction at ₹14.20 crore each?
 
-IPL 2019 championship decider: supply venue and margin.
-
 Answer:
-
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
-Winning margin: 1 run
+Uncapped Indian youngsters Prashant Veer (Uttar Pradesh all-rounder) and Kartik Sharma (Rajasthan wicketkeeper-batter), both bought by Chennai Super Kings for ₹14.20 crore each.
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Both signings shattered the previous uncapped player auction record (₹8.5 crore) by ₹5.70 crore apiece.
 
 Additional fact check:
-Verified against the IPL season table.
+Kolkata Knight Riders made the most purchases at the Abu Dhabi auction (13 players), while Punjab Kings made the fewest (4 players).
 
-Q893. Level 4 — Final: IPL 2019 triple-winner
+Q893. Level 3 — The 2026 Qualifier 1 Record in Dharamshala: 254/5 by RCB
+On 26 May 2026 at the HPCA Cricket Stadium in Dharamshala—hosting its first-ever IPL playoff match—Royal Challengers Bengaluru piled up 254/5 against Gujarat Titans before bowling them out for 162 to win by 92 runs. Whose unbeaten 93 off 33 balls shattered the all-time record for the highest team total in an IPL playoff match?
 
-IPL 2019 championship decider: supply winner, runner-up and venue.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Venue: Rajiv Gandhi International Cricket Stadium, Hyderabad
+RCB captain Rajat Patidar (93\* off 33 balls, strike rate 281.81).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+RCB's 254/5 eclipsed Kings XI Punjab's 12-year-old playoff record of 226/6 (set in the 2014 Qualifier 2), while Jacob Duffy took 3/39 to seal the 92-run rout.
 
 Additional fact check:
-Verified against the IPL season table.
+The very next evening (27 May 2026) in Mullanpur, Rajasthan Royals posted 243/8—the second-highest playoff score in IPL history—behind Vaibhav Sooryavanshi's 97 off 29 balls to eliminate Sunrisers Hyderabad.
 
-Q894. Level 4 — Final: IPL 2019 triple-margin
+Q894. Level 3 — Breaking Chris Gayle's 14-Year Sixes Record in the 2026 Eliminator
+During Rajasthan Royals' 47-run Eliminator victory over Sunrisers Hyderabad in Mullanpur on 27 May 2026—where he blasted 97 off 29 balls—15-year-old opener Vaibhav Sooryavanshi broke Chris Gayle's 2012 record of 59 sixes in a single IPL season. How many total sixes did Sooryavanshi hit across the 2026 season?
 
-IPL 2019 championship decider: supply winner, runner-up and margin.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Chennai Super Kings
-Winning margin: 1 run
+72 sixes (13 more than Chris Gayle's 2012 benchmark of 59).
 
 Why:
-Mumbai Indians beat Chennai Super Kings at Rajiv Gandhi International Cricket Stadium, Hyderabad by 1 run.
+Two days later in Qualifier 2 (29 May 2026), Sooryavanshi hit 96 off 47 balls to become the fastest Indian batter by innings (23) to reach 1,000 IPL runs.
 
 Additional fact check:
-Verified against the IPL season table.
+Sooryavanshi finished the 2026 season with 776 runs, 72 sixes, a 237.30 strike rate, and 436.5 MVP points—sweeping five major end-of-season awards.
 
-Q895. Level 4 — Final: IPL 2020 who-won
+Q895. Level 3 — The Highest Run Chase in IPL History: Punjab Kings' 265/4 in Delhi (25 April 2026)
+On 25 April 2026 at the Arun Jaitley Stadium, Delhi Capitals posted 264/2 behind KL Rahul's record-breaking 152\* off 67 balls (the highest individual score by an Indian in IPL history). Yet Punjab Kings chased down 265/4 in 18.5 overs behind Prabhsimran Singh's 76 off 26 balls to win by 6 wickets. Which franchise had held the previous IPL chase record (262)?
 
-IPL 2020 championship decider: supply the winning franchise.
-
 Answer:
-
-Winner: Mumbai Indians
+Punjab Kings themselves (having chased 262/2 in 18.4 overs against Kolkata Knight Riders at Eden Gardens on 26 April 2024).
 
 Why:
-Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Punjab Kings now own the two highest successful run chases in both IPL and men's T20 cricket history (265 and 262).
 
 Additional fact check:
-Verified against the IPL season table.
+KL Rahul won Player of the Match in a losing cause for his unbeaten 152.
 
-Q896. Level 4 — Final: IPL 2020 who-lost
+Q896. Level 3 — Mumbai Indians Snap Their 13-Season Opening-Match Losing Streak (29 March 2026)
+From 2013 through 2025—a span in which they won five IPL titles—Mumbai Indians famously lost their opening match of every single IPL season. On 29 March 2026 at Wankhede Stadium, they finally ended that 13-game opening-day drought in their 300th overall T20 match by chasing down 221 against Kolkata Knight Riders. Who top-scored with 81 in that chase, and who won Player of the Match with 3/39?
 
-IPL 2020 championship decider: supply the runner-up franchise.
-
 Answer:
-
-Runner-up: Delhi Capitals
+Ryan Rickelton (81) and Shardul Thakur (3/39 — Player of the Match).
 
 Why:
-Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+The 221-run chase also set Mumbai Indians' highest successful run chase in franchise history, eclipsing their 219-run chase against CSK in 2021.
 
 Additional fact check:
-Verified against the IPL season table.
+KKR captain Ajinkya Rahane scored 67 in that match while celebrating his 200th career IPL appearance.
 
-Q897. Level 4 — Final: IPL 2020 where
+Q897. Level 3 — Three Captains in One Season for Mumbai Indians (2026)
+During the 2026 IPL season, Mumbai Indians deployed three different captains across their 14 league fixtures: regular skipper Hardik Pandya, stand-in skipper Suryakumar Yadav (who led against LSG and RCB), and which Indian fast bowler who captained Mumbai Indians for the very first time in his IPL career against Punjab Kings?
 
-IPL 2020 championship decider: supply the venue.
-
 Answer:
-
-Venue: Dubai International Cricket Stadium, Dubai
+Jasprit Bumrah.
 
 Why:
-Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Bumrah became the first specialist fast bowler to captain Mumbai Indians since Lasith Malinga led the side briefly in 2012.
 
 Additional fact check:
-Verified against the IPL season table.
+Across the 2026 campaign, five different players served as stand-in captains league-wide: Ishan Kishan (SRH, 7 matches), Suryakumar Yadav (MI, 2 matches), Jasprit Bumrah (MI, 1 match), Jitesh Sharma (RCB, 1 match), and Yashasvi Jaiswal (RR, 1 match).
 
-Q898. Level 4 — Final: IPL 2020 margin
+Q898. Level 4 — The 2026 Group Seeding Matrix: Five-Time Champions in Opposite Pools
+For the 2026 IPL season, the ten franchises were seeded into two five-team virtual groups based on total championships won—placing five-time champions Chennai Super Kings in Group A (alongside KKR, RR, RCB, and PBKS) and five-time champions Mumbai Indians in Group B (alongside SRH, GT, DC, and LSG). How many times did each franchise play intra-group opponents versus cross-group opponents?
 
-IPL 2020 championship decider: supply the winning margin.
-
 Answer:
-
-Winning margin: 5 wickets
+Once against the four teams in its own group (4 matches) and twice against all five teams in the opposite group (10 matches), totaling 14 league matches per team.
 
 Why:
-Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+This reversed the 2025 scheduling matrix (where teams played intra-group opponents twice and cross-group opponents once) and ensured two CSK–MI clashes in 2026.
 
 Additional fact check:
-Verified against the IPL season table.
+At the end of the 2026 league stage, RCB (+0.783), GT (+0.695), and SRH (+0.524) finished tied at the top on 18 points, separated solely by Net Run Rate.
 
-Q899. Level 4 — Final: IPL 2020 winner-runner
+Q899. Level 3 — The Retirement Wave of 2025–2026: Legends Who Bowled Out
+Between August 2025 and July 2026, several defining figures of the IPL's foundational era retired from the league—including Ravichandran Ashwin (August 2025), Andre Russell (November 2025), Mohit Sharma (December 2025), Ajinkya Rahane (July 2026), and which five-time title-winning Chennai Super Kings wicketkeeper-captain who retired after the 2026 season at age 44?
 
-IPL 2020 championship decider: supply winner and runner-up.
-
 Answer:
-
-Winner: Mumbai Indians
-Runner-up: Delhi Capitals
+MS Dhoni (who appeared in all 19 editions from 2008 to 2026, retiring with 5 IPL titles as captain, over 5,200 runs, and over 190 wicketkeeping dismissals).
 
 Why:
-Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+Inducted into the ICC Hall of Fame in June 2025, Dhoni stepped back into the CSK captaincy mid-season in 2025 before concluding his playing career following the 2026 campaign.
 
 Additional fact check:
-Verified against the IPL season table.
+Together with Rohit Sharma and Virat Kohli, MS Dhoni formed the defining triumvirate of Indian cricket across the IPL's first nineteen editions.
 
-Q900. Level 4 — Final: IPL 2020 winner-venue
+Q900. Level 4 — The Complete 900-Question Master Synthesis: From 2008 to 2026
+Concluding the 900-question IPL Master Question Bank: across nineteen seasons from 18 April 2008 to 31 May 2026, name the **only two franchises** to have won back-to-back titles in the 2010–2020 era, the **third franchise** that joined them by winning back-to-back titles in 2025–2026, and the **sole cricketer** to win Player of the Match in two IPL finals across that entire 19-year span.
 
-IPL 2020 championship decider: supply winner and venue.
-
 Answer:
+
+1. **2010–2020 back-to-back champions:** Chennai Super Kings (2010, 2011) and Mumbai Indians (2019, 2020)
+
+2. **2025–2026 back-to-back champion:** Royal Challengers Bengaluru (2025, 2026)
 
-Winner: Mumbai Indians
-Venue: Dubai International Cricket Stadium, Dubai
+3. **Sole two-time IPL Final Player of the Match winner:** Krunal Pandya (2017 for Mumbai Indians vs RPS; 2025 for Royal Challengers Bengaluru vs PBKS)
 
 Why:
-Mumbai Indians beat Delhi Capitals at Dubai International Cricket Stadium, Dubai by 5 wickets.
+This synthesis connects the foundational dynasties of Chennai and Mumbai with Royal Challengers Bengaluru's modern back-to-back breakthrough and Krunal Pandya's unique individual final record.
 
 Additional fact check:
-Verified against the IPL season table.
+Verified across all nineteen IPL editions (2008–2026).
