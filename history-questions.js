@@ -18,7 +18,11 @@ export const historyQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['itc maurya, new delhi in 2008']
+        answers: ['itc maurya']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['new delhi in 2008']
       }
     ]
   },
@@ -36,11 +40,11 @@ export const historyQuestions = [
       },
       {
         label: 'Player who declined icon status',
-        answers: ['v', 'deccan chargers']
+        answers: ['v.v.s. laxman (deccan chargers)', 'deccan chargers']
       },
       {
         label: 'Most expensive player in the open auction',
-        answers: ['mahendra singh dhoni ($1', 'chennai super kings']
+        answers: ['mahendra singh dhoni ($1.5 million to chennai super kings)', 'chennai super kings']
       }
     ]
   },
@@ -78,7 +82,7 @@ export const historyQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and shahbaz nadeem', 'shahbaz nadeem']
+        answers: ['shahbaz nadeem']
       }
     ]
   },
@@ -110,10 +114,14 @@ export const historyQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['kl rahul (₹17 crore); drafted alongside australian all-rounder marcus stoinis', 'kl rahul', 'marcus stoinis']
+        answers: ['kl rahul']
       },
       {
         label: 'ANSWER 2',
+        answers: ['drafted alongside australian all-rounder marcus stoinis', 'marcus stoinis']
+      },
+      {
+        label: 'ANSWER 3',
         answers: ['uncapped leg-spinner ravi bishnoi']
       }
     ]
@@ -210,14 +218,10 @@ export const historyQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['maximum six players (at most five capped']
+        answers: ['maximum six players']
       },
       {
         label: 'ANSWER 2',
-        answers: ['at most two uncapped)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['with unused slots converted into right-to-match (rtm) cards']
       }
     ]
@@ -344,17 +348,7 @@ export const historyQuestions = [
     a: ['all-time record (₹27 crore): rishabh pant (lucknow super giants) earlier record (₹26', 'rishabh pant', 'shreyas iyer', 'rajasthan royals', 'punjab kings', 'lucknow super giants', 'all', 'earlier', 'youngest', 'vaibhav sooryavanshi'],
     fact: 'All-time record (₹27 crore): Rishabh Pant (Lucknow Super Giants) Earlier record (₹26.',
     why: 'All three signings occurred during the two-day Jeddah mega auction (24–25 November 2024), where ten franchises operated with a ₹120 crore salary cap and 182 players were sold.',
-    factCheck: 'Prior to Jeddah, the auction record was ₹24.75 crore paid by KKR for Mitchell Starc in December 2023.',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['all-time record (₹27 crore): rishabh pant (lucknow super giants) earlier record (₹26.75 crore): shreyas iyer (punjab kings) youngest ever sold (₹1.1 crore', 'rishabh pant', 'shreyas iyer', 'punjab kings', 'lucknow super giants']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['age 13): vaibhav sooryavanshi']
-      }
-    ]
+    factCheck: 'Prior to Jeddah, the auction record was ₹24.75 crore paid by KKR for Mitchell Starc in December 2023.'
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -366,11 +360,11 @@ export const historyQuestions = [
     parts: [
       {
         label: 'Costliest overseas player',
-        answers: ['cameron green (₹25', 'cameron green', 'kolkata knight riders']
+        answers: ['cameron green (₹25.20 crore — kolkata knight riders)', 'cameron green', 'kolkata knight riders']
       },
       {
         label: 'Joint-costliest uncapped players',
-        answers: ['prashant veer and kartik sharma (₹14', 'chennai super kings']
+        answers: ['prashant veer and kartik sharma (₹14.20 crore each — chennai super kings)', 'chennai super kings']
       }
     ]
   },
@@ -392,7 +386,7 @@ export const historyQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and yash dayal', 'yash dayal']
+        answers: ['yash dayal']
       }
     ]
   },
@@ -432,7 +426,7 @@ export const historyQuestions = [
       },
       {
         label: 'To Rajasthan Royals',
-        answers: ['sam curran (from csk — ₹2', 'sam curran', 'csk', 'rajasthan royals']
+        answers: ['sam curran (from csk — ₹2.4 crore)', 'sam curran', 'csk', 'rajasthan royals']
       }
     ]
   },
@@ -476,7 +470,7 @@ export const historyQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and mohit sharma']
+        answers: ['mohit sharma']
       }
     ]
   },
@@ -614,7 +608,7 @@ export const historyQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and kolkata knight riders', 'kolkata knight riders']
+        answers: ['kolkata knight riders']
       }
     ]
   },
@@ -690,7 +684,7 @@ export const historyQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and yusuf pathan', 'yusuf pathan']
+        answers: ['yusuf pathan']
       }
     ]
   },
@@ -728,14 +722,10 @@ export const historyQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['maximum four players (at most three indians']
+        answers: ['maximum four players']
       },
       {
         label: 'ANSWER 2',
-        answers: ['at most two overseas players)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['with zero rtm cards']
       }
     ]
@@ -766,14 +756,10 @@ export const historyQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['sanath jayasuriya (\\$975']
+        answers: ['sanath jayasuriya']
       },
       {
         label: 'ANSWER 2',
-        answers: ['000 to mumbai indians)', 'mumbai indians']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['ishant sharma']
       }
     ]
@@ -1358,18 +1344,22 @@ export const historyQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['ground award; won by arun jaitley cricket stadium', 'arun jaitley']
+        answers: ['ground award']
       },
       {
         label: 'ANSWER 3',
-        answers: ['delhi']
+        answers: ['won by arun jaitley cricket stadium', 'arun jaitley']
       },
       {
         label: 'ANSWER 4',
-        answers: ['eden gardens']
+        answers: ['delhi']
       },
       {
         label: 'ANSWER 5',
+        answers: ['eden gardens']
+      },
+      {
+        label: 'ANSWER 6',
         answers: ['kolkata']
       }
     ]
@@ -1404,7 +1394,7 @@ export const historyQuestions = [
       },
       {
         label: 'ANSWER 4',
-        answers: ['and hardik pandya', 'hardik pandya']
+        answers: ['hardik pandya']
       }
     ]
   },
@@ -1612,4 +1602,4 @@ export const historyQuestions = [
     why: 'Bravo\'s slower balls and wide yorkers proved lethal in high-pressure knockouts, finishing ahead of Ravichandran Ashwin, Lasith Malinga, Jasprit Bumrah, and Bhuvneshwar Kumar.',
     factCheck: 'Akash Madhwal\'s 5/5 in the 2023 Eliminator remains the best individual bowling spell in a single IPL playoff match.'
   }
-];;;;;;;;;;;;;;;;;;;;;;
+];;;;;;;;;;;;;;;;;;;;;;;;

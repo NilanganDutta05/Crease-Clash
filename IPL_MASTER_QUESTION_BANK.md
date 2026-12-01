@@ -9265,7 +9265,7 @@ Additional fact check:
 Pandit continued as KKR head coach in 2025 alongside newly appointed captain Ajinkya Rahane.
 
 Q661. Level 4 — Rahul Dravid's Three-Franchise Leadership Arc: Player, Captain, Mentor, Head Coach
-Debuting as Royal Challengers Bangalore's Icon Player in 2008, Rahul Dravid captained Rajasthan Royals from 2011 to 2013, served as RR's mentor in 2014–2015, became Delhi Daredevils' mentor in 2016–2017 before taking over India's NCA and senior national head coach roles (winning the 2024 T20 World Cup), and returned to the IPL in 2025 as head coach of which franchise?
+Debuting as Royal Challengers Bangalore's Icon Player in 2008, Rahul Dravid went on to captain the Jaipur-based founding franchise from 2011 to 2013 and served as its mentor in 2014–2015, then mentored Delhi Daredevils in 2016–2017 before taking over India's NCA and senior national head coach roles (winning the 2024 T20 World Cup). He returned to the IPL in 2025 as head coach of which franchise?
 
 Answer:
 Rajasthan Royals.

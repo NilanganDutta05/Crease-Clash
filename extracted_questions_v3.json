@@ -29,7 +29,13 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "itc maurya, new delhi in 2008"
+          "itc maurya"
+        ]
+      },
+      {
+        "label": "ANSWER 4",
+        "answers": [
+          "new delhi in 2008"
         ]
       }
     ]
@@ -71,14 +77,14 @@
       {
         "label": "Player who declined icon status",
         "answers": [
-          "v",
+          "v.v.s. laxman (deccan chargers)",
           "deccan chargers"
         ]
       },
       {
         "label": "Most expensive player in the open auction",
         "answers": [
-          "mahendra singh dhoni ($1",
+          "mahendra singh dhoni ($1.5 million to chennai super kings)",
           "chennai super kings"
         ]
       }
@@ -164,7 +170,7 @@
       {
         "label": "Batter dismissed",
         "answers": [
-          "sourav ganguly (10 off 12 balls, at 61/1 in 5",
+          "sourav ganguly (10 off 12 balls, at 61/1 in 5.2 overs)",
           "sourav ganguly"
         ]
       },
@@ -682,13 +688,13 @@
       {
         "label": "Original 2009 format",
         "answers": [
-          "a single mandatory 7"
+          "a single mandatory 7.5-minute \"tactical timeout\" per innings, taken strictly at the midpoint of the innings (after the 10th over)"
         ]
       },
       {
         "label": "Revised 2010 format",
         "answers": [
-          "two 2"
+          "two 2.5-minute \"strategic timeouts\" per innings (5 minutes total per innings; four timeouts per match). one is called by the bowling team (between overs 6 and 9) and one by the batting team (between overs 13 and 16)"
         ]
       }
     ]
@@ -755,22 +761,7 @@
     "fact": "Kochi Tuskers Kerala (based in Kochi, Kerala).",
     "why": "Sahara Adventure Sports acquired the Pune franchise for $370 million (₹1,702 crore), while Rendezvous Sports World won the Kochi franchise for $333.33 million (₹1,533 crore). Kochi played only the 2011 season before BCCI termination in September 2011; Pune played from 2011 to 2013 before terminating operations over franchise fee disputes.",
     "factCheck": "Kochi Tuskers Kerala successfully challenged their termination in arbitration; in 2015, a court-appointed arbitrator ordered the BCCI to pay over ₹850 crore (plus 18% annual interest) for wrongful termination.",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "kochi tuskers kerala (based in kochi",
-          "kochi tuskers kerala"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "kerala). pune warriors india",
-          "pune warriors india"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "IPL ICONIC MOMENTS",
@@ -1477,38 +1468,7 @@
     "fact": "2008 (lost to RR), 2012 (lost to KKR), 2013 (lost to MI), 2015 (lost to MI), and 2019 (lost to MI).",
     "why": "CSK appeared in 10 finals (2008, 2010, 2011, 2012, 2013, 2015, 2018, 2019, 2021, 2023), winning five titles (2010, 2011, 2018, 2021, 2023) and finishing runners-up five times.",
     "factCheck": "In the 15 seasons CSK contested between 2008 and 2024, they qualified for the playoffs 12 times and reached the final 10 times.",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "2008"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "2012"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "2013"
-        ]
-      },
-      {
-        "label": "ANSWER 4",
-        "answers": [
-          "2015"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
-        "answers": [
-          "and 2019"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "FRANCHISE CHRONICLES",
@@ -1629,7 +1589,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and manish pandey",
           "manish pandey"
         ]
       }
@@ -1715,7 +1674,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and virender sehwag"
+          "virender sehwag"
         ]
       }
     ]
@@ -1802,7 +1761,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and mustafizur rahman"
+          "mustafizur rahman"
         ]
       }
     ]
@@ -1916,7 +1875,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and suresh raina",
           "suresh raina"
         ]
       }
@@ -2028,7 +1986,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and heinrich klaasen"
+          "heinrich klaasen"
         ]
       }
     ]
@@ -2087,7 +2045,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and makhaya ntini"
+          "makhaya ntini"
         ]
       }
     ]
@@ -2458,7 +2416,7 @@
       {
         "label": "Tournament MVP",
         "answers": [
-          "jofra archer (rajasthan royals — 20 wickets at economy 6",
+          "jofra archer (rajasthan royals — 20 wickets at economy 6.55, 175 dot balls)",
           "jofra archer",
           "rajasthan royals"
         ]
@@ -2905,7 +2863,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and colin de grandhomme"
+          "colin de grandhomme"
         ]
       }
     ]
@@ -2968,7 +2926,7 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "and the first team to win an ipl final on their home ground"
+          "the first team to win an ipl final on their home ground"
         ]
       }
     ]
@@ -3185,7 +3143,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and glenn maxwell",
           "glenn maxwell"
         ]
       }
@@ -3243,7 +3200,7 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "and the highest score by an ipl captain"
+          "the highest score by an ipl captain"
         ]
       }
     ]
@@ -3274,18 +3231,12 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "manish pandey (aged 19 years",
+          "manish pandey (aged 19 years and 253 days) — he became the first indian batter to score an ipl century",
           "manish pandey"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "253 days) — he became the first indian batter to score an ipl century"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "the youngest centurion in ipl history at the time",
           "centurion"
@@ -3320,14 +3271,20 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "via a \"silent tie-breaker bid\" submitted in sealed envelopes; mumbai indians won pollard with the highest undisclosed bid",
-          "mumbai indians"
+          "via a \"silent tie-breaker bid\" submitted in sealed envelopes"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "and the excess amount went directly to the bcci/ipl central pool rather than to the player"
+          "mumbai indians won pollard with the highest undisclosed bid",
+          "mumbai indians"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
+        "answers": [
+          "the excess amount went directly to the bcci/ipl central pool rather than to the player"
         ]
       }
     ]
@@ -3404,7 +3361,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and shahbaz nadeem",
           "shahbaz nadeem"
         ]
       }
@@ -3524,13 +3480,18 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "kl rahul (₹17 crore); drafted alongside australian all-rounder marcus stoinis",
-          "kl rahul",
-          "marcus stoinis"
+          "kl rahul"
         ]
       },
       {
         "label": "ANSWER 2",
+        "answers": [
+          "drafted alongside australian all-rounder marcus stoinis",
+          "marcus stoinis"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
         "answers": [
           "uncapped leg-spinner ravi bishnoi"
         ]
@@ -3668,33 +3629,18 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "pragyan ojha (2010"
+          "pragyan ojha"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "deccan chargers)",
-          "deccan chargers"
+          "imran tahir"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "imran tahir (2019"
-        ]
-      },
-      {
-        "label": "ANSWER 4",
-        "answers": [
-          "chennai super kings)",
-          "chennai super kings"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
-        "answers": [
-          "and yuzvendra chahal",
           "yuzvendra chahal"
         ]
       }
@@ -3959,7 +3905,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and ajit chandila"
+          "ajit chandila"
         ]
       }
     ]
@@ -4072,7 +4018,7 @@
       {
         "label": "ANSWER 4",
         "answers": [
-          "and returned to his fielding position"
+          "returned to his fielding position"
         ]
       }
     ]
@@ -4091,13 +4037,25 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "in 2009, it was a single mandatory 7.5-minute timeout per innings taken after the 10th over"
+          "in 2009"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "in 2010, it was reformed into two 2.5-minute strategic timeouts per innings"
+          "it was a single mandatory 7.5-minute timeout per innings taken after the 10th over"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
+        "answers": [
+          "in 2010"
+        ]
+      },
+      {
+        "label": "ANSWER 4",
+        "answers": [
+          "it was reformed into two 2.5-minute strategic timeouts per innings"
         ]
       }
     ]
@@ -4143,31 +4101,25 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "they chartered a 14-coach special train named the 'whistle podu express' to transport over 1"
+          "they chartered a 14-coach special train named the 'whistle podu express' to transport over 1,000 fans from chennai to pune"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "000 fans from chennai to pune"
+          "back with complimentary match tickets"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "back with complimentary match tickets"
+          "accommodation"
         ]
       },
       {
         "label": "ANSWER 4",
         "answers": [
-          "accommodation"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
-        "answers": [
-          "and meals"
+          "meals"
         ]
       }
     ]
@@ -4538,7 +4490,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and kumar sangakkara"
+          "kumar sangakkara"
         ]
       }
     ]
@@ -4699,7 +4651,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and sunil narine",
           "sunil narine"
         ]
       }
@@ -4720,23 +4671,29 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "the ten teams were divided into two virtual groups of five; each team played the other four teams in its own group twice"
+          "the ten teams were divided into two virtual groups of five"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "four teams in the opposite group once"
+          "each team played the other four teams in its own group twice"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "and the remaining team in the opposite group twice"
+          "four teams in the opposite group once"
         ]
       },
       {
         "label": "ANSWER 4",
+        "answers": [
+          "the remaining team in the opposite group twice"
+        ]
+      },
+      {
+        "label": "ANSWER 5",
         "answers": [
           "totaling 14 matches per team"
         ]
@@ -5284,7 +5241,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and sunrisers hyderabad",
           "sunrisers hyderabad"
         ]
       }
@@ -5704,17 +5660,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "maximum six players (at most five capped"
+          "maximum six players"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "at most two uncapped)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "with unused slots converted into right-to-match (rtm) cards"
         ]
@@ -5878,11 +5828,17 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "tata ipl 2026; played from 28 march to 31 may 2026 across 74 matches"
+          "tata ipl 2026"
         ]
       },
       {
         "label": "ANSWER 2",
+        "answers": [
+          "played from 28 march to 31 may 2026 across 74 matches"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
         "answers": [
           "13 venues"
         ]
@@ -5905,11 +5861,17 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "seeded by total ipl titles won; each team played its four intra-group rivals once"
+          "seeded by total ipl titles won"
         ]
       },
       {
         "label": "ANSWER 2",
+        "answers": [
+          "each team played its four intra-group rivals once"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
         "answers": [
           "the five cross-group rivals twice"
         ]
@@ -5938,7 +5900,7 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "and 94 matches (90 league + 4 playoffs) are projected from 2028"
+          "94 matches (90 league + 4 playoffs) are projected from 2028"
         ]
       }
     ]
@@ -6157,8 +6119,7 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "gujarat titans defeated rajasthan royals by 7 wickets; shubman gill scored 104",
-          "shubman gill",
+          "gujarat titans defeated rajasthan royals by 7 wickets",
           "rajasthan royals",
           "gujarat titans"
         ]
@@ -6166,13 +6127,14 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "and vaibhav sooryavanshi reached 1"
+          "shubman gill scored 104",
+          "shubman gill"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "000 ipl runs in 23 innings"
+          "vaibhav sooryavanshi reached 1,000 ipl runs in 23 innings"
         ]
       }
     ]
@@ -6223,7 +6185,7 @@
       {
         "label": "ANSWER 4",
         "answers": [
-          "and heinrich klaasen"
+          "heinrich klaasen"
         ]
       }
     ]
@@ -6322,7 +6284,7 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "sunrisers hyderabad defeated rajasthan royals by 5 wickets; vaibhav sooryavanshi scored 103",
+          "sunrisers hyderabad defeated rajasthan royals by 5 wickets",
           "sunrisers hyderabad",
           "rajasthan royals"
         ]
@@ -6330,7 +6292,13 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "and ishan kishan made 74"
+          "vaibhav sooryavanshi scored 103"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
+        "answers": [
+          "ishan kishan made 74"
         ]
       }
     ]
@@ -6371,7 +6339,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and gujarat titans",
           "gujarat titans"
         ]
       }
@@ -6635,7 +6602,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and west bengal"
+          "west bengal"
         ]
       }
     ]
@@ -7106,24 +7073,7 @@
     "fact": "All-time record (₹27 crore): Rishabh Pant (Lucknow Super Giants) Earlier record (₹26.",
     "why": "All three signings occurred during the two-day Jeddah mega auction (24–25 November 2024), where ten franchises operated with a ₹120 crore salary cap and 182 players were sold.",
     "factCheck": "Prior to Jeddah, the auction record was ₹24.75 crore paid by KKR for Mitchell Starc in December 2023.",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "all-time record (₹27 crore): rishabh pant (lucknow super giants) earlier record (₹26.75 crore): shreyas iyer (punjab kings) youngest ever sold (₹1.1 crore",
-          "rishabh pant",
-          "shreyas iyer",
-          "punjab kings",
-          "lucknow super giants"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "age 13): vaibhav sooryavanshi"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "FRANCHISE CHRONICLES",
@@ -7490,7 +7440,7 @@
       {
         "label": "Costliest overseas player",
         "answers": [
-          "cameron green (₹25",
+          "cameron green (₹25.20 crore — kolkata knight riders)",
           "cameron green",
           "kolkata knight riders"
         ]
@@ -7498,7 +7448,7 @@
       {
         "label": "Joint-costliest uncapped players",
         "answers": [
-          "prashant veer and kartik sharma (₹14",
+          "prashant veer and kartik sharma (₹14.20 crore each — chennai super kings)",
           "chennai super kings"
         ]
       }
@@ -8051,7 +8001,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and yash dayal",
           "yash dayal"
         ]
       }
@@ -8194,7 +8143,7 @@
       {
         "label": "To Rajasthan Royals",
         "answers": [
-          "sam curran (from csk — ₹2",
+          "sam curran (from csk — ₹2.4 crore)",
           "sam curran",
           "csk",
           "rajasthan royals"
@@ -8270,7 +8219,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and mohit sharma"
+          "mohit sharma"
         ]
       }
     ]
@@ -8797,18 +8746,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "chennai super kings (2010",
           "chennai super kings"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "2011)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "mumbai indians"
         ]
@@ -8824,98 +8766,7 @@
     "fact": "Rajasthan Royals (2008), Deccan Chargers (2009), Sunrisers Hyderabad (2016), Gujarat Titans (2022), and Kolkata Knight Riders? (Correction: KKR have three titles—2012, 2014, 2024!) The four single-title champions are Rajasthan Royals (2008), Deccan Chargers (2009), Sunrisers Hyderabad (2016), and Gujarat Titans (2022), alongside multi-title winners CSK (5), MI (5), KKR (3), and RCB (2).",
     "why": "Counting CSK (5), MI (5), KKR (3), RCB (2), RR (1), DC/Deccan (1), SRH (1), and GT (1) accounts for all 19 championships from 2008 through 2026.",
     "factCheck": "Among active franchises in 2026, only Punjab Kings, Delhi Capitals, and Lucknow Super Giants have yet to win an IPL title.",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "rajasthan royals"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "deccan chargers"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "sunrisers hyderabad"
-        ]
-      },
-      {
-        "label": "ANSWER 4",
-        "answers": [
-          "gujarat titans"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
-        "answers": [
-          "and kolkata knight riders? (correction: kkr have three titles—2012",
-          "kolkata knight riders",
-          "kkr"
-        ]
-      },
-      {
-        "label": "ANSWER 6",
-        "answers": [
-          "2014"
-        ]
-      },
-      {
-        "label": "ANSWER 7",
-        "answers": [
-          "2024!) the four single-title champions are rajasthan royals",
-          "rajasthan royals"
-        ]
-      },
-      {
-        "label": "ANSWER 8",
-        "answers": [
-          "deccan chargers"
-        ]
-      },
-      {
-        "label": "ANSWER 9",
-        "answers": [
-          "sunrisers hyderabad"
-        ]
-      },
-      {
-        "label": "ANSWER 10",
-        "answers": [
-          "and gujarat titans",
-          "gujarat titans"
-        ]
-      },
-      {
-        "label": "ANSWER 11",
-        "answers": [
-          "alongside multi-title winners csk",
-          "csk"
-        ]
-      },
-      {
-        "label": "ANSWER 12",
-        "answers": [
-          "mi"
-        ]
-      },
-      {
-        "label": "ANSWER 13",
-        "answers": [
-          "kkr"
-        ]
-      },
-      {
-        "label": "ANSWER 14",
-        "answers": [
-          "and rcb",
-          "rcb"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "IPL TOURNAMENT TRIVIA",
@@ -9006,7 +8857,7 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "and ₹125 crore for 2026"
+          "₹125 crore for 2026"
         ]
       }
     ]
@@ -9231,17 +9082,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "krunal pandya (2017"
+          "krunal pandya"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "2025)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "hardik pandya"
         ]
@@ -9415,18 +9260,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "bhuvneshwar kumar (2016",
           "bhuvneshwar kumar"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "2017)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "dwayne bravo"
         ]
@@ -9527,7 +9365,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and west bengal were only finalised on 15 march 2026"
+          "west bengal were only finalised on 15 march 2026"
         ]
       }
     ]
@@ -9720,26 +9558,7 @@
     "fact": "WPL titles in 2024 and 2026; IPL titles in 2025 and 2026.",
     "why": "After failing to win a trophy in their first 16 IPL seasons (2008–2023) and inaugural WPL campaign (2023), RCB won four titles in 26 months under Smriti Mandhana (WPL) and Rajat Patidar (IPL).",
     "factCheck": "In 2026, RCB became the first franchise in Indian cricket to win both the WPL and IPL trophies in the same calendar year.",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "wpl titles in 2024"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "2026; ipl titles in 2025"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "2026"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "IPL ICONIC MOMENTS",
@@ -9784,24 +9603,30 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "ground award; won by arun jaitley cricket stadium",
-          "arun jaitley"
+          "ground award"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "delhi"
+          "won by arun jaitley cricket stadium",
+          "arun jaitley"
         ]
       },
       {
         "label": "ANSWER 4",
         "answers": [
-          "eden gardens"
+          "delhi"
         ]
       },
       {
         "label": "ANSWER 5",
+        "answers": [
+          "eden gardens"
+        ]
+      },
+      {
+        "label": "ANSWER 6",
         "answers": [
           "kolkata"
         ]
@@ -9858,7 +9683,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and kolkata knight riders",
           "kolkata knight riders"
         ]
       }
@@ -10005,7 +9829,6 @@
       {
         "label": "ANSWER 4",
         "answers": [
-          "and hardik pandya",
           "hardik pandya"
         ]
       }
@@ -11166,7 +10989,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and rahul chahar",
           "rahul chahar"
         ]
       }
@@ -11383,7 +11205,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and delhi capitals",
           "delhi capitals"
         ]
       }
@@ -11488,7 +11309,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and yusuf pathan",
           "yusuf pathan"
         ]
       }
@@ -11646,17 +11466,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "maximum four players (at most three indians"
+          "maximum four players"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "at most two overseas players)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "with zero rtm cards"
         ]
@@ -11852,26 +11666,18 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "deccan chargers (2010",
           "deccan chargers"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "2012)"
+          "kings xi punjab"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "kings xi punjab"
-        ]
-      },
-      {
-        "label": "ANSWER 4",
-        "answers": [
-          "and kolkata knight riders",
           "kolkata knight riders"
         ]
       }
@@ -12138,7 +11944,7 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "and kings xi punjab won the evening double super over",
+          "kings xi punjab won the evening double super over",
           "kings xi punjab"
         ]
       }
@@ -12419,7 +12225,7 @@
       {
         "label": "ANSWER 4",
         "answers": [
-          "and angelo mathews"
+          "angelo mathews"
         ]
       }
     ]
@@ -12545,7 +12351,7 @@
   },
   {
     "cat": "FRANCHISE CHRONICLES",
-    "q": "Debuting as Royal Challengers Bangalore's Icon Player in 2008, Rahul Dravid captained Rajasthan Royals from 2011 to 2013, served as RR's mentor in 2014–2015, became Delhi Daredevils' mentor in 2016–2017 before taking over India's NCA and senior national head coach roles (winning the 2024 T20 World Cup), and returned to the IPL in 2025 as head coach of which franchise?",
+    "q": "Debuting as Royal Challengers Bangalore's Icon Player in 2008, Rahul Dravid went on to captain the Jaipur-based founding franchise from 2011 to 2013 and served as its mentor in 2014–2015, then mentored Delhi Daredevils in 2016–2017 before taking over India's NCA and senior national head coach roles (winning the 2024 T20 World Cup). He returned to the IPL in 2025 as head coach of which franchise?",
     "a": [
       "rajasthan royals"
     ],
@@ -12564,21 +12370,7 @@
     "fact": "RCB's 18-season IPL championship drought—winning back-to-back titles in 2025 and 2026.",
     "why": "Flower orchestrated RCB's six-match winning streak to reach the 2024 playoffs before delivering consecutive trophies in Ahmedabad in 2025 and 2026.",
     "factCheck": "Flower also coached Trent Rockets (The Hundred) and Gulf Giants (ILT20) to championship titles, making him one of global T20 cricket's most decorated coaches.",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "rcb's 18-season ipl championship drought—winning back-to-back titles in 2025",
-          "rcb"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "2026"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "IPL ICONIC MOMENTS",
@@ -12813,7 +12605,13 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "in the playoffs, the team that finished higher on the regular-season league table advances if a super over cannot be completed"
+          "in the playoffs"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
+        "answers": [
+          "the team that finished higher on the regular-season league table advances if a super over cannot be completed"
         ]
       }
     ]
@@ -12859,7 +12657,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and kieron pollard",
           "kieron pollard"
         ]
       }
@@ -13076,26 +12873,18 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "kings xi punjab (2011",
           "kings xi punjab"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "2015)"
+          "delhi daredevils"
         ]
       },
       {
         "label": "ANSWER 4",
         "answers": [
-          "delhi daredevils"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
-        "answers": [
-          "and pune warriors india",
           "pune warriors india"
         ]
       }
@@ -13167,7 +12956,6 @@
       {
         "label": "ANSWER 4",
         "answers": [
-          "and suresh raina",
           "suresh raina"
         ]
       }
@@ -13209,7 +12997,6 @@
       {
         "label": "ANSWER 4",
         "answers": [
-          "and ravichandran ashwin",
           "ravichandran ashwin"
         ]
       }
@@ -13452,48 +13239,25 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "murali vijay (127 vs rr",
-          "murali vijay",
-          "rr"
+          "murali vijay"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "2010)"
+          "sanju samson"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "sanju samson (102\\* vs rcb",
-          "rcb"
+          "shreyas iyer"
         ]
       },
       {
         "label": "ANSWER 4",
         "answers": [
-          "2018)"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
-        "answers": [
-          "shreyas iyer (93\\* vs kkr",
-          "shreyas iyer",
-          "kkr"
-        ]
-      },
-      {
-        "label": "ANSWER 6",
-        "answers": [
-          "2018)"
-        ]
-      },
-      {
-        "label": "ANSWER 7",
-        "answers": [
-          "and vaibhav sooryavanshi"
+          "vaibhav sooryavanshi"
         ]
       }
     ]
@@ -13647,7 +13411,7 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "and the largest victory margin by balls remaining (62 balls) in a 150+ chase"
+          "the largest victory margin by balls remaining (62 balls) in a 150+ chase"
         ]
       }
     ]
@@ -13717,34 +13481,18 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "sohail tanvir (2008",
           "sohail tanvir"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "rajasthan royals)",
-          "rajasthan royals"
+          "r. p. singh"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "r. p. singh (2009"
-        ]
-      },
-      {
-        "label": "ANSWER 4",
-        "answers": [
-          "deccan chargers)",
-          "deccan chargers"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
-        "answers": [
-          "and bhuvneshwar kumar",
           "bhuvneshwar kumar"
         ]
       }
@@ -13772,26 +13520,7 @@
     "fact": "2014 (with Kolkata Knight Riders), 2019 (with Mumbai Indians), and 2020 (with Mumbai Indians).",
     "why": "In 2020, Suryakumar scored 480 runs at a strike rate of 145.01 to anchor Mumbai's title defence.",
     "factCheck": "Suryakumar also captained India to victory in the 2026 ICC Men's T20 World Cup before handing over India's T20I captaincy to Shreyas Iyer in June 2026.",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "2014"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "2019"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "and 2020"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "IPL ICONIC PLAYERS",
@@ -13845,26 +13574,7 @@
     "fact": "2016 (with Sunrisers Hyderabad), 2025 (with Royal Challengers Bengaluru), and 2026 (with Royal Challengers Bengaluru).",
     "why": "In the 2026 final against Gujarat Titans in Ahmedabad, Bhuvneshwar removed Orange Cap contender Sai Sudharsan early in the powerplay to set up RCB's five-wicket victory.",
     "factCheck": "Bhuvneshwar's 28 wickets in 2026 represented his highest single-season wicket tally across his entire 16-year IPL career.",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "2016"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "2025"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "and 2026"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "FRANCHISE CHRONICLES",
@@ -13990,7 +13700,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and gujarat lions",
           "gujarat lions"
         ]
       }
@@ -14058,7 +13767,7 @@
       {
         "label": "ANSWER 4",
         "answers": [
-          "and ishank jaggi"
+          "ishank jaggi"
         ]
       }
     ]
@@ -14176,18 +13885,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "chennai super kings (2010",
           "chennai super kings"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "2014)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "mumbai indians"
         ]
@@ -14302,7 +14004,7 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "and gujarat titans won by 7 wickets",
+          "gujarat titans won by 7 wickets",
           "gujarat titans"
         ]
       }
@@ -14336,21 +14038,38 @@
       {
         "label": "ANSWER 2",
         "answers": [
-          "head coach across both title-winning seasons: ms dhoni & stephen fleming",
+          "head coach across both title-winning seasons: ms dhoni",
           "ms dhoni"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "rohit sharma & mahela jayawardene",
-          "rohit sharma"
+          "stephen fleming"
         ]
       },
       {
         "label": "ANSWER 4",
         "answers": [
-          "and rajat patidar & andy flower"
+          "rohit sharma"
+        ]
+      },
+      {
+        "label": "ANSWER 5",
+        "answers": [
+          "mahela jayawardene"
+        ]
+      },
+      {
+        "label": "ANSWER 6",
+        "answers": [
+          "rajat patidar"
+        ]
+      },
+      {
+        "label": "ANSWER 7",
+        "answers": [
+          "andy flower"
         ]
       }
     ]
@@ -14366,27 +14085,7 @@
     "fact": "All three of KKR's IPL championships (2012, 2014, and 2024) were won in even-numbered calendar years.",
     "why": "By contrast, Chennai Super Kings have won titles in both even years (2010, 2018) and odd years (2011, 2021, 2023).",
     "factCheck": "Sunil Narine is the only cricketer to have played in all three of KKR's championship triumphs (2012, 2014, and 2024).",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "all three of kkr's ipl championships (2012",
-          "kkr"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "2014"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "and 2024) were won in even-numbered calendar years"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "IPL ICONIC MOMENTS",
@@ -14404,14 +14103,26 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "in 2017, mumbai indians successfully defended 129/8 to win by 1 run",
-          "mumbai indians"
+          "in 2017"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "in 2022, gujarat titans comfortably chased down 130/9 in 18.1 overs to win by 7 wickets",
+          "mumbai indians successfully defended 129/8 to win by 1 run",
+          "mumbai indians"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
+        "answers": [
+          "in 2022"
+        ]
+      },
+      {
+        "label": "ANSWER 4",
+        "answers": [
+          "gujarat titans comfortably chased down 130/9 in 18.1 overs to win by 7 wickets",
           "gujarat titans"
         ]
       }
@@ -14489,7 +14200,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and lucknow super giants",
           "lucknow super giants"
         ]
       }
@@ -14554,7 +14264,7 @@
       {
         "label": "ANSWER 4",
         "answers": [
-          "and vaibhav sooryavanshi"
+          "vaibhav sooryavanshi"
         ]
       }
     ]
@@ -14589,7 +14299,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and lasith malinga / james faulkner / mohammed shami / bhuvneshwar kumar",
+          "lasith malinga / james faulkner / mohammed shami / bhuvneshwar kumar",
           "lasith malinga",
           "bhuvneshwar kumar",
           "mohammed shami",
@@ -14652,7 +14362,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and jos buttler",
           "jos buttler"
         ]
       }
@@ -14749,21 +14458,7 @@
     "fact": "He became the third uncapped Indian batter in IPL history (after Manish Pandey in 2009 and Paul Valthaty in 2011) to score an IPL century.",
     "why": "Padikkal's 51-ball hundred powered RCB to their fourth consecutive win at the start of the 2021 season.",
     "factCheck": "Rajat Patidar (2022), Yashasvi Jaiswal (2023), Prabhsimran Singh (2023), and Vaibhav Sooryavanshi (2025) later expanded the uncapped Indian centurion club.",
-    "parts": [
-      {
-        "label": "ANSWER 1",
-        "answers": [
-          "he became the third uncapped indian batter in ipl history (after manish pandey in 2009",
-          "manish pandey"
-        ]
-      },
-      {
-        "label": "ANSWER 2",
-        "answers": [
-          "paul valthaty in 2011) to score an ipl century"
-        ]
-      }
-    ]
+    "parts": []
   },
   {
     "cat": "IPL TOURNAMENT TRIVIA",
@@ -14870,32 +14565,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "david warner (1",
           "david warner"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "134+ runs against punjab kings",
-          "punjab kings"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "1"
-        ]
-      },
-      {
-        "label": "ANSWER 4",
-        "answers": [
-          "093+ runs against kkr)",
-          "kkr"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
         "answers": [
           "virat kohli"
         ]
@@ -14945,32 +14619,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "sunrisers hyderabad (four orange caps: david warner in 2015",
-          "david warner",
           "sunrisers hyderabad"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "2017"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "and 2019"
-        ]
-      },
-      {
-        "label": "ANSWER 4",
-        "answers": [
-          "plus kane williamson in 2018)",
-          "kane williamson"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
         "answers": [
           "royal challengers bengaluru"
         ]
@@ -15008,12 +14661,17 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "lakshmipathy balaji bowled the 20th over; shane warne",
-          "shane warne"
+          "lakshmipathy balaji bowled the 20th over"
         ]
       },
       {
         "label": "ANSWER 2",
+        "answers": [
+          "shane warne"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
         "answers": [
           "sohail tanvir were at the crease",
           "sohail tanvir"
@@ -15112,7 +14770,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and harbhajan singh",
           "harbhajan singh"
         ]
       }
@@ -15308,11 +14965,17 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "1 run needed off the final ball; tanvir drove to long-on"
+          "1 run needed off the final ball"
         ]
       },
       {
         "label": "ANSWER 2",
+        "answers": [
+          "tanvir drove to long-on"
+        ]
+      },
+      {
+        "label": "ANSWER 3",
         "answers": [
           "scrambled the winning single with warne to win by 3 wickets"
         ]
@@ -15354,21 +15017,12 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "yusuf pathan's 37-ball 100 (rr vs mi at brabourne in 2010",
-          "yusuf pathan",
-          "mi",
-          "rr",
-          "brabourne"
+          "yusuf pathan's 37-ball 100",
+          "yusuf pathan"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "lost by 4 runs)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "vaibhav sooryavanshi's 37-ball 103"
         ]
@@ -15393,18 +15047,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "alzarri joseph's 6/12 (against sunrisers hyderabad in hyderabad",
-          "sunrisers hyderabad"
+          "alzarri joseph's 6/12"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "2019)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "adam zampa's 6/19",
           "adam zampa"
@@ -15541,72 +15188,33 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "chennai super kings (10 finals total: 5 wins",
           "chennai super kings"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "5 losses)"
+          "ahead of royal challengers bengaluru",
+          "royal challengers bengaluru"
         ]
       },
       {
         "label": "ANSWER 3",
         "answers": [
-          "ahead of royal challengers bengaluru (3 runner-up finishes: 2009",
-          "royal challengers bengaluru"
+          "sunrisers hyderabad"
         ]
       },
       {
         "label": "ANSWER 4",
         "answers": [
-          "2011"
+          "gujarat titans"
         ]
       },
       {
         "label": "ANSWER 5",
         "answers": [
-          "2016)"
-        ]
-      },
-      {
-        "label": "ANSWER 6",
-        "answers": [
-          "sunrisers hyderabad (2018",
-          "sunrisers hyderabad"
-        ]
-      },
-      {
-        "label": "ANSWER 7",
-        "answers": [
-          "2024)"
-        ]
-      },
-      {
-        "label": "ANSWER 8",
-        "answers": [
-          "gujarat titans (2023",
-          "gujarat titans"
-        ]
-      },
-      {
-        "label": "ANSWER 9",
-        "answers": [
-          "2026)"
-        ]
-      },
-      {
-        "label": "ANSWER 10",
-        "answers": [
-          "and punjab kings (2014",
+          "punjab kings (2014, 2025) with 2 runner-up finishes each",
           "punjab kings"
-        ]
-      },
-      {
-        "label": "ANSWER 11",
-        "answers": [
-          "2025) with 2 runner-up finishes each"
         ]
       }
     ]
@@ -15723,18 +15331,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "sanath jayasuriya (\\$975"
+          "sanath jayasuriya"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "000 to mumbai indians)",
-          "mumbai indians"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "ishant sharma"
         ]
@@ -15862,26 +15463,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "hardik pandya (debuted in 2015",
           "hardik pandya"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "smashing 21\\* off 8 balls vs csk",
-          "csk"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "61\\* off 31 vs kkr)",
-          "kkr"
-        ]
-      },
-      {
-        "label": "ANSWER 4",
         "answers": [
           "krunal pandya"
         ]
@@ -15985,18 +15571,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "moeen ali (357 runs",
           "moeen ali"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "6 wickets)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "josh hazlewood"
         ]
@@ -16145,7 +15724,6 @@
       {
         "label": "ANSWER 6",
         "answers": [
-          "and michael hussey",
           "michael hussey"
         ]
       }
@@ -16206,7 +15784,6 @@
       {
         "label": "ANSWER 7",
         "answers": [
-          "and kl rahul",
           "kl rahul"
         ]
       }
@@ -16261,7 +15838,7 @@
       {
         "label": "ANSWER 6",
         "answers": [
-          "and vaibhav sooryavanshi"
+          "vaibhav sooryavanshi"
         ]
       }
     ]
@@ -16315,7 +15892,6 @@
       {
         "label": "ANSWER 6",
         "answers": [
-          "and dwayne bravo",
           "dwayne bravo"
         ]
       }
@@ -16376,7 +15952,6 @@
       {
         "label": "ANSWER 7",
         "answers": [
-          "and kagiso rabada",
           "kagiso rabada"
         ]
       }
@@ -16430,7 +16005,6 @@
       {
         "label": "ANSWER 6",
         "answers": [
-          "and kagiso rabada",
           "kagiso rabada"
         ]
       }
@@ -16467,18 +16041,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "gautam gambhir (2012",
           "gautam gambhir"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "2014)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "shreyas iyer"
         ]
@@ -16644,7 +16211,7 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and dwayne smith"
+          "dwayne smith"
         ]
       }
     ]
@@ -16668,19 +16235,12 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "royal challengers bangalore in 2022 (at eden gardens",
-          "royal challengers bangalore",
-          "eden gardens"
+          "royal challengers bangalore in 2022",
+          "royal challengers bangalore"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "rajat patidar 112\\*)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "mumbai indians in 2023",
           "mumbai indians"
@@ -16911,7 +16471,6 @@
       {
         "label": "ANSWER 4",
         "answers": [
-          "and dwayne bravo",
           "dwayne bravo"
         ]
       }
@@ -16977,18 +16536,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "pune warriors india (in 2011: 66\\*",
           "pune warriors india"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "4/29 vs dd)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "royal challengers bangalore"
         ]
@@ -17119,7 +16671,6 @@
       {
         "label": "ANSWER 3",
         "answers": [
-          "and punjab kings",
           "punjab kings"
         ]
       }
@@ -17143,18 +16694,11 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "smriti mandhana (captain of rcb women",
-          "rcb"
+          "smriti mandhana"
         ]
       },
       {
         "label": "ANSWER 2",
-        "answers": [
-          "winning the 2026 wpl title)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
         "answers": [
           "rajat patidar"
         ]
@@ -17376,34 +16920,16 @@
       {
         "label": "ANSWER 1",
         "answers": [
-          "1. **2010–2020 back-to-back champions:** chennai super kings (2010",
+          "1. **2010–2020 back-to-back champions:** chennai super kings",
           "chennai super kings"
         ]
       },
       {
         "label": "ANSWER 2",
         "answers": [
-          "2011)"
-        ]
-      },
-      {
-        "label": "ANSWER 3",
-        "answers": [
-          "mumbai indians (2019",
-          "mumbai indians"
-        ]
-      },
-      {
-        "label": "ANSWER 4",
-        "answers": [
-          "2020) 2. **2025–2026 back-to-back champion:** royal challengers bengaluru (2025",
+          "mumbai indians (2019, 2020) 2. **2025–2026 back-to-back champion:** royal challengers bengaluru (2025, 2026) 3. **sole two-time ipl final player of the match winner:** krunal pandya",
+          "mumbai indians",
           "royal challengers bengaluru"
-        ]
-      },
-      {
-        "label": "ANSWER 5",
-        "answers": [
-          "2026) 3. **sole two-time ipl final player of the match winner:** krunal pandya"
         ]
       }
     ]

@@ -40,7 +40,7 @@ export const iconicQuestions = [
       },
       {
         label: 'Batter dismissed',
-        answers: ['sourav ganguly (10 off 12 balls, at 61/1 in 5', 'sourav ganguly']
+        answers: ['sourav ganguly (10 off 12 balls, at 61/1 in 5.2 overs)', 'sourav ganguly']
       },
       {
         label: 'Catcher',
@@ -202,29 +202,7 @@ export const iconicQuestions = [
     a: ['2008 (lost to rr), 2012 (lost to kkr), 2013 (lost to mi), 2015 (lost to mi), and 2019 (lost to mi)', 'mi', 'kkr', 'rr'],
     fact: '2008 (lost to RR), 2012 (lost to KKR), 2013 (lost to MI), 2015 (lost to MI), and 2019 (lost to MI).',
     why: 'CSK appeared in 10 finals (2008, 2010, 2011, 2012, 2013, 2015, 2018, 2019, 2021, 2023), winning five titles (2010, 2011, 2018, 2021, 2023) and finishing runners-up five times.',
-    factCheck: 'In the 15 seasons CSK contested between 2008 and 2024, they qualified for the playoffs 12 times and reached the final 10 times.',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['2008']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['2012']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['2013']
-      },
-      {
-        label: 'ANSWER 4',
-        answers: ['2015']
-      },
-      {
-        label: 'ANSWER 5',
-        answers: ['and 2019']
-      }
-    ]
+    factCheck: 'In the 15 seasons CSK contested between 2008 and 2024, they qualified for the playoffs 12 times and reached the final 10 times.'
   },
   {
     cat: 'IPL ICONIC MOMENTS',
@@ -262,7 +240,7 @@ export const iconicQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and makhaya ntini']
+        answers: ['makhaya ntini']
       }
     ]
   },
@@ -418,7 +396,7 @@ export const iconicQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['and the first team to win an ipl final on their home ground']
+        answers: ['the first team to win an ipl final on their home ground']
       }
     ]
   },
@@ -562,7 +540,7 @@ export const iconicQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and sunil narine', 'sunil narine']
+        answers: ['sunil narine']
       }
     ]
   },
@@ -862,15 +840,15 @@ export const iconicQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['gujarat titans defeated rajasthan royals by 7 wickets; shubman gill scored 104', 'shubman gill', 'rajasthan royals', 'gujarat titans']
+        answers: ['gujarat titans defeated rajasthan royals by 7 wickets', 'rajasthan royals', 'gujarat titans']
       },
       {
         label: 'ANSWER 2',
-        answers: ['and vaibhav sooryavanshi reached 1']
+        answers: ['shubman gill scored 104', 'shubman gill']
       },
       {
         label: 'ANSWER 3',
-        answers: ['000 ipl runs in 23 innings']
+        answers: ['vaibhav sooryavanshi reached 1,000 ipl runs in 23 innings']
       }
     ]
   },
@@ -884,11 +862,15 @@ export const iconicQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['sunrisers hyderabad defeated rajasthan royals by 5 wickets; vaibhav sooryavanshi scored 103', 'sunrisers hyderabad', 'rajasthan royals']
+        answers: ['sunrisers hyderabad defeated rajasthan royals by 5 wickets', 'sunrisers hyderabad', 'rajasthan royals']
       },
       {
         label: 'ANSWER 2',
-        answers: ['and ishan kishan made 74']
+        answers: ['vaibhav sooryavanshi scored 103']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['ishan kishan made 74']
       }
     ]
   },
@@ -918,7 +900,7 @@ export const iconicQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and gujarat titans', 'gujarat titans']
+        answers: ['gujarat titans']
       }
     ]
   },
@@ -1144,14 +1126,10 @@ export const iconicQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['krunal pandya (2017']
+        answers: ['krunal pandya']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2025)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['hardik pandya']
       }
     ]
@@ -1200,7 +1178,7 @@ export const iconicQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and west bengal were only finalised on 15 march 2026']
+        answers: ['west bengal were only finalised on 15 march 2026']
       }
     ]
   },
@@ -1484,7 +1462,7 @@ export const iconicQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and rahul chahar', 'rahul chahar']
+        answers: ['rahul chahar']
       }
     ]
   },
@@ -1796,11 +1774,19 @@ export const iconicQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['in 2017, mumbai indians successfully defended 129/8 to win by 1 run', 'mumbai indians']
+        answers: ['in 2017']
       },
       {
         label: 'ANSWER 2',
-        answers: ['in 2022, gujarat titans comfortably chased down 130/9 in 18.1 overs to win by 7 wickets', 'gujarat titans']
+        answers: ['mumbai indians successfully defended 129/8 to win by 1 run', 'mumbai indians']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['in 2022']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['gujarat titans comfortably chased down 130/9 in 18.1 overs to win by 7 wickets', 'gujarat titans']
       }
     ]
   },
@@ -1846,10 +1832,14 @@ export const iconicQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['lakshmipathy balaji bowled the 20th over; shane warne', 'shane warne']
+        answers: ['lakshmipathy balaji bowled the 20th over']
       },
       {
         label: 'ANSWER 2',
+        answers: ['shane warne']
+      },
+      {
+        label: 'ANSWER 3',
         answers: ['sohail tanvir were at the crease', 'sohail tanvir']
       }
     ]
@@ -1914,7 +1904,7 @@ export const iconicQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and harbhajan singh', 'harbhajan singh']
+        answers: ['harbhajan singh']
       }
     ]
   },
@@ -2042,10 +2032,14 @@ export const iconicQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['1 run needed off the final ball; tanvir drove to long-on']
+        answers: ['1 run needed off the final ball']
       },
       {
         label: 'ANSWER 2',
+        answers: ['tanvir drove to long-on']
+      },
+      {
+        label: 'ANSWER 3',
         answers: ['scrambled the winning single with warne to win by 3 wickets']
       }
     ]
@@ -2060,47 +2054,23 @@ export const iconicQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['chennai super kings (10 finals total: 5 wins', 'chennai super kings']
+        answers: ['chennai super kings']
       },
       {
         label: 'ANSWER 2',
-        answers: ['5 losses)']
+        answers: ['ahead of royal challengers bengaluru', 'royal challengers bengaluru']
       },
       {
         label: 'ANSWER 3',
-        answers: ['ahead of royal challengers bengaluru (3 runner-up finishes: 2009', 'royal challengers bengaluru']
+        answers: ['sunrisers hyderabad']
       },
       {
         label: 'ANSWER 4',
-        answers: ['2011']
+        answers: ['gujarat titans']
       },
       {
         label: 'ANSWER 5',
-        answers: ['2016)']
-      },
-      {
-        label: 'ANSWER 6',
-        answers: ['sunrisers hyderabad (2018', 'sunrisers hyderabad']
-      },
-      {
-        label: 'ANSWER 7',
-        answers: ['2024)']
-      },
-      {
-        label: 'ANSWER 8',
-        answers: ['gujarat titans (2023', 'gujarat titans']
-      },
-      {
-        label: 'ANSWER 9',
-        answers: ['2026)']
-      },
-      {
-        label: 'ANSWER 10',
-        answers: ['and punjab kings (2014', 'punjab kings']
-      },
-      {
-        label: 'ANSWER 11',
-        answers: ['2025) with 2 runner-up finishes each']
+        answers: ['punjab kings (2014, 2025) with 2 runner-up finishes each', 'punjab kings']
       }
     ]
   },
@@ -2224,14 +2194,10 @@ export const iconicQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['pune warriors india (in 2011: 66\\*', 'pune warriors india']
+        answers: ['pune warriors india']
       },
       {
         label: 'ANSWER 2',
-        answers: ['4/29 vs dd)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['royal challengers bangalore']
       }
     ]
@@ -2272,4 +2238,4 @@ export const iconicQuestions = [
       }
     ]
   }
-];;;;;;;;;;;;;;;;;;;;;;;
+];;;;;;;;;;;;;;;;;;;;;;;;;

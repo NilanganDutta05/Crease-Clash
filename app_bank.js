@@ -135,11 +135,11 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'Original 2009 format',
-        answers: ['a single mandatory 7']
+        answers: ['a single mandatory 7.5-minute \"tactical timeout\" per innings, taken strictly at the midpoint of the innings (after the 10th over)']
       },
       {
         label: 'Revised 2010 format',
-        answers: ['two 2']
+        answers: ['two 2.5-minute \"strategic timeouts\" per innings (5 minutes total per innings; four timeouts per match). one is called by the bowling team (between overs 6 and 9) and one by the batting team (between overs 13 and 16)']
       }
     ]
   },
@@ -393,7 +393,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and manish pandey', 'manish pandey']
+        answers: ['manish pandey']
       }
     ]
   },
@@ -433,7 +433,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and virender sehwag']
+        answers: ['virender sehwag']
       }
     ]
   },
@@ -473,7 +473,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and mustafizur rahman']
+        answers: ['mustafizur rahman']
       }
     ]
   },
@@ -549,7 +549,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and suresh raina', 'suresh raina']
+        answers: ['suresh raina']
       }
     ]
   },
@@ -625,7 +625,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and heinrich klaasen']
+        answers: ['heinrich klaasen']
       }
     ]
   },
@@ -783,7 +783,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'Tournament MVP',
-        answers: ['jofra archer (rajasthan royals — 20 wickets at economy 6', 'jofra archer', 'rajasthan royals']
+        answers: ['jofra archer (rajasthan royals — 20 wickets at economy 6.55, 175 dot balls)', 'jofra archer', 'rajasthan royals']
       }
     ]
   },
@@ -929,7 +929,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and colin de grandhomme']
+        answers: ['colin de grandhomme']
       }
     ]
   },
@@ -1047,7 +1047,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and glenn maxwell', 'glenn maxwell']
+        answers: ['glenn maxwell']
       }
     ]
   },
@@ -1089,7 +1089,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['and the highest score by an ipl captain']
+        answers: ['the highest score by an ipl captain']
       }
     ]
   },
@@ -1111,14 +1111,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['manish pandey (aged 19 years', 'manish pandey']
+        answers: ['manish pandey (aged 19 years and 253 days) — he became the first indian batter to score an ipl century', 'manish pandey']
       },
       {
         label: 'ANSWER 2',
-        answers: ['253 days) — he became the first indian batter to score an ipl century']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['the youngest centurion in ipl history at the time', 'centurion']
       }
     ]
@@ -1133,11 +1129,15 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['via a \"silent tie-breaker bid\" submitted in sealed envelopes; mumbai indians won pollard with the highest undisclosed bid', 'mumbai indians']
+        answers: ['via a \"silent tie-breaker bid\" submitted in sealed envelopes']
       },
       {
         label: 'ANSWER 2',
-        answers: ['and the excess amount went directly to the bcci/ipl central pool rather than to the player']
+        answers: ['mumbai indians won pollard with the highest undisclosed bid', 'mumbai indians']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['the excess amount went directly to the bcci/ipl central pool rather than to the player']
       }
     ]
   },
@@ -1251,23 +1251,15 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['pragyan ojha (2010']
+        answers: ['pragyan ojha']
       },
       {
         label: 'ANSWER 2',
-        answers: ['deccan chargers)', 'deccan chargers']
+        answers: ['imran tahir']
       },
       {
         label: 'ANSWER 3',
-        answers: ['imran tahir (2019']
-      },
-      {
-        label: 'ANSWER 4',
-        answers: ['chennai super kings)', 'chennai super kings']
-      },
-      {
-        label: 'ANSWER 5',
-        answers: ['and yuzvendra chahal', 'yuzvendra chahal']
+        answers: ['yuzvendra chahal']
       }
     ]
   },
@@ -1403,7 +1395,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and ajit chandila']
+        answers: ['ajit chandila']
       }
     ]
   },
@@ -1479,7 +1471,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 4',
-        answers: ['and returned to his fielding position']
+        answers: ['returned to his fielding position']
       }
     ]
   },
@@ -1493,11 +1485,19 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['in 2009, it was a single mandatory 7.5-minute timeout per innings taken after the 10th over']
+        answers: ['in 2009']
       },
       {
         label: 'ANSWER 2',
-        answers: ['in 2010, it was reformed into two 2.5-minute strategic timeouts per innings']
+        answers: ['it was a single mandatory 7.5-minute timeout per innings taken after the 10th over']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['in 2010']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['it was reformed into two 2.5-minute strategic timeouts per innings']
       }
     ]
   },
@@ -1527,23 +1527,19 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['they chartered a 14-coach special train named the \'whistle podu express\' to transport over 1']
+        answers: ['they chartered a 14-coach special train named the \'whistle podu express\' to transport over 1,000 fans from chennai to pune']
       },
       {
         label: 'ANSWER 2',
-        answers: ['000 fans from chennai to pune']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['back with complimentary match tickets']
       },
       {
-        label: 'ANSWER 4',
+        label: 'ANSWER 3',
         answers: ['accommodation']
       },
       {
-        label: 'ANSWER 5',
-        answers: ['and meals']
+        label: 'ANSWER 4',
+        answers: ['meals']
       }
     ]
   },
@@ -1727,7 +1723,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and kumar sangakkara']
+        answers: ['kumar sangakkara']
       }
     ]
   },
@@ -1791,18 +1787,22 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['the ten teams were divided into two virtual groups of five; each team played the other four teams in its own group twice']
+        answers: ['the ten teams were divided into two virtual groups of five']
       },
       {
         label: 'ANSWER 2',
-        answers: ['four teams in the opposite group once']
+        answers: ['each team played the other four teams in its own group twice']
       },
       {
         label: 'ANSWER 3',
-        answers: ['and the remaining team in the opposite group twice']
+        answers: ['four teams in the opposite group once']
       },
       {
         label: 'ANSWER 4',
+        answers: ['the remaining team in the opposite group twice']
+      },
+      {
+        label: 'ANSWER 5',
         answers: ['totaling 14 matches per team']
       }
     ]
@@ -2157,10 +2157,14 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['tata ipl 2026; played from 28 march to 31 may 2026 across 74 matches']
+        answers: ['tata ipl 2026']
       },
       {
         label: 'ANSWER 2',
+        answers: ['played from 28 march to 31 may 2026 across 74 matches']
+      },
+      {
+        label: 'ANSWER 3',
         answers: ['13 venues']
       }
     ]
@@ -2175,10 +2179,14 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['seeded by total ipl titles won; each team played its four intra-group rivals once']
+        answers: ['seeded by total ipl titles won']
       },
       {
         label: 'ANSWER 2',
+        answers: ['each team played its four intra-group rivals once']
+      },
+      {
+        label: 'ANSWER 3',
         answers: ['the five cross-group rivals twice']
       }
     ]
@@ -2213,7 +2221,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 4',
-        answers: ['and heinrich klaasen']
+        answers: ['heinrich klaasen']
       }
     ]
   },
@@ -2307,7 +2315,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and west bengal']
+        answers: ['west bengal']
       }
     ]
   },
@@ -2587,14 +2595,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['chennai super kings (2010', 'chennai super kings']
+        answers: ['chennai super kings']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2011)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['mumbai indians']
       }
     ]
@@ -2605,65 +2609,7 @@ export const tournamentQuestions = [
     a: ['rajasthan royals deccan chargers sunrisers hyderabad gujarat titans'],
     fact: 'Rajasthan Royals (2008), Deccan Chargers (2009), Sunrisers Hyderabad (2016), Gujarat Titans (2022), and Kolkata Knight Riders? (Correction: KKR have three titles—2012, 2014, 2024!) The four single-title champions are Rajasthan Royals (2008), Deccan Chargers (2009), Sunrisers Hyderabad (2016), and Gujarat Titans (2022), alongside multi-title winners CSK (5), MI (5), KKR (3), and RCB (2).',
     why: 'Counting CSK (5), MI (5), KKR (3), RCB (2), RR (1), DC/Deccan (1), SRH (1), and GT (1) accounts for all 19 championships from 2008 through 2026.',
-    factCheck: 'Among active franchises in 2026, only Punjab Kings, Delhi Capitals, and Lucknow Super Giants have yet to win an IPL title.',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['rajasthan royals']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['deccan chargers']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['sunrisers hyderabad']
-      },
-      {
-        label: 'ANSWER 4',
-        answers: ['gujarat titans']
-      },
-      {
-        label: 'ANSWER 5',
-        answers: ['and kolkata knight riders? (correction: kkr have three titles—2012', 'kolkata knight riders', 'kkr']
-      },
-      {
-        label: 'ANSWER 6',
-        answers: ['2014']
-      },
-      {
-        label: 'ANSWER 7',
-        answers: ['2024!) the four single-title champions are rajasthan royals', 'rajasthan royals']
-      },
-      {
-        label: 'ANSWER 8',
-        answers: ['deccan chargers']
-      },
-      {
-        label: 'ANSWER 9',
-        answers: ['sunrisers hyderabad']
-      },
-      {
-        label: 'ANSWER 10',
-        answers: ['and gujarat titans', 'gujarat titans']
-      },
-      {
-        label: 'ANSWER 11',
-        answers: ['alongside multi-title winners csk', 'csk']
-      },
-      {
-        label: 'ANSWER 12',
-        answers: ['mi']
-      },
-      {
-        label: 'ANSWER 13',
-        answers: ['kkr']
-      },
-      {
-        label: 'ANSWER 14',
-        answers: ['and rcb', 'rcb']
-      }
-    ]
+    factCheck: 'Among active franchises in 2026, only Punjab Kings, Delhi Capitals, and Lucknow Super Giants have yet to win an IPL title.'
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -2705,7 +2651,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['and ₹125 crore for 2026']
+        answers: ['₹125 crore for 2026']
       }
     ]
   },
@@ -2859,14 +2805,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['bhuvneshwar kumar (2016', 'bhuvneshwar kumar']
+        answers: ['bhuvneshwar kumar']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2017)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['dwayne bravo']
       }
     ]
@@ -3513,7 +3455,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and delhi capitals', 'delhi capitals']
+        answers: ['delhi capitals']
       }
     ]
   },
@@ -3663,19 +3605,15 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['deccan chargers (2010', 'deccan chargers']
+        answers: ['deccan chargers']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2012)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['kings xi punjab']
       },
       {
-        label: 'ANSWER 4',
-        answers: ['and kolkata knight riders', 'kolkata knight riders']
+        label: 'ANSWER 3',
+        answers: ['kolkata knight riders']
       }
     ]
   },
@@ -3765,7 +3703,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['and kings xi punjab won the evening double super over', 'kings xi punjab']
+        answers: ['kings xi punjab won the evening double super over', 'kings xi punjab']
       }
     ]
   },
@@ -3905,7 +3843,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 4',
-        answers: ['and angelo mathews']
+        answers: ['angelo mathews']
       }
     ]
   },
@@ -3989,17 +3927,7 @@ export const tournamentQuestions = [
     a: ['rcb\'s 18-season ipl championship drought—winning back-to-back titles in 2025 and 2026', 'rcb'],
     fact: 'RCB\'s 18-season IPL championship drought—winning back-to-back titles in 2025 and 2026.',
     why: 'Flower orchestrated RCB\'s six-match winning streak to reach the 2024 playoffs before delivering consecutive trophies in Ahmedabad in 2025 and 2026.',
-    factCheck: 'Flower also coached Trent Rockets (The Hundred) and Gulf Giants (ILT20) to championship titles, making him one of global T20 cricket\'s most decorated coaches.',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['rcb\'s 18-season ipl championship drought—winning back-to-back titles in 2025', 'rcb']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['2026']
-      }
-    ]
+    factCheck: 'Flower also coached Trent Rockets (The Hundred) and Gulf Giants (ILT20) to championship titles, making him one of global T20 cricket\'s most decorated coaches.'
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -4087,7 +4015,11 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['in the playoffs, the team that finished higher on the regular-season league table advances if a super over cannot be completed']
+        answers: ['in the playoffs']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['the team that finished higher on the regular-season league table advances if a super over cannot be completed']
       }
     ]
   },
@@ -4109,7 +4041,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and kieron pollard', 'kieron pollard']
+        answers: ['kieron pollard']
       }
     ]
   },
@@ -4201,19 +4133,15 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['kings xi punjab (2011', 'kings xi punjab']
+        answers: ['kings xi punjab']
       },
       {
         label: 'ANSWER 3',
-        answers: ['2015)']
-      },
-      {
-        label: 'ANSWER 4',
         answers: ['delhi daredevils']
       },
       {
-        label: 'ANSWER 5',
-        answers: ['and pune warriors india', 'pune warriors india']
+        label: 'ANSWER 4',
+        answers: ['pune warriors india']
       }
     ]
   },
@@ -4255,7 +4183,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 4',
-        answers: ['and suresh raina', 'suresh raina']
+        answers: ['suresh raina']
       }
     ]
   },
@@ -4281,7 +4209,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 4',
-        answers: ['and ravichandran ashwin', 'ravichandran ashwin']
+        answers: ['ravichandran ashwin']
       }
     ]
   },
@@ -4385,31 +4313,19 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['murali vijay (127 vs rr', 'murali vijay', 'rr']
+        answers: ['murali vijay']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2010)']
+        answers: ['sanju samson']
       },
       {
         label: 'ANSWER 3',
-        answers: ['sanju samson (102\\* vs rcb', 'rcb']
+        answers: ['shreyas iyer']
       },
       {
         label: 'ANSWER 4',
-        answers: ['2018)']
-      },
-      {
-        label: 'ANSWER 5',
-        answers: ['shreyas iyer (93\\* vs kkr', 'shreyas iyer', 'kkr']
-      },
-      {
-        label: 'ANSWER 6',
-        answers: ['2018)']
-      },
-      {
-        label: 'ANSWER 7',
-        answers: ['and vaibhav sooryavanshi']
+        answers: ['vaibhav sooryavanshi']
       }
     ]
   },
@@ -4509,7 +4425,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['and the largest victory margin by balls remaining (62 balls) in a 150+ chase']
+        answers: ['the largest victory margin by balls remaining (62 balls) in a 150+ chase']
       }
     ]
   },
@@ -4539,23 +4455,15 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['sohail tanvir (2008', 'sohail tanvir']
+        answers: ['sohail tanvir']
       },
       {
         label: 'ANSWER 2',
-        answers: ['rajasthan royals)', 'rajasthan royals']
+        answers: ['r. p. singh']
       },
       {
         label: 'ANSWER 3',
-        answers: ['r. p. singh (2009']
-      },
-      {
-        label: 'ANSWER 4',
-        answers: ['deccan chargers)', 'deccan chargers']
-      },
-      {
-        label: 'ANSWER 5',
-        answers: ['and bhuvneshwar kumar', 'bhuvneshwar kumar']
+        answers: ['bhuvneshwar kumar']
       }
     ]
   },
@@ -4649,7 +4557,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and gujarat lions', 'gujarat lions']
+        answers: ['gujarat lions']
       }
     ]
   },
@@ -4691,7 +4599,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 4',
-        answers: ['and ishank jaggi']
+        answers: ['ishank jaggi']
       }
     ]
   },
@@ -4745,14 +4653,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['chennai super kings (2010', 'chennai super kings']
+        answers: ['chennai super kings']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2014)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['mumbai indians']
       }
     ]
@@ -4803,7 +4707,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['and gujarat titans won by 7 wickets', 'gujarat titans']
+        answers: ['gujarat titans won by 7 wickets', 'gujarat titans']
       }
     ]
   },
@@ -4821,15 +4725,27 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['head coach across both title-winning seasons: ms dhoni & stephen fleming', 'ms dhoni']
+        answers: ['head coach across both title-winning seasons: ms dhoni', 'ms dhoni']
       },
       {
         label: 'ANSWER 3',
-        answers: ['rohit sharma & mahela jayawardene', 'rohit sharma']
+        answers: ['stephen fleming']
       },
       {
         label: 'ANSWER 4',
-        answers: ['and rajat patidar & andy flower']
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['mahela jayawardene']
+      },
+      {
+        label: 'ANSWER 6',
+        answers: ['rajat patidar']
+      },
+      {
+        label: 'ANSWER 7',
+        answers: ['andy flower']
       }
     ]
   },
@@ -4879,7 +4795,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 4',
-        answers: ['and vaibhav sooryavanshi']
+        answers: ['vaibhav sooryavanshi']
       }
     ]
   },
@@ -4901,7 +4817,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and lasith malinga / james faulkner / mohammed shami / bhuvneshwar kumar', 'lasith malinga', 'bhuvneshwar kumar', 'mohammed shami', 'james faulkner']
+        answers: ['lasith malinga / james faulkner / mohammed shami / bhuvneshwar kumar', 'lasith malinga', 'bhuvneshwar kumar', 'mohammed shami', 'james faulkner']
       }
     ]
   },
@@ -4939,7 +4855,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and jos buttler', 'jos buttler']
+        answers: ['jos buttler']
       }
     ]
   },
@@ -4983,17 +4899,7 @@ export const tournamentQuestions = [
     a: ['he became the third uncapped indian batter in ipl history (after manish pandey in 2009 and paul valthaty in 2011) to score an ipl century', 'manish pandey', 'paul valthaty'],
     fact: 'He became the third uncapped Indian batter in IPL history (after Manish Pandey in 2009 and Paul Valthaty in 2011) to score an IPL century.',
     why: 'Padikkal\'s 51-ball hundred powered RCB to their fourth consecutive win at the start of the 2021 season.',
-    factCheck: 'Rajat Patidar (2022), Yashasvi Jaiswal (2023), Prabhsimran Singh (2023), and Vaibhav Sooryavanshi (2025) later expanded the uncapped Indian centurion club.',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['he became the third uncapped indian batter in ipl history (after manish pandey in 2009', 'manish pandey']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['paul valthaty in 2011) to score an ipl century']
-      }
-    ]
+    factCheck: 'Rajat Patidar (2022), Yashasvi Jaiswal (2023), Prabhsimran Singh (2023), and Vaibhav Sooryavanshi (2025) later expanded the uncapped Indian centurion club.'
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
@@ -5045,14 +4951,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['yusuf pathan\'s 37-ball 100 (rr vs mi at brabourne in 2010', 'yusuf pathan', 'mi', 'rr', 'brabourne']
+        answers: ['yusuf pathan\'s 37-ball 100', 'yusuf pathan']
       },
       {
         label: 'ANSWER 2',
-        answers: ['lost by 4 runs)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['vaibhav sooryavanshi\'s 37-ball 103']
       }
     ]
@@ -5067,14 +4969,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['alzarri joseph\'s 6/12 (against sunrisers hyderabad in hyderabad', 'sunrisers hyderabad']
+        answers: ['alzarri joseph\'s 6/12']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2019)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['adam zampa\'s 6/19', 'adam zampa']
       }
     ]
@@ -5219,18 +5117,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['hardik pandya (debuted in 2015', 'hardik pandya']
+        answers: ['hardik pandya']
       },
       {
         label: 'ANSWER 2',
-        answers: ['smashing 21\\* off 8 balls vs csk', 'csk']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['61\\* off 31 vs kkr)', 'kkr']
-      },
-      {
-        label: 'ANSWER 4',
         answers: ['krunal pandya']
       }
     ]
@@ -5291,14 +5181,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['moeen ali (357 runs', 'moeen ali']
+        answers: ['moeen ali']
       },
       {
         label: 'ANSWER 2',
-        answers: ['6 wickets)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['josh hazlewood']
       }
     ]
@@ -5391,7 +5277,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 6',
-        answers: ['and michael hussey', 'michael hussey']
+        answers: ['michael hussey']
       }
     ]
   },
@@ -5429,7 +5315,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 7',
-        answers: ['and kl rahul', 'kl rahul']
+        answers: ['kl rahul']
       }
     ]
   },
@@ -5463,7 +5349,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 6',
-        answers: ['and vaibhav sooryavanshi']
+        answers: ['vaibhav sooryavanshi']
       }
     ]
   },
@@ -5497,7 +5383,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 6',
-        answers: ['and dwayne bravo', 'dwayne bravo']
+        answers: ['dwayne bravo']
       }
     ]
   },
@@ -5535,7 +5421,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 7',
-        answers: ['and kagiso rabada', 'kagiso rabada']
+        answers: ['kagiso rabada']
       }
     ]
   },
@@ -5569,7 +5455,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 6',
-        answers: ['and kagiso rabada', 'kagiso rabada']
+        answers: ['kagiso rabada']
       }
     ]
   },
@@ -5583,14 +5469,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['gautam gambhir (2012', 'gautam gambhir']
+        answers: ['gautam gambhir']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2014)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['shreyas iyer']
       }
     ]
@@ -5637,7 +5519,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and dwayne smith']
+        answers: ['dwayne smith']
       }
     ]
   },
@@ -5651,14 +5533,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['royal challengers bangalore in 2022 (at eden gardens', 'royal challengers bangalore', 'eden gardens']
+        answers: ['royal challengers bangalore in 2022', 'royal challengers bangalore']
       },
       {
         label: 'ANSWER 2',
-        answers: ['rajat patidar 112\\*)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['mumbai indians in 2023', 'mumbai indians']
       }
     ]
@@ -5743,7 +5621,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 4',
-        answers: ['and dwayne bravo', 'dwayne bravo']
+        answers: ['dwayne bravo']
       }
     ]
   },
@@ -5815,7 +5693,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and punjab kings', 'punjab kings']
+        answers: ['punjab kings']
       }
     ]
   },
@@ -5829,14 +5707,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['smriti mandhana (captain of rcb women', 'rcb']
+        answers: ['smriti mandhana']
       },
       {
         label: 'ANSWER 2',
-        answers: ['winning the 2026 wpl title)']
-      },
-      {
-        label: 'ANSWER 3',
         answers: ['rajat patidar']
       }
     ]
@@ -5921,23 +5795,11 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['1. **2010–2020 back-to-back champions:** chennai super kings (2010', 'chennai super kings']
+        answers: ['1. **2010–2020 back-to-back champions:** chennai super kings', 'chennai super kings']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2011)']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['mumbai indians (2019', 'mumbai indians']
-      },
-      {
-        label: 'ANSWER 4',
-        answers: ['2020) 2. **2025–2026 back-to-back champion:** royal challengers bengaluru (2025', 'royal challengers bengaluru']
-      },
-      {
-        label: 'ANSWER 5',
-        answers: ['2026) 3. **sole two-time ipl final player of the match winner:** krunal pandya']
+        answers: ['mumbai indians (2019, 2020) 2. **2025–2026 back-to-back champion:** royal challengers bengaluru (2025, 2026) 3. **sole two-time ipl final player of the match winner:** krunal pandya', 'mumbai indians', 'royal challengers bengaluru']
       }
     ]
   },
@@ -5973,17 +5835,7 @@ export const tournamentQuestions = [
     a: ['kochi tuskers kerala (based in kochi, kerala)', 'kochi tuskers kerala', 'pune warriors india', 'kochi', 'kerala', 'pune', 'maharashtra'],
     fact: 'Kochi Tuskers Kerala (based in Kochi, Kerala).',
     why: 'Sahara Adventure Sports acquired the Pune franchise for $370 million (₹1,702 crore), while Rendezvous Sports World won the Kochi franchise for $333.33 million (₹1,533 crore). Kochi played only the 2011 season before BCCI termination in September 2011; Pune played from 2011 to 2013 before terminating operations over franchise fee disputes.',
-    factCheck: 'Kochi Tuskers Kerala successfully challenged their termination in arbitration; in 2015, a court-appointed arbitrator ordered the BCCI to pay over ₹850 crore (plus 18% annual interest) for wrongful termination.',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['kochi tuskers kerala (based in kochi', 'kochi tuskers kerala']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['kerala). pune warriors india', 'pune warriors india']
-      }
-    ]
+    factCheck: 'Kochi Tuskers Kerala successfully challenged their termination in arbitration; in 2015, a court-appointed arbitrator ordered the BCCI to pay over ₹850 crore (plus 18% annual interest) for wrongful termination.'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -6287,7 +6139,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and sunrisers hyderabad', 'sunrisers hyderabad']
+        answers: ['sunrisers hyderabad']
       }
     ]
   },
@@ -6377,7 +6229,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 2',
-        answers: ['and 94 matches (90 league + 4 playoffs) are projected from 2028']
+        answers: ['94 matches (90 league + 4 playoffs) are projected from 2028']
       }
     ]
   },
@@ -6841,21 +6693,7 @@ export const tournamentQuestions = [
     a: ['wpl 2024 2026 ipl 2025 2026'],
     fact: 'WPL titles in 2024 and 2026; IPL titles in 2025 and 2026.',
     why: 'After failing to win a trophy in their first 16 IPL seasons (2008–2023) and inaugural WPL campaign (2023), RCB won four titles in 26 months under Smriti Mandhana (WPL) and Rajat Patidar (IPL).',
-    factCheck: 'In 2026, RCB became the first franchise in Indian cricket to win both the WPL and IPL trophies in the same calendar year.',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['wpl titles in 2024']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['2026; ipl titles in 2025']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['2026']
-      }
-    ]
+    factCheck: 'In 2026, RCB became the first franchise in Indian cricket to win both the WPL and IPL trophies in the same calendar year.'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -6943,7 +6781,7 @@ export const tournamentQuestions = [
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Debuting as Royal Challengers Bangalore\'s Icon Player in 2008, Rahul Dravid captained Rajasthan Royals from 2011 to 2013, served as RR\'s mentor in 2014–2015, became Delhi Daredevils\' mentor in 2016–2017 before taking over India\'s NCA and senior national head coach roles (winning the 2024 T20 World Cup), and returned to the IPL in 2025 as head coach of which franchise?',
+    q: 'Debuting as Royal Challengers Bangalore\'s Icon Player in 2008, Rahul Dravid went on to captain the Jaipur-based founding franchise from 2011 to 2013 and served as its mentor in 2014–2015, then mentored Delhi Daredevils in 2016–2017 before taking over India\'s NCA and senior national head coach roles (winning the 2024 T20 World Cup). He returned to the IPL in 2025 as head coach of which franchise?',
     a: ['rajasthan royals'],
     fact: 'Rajasthan Royals.',
     why: 'Dravid rejoined Rajasthan Royals ahead of the November 2024 Jeddah mega auction—overseeing the signing of 13-year-old prodigy Vaibhav Sooryavanshi for ₹1.1 crore.',
@@ -7005,21 +6843,7 @@ export const tournamentQuestions = [
     a: ['2014 (with kolkata knight riders), 2019 (with mumbai indians), and 2020 (with mumbai indians)', 'mumbai indians', 'kolkata knight riders'],
     fact: '2014 (with Kolkata Knight Riders), 2019 (with Mumbai Indians), and 2020 (with Mumbai Indians).',
     why: 'In 2020, Suryakumar scored 480 runs at a strike rate of 145.01 to anchor Mumbai\'s title defence.',
-    factCheck: 'Suryakumar also captained India to victory in the 2026 ICC Men\'s T20 World Cup before handing over India\'s T20I captaincy to Shreyas Iyer in June 2026.',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['2014']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['2019']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['and 2020']
-      }
-    ]
+    factCheck: 'Suryakumar also captained India to victory in the 2026 ICC Men\'s T20 World Cup before handing over India\'s T20I captaincy to Shreyas Iyer in June 2026.'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -7027,21 +6851,7 @@ export const tournamentQuestions = [
     a: ['2016 (with sunrisers hyderabad), 2025 (with royal challengers bengaluru), and 2026 (with royal challengers bengaluru)', 'royal challengers bengaluru', 'sunrisers hyderabad'],
     fact: '2016 (with Sunrisers Hyderabad), 2025 (with Royal Challengers Bengaluru), and 2026 (with Royal Challengers Bengaluru).',
     why: 'In the 2026 final against Gujarat Titans in Ahmedabad, Bhuvneshwar removed Orange Cap contender Sai Sudharsan early in the powerplay to set up RCB\'s five-wicket victory.',
-    factCheck: 'Bhuvneshwar\'s 28 wickets in 2026 represented his highest single-season wicket tally across his entire 16-year IPL career.',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['2016']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['2025']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['and 2026']
-      }
-    ]
+    factCheck: 'Bhuvneshwar\'s 28 wickets in 2026 represented his highest single-season wicket tally across his entire 16-year IPL career.'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -7065,21 +6875,7 @@ export const tournamentQuestions = [
     a: ['all three of kkr\'s ipl championships (2012, 2014, and 2024) were won in even-numbered calendar years', 'kkr', 'all'],
     fact: 'All three of KKR\'s IPL championships (2012, 2014, and 2024) were won in even-numbered calendar years.',
     why: 'By contrast, Chennai Super Kings have won titles in both even years (2010, 2018) and odd years (2011, 2021, 2023).',
-    factCheck: 'Sunil Narine is the only cricketer to have played in all three of KKR\'s championship triumphs (2012, 2014, and 2024).',
-    parts: [
-      {
-        label: 'ANSWER 1',
-        answers: ['all three of kkr\'s ipl championships (2012', 'kkr']
-      },
-      {
-        label: 'ANSWER 2',
-        answers: ['2014']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['and 2024) were won in even-numbered calendar years']
-      }
-    ]
+    factCheck: 'Sunil Narine is the only cricketer to have played in all three of KKR\'s championship triumphs (2012, 2014, and 2024).'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
@@ -7099,7 +6895,7 @@ export const tournamentQuestions = [
       },
       {
         label: 'ANSWER 3',
-        answers: ['and lucknow super giants', 'lucknow super giants']
+        answers: ['lucknow super giants']
       }
     ]
   },
@@ -7121,22 +6917,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['david warner (1', 'david warner']
+        answers: ['david warner']
       },
       {
         label: 'ANSWER 2',
-        answers: ['134+ runs against punjab kings', 'punjab kings']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['1']
-      },
-      {
-        label: 'ANSWER 4',
-        answers: ['093+ runs against kkr)', 'kkr']
-      },
-      {
-        label: 'ANSWER 5',
         answers: ['virat kohli']
       }
     ]
@@ -7159,22 +6943,10 @@ export const tournamentQuestions = [
     parts: [
       {
         label: 'ANSWER 1',
-        answers: ['sunrisers hyderabad (four orange caps: david warner in 2015', 'david warner', 'sunrisers hyderabad']
+        answers: ['sunrisers hyderabad']
       },
       {
         label: 'ANSWER 2',
-        answers: ['2017']
-      },
-      {
-        label: 'ANSWER 3',
-        answers: ['and 2019']
-      },
-      {
-        label: 'ANSWER 4',
-        answers: ['plus kane williamson in 2018)', 'kane williamson']
-      },
-      {
-        label: 'ANSWER 5',
         answers: ['royal challengers bengaluru']
       }
     ]

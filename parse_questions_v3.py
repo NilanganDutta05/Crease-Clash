@@ -33,10 +33,8 @@ def synthesize_unlabelled_parts(answer_raw, question_text, known_players, known_
     # Work on a single cleaned answer string.
     text = ' '.join(lines)
     text = re.sub(r'\s+', ' ', text).strip()
-    # Drop a trailing sentence period.
     text = text.rstrip('.').strip()
-    # Drop a single trailing parenthetical that applies to the whole answer
-    # (e.g. "Shane Warne and Shane Watson (Rajasthan Royals)").
+    # Drop a trailing parenthetical that applies to the whole answer.
     text = re.sub(r'\s*\([^()]*\)\s*$', '', text).strip()
 
     multi_q = bool(re.search(
@@ -45,11 +43,43 @@ def synthesize_unlabelled_parts(answer_raw, question_text, known_players, known_
         r'both bowlers|both players|both teams|both franchises|which three|name the three|list both)\b',
         question_text or '', re.I))
 
+    def split_top_level(value):
+        """Split on /, and / & / ; only OUTSIDE parentheses, so commas inside
+        '(127 vs RR, 2010)' or 'de Villiers (133* off 59)' stay with their entity."""
+        value = re.sub(r',\s+and\s+', ', ', value, flags=re.I)
+        seps = [', ', '; ', ' and ', ' & ']
+        depth = 0
+        out, buf, i = [], [], 0
+        while i < len(value):
+            ch = value[i]
+            if ch == '(':
+                depth += 1
+            elif ch == ')':
+                depth = max(0, depth - 1)
+            matched = next((s for s in seps if depth == 0 and value.startswith(s, i)), None)
+            if matched:
+                out.append(''.join(buf))
+                buf = []
+                i += len(matched)
+                continue
+            buf.append(ch)
+            i += 1
+        out.append(''.join(buf))
+        return [part.strip() for part in out if part.strip()]
+
     def keyify(token):
-        token = token.strip().strip().rstrip('.').strip()
+        token = token.strip().rstrip('.').strip()
         token = re.sub(r'\s*\([^()]*\)\s*$', '', token).strip()  # strip per-token parenthetical
+        token = re.sub(r'^and\s+', '', token, flags=re.I).strip()
+        if not token or token.count('(') != token.count(')'):
+            return []
+        if token.startswith(')') or token.endswith('('):
+            return []
+        # Bare numbers / years / score fragments are not an entity to type.
+        if re.fullmatch(r'[\d./\s*]+', token):
+            return []
         base = re.sub(r'^[-–—]\s*', '', token).strip()
-        if not base:
+        if len(base) < 4:
             return []
         keys = [base.lower()]
         value_lower = token.lower()
@@ -67,34 +97,20 @@ def synthesize_unlabelled_parts(answer_raw, question_text, known_players, known_
                 out.append({'label': f'ANSWER {i}', 'answers': keys})
         return out if len(out) >= 2 else []
 
-    # 1) "X and Y" / "X, Y and Z" (and similar conjunctions).
-    if re.search(r'\s+and\s+', text, re.I):
-        # split on commas first, then 'and'
-        pieces = re.split(r'\s*,\s*', text)
-        tokens = []
-        for piece in pieces:
-            tokens.extend(re.split(r'\s+and\s+', piece, flags=re.I))
-        tokens = [t for t in (x.strip() for x in tokens) if t]
-        # strip leading "and" on final token already handled; drop empties
-        if len(tokens) >= 2:
-            p = to_parts(tokens)
-            if p:
-                return p
-    # 2) semicolon-separated
-    if ';' in text:
-        tokens = [t for t in (x.strip() for x in text.split(';')) if t]
-        if len(tokens) >= 2:
-            p = to_parts(tokens)
-            if p:
-                return p
-    # 3) comma-separated (only when question implies multiple answers)
-    if multi_q and ',' in text:
-        tokens = [t for t in (x.strip() for x in text.split(',')) if t]
-        # avoid splitting inside a name with comma like "Last, First"
-        if len(tokens) >= 2:
-            p = to_parts(tokens)
-            if p:
-                return p
+    # Try a split; if any token is junk the whole synthesis is rejected and the
+    # question falls back to a single answer box rather than shipping fragments
+    # like "2010)" or "and Manish Pandey" as separate required fields.
+    for allow_comma in (False, True):
+        if not allow_comma and not re.search(r'\sand\s|\s&\s|;', text, re.I):
+            continue
+        if allow_comma and not multi_q:
+            continue
+        tokens = split_top_level(text)
+        if len(tokens) < 2:
+            continue
+        parts = to_parts(tokens)
+        if parts and len(parts) == len([t for t in tokens if t.strip()]):
+            return parts
     return []
 
 
@@ -304,7 +320,9 @@ for i, header in enumerate(headers):
                 label = label.strip()
                 value = value.strip()
                 keys = []
-                first = value.split('.')[0].strip()
+                # Keep the whole value: splitting on '.' truncates decimals
+                # such as "₹2.4 crore" into a stray "₹2" key.
+                first = value.rstrip('.').strip()
                 # Skip count-style values such as "5 titles (2013, 2015)":
                 # there the label is the entity the player has to type.
                 if first and (first.isdigit() or not first[0].isdigit()):

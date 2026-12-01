@@ -133,6 +133,20 @@ test('every question has at least one answer that fits the answer box', () => {
   assert.deepEqual(unanswerable.map(question => question.q.slice(0, 80)), []);
 });
 
+test('multi-part answers contain no junk fragments from naive splitting', () => {
+  const isJunk = answer => /^and\s/i.test(answer)
+    || (/\)/.test(answer) && !/\(/.test(answer))
+    || /^(?:19|20)\d\d\)$/.test(answer);
+
+  const junk = questionBank.flatMap(question =>
+    (question.parts || []).flatMap(part =>
+      (part.answers || []).map(answer => ({ question: question.q.slice(0, 70), label: part.label, answer }))
+    )
+  ).filter(entry => isJunk(entry.answer));
+
+  assert.deepEqual(junk, []);
+});
+
 test('no two questions share the same text, so the seen pool keys stay unique', () => {
   const texts = questionBank.map(question => normalize(question.q));
   const duplicates = texts.filter((text, index) => texts.indexOf(text) !== index);

@@ -423,6 +423,7 @@ async function createRoom() {
     currentRoundNumber = 0; resetLocalRoundUI();
     roomId = code; myPlayer = { id: uid, name, score: 0, index: 0, finished: false }; $('roomCodeDisplay').textContent = code;
     saveRoom(code); section('multiLobby', false); section('multiWaiting', true); listenToRoom();
+    lobbyMessage('');
   } catch (error) { lobbyMessage(error.message, true); }
   finally { $('createRoom').disabled = $('joinRoom').disabled = false; }
 }
@@ -446,6 +447,7 @@ async function joinRoom() {
     currentRoundNumber = 0; resetLocalRoundUI();
     roomId = code; myPlayer = { id: uid, name, score: 0, index: 0, finished: false }; $('roomCodeDisplay').textContent = code;
     saveRoom(code); section('multiLobby', false); section('multiWaiting', true); listenToRoom();
+    lobbyMessage('');
   } catch (error) { lobbyMessage(error.message, true); }
   finally { $('createRoom').disabled = $('joinRoom').disabled = false; }
 }
