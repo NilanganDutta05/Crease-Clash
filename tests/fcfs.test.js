@@ -70,6 +70,32 @@ test('no correct answers -> all zero', () => {
   assert.deepEqual(points, { a: 0, b: 0 });
 });
 
+// ---- regression: unresolved order must NOT make everyone first -------------
+// A locally-written `order: serverTimestamp()` arrives as `null` (pending) in
+// a Firestore local snapshot before the server timestamp resolves. Such an
+// order must sort LAST, never first, so no client scores itself +3 for a tie
+// against its own unresolved timestamp. (multiplayer.js also filters pending
+// writes and requires a numeric order before scoring.)
+test('null / undefined / NaN order sorts last, never first', () => {
+  for (const bad of [null, undefined, NaN]) {
+    const { points } = scoreFcfsQuestion([
+      { playerId: 'pending', order: bad, correct: true },
+      { playerId: 'confirmed', order: 1000, correct: true },
+    ], 2, ['pending', 'confirmed']);
+    assert.equal(points.confirmed, 3, `order=${String(bad)}`); // real timestamp first
+    assert.equal(points.pending, 2, `order=${String(bad)}`);   // unresolved last
+  }
+});
+
+test('confirmed submission times decide arrival order, not input order', () => {
+  const { points } = scoreFcfsQuestion([
+    { playerId: 'a', order: 5000, correct: true },
+    { playerId: 'b', order: 1000, correct: true },
+  ], 2, ['a', 'b']);
+  assert.equal(points.b, 3); // b's earlier server timestamp is first correct
+  assert.equal(points.a, 2);
+});
+
 // ---- close / advance rule -------------------------------------------------
 test('N=3: two correct close it early; last player cannot complete and gets 0; all advance', () => {
   const subs = [

@@ -3008,10 +3008,10 @@ export const tournamentQuestions = [
   {
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'Concluding on 31 May 2026 in Ahmedabad with its 19th championship decider, the Indian Premier League has crowned eight different champions across 19 seasons. Supply the all-time title leaderboard by listing the four franchises that have won two or more IPL championships, along with their exact title counts through 2026.',
-    a: ['mumbai indians: 5 titles (2013, 2015, 2017, 2019, 2020) chennai super kings: 5 titles (2010, 2011, 2018, 2021, 2023) kolkata knight riders: 3 titles (2012, 2014, 2024) royal challengers bengaluru: 2 titles (2025, 2026)', 'chennai super kings', 'mumbai indians', 'royal challengers bengaluru', 'kolkata knight riders'],
-    fact: 'Mumbai Indians: 5 titles (2013, 2015, 2017, 2019, 2020) Chennai Super Kings: 5 titles (2010, 2011, 2018, 2021, 2023) Kolkata Knight Riders: 3 titles (2012, 2014, 2024) Royal Challengers Bengaluru: 2 titles (2025, 2026).',
-    why: 'Together, those four franchises account for 15 of the 19 IPL championships contested between 2008 and 2026, with Rajasthan Royals (2008), Deccan Chargers (2009), Sunrisers Hyderabad (2016), and Gujarat Titans (2022) claiming one apiece.',
-    factCheck: 'Every single multi-title franchise in IPL history has now won at least two championships within a three-season window.',
+    a: ['mumbai indians: 5 titles (2013, 2015, 2017, 2019, 2020) chennai super kings: 5 titles (2010, 2011, 2018, 2021, 2023) kolkata knight riders: 3 titles (2012, 2014, 2024) royal challengers bengaluru: 2 titles (2025, 2026) part 13: deep playoff tactics, eliminator turning points, and qualifier classics (q501–q550)', 'chennai super kings', 'mumbai indians', 'royal challengers bengaluru', 'kolkata knight riders'],
+    fact: 'Mumbai Indians: 5 titles (2013, 2015, 2017, 2019, 2020) Chennai Super Kings: 5 titles (2010, 2011, 2018, 2021, 2023) Kolkata Knight Riders: 3 titles (2012, 2014, 2024) Royal Challengers Bengaluru: 2 titles (2025, 2026) PART 13: DEEP PLAYOFF TACTICS, ELIMINATOR TURNING POINTS, AND QUALIFIER CLASSICS (Q501–Q550).',
+    why: 'Mumbai Indians: 5 titles (2013, 2015, 2017, 2019, 2020) Chennai Super Kings: 5 titles (2010, 2011, 2018, 2021, 2023) Kolkata Knight Riders: 3 titles (2012, 2014, 2024) Royal Challengers Bengaluru: 2 titles (2025, 2026) PART 13: DEEP PLAYOFF TACTICS, ELIMINATOR TURNING POINTS, AND QUALIFIER CLASSICS (Q501–Q550)',
+    factCheck: '',
     parts: [
       {
         label: 'Mumbai Indians',
@@ -3028,6 +3028,2916 @@ export const tournamentQuestions = [
       {
         label: 'Royal Challengers Bengaluru',
         answers: ['royal challengers bengaluru']
+      },
+      {
+        label: 'PART 13',
+        answers: ['deep playoff tactics, eliminator turning points, and qualifier classics (q501–q550)']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the very first Qualifier 1 under the IPL\'s new four-match Page playoff format in May 2011 at Mumbai\'s Wankhede Stadium, Chennai Super Kings slumped to 7/2 chasing Royal Challengers Bangalore\'s 175/4 (built on Virat Kohli\'s 70\\*). Which CSK left-hander counter-attacked with an unbeaten 73 off 50 balls, sharing a decisive fourth-wicket stand with Albie Morkel (28\\* off 10) to seal a six-wicket win with two balls to spare?',
+    a: ['suresh raina'],
+    fact: 'Suresh Raina.',
+    why: 'Raina absorbed early pressure from Zaheer Khan and Sreenath Aravind before accelerating in the death overs alongside Morkel, sending CSK straight into the 2011 final.',
+    factCheck: 'RCB recovered via Qualifier 2 against Mumbai Indians in Chennai to set up a rematch with CSK in the 2011 final.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2012 Eliminator at Bengaluru, Chennai Super Kings posted 187/5 behind MS Dhoni\'s blistering 51\\* off 20 balls. In reply, Mumbai Indians looked well placed at 104/2 before collapsing by 38 runs—losing Sachin Tendulkar to a freak run-out and witnessing their West Indian power-hitter bowled off the very first ball he faced. Which CSK all-rounder bowled Kieron Pollard for a golden duck and finished with 2/33?',
+    a: ['dwayne bravo'],
+    fact: 'Dwayne Bravo.',
+    why: 'Bravo also celebrated Pollard\'s dismissal with an animated send-off in front of his Trinidad and Tobago compatriot, tilting the knockout decisively toward CSK.',
+    factCheck: 'CSK went on to beat Delhi Daredevils by 86 runs in Qualifier 2 (powered by Murali Vijay\'s 113) before losing the final to KKR.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Ahead of the 2012 Qualifier 2 against table-toppers Delhi Daredevils at Chepauk, Chennai Super Kings dropped an out-of-form Tamil Nadu opener in the Eliminator before recalling him for the semi-final clash—where he smashed 113 off 58 balls (15 fours, 4 sixes) to propel CSK to 222/5 and an 86-run rout. Identify this centurion and the South African fast bowler Delhi controversially left out of their XI that night.',
+    a: ['murali vijay (centurion); morne morkel (omitted by delhi daredevils)', 'murali vijay', 'delhi daredevils', 'centurion', 'morne morkel'],
+    fact: 'Murali Vijay (centurion); Morne Morkel (omitted by Delhi Daredevils).',
+    why: 'Despite Morne Morkel leading the tournament with 25 wickets (winning the Purple Cap), Delhi opted for Andre Russell and Sunny Gupta instead, watching Vijay dismantle their attack.',
+    factCheck: 'Vijay\'s 113 stood as the highest individual score in an IPL playoff match until Virender Sehwag\'s 122 in 2014.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['murali vijay']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['morne morkel']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2013 Qualifier 2 at Eden Gardens, Rajasthan Royals posted 165/6 behind Rahul Dravid (43) and Dishant Yagnik (31\\*). In reply, Mumbai Indians\' chase wobbled when Kieron Pollard and Rohit Sharma fell in quick succession, until a veteran Indian off-spinner promoted up the order struck three boundaries in an unbeaten cameo and earlier returned 3/23 with the ball to win Player of the Match. Identify him.',
+    a: ['harbhajan singh'],
+    fact: 'Harbhajan Singh.',
+    why: 'Harbhajan removed Ajinkya Rahane, Shane Watson, and Stuart Binny in a match-turning spell before Aditya Tare (35) and Rishi Dhawan completed the four-wicket chase with one ball to spare.',
+    factCheck: 'This match marked Rahul Dravid\'s final IPL appearance as a player before transitioning into Rajasthan Royals\' mentor role.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2014 Eliminator at Mumbai\'s Brabourne Stadium, Mumbai Indians posted 173/8 against Chennai Super Kings despite a middle-order collapse. Chasing 174, CSK rode an unbeaten 54 off 34 balls from their dependable No. 3 left-hander and a rapid 40\\* off 29 balls from an Australian middle-order batter signed as an injury replacement to cruise home by seven wickets with eight balls to spare. Identify both batters.',
+    a: ['suresh raina (54\\*) and david hussey (40\\*)', 'suresh raina', 'david hussey'],
+    fact: 'Suresh Raina (54\\*) and David Hussey (40\\*).',
+    why: 'After Michael Hussey moved to Mumbai Indians in 2014, CSK signed his younger brother David Hussey as an injury replacement for Dwayne Bravo; David Hussey\'s 40\\* off 29 balls paired with Raina\'s 54\\* to eliminate MI.',
+    factCheck: 'CSK\'s victory ended Mumbai Indians\' title defence before Kings XI Punjab defeated CSK in Qualifier 2.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['suresh raina']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['david hussey']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Chasing Kings XI Punjab\'s 226/6 in the 2014 Qualifier 2 at the Wankhede Stadium—built on Virender Sehwag\'s 122—Chennai Super Kings lost Faf du Plessis on the second ball before Suresh Raina unleashed the greatest powerplay assault in IPL history, racing to 87 off just 25 deliveries (12 fours, 6 sixes) to lift CSK to 100/2 in six overs. How was Raina dismissed on the first ball after the powerplay, triggering a collapse?',
+    a: ['run out at the non-striker\'s end by a direct hit from george bailey while attempting a risky single off parvinder awana', 'george bailey', 'parvinder awana'],
+    fact: 'Run out at the non-striker\'s end by a direct hit from George Bailey while attempting a risky single off Parvinder Awana.',
+    why: 'After striking 33 runs off Parvinder Awana\'s fifth over (6, 6, 4, 4, 4+nb, 4, 4), Raina was caught short by KXIP captain George Bailey\'s throw from midwicket, as CSK fell 24 runs short on 202/7.',
+    factCheck: 'Raina\'s 87 inside the six-over powerplay remains the highest individual score by any batter inside the first six overs of a T20 match.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2015 Qualifier 1 at the Wankhede Stadium, Mumbai Indians posted 187/6 against Chennai Super Kings behind Lendl Simmons\'s 65 and Kieron Pollard\'s 41 off 17 balls, before bowling CSK out for 162 to win by 25 runs. Which Mumbai off-spinner claimed two wickets in two balls (removing Suresh Raina and MS Dhoni) to break CSK\'s spine?',
+    a: ['harbhajan singh (2/26 in 4 overs)', 'harbhajan singh'],
+    fact: 'Harbhajan Singh (2/26 in 4 overs).',
+    why: 'Harbhajan dismissed Raina (25) and trapped MS Dhoni LBW for a golden duck on consecutive deliveries in the 14th over, sending MI directly into the 2015 final.',
+    factCheck: 'Lasith Malinga took 3/23 and R. Vinay Kumar claimed 2/26 as CSK lost their final six wickets for 47 runs.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2016 Qualifier 2 at New Delhi\'s Feroz Shah Kotla, Sunrisers Hyderabad collapsed to 84/5 chasing Gujarat Lions\' 162/7 (Aaron Finch 50). Which SRH opening captain carried his bat from start to finish with an unbeaten 93 off 58 balls—partnering Bipul Sharma (27\\* off 11)—to seal a four-wicket win with four balls remaining?',
+    a: ['david warner'],
+    fact: 'David Warner.',
+    why: 'Warner struck 11 fours and 3 sixes on a sluggish Delhi surface, steering SRH into their maiden IPL final against Royal Challengers Bangalore.',
+    factCheck: 'Bipul Sharma launched three crucial sixes off Dwayne Bravo and Praveen Kumar in the death overs to relieve pressure on Warner.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2017 Eliminator at M. Chinnaswamy Stadium, Sunrisers Hyderabad posted 128/7 before torrential rain halted play for over three hours, leaving Kolkata Knight Riders a revised DLS target of 48 runs in 6 overs at 12:55 AM. Despite losing three early wickets in the mini-chase, which KKR captain remained unbeaten on 32 off 19 balls to finish the game in 5.2 overs?',
+    a: ['gautam gambhir'],
+    fact: 'Gautam Gambhir.',
+    why: 'After Chris Lynn, Yusuf Pathan, and Robin Uthappa fell inside 11 deliveries, Gambhir\'s composed 32\\* guided KKR to 48/3 and a seven-wicket DLS victory.',
+    factCheck: 'Two nights later in Qualifier 2 at the same venue, KKR were bowled out for 107 by Mumbai Indians (Karn Sharma 4/16).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Returning from a two-year suspension in 2018, Chennai Super Kings slumped to 62/6 chasing Sunrisers Hyderabad\'s 139/7 in Qualifier 1 at the Wankhede Stadium—reeling against Rashid Khan (2/11) and Sandeep Sharma (2/30). Which South African batter stood firm with an unbeaten 67 off 42 balls, hitting a six off Bhuvneshwar Kumar in the final over to seal a two-wicket thriller?',
+    a: ['faf du plessis', 'faf', 'plessis'],
+    fact: 'Faf du Plessis.',
+    why: 'Du Plessis farmed the strike with tailenders Deepak Chahar and Shardul Thakur, taking 20 runs off Carlos Brathwaite\'s 18th over before finishing the chase with five balls to spare.',
+    factCheck: 'CSK defeated SRH again five days later in the 2018 final at the exact same venue.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2018 Qualifier 2 at Eden Gardens, Sunrisers Hyderabad recovered from 134/6 to 174/7 after an Afghan leg-spinner smashed 34\\* off 10 balls (2 fours, 4 sixes) in the final two overs—before returning bowling figures of 3/19 in four overs (removing Chris Lynn, Robin Uthappa, and Andre Russell) and taking two catches and a run-out to eliminate KKR by 14 runs. Identify this Player of the Match.',
+    a: ['rashid khan'],
+    fact: 'Rashid Khan.',
+    why: 'Rashid\'s 34\\* off 10 balls gave SRH decisive momentum, and his spell completely stifled KKR\'s chase after Sunil Narine and Chris Lynn had raced to 87/1.',
+    factCheck: 'Sachin Tendulkar publicly praised Rashid Khan\'s display as one of the finest all-round T20 performances in IPL playoff history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2019 Qualifier 1 at the M. A. Chidambaram Stadium, Chennai Super Kings posted 131/4 on a slow turning track against Mumbai Indians. Chasing 132 against Harbhajan Singh, Imran Tahir, and Ravindra Jadeja, which Mumbai No. 3 batter played a masterclass against spin with an unbeaten 71 off 54 balls to guide MI into the final by six wickets?',
+    a: ['suryakumar yadav'],
+    fact: 'Suryakumar Yadav.',
+    why: 'Suryakumar swept and cut CSK\'s spinners with surgical precision after Rohit Sharma and Quinton de Kock fell early, earning Player of the Match.',
+    factCheck: 'Rahul Chahar (2/14) and Jayant Yadav (1/25) had earlier restricted CSK\'s top order on a gripping Chepauk surface.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2020 Qualifier 1 in Dubai, Mumbai Indians posted 200/5 behind Suryakumar Yadav (51), Ishan Kishan (55\\*), and Hardik Pandya (37\\* off 14 balls) before reducing Delhi Capitals to 0/3 inside eight deliveries. Which Mumbai fast bowler returned 4/14 in four overs—dismissing Shikhar Dhawan, Shreyas Iyer, Marcus Stoinis, and Daniel Sams—to seal a 57-run win?',
+    a: ['jasprit bumrah'],
+    fact: 'Jasprit Bumrah.',
+    why: 'Bumrah and Trent Boult (2/9) destroyed Delhi\'s top order before Marcus Stoinis (65) salvaged respectability at 143/8.',
+    factCheck: 'Bumrah\'s 4/14 stood as his best IPL bowling figures until his 5/10 against KKR in 2022.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Rebounding from their Qualifier 1 defeat, Delhi Capitals faced Sunrisers Hyderabad in the 2020 Qualifier 2 in Abu Dhabi. Promoted to open alongside Shikhar Dhawan (78), which Australian all-rounder scored 38 off 27 balls to power DC to 189/3, and then claimed 3/26 (dismissing Priyam Garg, Manish Pandey, and Kane Williamson) to seal a 17-run win and Delhi\'s maiden IPL final berth?',
+    a: ['marcus stoinis'],
+    fact: 'Marcus Stoinis.',
+    why: 'Stoinis won Player of the Match for his dual impact as DC held off Kane Williamson\'s 67 and Abdul Samad\'s 33.',
+    factCheck: 'This victory gave Delhi Capitals their first appearance in an IPL championship decider after thirteen seasons.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Originally unpicked at the 2022 mega auction before joining Royal Challengers Bangalore as an injury replacement for Luvnith Sisodia, which Madhya Pradesh right-hander smashed 112\\* off 54 balls (12 fours, 7 sixes) against Lucknow Super Giants in the 2022 Eliminator at Eden Gardens—becoming the first uncapped player in IPL history to score a century in a playoff match?',
+    a: ['rajat patidar'],
+    fact: 'Rajat Patidar.',
+    why: 'Patidar\'s 49-ball hundred lifted RCB to 207/4 and a 14-run victory over LSG despite KL Rahul\'s 79 and Deepak Hooda\'s 45.',
+    factCheck: 'Patidar went on to be appointed RCB captain in 2025, leading the franchise to back-to-back IPL titles in 2025 and 2026.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2023 Eliminator at Chennai, Mumbai Indians posted 182/8 before an Uttarakhand right-arm fast bowler—a former tennis-ball cricketer and civil engineer—returned extraordinary figures of 3.3-0-5-5 to bowl Lucknow Super Giants out for 101 and win by 81 runs. Identify this bowler and state what all-time playoff record his figures established.',
+    a: ['akash madhwal — best bowling figures in ipl playoff history (5/5)', 'akash madhwal'],
+    fact: 'Akash Madhwal — best bowling figures in IPL playoff history (5/5).',
+    why: 'Madhwal dismissed Prerak Mankad, Ayush Badoni, Nicholas Pooran (for a golden duck), Ravi Bishnoi, and Mohsin Khan while conceding zero boundaries, equalling Anil Kumble\'s 2009 figures (5/5) as the most economical five-wicket haul in IPL history.',
+    factCheck: 'LSG also suffered three run-outs during their innings collapse from 69/2 to 101 all out.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2023 Qualifier 2 at Narendra Modi Stadium, Gujarat Titans piled up 233/3 against Mumbai Indians before winning by 62 runs (Mohit Sharma 5/10). Which Gujarat Titans opener smashed 129 off 60 balls (7 fours, 10 sixes)—then the highest individual score in IPL playoff history—to propel GT into their second consecutive final?',
+    a: ['shubman gill'],
+    fact: 'Shubman Gill.',
+    why: 'Gill reached his third century of the 2023 season in 49 deliveries, eclipsing Virender Sehwag\'s 122 (2014) as the highest playoff score in tournament history.',
+    factCheck: 'Suryakumar Yadav fought back with 61 off 38 balls for Mumbai Indians before Mohit Sharma\'s 5/10 wrapped up the innings in 18.2 overs.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2024 Qualifier 1 at Ahmedabad, Kolkata Knight Riders routed Sunrisers Hyderabad by eight wickets after bowling them out for 159—with Venkatesh Iyer (51\\*) and Shreyas Iyer (58\\*) knocking off the target in 13.4 overs. Which Australian left-arm paceman earned Player of the Match by taking 3/34 in four overs, including clean bowling Travis Head for a second-ball duck?',
+    a: ['mitchell starc'],
+    fact: 'Mitchell Starc.',
+    why: 'Starc removed Travis Head, Nitish Kumar Reddy, and Shahbaz Ahmed inside the powerplay to reduce SRH to 39/4, repeating his Player of the Match heroics five days later in the Chennai final.',
+    factCheck: 'Sunrisers Hyderabad bounced back in Qualifier 2 at Chepauk by defeating Rajasthan Royals by 36 runs behind Shahbaz Ahmed\'s 3/23 and 18.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'After winning six consecutive league matches to sneak into the 2024 playoffs, Royal Challengers Bengaluru posted 172/8 in the Eliminator at Ahmedabad before losing by four wickets to Rajasthan Royals with six balls to spare—extending RCB\'s title drought to 17 years prior to their 2025 breakthrough. Which Rajasthan all-rounder top-scored with 36 and which Indian off-spinner returned 2/19 in four overs to win Player of the Match?',
+    a: ['riyan parag (36) and ravichandran ashwin (2/19 — player of the match)', 'ravichandran ashwin', 'riyan parag'],
+    fact: 'Riyan Parag (36) and Ravichandran Ashwin (2/19 — Player of the Match).',
+    why: 'Ashwin dismissed Cameron Green and Glenn Maxwell off consecutive deliveries in the 13th over to halt RCB\'s momentum before Shimron Hetmyer (26) and Rovman Powell (16\\*) finished the chase.',
+    factCheck: 'This match also marked the final IPL appearance of veteran RCB wicketkeeper-batter Dinesh Karthik before his retirement. PART 14: INDIVIDUAL BATTING INNINGS, CENTURY CLASSICS, AND CHASE ANOMALIES (Q526–Q580)',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['riyan parag']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ravichandran ashwin']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2015 at the Wankhede Stadium, Royal Challengers Bangalore piled up 235/1 against Mumbai Indians behind an unbeaten 215-run second-wicket stand between Virat Kohli (82\\* off 50) and AB de Villiers—who hammered 133\\* off 59 balls (19 fours, 4 sixes). Against which Mumbai Indians fast bowler did de Villiers repeatedly scoop and lap-sweep boundaries over fine leg in that innings?',
+    a: ['lasith malinga (who conceded 0/53 in 4 overs)', 'lasith malinga'],
+    fact: 'Lasith Malinga (who conceded 0/53 in 4 overs).',
+    why: 'De Villiers dismantled Malinga\'s yorkers with unconventional scoops behind square, powering RCB to a 39-run victory over the eventual 2015 champions.',
+    factCheck: 'This 215\\* stand stood as the highest partnership in IPL history for exactly one year until Kohli and de Villiers broke their own record with 229 against Gujarat Lions in May 2016.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'After losing their first four matches of the inaugural 2008 season, Mumbai Indians turned their campaign around in May 2008 against Chennai Super Kings at the Wankhede Stadium. Chasing 157, a 38-year-old Sri Lankan opening legend smashed 114\\* off just 48 deliveries (9 fours, 11 sixes) to knock off the target in 13.5 overs for a nine-wicket win. Identify him.',
+    a: ['sanath jayasuriya'],
+    fact: 'Sanath Jayasuriya.',
+    why: 'Jayasuriya reached his century in 45 balls—the fastest hundred of the inaugural 2008 season—sharing an unbroken 132-run stand with Robin Uthappa.',
+    factCheck: 'Jayasuriya finished the 2008 season with 514 runs (third overall behind Shaun Marsh and Gautam Gambhir) and 31 sixes.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2010 at the M. A. Chidambaram Stadium, Chennai Super Kings posted 246/5 against Rajasthan Royals—the highest team total of the tournament\'s first five seasons—anchored by a local Tamil Nadu opener\'s 127 off 56 balls (8 fours, 11 sixes) and Albie Morkel\'s 62 off 34. Despite Naman Ojha\'s 94\\* and Shane Watson\'s 60 in reply, CSK won by 23 runs. Identify the CSK centurion.',
+    a: ['murali vijay'],
+    fact: 'Murali Vijay.',
+    why: 'Vijay\'s 127 stood as the highest individual score by an Indian batter in IPL history for eight years until Rishabh Pant\'s 128\\* in 2018.',
+    factCheck: 'The match aggregate of 469 runs (246/5 + 223/5) stood as the highest-scoring IPL match for over a decade.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2010 at Eden Gardens, Kolkata Knight Riders posted 200/3 behind Chris Gayle\'s 88 off 42 balls. In reply, Kings XI Punjab chased down 204/2 in 18.2 overs—their highest successful run chase of the early IPL era—courtesy of a Sri Lankan batting maestro who struck 110\\* off 59 balls (14 fours, 3 sixes). Name him.',
+    a: ['mahela jayawardene'],
+    fact: 'Mahela Jayawardene.',
+    why: 'Jayawardene shared a 112-run partnership with Kumar Sangakkara (38) and an unbroken 82-run stand with Yuvraj Singh (33\\* off 16) to seal an eight-wicket victory.',
+    factCheck: 'Despite Jayawardene\'s century, Kings XI Punjab finished eighth (last) on the 2010 points table with just four wins.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Purchased at his \\$20,000 base price after playing just one match for Rajasthan Royals in 2009, an uncapped Mumbai opener produced one of the greatest Cinderella knocks in IPL history in April 2011 at Mohali—chasing down Chennai Super Kings\' 188/4 with an unbeaten 120 off 63 balls (19 fours, 2 sixes) for Kings XI Punjab. Name him.',
+    a: ['paul valthaty'],
+    fact: 'Paul Valthaty.',
+    why: 'Valthaty\'s 19 fours set a single-innings IPL record for boundaries at the time, powering KXIP to a six-wicket upset with five balls to spare.',
+    factCheck: 'Valthaty followed his 120\\* with 75 and 4/29 against Deccan Chargers three days later, though a chronic wrist injury prematurely curtailed his IPL career after 2013.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2011 at the Rajiv Gandhi International Stadium, Delhi Daredevils slumped to 25/3 chasing Deccan Chargers\' 175/5 against Dale Steyn and Ishant Sharma. Which Delhi captain single-handedly rescued the chase by blasting 119 off 56 balls (13 fours, 6 sixes) to guide Delhi to a four-wicket victory with an over to spare?',
+    a: ['virender sehwag'],
+    fact: 'Virender Sehwag.',
+    why: 'Scoring 67.6% of Delhi\'s 179/6, Sehwag unleashed a ferocious assault on Ishant Sharma and Amit Mishra after early wickets tumbled.',
+    factCheck: 'This 119 remained Sehwag\'s highest IPL score until his 122 against Chennai Super Kings in the 2014 Qualifier 2.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2011 at the scenic HPCA Stadium in Dharamshala, Kings XI Punjab piled up 232/2 against Royal Challengers Bangalore before bowling RCB out for 121 to win by 111 runs. Which two Australian left-handed batters shared a 206-run second-wicket partnership—the first 200-run stand in IPL history—with the captain scoring 106 off 55 balls and his partner making 79\\* off 49?',
+    a: ['adam gilchrist (106) and shaun marsh (79\\*)', 'adam gilchrist', 'shaun marsh'],
+    fact: 'Adam Gilchrist (106) and Shaun Marsh (79\\*).',
+    why: 'Gilchrist struck 8 fours and 9 sixes against RCB\'s attack, recording the first 200-plus partnership in tournament history.',
+    factCheck: 'At age 39 years and 184 days, Gilchrist became the oldest player in IPL history to score a century.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['adam gilchrist']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['shaun marsh']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2012 at New Delhi\'s Feroz Shah Kotla, chasing Deccan Chargers\' 157/8, Delhi Daredevils stumbled to 42/3 before an English batting superstar—playing his first season for Delhi after spells with RCB and Deccan—hammered 103\\* off 64 balls (6 fours, 9 sixes) to seal a five-wicket victory with five balls to spare. Identify him.',
+    a: ['kevin pietersen'],
+    fact: 'Kevin Pietersen.',
+    why: 'Pietersen struck nine maximums, including a towering switch-hit six off Dale Steyn, to record his lone IPL century.',
+    factCheck: 'Pietersen finished the 2012 campaign with 305 runs in 8 matches at an average of 61.00 before departing early for England Test duty.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2013 at Mohali, Kings XI Punjab were reeling at 64/4 in the 10th over chasing Royal Challengers Bangalore\'s 190/3 (Chris Gayle 61, Cheteshwar Pujara 51). After Virat Kohli dropped a catch at extra cover when the South African batter was on 41, he erupted to reach his century in 38 deliveries (101\\* off 38 balls, 8 fours, 7 sixes) to win with two overs to spare. Name him.',
+    a: ['david miller'],
+    fact: 'David Miller.',
+    why: 'Miller\'s 38-ball hundred was the third-fastest in IPL history at the time, powering KXIP to 194/4 in 18 overs.',
+    factCheck: 'During the post-match presentation, Miller famously coined the mantra \"If it\'s in the V, it\'s in the tree; if it\'s in the arc, it\'s out the park.\"'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Reinvented as an opening batter by Chennai Super Kings in 2018 after eight middle-order seasons with Mumbai Indians, which Indian batter struck his maiden IPL century—an unbeaten 100 off 62 balls (7 fours, 7 sixes)—in Pune in May 2018 to help CSK chase down Sunrisers Hyderabad\'s 179/4 by eight wickets?',
+    a: ['ambati rayudu'],
+    fact: 'Ambati Rayudu.',
+    why: 'Sharing a 134-run opening stand with Shane Watson (57), Rayudu dismantled SRH\'s premier bowling attack (Rashid Khan, Bhuvneshwar Kumar, Siddarth Kaul) to reach three figures in the final over.',
+    factCheck: 'Rayudu finished the 2018 season with 602 runs—the highest single-season run tally of his 14-year IPL career.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2022 at Pune\'s MCA Stadium, chasing Mumbai Indians\' 161/4, Kolkata Knight Riders stood at 101/5 after 13.1 overs before an Australian fast-bowling all-rounder blasted 56\\* off 15 balls—reaching his fifty in just 14 deliveries, including taking 35 runs off Daniel Sams\'s 16th over—to finish the match four overs early. Identify him.',
+    a: ['pat cummins'],
+    fact: 'Pat Cummins.',
+    why: 'Cummins hit 4, 6, 6, 6, 2+nb, 4, 6 in Sams\'s over to equal KL Rahul\'s then-record 14-ball IPL half-century.',
+    factCheck: 'Two years later in 2024, Cummins captained Sunrisers Hyderabad to the IPL final after being bought for ₹20.50 crore.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2023 at the Wankhede Stadium, Mumbai Indians posted 218/5 against defending champions Gujarat Titans behind a Mumbai batter\'s maiden IPL century—an unbeaten 103 off 49 balls (11 fours, 6 sixes) featuring trademark whip-flicks over fine leg off Rashid Khan and Mohammed Shami—before MI won by 27 runs despite Rashid Khan\'s 79\\* off 32 balls. Identify the Mumbai centurion.',
+    a: ['suryakumar yadav'],
+    fact: 'Suryakumar Yadav.',
+    why: 'Suryakumar reached three figures off the final ball of the innings with a six over square leg off Alzarri Joseph, carrying MI to a vital late-season victory.',
+    factCheck: 'Rashid Khan\'s 79\\* off 32 balls (10 sixes) in the second innings remains the highest score by a No. 8 or lower batter in IPL history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2023 at Hyderabad, Sunrisers Hyderabad posted 186/5 behind a South African wicketkeeper-batter\'s 104 off 51 balls (8 fours, 6 sixes). In reply, Royal Challengers Bangalore chased 187 in 19.2 overs with eight wickets in hand after their former captain struck 100\\* off 63 balls—marking the first time in IPL history that opposing batters scored centuries in both innings of the same match. Identify both centurions.',
+    a: ['heinrich klaasen (srh) and virat kohli (rcb)', 'virat kohli', 'rcb', 'srh', 'heinrich klaasen'],
+    fact: 'Heinrich Klaasen (SRH) and Virat Kohli (RCB).',
+    why: 'Kohli shared a 172-run opening stand with Faf du Plessis (71) to eclipse Klaasen\'s maiden IPL hundred, achieving a rare twin-century match across both innings.',
+    factCheck: 'Three days later against Gujarat Titans, Kohli struck 101\\* to become only the third batter in IPL history to score consecutive centuries.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['heinrich klaasen']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['virat kohli']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2023 at Chepauk, Chennai Super Kings posted 200/4 behind a New Zealand left-handed opener\'s unbeaten 92 off 52 balls (16 fours, 1 six). However, Punjab Kings pulled off the highest successful run chase in Chepauk\'s IPL history by reaching 201/6 off the final delivery via Sikandar Raza. Identify the CSK opener.',
+    a: ['devon conway'],
+    fact: 'Devon Conway.',
+    why: 'Conway amassed 672 runs in CSK\'s 2023 title-winning season, forming one of the tournament\'s most prolific opening partnerships alongside Ruturaj Gaikwad.',
+    factCheck: 'Conway went on to win Player of the Match in the 2023 IPL final in Ahmedabad with 47 off 25 balls.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During Punjab Kings\' historic 262-run chase against Kolkata Knight Riders at Eden Gardens on 26 April 2024, Jonny Bairstow scored 108\\* off 48 balls and Shashank Singh struck 68\\* off 28 balls. How many sixes did Punjab Kings hit as a team in their innings, setting an all-time single-innings IPL record?',
+    a: ['24 sixes (contributing to a world t20 match record of 42 sixes alongside kkr\'s 18 sixes)', 'kkr'],
+    fact: '24 sixes (contributing to a world T20 match record of 42 sixes alongside KKR\'s 18 sixes).',
+    why: 'Bairstow hit 9 sixes, Shashank hit 8, Prabhsimran Singh hit 5, and Rilee Rossouw hit 2 as Punjab Kings chased 262 in 18.4 overs for the loss of just two wickets.',
+    factCheck: 'The previous single-innings sixes record in the IPL was 21 sixes, held by Royal Challengers Bangalore (2013 vs Pune Warriors) and Sunrisers Hyderabad (2024 vs RCB).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'On the opening day of the 2009 season in South Africa (April 18 at Newlands), defending champions Rajasthan Royals were skittled for 58 all out in 15.1 overs chasing Royal Challengers Bangalore\'s 133/8. Which RCB captain and leg-spin legend returned figures of 3.1-1-5-5—the most economical five-wicket haul in IPL history?',
+    a: ['anil kumble'],
+    fact: 'Anil Kumble.',
+    why: 'Kumble dismissed Yusuf Pathan, Ravindra Jadeja, Shane Warne, Munaf Patel, and Kamran Khan while conceding just five runs in 19 deliveries to seal a 75-run win.',
+    factCheck: 'His 5/5 stood alone as the most economical five-for in IPL history for fourteen years until Akash Madhwal matched it with 3.3-0-5-5 in the 2023 Eliminator.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2011 at New Delhi\'s Feroz Shah Kotla, Mumbai Indians bowled Delhi Daredevils out for 95 in 17.4 overs before cruising to an eight-wicket victory. Which Sri Lankan fast bowler tore through Delhi\'s batting with figures of 3.4-1-13-5—clean bowling four of his five victims (David Warner, Unmukt Chand, Venugopal Rao, and Morne Morkel)?',
+    a: ['lasith malinga'],
+    fact: 'Lasith Malinga.',
+    why: 'Malinga\'s 5/13 anchored a dominant 2011 campaign in which he claimed 28 wickets to win the Purple Cap.',
+    factCheck: 'Malinga finished his IPL career with 170 wickets in 122 matches at an economy rate of 7.14, all for Mumbai Indians.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2011 at Kochi\'s Jawaharlal Nehru Stadium, Deccan Chargers defended a modest 129/7 by bowling debutants Kochi Tuskers Kerala out for 74 in 16.3 overs. Which tall Delhi fast bowler dismantled Kochi\'s top order with figures of 3-0-12-5—dismissing Parthiv Patel, Raiphi Gomez, Brad Hodge, Kedar Jadhav, and Mahela Jayawardene inside his first 15 deliveries?',
+    a: ['ishant sharma'],
+    fact: 'Ishant Sharma.',
+    why: 'Ishant reduced Kochi to 11/5 inside four overs, earning Player of the Match in a 55-run victory.',
+    factCheck: 'Despite that 5/12 masterpiece, Ishant finished the 2011 season with only 11 wickets across 12 appearances.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2012 at Visakhapatnam, Chennai Super Kings posted 193/6 before bowling Deccan Chargers out for 119 to win by 74 runs. Which Saurashtra left-arm spinner—signed by CSK for \\$2 million in the February 2012 tie-breaker auction—returned career-best IPL figures of 4-0-16-5 (dismissing Parthiv Patel, Bharat Chipli, Jean-Paul Duminy, Biplab Samantray, and Dale Steyn) alongside scoring 48 off 29 balls?',
+    a: ['ravindra jadeja'],
+    fact: 'Ravindra Jadeja.',
+    why: 'Jadeja\'s all-round performance earned him Player of the Match and justified CSK\'s massive \\$2 million outlay following Kochi Tuskers\' termination.',
+    factCheck: 'Jadeja also famously claimed 3/13 in 4 overs (including a triple-wicket maiden) against Rajasthan Royals at Chepauk in 2021.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2012 at Eden Gardens, Kolkata Knight Riders suffered a 2-run defeat to Kings XI Punjab chasing 135—yet Player of the Match was awarded to a Trinidadian mystery spinner in his debut IPL season who returned 4-0-19-5 (dismissing Adam Gilchrist, Shaun Marsh, Bipul Sharma, Piyush Chawla, and Praveen Kumar). Name him.',
+    a: ['sunil narine'],
+    fact: 'Sunil Narine.',
+    why: 'Narine\'s 5/19 announced his arrival in the IPL, kicking off a debut campaign in which he took 24 wickets at an economy of 5.47 to win Player of the Tournament.',
+    factCheck: 'Narine remains one of the rare bowlers in IPL history to win Player of the Match in a losing cause during a regular-season fixture.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2013 IPL season, an Australian left-arm medium-fast bowler representing Rajasthan Royals achieved the unique distinction of taking two five-wicket hauls in the same season—remarkably achieving both against the exact same opponent (5/20 in Jaipur on April 27, and 5/16 in Hyderabad on May 17). Identify this bowler and the franchise he victimized twice.',
+    a: ['james faulkner — against sunrisers hyderabad', 'james faulkner', 'sunrisers hyderabad'],
+    fact: 'James Faulkner — against Sunrisers Hyderabad.',
+    why: 'Faulkner finished second on the 2013 Purple Cap leaderboard with 28 wickets (behind Dwayne Bravo\'s 32), remaining the only bowler to take two five-fers against the same opponent in one IPL edition.',
+    factCheck: 'Despite Faulkner\'s 5/16 in Hyderabad on May 17, 2013, Rajasthan Royals still lost by 23 runs after crashing to 113/9 chasing 137.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2016 at Visakhapatnam, Rising Pune Supergiants restricted Sunrisers Hyderabad to 137/8—only to fall four runs short in a thriller. Which Australian leg-spinner claimed 6/19 in four overs (dismissing Yuvraj Singh, Kane Williamson, Moises Henriques, Deepak Hooda, Naman Ojha, and Bhuvneshwar Kumar) to win Player of the Match in a losing cause?',
+    a: ['adam zampa'],
+    fact: 'Adam Zampa.',
+    why: 'Zampa\'s 6/19 stood as the second-best bowling figures in IPL history at the time (behind Sohail Tanvir\'s 6/14) until Alzarri Joseph\'s 6/12 in 2019.',
+    factCheck: 'Zampa took five of his six wickets across his final two overs (18th and 20th) as SRH attempted to accelerate.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2018 at Hyderabad, defending a modest 132/6 against Sunrisers Hyderabad, an uncapped Uttar Pradesh fast bowler representing Kings XI Punjab dismantled SRH\'s top order with figures of 4-0-14-5 (dismissing Kane Williamson, Shikhar Dhawan, Wriddhiman Saha, Manish Pandey, and Mohammad Nabi)—though SRH still scraped home by 13 runs. Name this bowler.',
+    a: ['ankit rajpoot'],
+    fact: 'Ankit Rajpoot.',
+    why: 'Rajpoot\'s 5/14 set the record for the best bowling figures by an uncapped player in IPL history, standing until Akash Madhwal\'s 5/5 in the 2023 Eliminator.',
+    factCheck: 'Rajpoot removed Williamson, Dhawan, and Saha inside the powerplay to leave SRH reeling at 27/3.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Trained as an architect before turning to mystery spin, which Tamil Nadu bowler claimed the sole five-wicket haul of the 2020 IPL season—returning 5/20 in four overs for Kolkata Knight Riders against Delhi Capitals in Abu Dhabi (dismissing Rishabh Pant, Shimron Hetmyer, Shreyas Iyer, Marcus Stoinis, and Axar Patel) in a 59-run victory?',
+    a: ['varun chakaravarthy'],
+    fact: 'Varun Chakaravarthy.',
+    why: 'Chakaravarthy\'s 5/20 propelled KKR past Delhi Capitals alongside Nitish Rana (81) and Sunil Narine (64), earning him his first Indian national T20I call-up shortly afterward.',
+    factCheck: 'Chakaravarthy later played a vital role in KKR\'s 2024 championship run, finishing second on the season wicket chart with 21 scalps.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2021 at Chepauk, Kolkata Knight Riders restricted Mumbai Indians to 152 all out after a Jamaican all-rounder bowled just 12 deliveries (overs 18 and 20) and claimed 5 wickets for 15 runs (dismissing Kieron Pollard, Krunal Pandya, Marco Jansen, Rahul Chahar, and Jasprit Bumrah)—the best bowling figures by a KKR bowler in IPL history. Identify him.',
+    a: ['andre russell'],
+    fact: 'Andre Russell.',
+    why: 'Russell\'s 2-0-15-5 wiped out Mumbai\'s lower order, though Rahul Chahar\'s 4/27 in the second innings still carried Mumbai to a 10-run victory.',
+    factCheck: 'Russell became the first bowler in IPL history to take a five-wicket haul in two overs or fewer.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2022 at Navi Mumbai\'s DY Patil Stadium, Mumbai Indians restricted Kolkata Knight Riders to 165/9—despite losing by 52 runs—after their premier Indian fast bowler delivered a spell of 4-1-10-5 (dismissing Andre Russell, Nitish Rana, Sheldon Jackson, Pat Cummins, and Sunil Narine). Identify this bowler.',
+    a: ['jasprit bumrah'],
+    fact: 'Jasprit Bumrah.',
+    why: 'Bumrah claimed three wickets in a single over (the 18th) to record his maiden IPL five-wicket haul, conceding just 10 runs.',
+    factCheck: 'Bumrah added a second IPL five-for in April 2024 at Wankhede Stadium, taking 5/21 against Royal Challengers Bengaluru.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2022 at the Wankhede Stadium, Royal Challengers Bangalore defended 192/3 to beat Sunrisers Hyderabad by 67 runs. Which Sri Lankan leg-spinner—purchased by RCB for ₹10.75 crore at the 2022 mega auction—returned figures of 4-1-18-5 (dismissing Aiden Markram, Nicholas Pooran, Jagadeesha Suchith, Shashank Singh, and Umran Malik) to finish second in the 2022 Purple Cap race with 26 wickets?',
+    a: ['wanindu hasaranga'],
+    fact: 'Wanindu Hasaranga.',
+    why: 'Hasaranga\'s 26 wickets trailed only Yuzvendra Chahal (27) in 2022, carrying RCB to Qualifier 2.',
+    factCheck: 'Hasaranga celebrated his wickets with Neymar\'s signature \"hang loose\" gesture, becoming a fan favorite at Chinnaswamy.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2023 at Narendra Modi Stadium, Gujarat Titans posted 188/9 behind Shubman Gill\'s 101 before winning by 34 runs to eliminate Sunrisers Hyderabad. Which SRH swing bowler claimed 5/30—including four wickets in the final over of GT\'s innings (dismissing Shubman Gill, Rashid Khan, Noor Ahmad, and Mohammed Shami)—for his second career IPL five-for?',
+    a: ['bhuvneshwar kumar'],
+    fact: 'Bhuvneshwar Kumar.',
+    why: 'Bhuvneshwar had previously taken 5/19 for SRH against Kings XI Punjab in 2017, making him one of the few Indian pacers with multiple IPL five-wicket hauls.',
+    factCheck: 'In that 20th over, Bhuvneshwar missed a hat-trick only because Noor Ahmad was run out on the fourth ball of the over.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2024 at the Ekana Cricket Stadium, Lucknow Super Giants defended 163/5 to defeat Gujarat Titans by 33 runs—LSG\'s first-ever IPL victory over Gujarat. Which Vidarbha right-arm fast bowler claimed the first five-wicket haul of the 2024 season with figures of 3.5-1-30-5 (dismissing Shubman Gill, Vijay Shankar, Rahul Tewatia, Rashid Khan, and Noor Ahmad)?',
+    a: ['yash thakur'],
+    fact: 'Yash Thakur.',
+    why: 'Thakur bowled Shubman Gill on the final ball of the powerplay before wiping out GT\'s lower order to bowl them out for 130.',
+    factCheck: 'Mark Wood had previously taken 5/14 for LSG in 2023, making Thakur the second bowler to record a five-for for Lucknow Super Giants.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Having earlier earned acclaim for dismissing Virat Kohli seven times in the IPL—more than any other bowler—which Punjab-born swing bowler returned career-best IPL figures of 4-0-18-5 for Rajasthan Royals against Mumbai Indians at Jaipur in April 2024 (dismissing Ishan Kishan, Suryakumar Yadav, Tilak Varma, Gerald Coetzee, and Tim David) in a nine-wicket win?',
+    a: ['sandeep sharma'],
+    fact: 'Sandeep Sharma.',
+    why: 'Purchased as a replacement player by RR after going unsold in 2023, Sandeep Sharma\'s 5/18 restricted MI to 179/9 before Yashasvi Jaiswal\'s 104\\* sealed a dominant victory.',
+    factCheck: 'Sandeep Sharma was subsequently retained by Rajasthan Royals as an uncapped player for ₹4 crore ahead of the 2025 mega auction.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across the 2008–2024 era, two right-arm Indian seamers shared the top tier for dismissing Virat Kohli most frequently in IPL matches—a Chandigarh-born swing specialist who dismissed him seven times across 15 innings, and a veteran Indian left-arm quick who removed him six times. Identify both bowlers.',
+    a: ['sandeep sharma (7 times) and ashish nehra (6 times)', 'ashish nehra', 'sandeep sharma'],
+    fact: 'Sandeep Sharma (7 times) and Ashish Nehra (6 times).',
+    why: 'Sandeep Sharma\'s subtle inward swing in the powerplay troubled Kohli consistently across his stints with KXIP, SRH, and RR.',
+    factCheck: 'Among spinners, Sunil Narine and Ravindra Jadeja have been Kohli\'s most persistent middle-overs rivals.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sandeep sharma']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ashish nehra']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across the 2020–2024 era, New Zealand left-arm swing bowler Trent Boult became famous for dismissing batters in the opening over of IPL innings—collecting more first-over wickets than any bowler in tournament history (over 25 first-over scalps), including removing Marcus Stoinis off the very first ball of the 2020 IPL final. Which three franchises did Boult reach or win IPL finals with between 2018 and 2024?',
+    a: ['mumbai indians (2020 champions), rajasthan royals (2022 runners-up), and delhi capitals (2018–2019, prior to 2020 trade)', 'mumbai indians', 'rajasthan royals', 'delhi capitals'],
+    fact: 'Mumbai Indians (2020 champions), Rajasthan Royals (2022 runners-up), and Delhi Capitals (2018–2019, prior to 2020 trade).',
+    why: 'Boult took 25 wickets in MI\'s 2020 championship run, formed an iconic new-ball partnership with Jasprit Bumrah, and later spearheaded Rajasthan Royals\' attack from 2022 to 2024.',
+    factCheck: 'In April 2024 at Wankhede Stadium, Boult dismantled his former team Mumbai Indians with 3/22—including three ducks in the first three overs as MI slumped to 20/4. PART 16: AUCTION DYNAMICS, RETENTION STRATEGY, AND FINANCIAL RECORDS (Q581–Q630)',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['mumbai indians']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rajasthan royals']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and delhi capitals', 'delhi capitals']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'At the January 2018 mega-auction in Bengaluru, returning champions Rajasthan Royals paid ₹11.5 crore for a Saurashtra left-arm fast bowler—making him the most expensive Indian player sold at the 2018 mega-auction (ahead of KL Rahul and Manish Pandey at ₹11 crore each). Identify this bowler.',
+    a: ['jaydev unadkat'],
+    fact: 'Jaydev Unadkat.',
+    why: 'Unadkat\'s 24-wicket season for Rising Pune Supergiant in 2017 sparked an intense bidding war between RR, CSK, and KXIP.',
+    factCheck: 'Rajasthan Royals subsequently released Unadkat ahead of 2019 and re-signed him for ₹8.4 crore, making him the top Indian auction buy in consecutive years.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Entering the December 2018 auction in Jaipur at a base price of ₹20 lakh after starring in the Tamil Nadu Premier League (TNPL), which mystery spinner sparked a bidding war between Delhi Capitals, KKR, and Kings XI Punjab—signing with KXIP for ₹8.4 crore (42 times his base price) to become the joint-most expensive player of the 2019 auction alongside Jaydev Unadkat?',
+    a: ['varun chakaravarthy'],
+    fact: 'Varun Chakaravarthy.',
+    why: 'Chakaravarthy played only one match for Punjab in 2019 (conceding 35 runs in three overs against KKR, including 25 in his first over to Sunil Narine) before KKR signed him for ₹4 crore in 2020, where he became their premier spinner.',
+    factCheck: 'Shivam Dube also fetched ₹5 crore from RCB as an uncapped player at that same 2019 auction.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'At the December 2019 auction in Kolkata, Kolkata Knight Riders outbid Royal Challengers Bangalore and Delhi Capitals to sign an Australian Test fast bowler for ₹15.5 crore—making him the most expensive overseas player in IPL auction history at the time (surpassing Ben Stokes\'s ₹14.5 crore). Name him.',
+    a: ['pat cummins'],
+    fact: 'Pat Cummins.',
+    why: 'Cummins stayed with KKR across 2020–2022 (famously hitting a 14-ball fifty in 2022) before Sunrisers Hyderabad broke the ₹20 crore barrier to sign him for ₹20.50 crore in December 2023.',
+    factCheck: 'Cummins became the first IPL auction signing in history to exceed ₹15 crore as an overseas player.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'At the February 2021 mini-auction in Chennai—the same afternoon Chris Morris fetched ₹16.25 crore—Chennai Super Kings paid ₹9.25 crore for a Karnataka off-spinning all-rounder (base price ₹20 lakh), setting a new auction record for an uncapped Indian player (surpassing Pawan Negi\'s ₹8.5 crore), though he did not play a single match during CSK\'s 2021 title run. Identify him.',
+    a: ['krishnappa gowtham'],
+    fact: 'Krishnappa Gowtham.',
+    why: 'Gowtham\'s ₹9.25 crore price tag stood as the highest auction bid for an uncapped Indian until Avesh Khan fetched ₹10 crore from Lucknow Super Giants in 2022.',
+    factCheck: 'Shahrukh Khan also fetched ₹5.25 crore from Punjab Kings as an uncapped finisher at that 2021 auction.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'At the February 2022 mega-auction in Bengaluru, expansion franchise Lucknow Super Giants broke the ₹10 crore barrier for an uncapped Indian player for the first time in IPL history by signing a Madhya Pradesh right-arm fast bowler (who had taken 24 wickets for Delhi Capitals in 2021) for ₹10 crore. Name him.',
+    a: ['avesh khan'],
+    fact: 'Avesh Khan.',
+    why: 'Avesh Khan surpassed Krishnappa Gowtham\'s ₹9.25 crore record, though he made his India T20I debut days after the auction.',
+    factCheck: 'Deepak Chahar (₹14 crore to CSK) and Shreyas Iyer (₹12.25 crore to KKR) were the most expensive capped Indian buys at that 2022 mega-auction, behind Ishan Kishan (₹15.25 crore to MI).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Fresh off winning Player of the Tournament at the 2022 ICC Men\'s T20 World Cup in Australia, which English left-arm seam-bowling all-rounder shattered Chris Morris\'s ₹16.25 crore record at the December 2022 mini-auction in Kochi—signing with Punjab Kings for ₹18.50 crore before Cameron Green (₹17.5 crore to MI) and Ben Stokes (₹16.25 crore to CSK) followed minutes later?',
+    a: ['sam curran'],
+    fact: 'Sam Curran.',
+    why: 'Curran\'s ₹18.50 crore fee stood as the all-time IPL auction record for twelve months until Pat Cummins (₹20.50 crore) and Mitchell Starc (₹24.75 crore) eclipsed it in Dubai in December 2023.',
+    factCheck: 'Curran also captained Punjab Kings in several matches across the 2023 and 2024 seasons during Shikhar Dhawan\'s injury absences.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'At the December 2023 auction in Dubai, Chennai Super Kings outbid Gujarat Titans to sign a 20-year-old right-handed batter from Meerut—dubbed the \"right-handed Suresh Raina\" in the UP T20 League—for ₹8.40 crore (42 times his ₹20 lakh base price), making him the most expensive uncapped player of that auction. Name him.',
+    a: ['sameer rizvi'],
+    fact: 'Sameer Rizvi.',
+    why: 'Rizvi announced his arrival in March 2024 by smashing Rashid Khan for a six off the very first delivery he faced in the IPL at Chepauk.',
+    factCheck: 'In that same 2024 auction, uncapped Gujarat wicketkeeper-batter Robin Minz was bought by Gujarat Titans for ₹3.60 crore—becoming the first Adivasi cricketer ever picked at an IPL auction.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'From the inaugural 2008 auction through the 2013 auction, all player bids, retention slabs, and franchise salary caps in the IPL were denominated in US Dollars (\\$5 million cap in 2008, rising to $12.5 million in 2013). Ahead of which mega-auction did the BCCI permanently switch all IPL auction purses and player contracts to Indian Rupees (₹), starting with a ₹60 crore team purse?',
+    a: ['the 2014 mega-auction (held in bengaluru in february 2014)', 'bengaluru', 'february'],
+    fact: 'The 2014 mega-auction (held in Bengaluru in February 2014).',
+    why: 'Sharp volatility in the USD–INR exchange rate during 2013 created severe financial discrepancies for franchises paying overseas and Indian players in dollars, prompting the BCCI to standardize all contracts in Indian Rupees from 2014 onward.',
+    factCheck: 'From ₹60 crore in 2014, the franchise salary purse grew steadily to ₹80 crore (2018), ₹90 crore (2022), ₹100 crore (2024), ₹120 crore (2025), and ₹125 crore (2026).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the inaugural 2008 player auction, uncapped domestic players were signed outside the auction floor on fixed annual tiers ranging from ₹10 lakh to ₹30 lakh based on domestic experience, while the lowest overseas auction base price was \\$50,000. Ahead of the November 2024 Jeddah mega auction, what did the BCCI raise the minimum base price for uncapped players to (up from ₹20 lakh)?',
+    a: ['₹30 lakh (with the highest marquee base price set at ₹2 crore)'],
+    fact: '₹30 lakh (with the highest marquee base price set at ₹2 crore).',
+    why: 'Raising the uncapped floor from ₹20 lakh to ₹30 lakh—combined with the new ₹7.5 lakh per-match fee—substantially increased minimum earnings for domestic prospects.',
+    factCheck: 'Vaibhav Sooryavanshi entered the Jeddah auction in the ₹30 lakh uncapped bracket before Rajasthan Royals signed him for ₹1.10 crore.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2020 IPL edition in the UAE, the IPL Governing Council introduced a five-day mid-season loan window at the halfway mark of the tournament (after each team had played seven matches), allowing franchises to loan out players who had featured in two or fewer matches. How many players were actually loaned between franchises during that 2020 window?',
+    a: ['zero — no franchise completed a mid-season loan during the 2020 uae bubble despite the rule\'s introduction', 'zero'],
+    fact: 'Zero — no franchise completed a mid-season loan during the 2020 UAE bubble despite the rule\'s introduction.',
+    why: 'Franchises proved reluctant to strengthen playoff rivals mid-tournament during the 2020 UAE bubble, rendering the inaugural mid-season loan window unused.',
+    factCheck: 'Ahead of the 2021 season, Delhi Capitals traded Harshal Patel and Daniel Sams to RCB—a pre-season trade that immediately paid off when Harshal won the 2021 Purple Cap with 32 wickets. PART 17: VENUE RECORDS, STADIUM PECULIARITIES, AND GEOGRAPHICAL MILESTONES (Q601–Q650)'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Located at roughly 920 metres above sea level with compact boundary dimensions (55 to 65 metres) and a true red-soil pitch, Bengaluru\'s M. Chinnaswamy Stadium has produced more sixes and 200-plus totals than any other IPL ground. Which visiting franchise posted the highest-ever IPL team total of 287/3 at this venue in April 2024?',
+    a: ['sunrisers hyderabad (against royal challengers bengaluru)', 'royal challengers bengaluru', 'sunrisers hyderabad'],
+    fact: 'Sunrisers Hyderabad (against Royal Challengers Bengaluru).',
+    why: 'SRH\'s 287/3 surpassed their own 277/3 record set weeks earlier in Hyderabad, while RCB\'s 262/7 in reply produced a world-record 549-run T20 match aggregate.',
+    factCheck: 'Chinnaswamy also witnessed Chris Gayle\'s 175\\* (263/5) in 2013, whereas RCB\'s lowest score at Chinnaswamy was 82 all out in the 2008 opener.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Situated adjacent to the Arabian Sea in South Mumbai, the Wankhede Stadium is renowned for evening sea breezes that offer early swing before heavy dew transforms second-innings batting into a batter\'s paradise. Which franchise completed its 100th IPL match at Wankhede Stadium first in league history?',
+    a: ['mumbai indians'],
+    fact: 'Mumbai Indians.',
+    why: 'Mumbai Indians became the first franchise in IPL history to play 100 matches at a single home venue, ahead of Kolkata Knight Riders reaching 100 matches at Eden Gardens on 16 May 2026.',
+    factCheck: 'Wankhede Stadium also hosted the 2011 ICC Cricket World Cup final, the 2018 IPL final, and the historic 2014 MI–RR 14.4-over NRR thriller.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Constructed in 1916 and named after former BCCI President M. A. Chidambaram, Chennai\'s Chepauk stadium has served as Chennai Super Kings\' fortress, hosting the 2011, 2012, and 2024 IPL finals. Which visiting franchise broke a 16-year losing streak at Chepauk in March 2025—winning there for the first time since the inaugural 2008 season?',
+    a: ['royal challengers bengaluru (who had not won at chepauk since may 2008)', 'royal challengers bengaluru', 'chepauk', 'may'],
+    fact: 'Royal Challengers Bengaluru (who had not won at Chepauk since May 2008).',
+    why: 'Between May 2008 and 2024, RCB lost eight consecutive matches at Chepauk before finally snapping the drought in 2025 en route to their maiden championship.',
+    factCheck: 'Mumbai Indians have historically enjoyed the strongest visiting record at Chepauk, winning multiple encounters including the 2019 Qualifier 1.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Rebuilt on the site of the former Sardar Patel Stadium (Motera) and reopened in 2020–2021 with a seating capacity of 132,000 spectators, Ahmedabad\'s Narendra Modi Stadium hosted four IPL finals in five seasons (2022, 2023, 2025, and 2026). What was the official stadium attendance recorded when Gujarat Titans defeated Rajasthan Royals in the 2022 IPL final—setting a Guinness World Record for a T20 cricket match?',
+    a: ['101,566 spectators'],
+    fact: '101,566 spectators.',
+    why: 'The 2022 IPL final attendance surpassed the 93,013 crowd at the Melbourne Cricket Ground for the 2015 ODI World Cup final to earn Guinness World Record recognition.',
+    factCheck: 'In 2025, the stadium also drew 91,419 spectators for RCB\'s maiden IPL title triumph on 3 June.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Named after Maharaja Sawai Man Singh II of Jaipur, this venue witnessed Rajasthan Royals win all seven of their home league matches in the inaugural 2008 season—a feat matched by RR again in 2013 when they went unbeaten at home across the entire campaign. Who took the tournament\'s first-ever five-wicket haul (6/14) at this stadium in May 2008?',
+    a: ['sohail tanvir (for rajasthan royals against chennai super kings)', 'sohail tanvir', 'chennai super kings', 'rajasthan royals'],
+    fact: 'Sohail Tanvir (for Rajasthan Royals against Chennai Super Kings).',
+    why: 'Jaipur also hosted 14-year-old Vaibhav Sooryavanshi\'s historic 35-ball century (101 off 38 balls) against Gujarat Titans in April 2025.',
+    factCheck: 'Sawai Mansingh Stadium hosted the IPL\'s first-ever Women\'s T20 Challenge exhibition fixtures in 2019.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Renamed in 2019 in honor of former DDCA President and Union Finance Minister Arun Jaitley, New Delhi\'s historic ground underwent pitch relaying ahead of the 2024–2026 cycle, transforming into a high-scoring venue that won the ₹50 lakh Best Pitch award in 2025. Which match at this venue produced KL Rahul\'s 152\\* and Punjab Kings\' record 265-run chase in April 2026?',
+    a: ['delhi capitals vs punjab kings on 25 april 2026', 'delhi capitals', 'punjab kings', 'april'],
+    fact: 'Delhi Capitals vs Punjab Kings on 25 April 2026.',
+    why: 'Arun Jaitley Stadium also hosted Sunrisers Hyderabad\'s world-record 125/0 powerplay blitz against Delhi Capitals in April 2024.',
+    factCheck: 'The stadium originally opened in 1883 as Feroz Shah Kotla Ground, making it the second-oldest active international cricket venue in India after Eden Gardens.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Inaugurated in 2017 and officially named Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, this 50,000-capacity venue became Lucknow Super Giants\' home ground in 2023 (after LSG played their inaugural 2022 season in Mumbai/Pune due to COVID-19 restrictions). Which Australian fast bowler claimed 5/14 on LSG\'s home debut at Ekana in April 2023?',
+    a: ['mark wood (against delhi capitals)', 'delhi capitals', 'mark wood'],
+    fact: 'Mark Wood (against Delhi Capitals).',
+    why: 'Wood\'s express pace (clocking over 150 km/h) dismantled Delhi Capitals in LSG\'s first-ever home fixture in Lucknow.',
+    factCheck: 'Ekana Stadium hosted five matches of the 2023 ICC Men\'s Cricket World Cup before hosting the rescheduled May 2025 IPL restart matches.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Between 2008 and 2014, before every franchise established fixed secondary bases, the IPL frequently scheduled neutral-site or secondary home games at venues without permanent franchises. Which three franchises used Cuttack\'s Barabati Stadium as an adopted home ground during the 2010–2014 era?',
+    a: ['deccan chargers (2010, 2012), kings xi punjab (2014), and kolkata knight riders (2014)', 'kolkata knight riders', 'kings xi punjab', 'deccan chargers', 'kings', 'punjab'],
+    fact: 'Deccan Chargers (2010, 2012), Kings XI Punjab (2014), and Kolkata Knight Riders (2014).',
+    why: 'Barabati Stadium hosted seven IPL matches across those editions, including Amit Mishra\'s third IPL hat-trick in April 2013 (for SRH against Pune Warriors India).',
+    factCheck: 'Nagpur\'s VCA Stadium (Jamtha) also hosted three adopted home matches for Deccan Chargers in 2010.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['deccan chargers (2010', 'deccan chargers']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2012)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and kolkata knight riders', 'kolkata knight riders']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'While Wankhede Stadium and DY Patil Stadium hosted the bulk of Mumbai\'s IPL matches, the Cricket Club of India\'s historic Brabourne Stadium in Churchgate hosted Mumbai Indians\' home fixtures in 2010 and staged 15 league matches during the 2022 Maharashtra bio-bubble. Which historic 37-ball century was struck at Brabourne Stadium in March 2010?',
+    a: ['yusuf pathan\'s 100 off 37 balls for rajasthan royals against mumbai indians', 'yusuf pathan', 'mumbai indians', 'rajasthan royals'],
+    fact: 'Yusuf Pathan\'s 100 off 37 balls for Rajasthan Royals against Mumbai Indians.',
+    why: 'Brabourne Stadium also hosted Yuzvendra Chahal\'s hat-trick and 5/40 for Rajasthan Royals against KKR in April 2022.',
+    factCheck: 'Including Wankhede, DY Patil, Brabourne, and Pune\'s MCA Stadium, Maharashtra staged all 70 league matches of the 2022 IPL season due to COVID-19 travel restrictions.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Holding the Guinness World Record for hosting the most One-Day Internationals in cricket history, Sharjah Cricket Stadium transformed into a boundary factory during the 2020 IPL in the UAE, producing three consecutive 200-plus matches—including Rajasthan Royals chasing down 224 against Kings XI Punjab. How many sixes were struck in that RR–KXIP match in September 2020?',
+    a: ['29 sixes (15 by kxip, 14 by rr—including rahul tewatia\'s five sixes in one over off sheldon cottrell)', 'rahul tewatia', 'rr', 'kxip', 'sheldon cottrell'],
+    fact: '29 sixes (15 by KXIP, 14 by RR—including Rahul Tewatia\'s five sixes in one over off Sheldon Cottrell).',
+    why: 'Sharjah\'s short square boundaries (under 60 metres) saw Mayank Agarwal hit 106 and Sanju Samson hit 85 before Tewatia\'s 18th-over eruption sealed the chase.',
+    factCheck: 'Sharjah also hosted the 2014 UAE leg and the second phase of the 2021 season.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Inaugurated in 2013 in MS Dhoni\'s hometown of Ranchi, the JSCA International Stadium Complex served as a secondary home venue for Chennai Super Kings in 2013, 2014, and 2015—and hosted the 2015 Qualifier 2 in which CSK defeated Royal Challengers Bangalore by three wickets. Which CSK veteran opened the batting and scored 56 off 46 balls in that 2015 Qualifier 2 in Ranchi?',
+    a: ['michael hussey'],
+    fact: 'Michael Hussey.',
+    why: 'Chasing RCB\'s 139/8 (Chris Gayle 41, Ashish Nehra 3/28), Hussey anchored CSK\'s chase before MS Dhoni (26) and Ravichandran Ashwin guided CSK into the 2015 final.',
+    factCheck: 'Kolkata Knight Riders also played two adopted home fixtures in Ranchi during the 2013 season.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Indore\'s Holkar Cricket Stadium hosted two adopted home fixtures for Kochi Tuskers Kerala in 2011 and later served as a secondary home base for Kings XI Punjab in 2017 and 2018. Which Kings XI Punjab batter smashed 104\\* off 63 balls against Sunrisers Hyderabad at Indore in April 2018?',
+    a: ['chris gayle (his sixth and final ipl century, and his only century in kxip colours)', 'chris gayle', 'kxip'],
+    fact: 'Chris Gayle (his sixth and final IPL century, and his only century in KXIP colours).',
+    why: 'Gayle hit 11 sixes—including four consecutive sixes off Rashid Khan—to power KXIP to 193/3 and a 15-run victory.',
+    factCheck: 'Indore also witnessed Mumbai Indians chase down 199 against Kings XI Punjab in just 15.3 overs in April 2017 behind Jos Buttler\'s 77 off 37 balls and Nitish Rana\'s 62\\* off 34.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2009 IPL relocation to South Africa, matches were played across eight cities—including smaller provincial grounds in East London and Kimberley. Which Mumbai Indians legendary Sri Lankan opener scored 84\\* off 54 balls at Buffalo Park in East London against Royal Challengers Bangalore in May 2009?',
+    a: ['sanath jayasuriya (leading mumbai indians to a 16-run victory)', 'mumbai indians', 'sanath jayasuriya'],
+    fact: 'Sanath Jayasuriya (leading Mumbai Indians to a 16-run victory).',
+    why: 'East London hosted four matches and Kimberley hosted three matches during the 2009 South African odyssey, giving regional South African crowds their first taste of franchise T20 cricket.',
+    factCheck: 'St George\'s Park in Port Elizabeth, Mangaung Oval in Bloemfontein, and Kingsmead in Durban completed the eight-venue roster alongside Johannesburg, Centurion, and Cape Town.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the two-year existence of Gujarat Lions (2016–2017), the franchise played its primary home matches in Rajkot while adopting Green Park Stadium in Kanpur as its secondary home ground for four fixtures. Which Gujarat Lions captain scored 58 and 53\\* in Kanpur in May 2016 to seal consecutive wins over KKR and Mumbai Indians?',
+    a: ['suresh raina'],
+    fact: 'Suresh Raina.',
+    why: 'A native of Uttar Pradesh, Raina drew capacity crowds in Kanpur as Gujarat Lions topped the 2016 regular-season points table.',
+    factCheck: 'In May 2017 at Kanpur, Shreyas Iyer smashed 96 off 57 balls to guide Delhi Daredevils to a two-wicket chase of 196 against Gujarat Lions.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Opened in March 2024 in New Chandigarh to succeed Mohali\'s I.S. Bindra PCA Stadium as Punjab Kings\' primary home venue, Mullanpur hosted Qualifier 1 and the Eliminator in 2025, followed by the Eliminator and Qualifier 2 in 2026. Which founding franchise won the very first IPL match played at Mullanpur on 23 March 2024?',
+    a: ['punjab kings (defeating delhi capitals by 4 wickets behind sam curran\'s 63 and liam livingstone\'s 38\\*)', 'sam curran', 'liam livingstone', 'delhi capitals', 'punjab kings'],
+    fact: 'Punjab Kings (defeating Delhi Capitals by 4 wickets behind Sam Curran\'s 63 and Liam Livingstone\'s 38\\*).',
+    why: 'That fixture also marked Rishabh Pant\'s competitive return to cricket 14 months after his near-fatal December 2022 car accident.',
+    factCheck: 'In April 2025, Mullanpur also witnessed Punjab Kings defend the lowest total in IPL history—111 all out against Kolkata Knight Riders, bowling KKR out for 95! PART 18: RECORD DEFENSES, LOW-SCORING THRILLERS, AND LAST-BALL FINISHES (Q621–Q670)'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2025 at the Maharaja Yadavindra Singh Stadium in Mullanpur, Punjab Kings were bowled out for just 111 in 15.3 overs against defending champions Kolkata Knight Riders—yet pulled off an astonishing 16-run victory by bowling KKR out for 95 in 15.1 overs! Which Haryana leg-spinner took 4/28 to shatter Chennai Super Kings\' 16-year-old record (116/9 in 2009) for the lowest total defended in IPL history?',
+    a: ['yuzvendra chahal'],
+    fact: 'Yuzvendra Chahal.',
+    why: 'With KKR cruising at 62/2 in the eighth over, Chahal dismissed Ajinkya Rahane, Angkrish Raghuvanshi, Rinku Singh, and Ramandeep Singh to spark an eight-wicket collapse for 33 runs.',
+    factCheck: 'Prior to April 2025, CSK\'s 116/9 against KXIP in Durban in 2009 had stood as the lowest total ever defended in an IPL match.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2009 at Eden Gardens, Deccan Chargers needed 21 runs off the final over bowled by Kolkata Knight Riders fast bowler Mashrafe Mortaza (on his IPL debut) to chase 161. Which 22-year-old Mumbai batter—who finished on 32\\* off 13 balls—smashed two sixes and two fours in that over, including a final-ball six over midwicket to seal a six-wicket win?',
+    a: ['rohit sharma'],
+    fact: 'Rohit Sharma.',
+    why: 'Mortaza bowled a no-ball and conceded 26 runs in the 20th over, propelling Deccan Chargers toward the 2009 semi-finals.',
+    factCheck: 'This match remained Mashrafe Mortaza\'s sole career appearance in the Indian Premier League.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'On Sunday, October 18, 2020, during the UAE edition, fans witnessed an unprecedented three Super Overs in a single day: first, Lockie Ferguson bowled KKR to a Super Over win over SRH in Abu Dhabi; hours later in Dubai, Mumbai Indians and Kings XI Punjab played the first Double Super Over in IPL history. Which franchise won the afternoon match and which franchise won the evening Double Super Over?',
+    a: ['kolkata knight riders won the afternoon match (vs srh), and kings xi punjab won the evening double super over (vs mi)', 'mi', 'kolkata knight riders', 'srh', 'kings xi punjab', 'kings', 'punjab', 'double super over'],
+    fact: 'Kolkata Knight Riders won the afternoon match (vs SRH), and Kings XI Punjab won the evening Double Super Over (vs MI).',
+    why: 'Between Lockie Ferguson\'s 2/2 Super Over in Abu Dhabi and Chris Gayle/Mayank Agarwal\'s second Super Over chase against Trent Boult in Dubai, October 18, 2020 remains the most dramatic single day in IPL regular-season history.',
+    factCheck: 'Only four Super Overs were played across the entire 2020 season, with three occurring on that single Sunday.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kolkata knight riders won the afternoon match', 'kolkata knight riders']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and kings xi punjab won the evening double super over', 'kings xi punjab']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2023 at the Wankhede Stadium, celebrating Sachin Tendulkar\'s 50th birthday week, Rajasthan Royals posted 212/7 behind Yashasvi Jaiswal\'s maiden IPL century (124 off 62 balls). Needing 17 runs off the final over bowled by Jason Holder, which Singapore-born Australian power-hitter smashed three consecutive sixes (balls 19.1, 19.2, and 19.3) off full tosses to seal a six-wicket win for Mumbai Indians?',
+    a: ['tim david (45\\* off 14 balls)', 'tim david'],
+    fact: 'Tim David (45\\* off 14 balls).',
+    why: 'David\'s 14-ball cameo eclipsed Yashasvi Jaiswal\'s 124—the highest score by an uncapped player in IPL history at the time.',
+    factCheck: 'Jaiswal\'s 124 off 62 balls broke Paul Valthaty\'s 12-year-old record (120\\* in 2011) for the highest IPL innings by an uncapped Indian batter.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2023 at Jaipur, Sunrisers Hyderabad needed 17 runs off the final over bowled by Rajasthan Royals pacer Sandeep Sharma to chase 215—and 5 runs off the final delivery. When Abdul Samad holed out to long-off on ball 19.6, Rajasthan began celebrating before the third umpire intervened to call a front-foot no-ball! What did Samad do on the resulting free-hit delivery?',
+    a: ['he launched sandeep sharma straight down the ground over long-off for six to seal a four-wicket victory', 'sandeep sharma'],
+    fact: 'He launched Sandeep Sharma straight down the ground over long-off for six to seal a four-wicket victory.',
+    why: 'With 4 runs needed off the free-hit ball, Samad\'s clean strike overturned a certain defeat into one of the most dramatic finishes of the 2023 season.',
+    factCheck: 'Glenn Phillips had set up the chase in the 19th over by hitting Kuldip Yadav for three consecutive sixes (25 off 7 balls).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2022 at DY Patil Stadium, Chennai Super Kings needed 17 runs off the final over bowled by Mumbai Indians left-arm seamer Jaydev Unadkat—and 16 runs off the last four balls after Dwaine Pretorius fell LBW. Which 40-year-old CSK finisher smashed 6, 4, 2, 4 off the final four deliveries (finishing on 28\\* off 13 balls) to seal a three-wicket victory?',
+    a: ['ms dhoni', 'dhoni'],
+    fact: 'MS Dhoni.',
+    why: 'Dhoni launched a six over deep square leg, carved a four through short fine leg, ran two, and whipped a full toss past short fine leg for four off the final delivery.',
+    factCheck: 'This match marked the first time in IPL history that both CSK and MI entered a clash having lost each of their opening six matches.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During Chennai Super Kings\' miraculous one-wicket chase of 166 against Mumbai Indians in the 2018 season opener at Wankhede Stadium—before injured No. 11 Kedar Jadhav hit the winning scoop and four—which West Indian all-rounder blasted 68 off 30 balls (3 fours, 7 sixes), taking 20 runs off Mitchell McClenaghan\'s 18th over and 20 runs off Jasprit Bumrah\'s 19th over?',
+    a: ['dwayne bravo'],
+    fact: 'Dwayne Bravo.',
+    why: 'Bravo single-handedly dragged CSK from 118/8 to 159/9 before falling on the final ball of the 19th over, setting the stage for Jadhav\'s one-legged heroics.',
+    factCheck: 'Bravo\'s 68 off 30 balls remains his highest individual score in IPL cricket.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2017 at Pune, Rising Pune Supergiant collapsed to 10/3 in the second over chasing Gujarat Lions\' 161. Which English all-rounder—the ₹14.5 crore top buy of the 2017 auction—rescued the innings with an unbeaten 103 off 63 balls (7 fours, 6 sixes), partnering MS Dhoni (26) and Dan Christian (17\\*) to seal a five-wicket chase with a ball to spare?',
+    a: ['ben stokes'],
+    fact: 'Ben Stokes.',
+    why: 'Stokes\'s maiden T20 century propelled RPSG into the playoffs and anchored his 2017 Most Valuable Player campaign.',
+    factCheck: 'Stokes also bowled four disciplined overs earlier in the match, taking 1/31.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Four days after Sanju Samson famously turned down a single off the final delivery against Punjab Kings in April 2021 (scoring 119 in a 4-run loss), which South African all-rounder—signed by Rajasthan Royals for ₹16.25 crore—smashed 36\\* off 18 balls (four sixes off Kagiso Rabada and Tom Curran) to chase down Delhi Capitals\' 147/8 with two balls to spare?',
+    a: ['chris morris'],
+    fact: 'Chris Morris.',
+    why: 'With Rajasthan reeling at 42/5, David Miller (62) and Chris Morris engineered a three-wicket recovery at the Wankhede Stadium.',
+    factCheck: 'Jaydev Unadkat had earlier set up the win with 3/15 in four overs, dismissing Prithvi Shaw, Shikhar Dhawan, and Ajinkya Rahane inside the powerplay.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2023 at Eden Gardens, Kolkata Knight Riders slumped to 89/5 in the 12th over against Royal Challengers Bangalore before a Palghar-born bowling all-rounder promoted ahead of Rinku Singh blasted 68 off 29 balls (9 fours, 3 sixes)—sharing a 103-run sixth-wicket stand with Rinku (46)—to lift KKR to 204/7 in an 81-run rout. Identify him.',
+    a: ['shardul thakur'],
+    fact: 'Shardul Thakur.',
+    why: 'Thakur reached his half-century in 20 balls—equalling the fastest fifty of the 2023 season at the time—before Varun Chakaravarthy (4/15) and Suyash Sharma (3/30) bowled RCB out for 123.',
+    factCheck: 'This match marked mystery spinner Suyash Sharma\'s IPL debut as an Impact Player for KKR.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During Gujarat Titans\' debut championship campaign in April 2022, GT slumped to 87/5 chasing Royal Challengers Bangalore\'s 170/6 (Virat Kohli 58, Rajat Patidar 52) at Pune\'s MCA Stadium. Which two left-handed middle-order finishers added an unbroken 79 runs in 40 deliveries—with the Haryana all-rounder scoring 43\\* off 25 balls and the South African scoring 39\\* off 24—to seal a six-wicket win with three balls to spare?',
+    a: ['rahul tewatia and david miller', 'david miller', 'rahul tewatia'],
+    fact: 'Rahul Tewatia and David Miller.',
+    why: 'Tewatia and Miller became the defining closing pair of Gujarat Titans\' 2022 title run, rescuing multiple chases from seemingly impossible positions.',
+    factCheck: 'Earlier that same month at Brabourne Stadium, Tewatia had also hit Odean Smith for two sixes off the final two balls when GT needed 12 off 2 deliveries against Punjab Kings.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rahul tewatia']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['david miller']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2021 at the Wankhede Stadium, making his debut as full-time captain of Rajasthan Royals, which Kerala wicketkeeper-batter smashed 119 off 63 balls (12 fours, 7 sixes) chasing Punjab Kings\' 221/6 (KL Rahul 91, Deepak Hooda 64)—becoming the first player in IPL history to score a century in his maiden match as captain, though RR fell four runs short after Samson declined a single off the penultimate ball?',
+    a: ['sanju samson'],
+    fact: 'Sanju Samson.',
+    why: 'Needing 5 runs off 2 balls from Arshdeep Singh, Samson hit a firm drive to deep extra cover and sent non-striker Chris Morris back so he could retain strike for the final ball, only to hole out to Deepak Hooda at deep cover on 217/7.',
+    factCheck: 'Samson\'s 119 stood as his highest IPL score across his entire Rajasthan Royals career.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'At Eden Gardens on May 22, 2011, Mumbai Indians needed 21 runs off the final over bowled by KKR\'s Lakshmipathy Balaji and 4 runs off the final ball to chase 176. Which MI batter launched Balaji\'s final ball over deep midwicket for six (finishing on 10\\* off 3 balls) alongside James Franklin (45\\* off 23) to seal a five-wicket victory?',
+    a: ['ambati rayudu'],
+    fact: 'Ambati Rayudu.',
+    why: 'After James Franklin struck four consecutive fours off Balaji\'s first four deliveries and took a single off the fifth, Rayudu hit the final ball for six to seal a five-wicket victory.',
+    factCheck: 'That win lifted Mumbai Indians into third place on the 2011 table ahead of KKR.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2013 at Pune, Mumbai Indians defended 112/8 against Pune Warriors India—the lowest total MI ever defended in IPL history—restricting Yuvraj Singh and Angelo Mathews\'s side to 107/8 for a five-run victory. Which Australian left-arm fast bowler took 2/8 in four overs (including two maidens) to win Player of the Match?',
+    a: ['mitchell johnson'],
+    fact: 'Mitchell Johnson.',
+    why: 'Johnson, Lasith Malinga (2/19), and Abu Nechim (2/27) strangled Pune Warriors\' chase on a sluggish Subrata Roy Sahara Stadium pitch.',
+    factCheck: 'This victory gave Mumbai Indians their first win under newly appointed mid-season captain Rohit Sharma after Ricky Ponting stepped down.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2012 at Hyderabad, Deccan Chargers defended 132/7 to defeat Royal Challengers Bangalore by 9 runs, eliminating RCB from the playoff race. Which South African fast-bowling icon delivered a spell of 4-1-8-3 (dismissing Tillakaratne Dilshan, Virat Kohli, and Asad Pathan, including 18 dot balls) to win Player of the Match?',
+    a: ['dale steyn'],
+    fact: 'Dale Steyn.',
+    why: 'Despite Chris Gayle hitting three sixes in a single over off Veer Pratap Singh, Steyn\'s hostility at the other end restricted RCB to 123/9.',
+    factCheck: 'This match was Deccan Chargers\' final home fixture in Hyderabad before the franchise was terminated later that year.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2021 at New Delhi\'s Arun Jaitley Stadium, Chennai Super Kings piled up 218/4 behind Moeen Ali (58), Faf du Plessis (50), and Ambati Rayudu (72\\* off 27 balls). In reply, Mumbai Indians chased down 219 off the final delivery—then the highest successful run chase in MI franchise history—courtesy of a Trinidadian all-rounder\'s 87\\* off 34 balls (6 fours, 8 sixes). Name him.',
+    a: ['kieron pollard'],
+    fact: 'Kieron Pollard.',
+    why: 'Pollard also claimed 2/12 with the ball earlier in the match (dismissing du Plessis and Suresh Raina) before hitting a 17-ball fifty and scrambling two runs off Lungi Ngidi on the final delivery.',
+    factCheck: 'This remained Mumbai Indians\' highest successful IPL run chase until they chased 221 against KKR at Wankhede Stadium on 29 March 2026.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2012 IPL season, Pune Warriors India finished dead last (9th) with just four wins and cycled through four different captains across their 16 league fixtures—including their primary Indian icon, an Australian former national captain, an Australian white-ball batter, and a Sri Lankan all-rounder. Identify all four captains who led Pune Warriors India in 2012.',
+    a: ['sourav ganguly, michael clarke, steven smith, and angelo mathews', 'sourav ganguly', 'michael clarke', 'steven smith', 'angelo mathews'],
+    fact: 'Sourav Ganguly, Michael Clarke, Steven Smith, and Angelo Mathews.',
+    why: 'Sourav Ganguly captained the majority of the campaign before stepping aside late in the season as PWI experimented with Clarke, Smith, and Mathews.',
+    factCheck: 'Across their three-year existence (2011–2013), Pune Warriors India used six different captains in total (adding Yuvraj Singh in 2011 and Aaron Finch/Ross Taylor in 2013).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sourav ganguly']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['michael clarke']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['steven smith']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and angelo mathews']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Returning to his home franchise Delhi Daredevils ahead of the 2018 season for ₹2.8 crore after winning two titles with KKR, Gautam Gambhir stepped down from the captaincy after Delhi lost five of their first six matches—voluntarily forfeiting his entire remaining season salary—and handed the reins to which 23-year-old Mumbai batter?',
+    a: ['shreyas iyer'],
+    fact: 'Shreyas Iyer.',
+    why: 'Iyer celebrated his captaincy debut on April 27, 2018, by blasting 93\\* off 40 balls against KKR to lift Delhi to 219/4 and a 55-run victory.',
+    factCheck: 'Gambhir never played another IPL match after stepping down in April 2018, transitioning into mentorship roles with LSG (2022–2023) and KKR (2024).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Two days before the start of the 2022 IPL season, MS Dhoni handed over the Chennai Super Kings captaincy to Ravindra Jadeja. However, after CSK lost six of their first eight matches and Jadeja\'s individual batting and bowling form dipped, Jadeja relinquished the captaincy midway through the tournament so Dhoni could resume leadership. How many matches did Jadeja captain CSK in 2022?',
+    a: ['eight matches (winning two and losing six)', 'eight'],
+    fact: 'Eight matches (winning two and losing six).',
+    why: 'Dhoni resumed the captaincy from Match 9 onward and led CSK to their fifth championship the following year in 2023.',
+    factCheck: 'Jadeja subsequently missed the final stages of the 2022 season due to a rib injury before returning as CSK\'s match-winner in the 2023 final.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the first half of the 2021 IPL season in India, Sunrisers Hyderabad won just one of their opening six matches—prompting team management to strip three-time Orange Cap winner David Warner of the captaincy (and drop him from the playing XI) ahead of their seventh match, reappointing which New Zealand batter as skipper?',
+    a: ['kane williamson'],
+    fact: 'Kane Williamson.',
+    why: 'Despite Warner having captained SRH to their lone title in 2016 and six consecutive playoff appearances (2016–2020), SRH moved on from him permanently ahead of the 2022 mega auction.',
+    factCheck: 'Warner responded in November 2021 by winning Player of the Tournament as Australia won the 2021 ICC Men\'s T20 World Cup in Dubai.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Appointed captain of Mumbai Indians ahead of the 2013 season after retiring from Test cricket, Australian legend Ricky Ponting managed just 52 runs in six innings while MI won three and lost three. Stepping aside after six games to free up an overseas slot for Dwayne Smith, Ponting handed the captaincy to 26-year-old Rohit Sharma—and Mumbai immediately won the 2013 title. Who coached Mumbai Indians during that 2013 transition?',
+    a: ['john wright (former india head coach)', 'john wright', 'india'],
+    fact: 'John Wright (former India head coach).',
+    why: 'Ponting remained with Mumbai Indians as an advisor/head coach from 2014 to 2016 (winning the 2015 title as head coach) before moving to Delhi Capitals (2018–2024) and Punjab Kings (2025–2026).',
+    factCheck: 'Ponting and Mahela Jayawardene are two of the most accomplished overseas head coaches in Mumbai Indians\' history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Royal Challengers Bangalore began the 2009 IPL season in South Africa under \\$1.55 million signing Kevin Pietersen, winning just two of their first six fixtures before Pietersen departed for England Test duty against the West Indies. Who took over the RCB captaincy for the remainder of the 2009 tournament, guiding them from seventh place all the way to the Johannesburg final?',
+    a: ['anil kumble'],
+    fact: 'Anil Kumble.',
+    why: 'Under Kumble\'s astute leadership, RCB won seven of their remaining ten matches, knocked out CSK in the semi-final, and fell just six runs short in the final where Kumble took 4/16.',
+    factCheck: 'Kumble also captained RCB to the semi-finals in 2010 before retiring as a player and serving as mentor/head coach for MI and PBKS.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the inaugural 2008 season, Rajasthan Royals saved salary-cap resources and forged an unmatched dressing-room culture by appointing retired Australian leg-spinner Shane Warne in what dual capacity?',
+    a: ['captain and head coach (player-coach)', 'head coach'],
+    fact: 'Captain and Head Coach (player-coach).',
+    why: 'Warne served as both on-field skipper and head coach throughout Rajasthan\'s 2008 championship campaign—remaining the only person in IPL history to win a title in a formal captain-coach role.',
+    factCheck: 'Warne captained Rajasthan Royals across the first four IPL editions (2008–2011) before retiring from all professional cricket in May 2011.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['captain']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['head coach']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across the first fourteen editions of the IPL (2008–2021), every single championship-winning head coach was an overseas specialist (Shane Warne, Darren Lehmann, Stephen Fleming, Trevor Bayliss, John Wright, Ricky Ponting, Tom Moody, and Mahela Jayawardene). Which former Indian left-arm fast bowler broke that streak in 2022 by guiding debutants Gujarat Titans to the title?',
+    a: ['ashish nehra'],
+    fact: 'Ashish Nehra.',
+    why: 'Working alongside captain Hardik Pandya and mentor Gary Kirsten, Nehra led Gujarat Titans to the 2022 championship and subsequent final appearances in 2023 and 2026.',
+    factCheck: 'As a player, Nehra had represented five IPL franchises (MI, DD, PWI, CSK, and SRH) and won the 2016 IPL trophy with Sunrisers Hyderabad.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Having won multiple Ranji Trophy championships as head coach of Mumbai, Vidarbha, and Madhya Pradesh, which disciplinarian Indian domestic coach partnered with mentor Gautam Gambhir and captain Shreyas Iyer to guide Kolkata Knight Riders to their third IPL championship in 2024?',
+    a: ['chandrakant pandit'],
+    fact: 'Chandrakant Pandit.',
+    why: 'Appointed KKR head coach ahead of the 2023 season to succeed Brendon McCullum, Pandit became the second Indian head coach (after Ashish Nehra) to lift the IPL trophy.',
+    factCheck: 'Pandit continued as KKR head coach in 2025 alongside newly appointed captain Ajinkya Rahane.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Former Zimbabwe captain and England Ashes-winning coach Andy Flower served as head coach of Punjab Kings\' assistant setup before leading expansion franchise Lucknow Super Giants to back-to-back playoff appearances in 2022 and 2023. Appointed head coach of Royal Challengers Bengaluru ahead of 2024, what historic drought did Flower end alongside captain Rajat Patidar?',
+    a: ['rcb\'s 18-season ipl championship drought—winning back-to-back titles in 2025 and 2026', 'rcb'],
+    fact: 'RCB\'s 18-season IPL championship drought—winning back-to-back titles in 2025 and 2026.',
+    why: 'Flower orchestrated RCB\'s six-match winning streak to reach the 2024 playoffs before delivering consecutive trophies in Ahmedabad in 2025 and 2026.',
+    factCheck: 'Flower also coached Trent Rockets (The Hundred) and Gulf Giants (ILT20) to championship titles, making him one of global T20 cricket\'s most decorated coaches.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rcb\'s 18-season ipl championship drought—winning back-to-back titles in 2025', 'rcb']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2026']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'While Rohit Sharma captained Mumbai Indians from 2013 to 2023, his Trinidadian deputy stepped in whenever Rohit was sidelined with hamstring or calf injuries—leading MI in eight IPL matches across 2019, 2020, and 2021. Which franchise did Pollard famously defeat while captaining MI in April 2019 at Wankhede Stadium after smashing 83 off 31 balls (10 sixes) to chase 198?',
+    a: ['kings xi punjab (winning by 3 wickets off the final ball)', 'kings xi punjab', 'kings', 'punjab'],
+    fact: 'Kings XI Punjab (winning by 3 wickets off the final ball).',
+    why: 'Pollard\'s 83 off 31 balls rescued Mumbai from 62/3 against KL Rahul\'s 100\\* and Chris Gayle\'s 63.',
+    factCheck: 'Pollard also captained MI in their 2020 victory over CSK in Sharjah when Trent Boult (4/18) and Jasprit Bumrah reduced CSK to 3/4.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across his tenure with Chennai Super Kings (2008–2015, 2018–2021), Suresh Raina served as MS Dhoni\'s long-time vice-captain, captained Gujarat Lions during CSK\'s two-year suspension (2016–2017), and led CSK in six matches during Dhoni\'s absences. Which milestone made Raina the first cricketer in IPL history to cross 5,000 career runs?',
+    a: ['reaching 5,000 ipl runs during the 2019 season opener against rcb at chepauk (ahead of virat kohli, who crossed 5,000 runs days later)', 'virat kohli', 'rcb', 'chepauk', 'reaching'],
+    fact: 'Reaching 5,000 IPL runs during the 2019 season opener against RCB at Chepauk (ahead of Virat Kohli, who crossed 5,000 runs days later).',
+    why: 'Raina retired with 5,528 IPL runs in 205 matches—including a century and 39 half-centuries—and won four championships with CSK.',
+    factCheck: 'Raina missed only a handful of games across 13 active seasons, earning the nickname \"Mr. IPL\" for his unmatched consistency at No. 3.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Appointed head coach of Chennai Super Kings ahead of the 2009 season after playing 10 matches for the franchise as an opener in 2008, which former New Zealand captain holds the all-time IPL longevity record as the longest-serving head coach of a single franchise (2009–2015 and 2018–2026, winning five championships)?',
+    a: ['stephen fleming'],
+    fact: 'Stephen Fleming.',
+    why: 'Fleming also coached Rising Pune Supergiant alongside MS Dhoni during CSK\'s 2016–2017 suspension, maintaining an unbroken 18-season coaching partnership with Dhoni through 2026.',
+    factCheck: 'Fleming\'s 130-plus coaching victories in the IPL far surpass every other coach in league history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Coach of India\'s 2011 ODI World Cup-winning team, South African batting legend Gary Kirsten previously served as head coach of Delhi Daredevils (2014–2015) and Royal Challengers Bangalore (2018–2019) before joining Gujarat Titans as batting coach and mentor in 2022—helping guide GT to the 2022 title and 2023 final. Which international national team did Kirsten briefly coach in 2024 after leaving Gujarat Titans?',
+    a: ['pakistan (appointed white-ball head coach in april 2024 before resigning in october 2024)', 'pakistan', 'april', 'october'],
+    fact: 'Pakistan (appointed white-ball head coach in April 2024 before resigning in October 2024).',
+    why: 'Kirsten\'s calm tactical influence alongside Ashish Nehra was widely credited for Gujarat Titans\' seamless transition into a powerhouse franchise in 2022.',
+    factCheck: 'Vikram Solanki served as Gujarat Titans\' Director of Cricket throughout that same successful period. PART 20: MILESTONES, DEBUTANTS, OVERSEAS PIONEERS, AND STATISTICAL ANOMALIES (Q671–Q700)'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'On March 31, 2019, at Hyderabad, a 16-year-old Bengal leg-spinner made his IPL debut for Royal Challengers Bangalore against Sunrisers Hyderabad at age 16 years and 157 days—breaking Mujeeb Ur Rahman\'s mark (17 years and 11 days) to stand as the youngest debutant in IPL history for six years until 14-year-old Vaibhav Sooryavanshi shattered it in April 2025. Name him.',
+    a: ['prayas ray barman'],
+    fact: 'Prayas Ray Barman.',
+    why: 'Barman bowled four overs for 56 runs on debut against Jonny Bairstow and David Warner, remaining his lone IPL appearance.',
+    factCheck: 'Riyan Parag (debuted at 17 years and 152 days in 2019) and Pradeep Sangwan (17 years and 179 days in 2008) also ranked among the youngest teenagers in IPL history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In IPL history, several overseas players have represented two different national teams in international cricket during or after their IPL careers—including Eoin Morgan (Ireland & England), Luke Ronchi (Australia & New Zealand), Corey Anderson (New Zealand & USA), and a Dutch-Australian left-arm fast bowler who starred for Delhi Daredevils and RCB (2009–2011). Name that left-arm pacer.',
+    a: ['dirk nannes (who played t20is for the netherlands in 2009 before representing australia in 2009–2010)', 'dirk nannes', 'netherlands', 'australia'],
+    fact: 'Dirk Nannes (who played T20Is for the Netherlands in 2009 before representing Australia in 2009–2010).',
+    why: 'Nannes took 15 wickets for Delhi Daredevils in 2009 before joining RCB in 2010 and suffering the 2011 side strain that brought Chris Gayle into RCB\'s squad as his replacement.',
+    factCheck: 'South African-born all-rounder David Wiese (who played for RCB in 2015–2016 and KKR in 2023) also represented both South Africa and Namibia in international cricket.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Representing Kolkata Knight Riders between 2011 and 2015 (winning championships in 2012 and 2014), which Netherlands all-rounder became the first cricketer from an ICC Associate nation to play in and win an Indian Premier League title?',
+    a: ['ryan ten doeschate', 'ryan', 'doeschate'],
+    fact: 'Ryan ten Doeschate.',
+    why: 'Ten Doeschate played 29 matches for KKR, scoring 326 runs at a strike rate of 140.51, before later returning to KKR as fielding coach in 2024 and joining India\'s national coaching staff under Gautam Gambhir.',
+    factCheck: 'Nepal leg-spinner Sandeep Lamichhane (Delhi Daredevils/Capitals, 2018–2019) and Canadian-born batters/bowlers later expanded Associate representation.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'While Shakib Al Hasan (two-time champion with KKR in 2012 and 2014) and Mustafizur Rahman (2016 Emerging Player with SRH) achieved sustained IPL stardom, who was the very first Bangladeshi cricketer to play in an IPL match, appearing for Royal Challengers Bangalore in May 2008?',
+    a: ['abdur razzak (left-arm orthodox spinner, playing one match for rcb in 2008)', 'rcb', 'abdur razzak'],
+    fact: 'Abdur Razzak (left-arm orthodox spinner, playing one match for RCB in 2008).',
+    why: 'Mohammad Ashraful (Mumbai Indians, 2009) and Mashrafe Mortaza (Kolkata Knight Riders, 2009) followed Razzak in the league\'s second season.',
+    factCheck: 'Shakib Al Hasan remains the most successful Bangladeshi player in IPL history with 793 runs and 63 wickets across 71 matches.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Before Yuzvendra Chahal became the first bowler to reach 200 IPL wickets in April 2024, which Sri Lankan fast-bowling legend became the first bowler in IPL history to reach both 100 wickets (in 2013) and 150 wickets (in 2017), finishing his career with 170 scalps?',
+    a: ['lasith malinga'],
+    fact: 'Lasith Malinga.',
+    why: 'Malinga reached 100 wickets in his 70th IPL match—a speed record that stood for a decade until Kagiso Rabada reached 100 wickets in 64 matches in April 2023.',
+    factCheck: 'Dwayne Bravo later broke Malinga\'s 170-wicket all-time record in 2022 (finishing with 183) before Chahal surpassed Bravo in 2023.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Due to Bengaluru\'s pre-monsoon afternoon thunderstorms in May, the M. Chinnaswamy Stadium has recorded more rain-affected and abandoned IPL matches than any other venue—including the 17 May 2025 resumption opener between RCB and KKR. How many points does each team receive when an IPL league match is abandoned with no result, and who advances if a playoff match is completely washed out?',
+    a: ['1 point each in the league stage; in the playoffs, the team that finished higher on the regular-season league table advances if a super over cannot be completed', 'super over'],
+    fact: '1 point each in the league stage; in the playoffs, the team that finished higher on the regular-season league table advances if a Super Over cannot be completed.',
+    why: 'In both 2025 (RCB and PBKS on 19 points) and 2026 (DC finishing fifth on 15 points), single no-result points directly determined top-two seeding and playoff qualification.',
+    factCheck: 'No IPL playoff match has ever been decided by league-table standing alone, though the 2023 final required its reserve day.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['1 point each in the league stage']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['in the playoffs, the team that finished higher on the regular-season league table advances if a super over cannot be completed']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Introduced in 2018 to reward the batter with the highest seasonal batting strike rate (minimum 100 balls faced), the Super Striker of the Season trophy awards ₹10 lakh and a brand-new car. Name the first three winners of this award in 2018, 2019, and 2020.',
+    a: ['sunil narine (2018 — sr 189', 'sunil narine', 'andre russell', 'kieron pollard'],
+    fact: 'Sunil Narine (2018 — SR 189.',
+    why: 'Remarkably, Trinidadian power-hitters swept the first three editions of the Super Striker award!',
+    factCheck: 'In 2025 and 2026, 15-year-old Vaibhav Sooryavanshi became the first player to win the Super Striker award in consecutive seasons (reaching a record 237.30 strike rate in 2026).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sunil narine']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['andre russell']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and kieron pollard', 'kieron pollard']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'One of the rarest dismissals in cricket, \"Obstructing the Field\" (Law 37) has occurred only three times in IPL history: Yusuf Pathan for KKR against Pune Warriors India in 2013 (kicking the ball away while running), Amit Mishra for Delhi Capitals against Sunrisers Hyderabad in 2019 (changing direction to block a throw), and which Chennai Super Kings all-rounder against Rajasthan Royals at Chepauk in May 2024?',
+    a: ['ravindra jadeja'],
+    fact: 'Ravindra Jadeja.',
+    why: 'Running back for a second run after Sanju Samson threw toward the striker\'s end, Jadeja angled his path across the ball, becoming the third batter in IPL history dismissed obstructing the field.',
+    factCheck: 'Yusuf Pathan (2013) was the very first cricketer in IPL history to be given out obstructing the field.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Dismissals via \"Hit Wicket\" (Law 35) occur when a batter breaks their own stumps with bat or body while playing a shot or setting off for a first run. Which Mumbai Indians captain was dismissed hit wicket against Sunrisers Hyderabad in Sharjah in October 2020 when his back-swing dislodged the bails?',
+    a: ['hardik pandya'],
+    fact: 'Hardik Pandya.',
+    why: 'Standing deep in his crease to maximize leverage against short deliveries makes power-hitters particularly vulnerable to hit-wicket dismissals.',
+    factCheck: 'Musavir Khote (Mumbai Indians, 2008) was the very first batter dismissed hit wicket in IPL history, while Riyan Parag (2020) and Sai Sudharsan (2023) also suffered notable hit-wicket dismissals.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2018 at Bengaluru, Royal Challengers Bangalore piled up 218/6 against Sunrisers Hyderabad behind AB de Villiers (69) and Moeen Ali (65). Which Kerala right-arm fast bowler—the 2017 Emerging Player winner—conceded 0/70 in four overs for SRH, setting an unwanted record that lasted six years until Mohit Sharma\'s 0/73 in April 2024?',
+    a: ['basil thampi'],
+    fact: 'Basil Thampi.',
+    why: 'Thampi conceded 19, 14, 18, and 19 runs across his four overs as RCB won by 14 runs.',
+    factCheck: 'Ishant Sharma (0/66 for SRH vs CSK in 2013) and Yash Dayal (0/69 for GT vs KKR in 2023, conceding five sixes to Rinku Singh) held the prior marks.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2025, playing for Delhi Capitals against his former franchise Lucknow Super Giants in Lucknow, which Indian opener-wicketkeeper reached 5,000 career IPL runs in just 130 innings—shattering David Warner\'s previous record of 135 innings to become the fastest batter in IPL history to the 5,000-run milestone?',
+    a: ['kl rahul', 'rahul'],
+    fact: 'KL Rahul.',
+    why: 'Rahul\'s career average exceeding 45.00 allowed him to reach 5,000 runs five innings faster than Warner and 27 innings faster than Virat Kohli (157 innings).',
+    factCheck: 'In that very same match in Lucknow in April 2025, Rahul hit an unbeaten 57\\* to guide Delhi Capitals to an eight-wicket victory over his former team.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'While Chris Gayle hit the most total sixes in IPL history (357), which Jamaican all-rounder holds the all-time tournament speed records for reaching both 100 sixes (in just 657 balls) and 200 sixes (in just 1,322 balls), clearing the ropes once every 6.6 deliveries across his career?',
+    a: ['andre russell'],
+    fact: 'Andre Russell.',
+    why: 'Russell\'s career IPL strike rate exceeding 174.00 (minimum 1,000 runs) stands as the highest in tournament history among established middle-order batters.',
+    factCheck: 'Russell retired from the IPL on 30 November 2025 after 12 seasons with Kolkata Knight Riders.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'While KKR strung together ten straight victories, two franchises share the unwanted IPL record for the longest losing streak in tournament history—suffering 11 consecutive defeats across 2013 (Pune Warriors India) and 2014–2015 (Delhi Daredevils, who lost their final nine games of 2014 and first two of 2015). Which franchise ended Delhi Daredevils\' 11-match losing skid in April 2015?',
+    a: ['kings xi punjab (delhi chased 166 in pune behind mayank agarwal\'s 52 and yuvraj singh\'s 55)', 'yuvraj singh', 'kings xi punjab', 'kings', 'punjab', 'delhi', 'pune', 'mayank agarwal'],
+    fact: 'Kings XI Punjab (Delhi chased 166 in Pune behind Mayank Agarwal\'s 52 and Yuvraj Singh\'s 55).',
+    why: 'Delhi Daredevils went nearly 11 full months without an IPL victory between May 2014 and April 2015.',
+    factCheck: 'Mumbai Indians (2022) and Royal Challengers Bangalore (2019) both began seasons with six consecutive defeats—the worst season starts in IPL history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2012 at Eden Gardens, Rohit Sharma struck 109\\* off 60 balls (12 fours, 5 sixes) against Kolkata Knight Riders—remaining his highest IPL score across a 19-year career. Twelve years later, in April 2024 at Wankhede Stadium, against which arch-rival franchise did Rohit record his second career IPL century (105\\* off 63 balls) in a 20-run defeat?',
+    a: ['chennai super kings'],
+    fact: 'Chennai Super Kings.',
+    why: 'Despite Rohit\'s unbeaten 105, CSK defended 206/4 behind Matheesha Pathirana\'s 4/28 and MS Dhoni\'s 20\\* off 4 balls.',
+    factCheck: 'Both of Rohit Sharma\'s IPL centuries (109\\* in 2012 and 105\\* in 2024) were unbeaten knocks.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Scoring centuries in back-to-back IPL matches has been achieved by only four cricketers in league history: Shikhar Dhawan (2020), Jos Buttler (2022), Virat Kohli (2023), and Shubman Gill (2023). Which two teams did Shubman Gill score his consecutive league-stage centuries against in May 2023 before adding a third hundred (129 vs MI) four days later in Qualifier 2?',
+    a: ['sunrisers hyderabad (101 off 58 balls in ahmedabad) and royal challengers bangalore (104\\* off 52 balls in bengaluru)', 'royal challengers bangalore', 'sunrisers hyderabad', 'ahmedabad', 'bengaluru'],
+    fact: 'Sunrisers Hyderabad (101 off 58 balls in Ahmedabad) and Royal Challengers Bangalore (104\\* off 52 balls in Bengaluru).',
+    why: 'Gill\'s 104\\* at Chinnaswamy eliminated RCB on the final day of the 2023 league stage before he hit 129 in Qualifier 2—scoring three hundreds in four innings!',
+    factCheck: 'Gill finished the 2023 campaign with 890 runs, winning both the Orange Cap and MVP trophies.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['royal challengers bangalore']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Before Virat Kohli and Jos Buttler surpassed him, Chris Gayle held the all-time IPL century record with six hundreds. Name the four franchises against whom Gayle scored his five centuries in Royal Challengers Bangalore colours between 2011 and 2015 (he scored two against one of them).',
+    a: ['kolkata knight riders (2011), kings xi punjab (2011 and 2015), delhi daredevils (2012), and pune warriors india (2013 — 175\\*)', 'kolkata knight riders', 'delhi daredevils', 'kings xi punjab', 'pune warriors india', 'kings', 'punjab'],
+    fact: 'Kolkata Knight Riders (2011), Kings XI Punjab (2011 and 2015), Delhi Daredevils (2012), and Pune Warriors India (2013 — 175\\*).',
+    why: 'Gayle struck two centuries in 2011 (102\\* vs KKR and 107 vs KXIP), one in 2012 (128\\* vs DD), one in 2013 (175\\* vs PWI), and one in 2015 (117 vs KXIP), before hitting his sixth (104\\* vs SRH) for KXIP in 2018.',
+    factCheck: 'In all six of Chris Gayle\'s IPL centuries, his team won the match comfortably.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kolkata knight riders']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['kings xi punjab (2011', 'kings xi punjab']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['2015)']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['delhi daredevils']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['and pune warriors india', 'pune warriors india']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'While bowlers like Amit Mishra, Yuzvendra Chahal, and Andre Russell have claimed three wickets in a single over, four dismissals in one over has occurred when combining bowling wickets and run-outs—including Amit Mishra\'s 2013 hat-trick over for SRH against Pune Warriors India, where Angelo Mathews was run out on ball one before Bhuvneshwar Kumar, Rahul Sharma, and Ashoke Dinda fell to Mishra. At which neutral stadium did this four-wicket over take place?',
+    a: ['barabati stadium, cuttack (on april 17, 2013)', 'cuttack', 'barabati', 'barabati stadium', 'april'],
+    fact: 'Barabati Stadium, Cuttack (on April 17, 2013).',
+    why: 'Angelo Mathews was run out on ball 19.1, followed by Mishra dismissing Bhuvneshwar Kumar (19.4), Rahul Sharma (19.5), and Ashoke Dinda (19.6) to bowl Pune Warriors out for 108.',
+    factCheck: 'Shreyas Gopal and Yuzvendra Chahal also orchestrated four-wicket overs in IPL history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'The all-time IPL record for the most runs scored off a single over stands at 37 runs—achieved first by Chris Gayle off Kochi Tuskers Kerala\'s Prasanth Parameswaran in May 2011 (6, 6+nb, 4, 4, 6, 6, 4), and equalled ten years later by Ravindra Jadeja off RCB\'s Harshal Patel in April 2021. Who was the only other batter to score 35 runs in a single IPL over?',
+    a: ['pat cummins (who smashed mumbai indians left-arm pacer daniel sams for 35 runs in the 16th over in pune in april 2022: 4, 6, 6, 6, 2+nb, 4, 6)', 'pat cummins', 'mumbai indians', 'daniel sams', 'pune', 'april'],
+    fact: 'Pat Cummins (who smashed Mumbai Indians left-arm pacer Daniel Sams for 35 runs in the 16th over in Pune in April 2022: 4, 6, 6, 6, 2+nb, 4, 6).',
+    why: 'Both 37-run overs and Cummins\'s 35-run over included a no-ball hit for boundary, yielding seven deliveries in the over.',
+    factCheck: 'In May 2025, Romario Shepherd also smashed Khaleel Ahmed for 33 runs in an over (including four sixes and a no-ball) at Chinnaswamy Stadium.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across nineteen IPL seasons from 2008 through 2026, Virat Kohli stood clear atop the all-time run-scoring leaderboard with over 8,600 runs. Name the four batters who completed the top five all-time IPL run-scorers alongside Kohli through the 2026 season.',
+    a: ['rohit sharma, shikhar dhawan, david warner, and suresh raina', 'rohit sharma', 'david warner', 'suresh raina', 'shikhar dhawan'],
+    fact: 'Rohit Sharma, Shikhar Dhawan, David Warner, and Suresh Raina.',
+    why: 'Kohli (8,600+), Rohit Sharma (6,900+), Shikhar Dhawan (6,769), David Warner (6,565), and Suresh Raina (5,528) occupied the top five positions ahead of MS Dhoni and AB de Villiers.',
+    factCheck: 'Virat Kohli and Rohit Sharma are the only cricketers to surpass 6,800 runs in IPL history.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rohit sharma']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['shikhar dhawan']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['david warner']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and suresh raina', 'suresh raina']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Topped by Yuzvendra Chahal (the first bowler to cross 200 IPL wickets), name the four bowlers who joined Chahal in the top five all-time IPL wicket-takers through the 2026 season.',
+    a: ['bhuvneshwar kumar, piyush chawla, sunil narine, and ravichandran ashwin (with dwayne bravo sixth on 183)', 'sunil narine', 'ravichandran ashwin', 'bhuvneshwar kumar', 'dwayne bravo', 'piyush chawla'],
+    fact: 'Bhuvneshwar Kumar, Piyush Chawla, Sunil Narine, and Ravichandran Ashwin (with Dwayne Bravo sixth on 183).',
+    why: 'Chahal (220+), Bhuvneshwar Kumar (209 after his 28-wicket 2026 season with RCB), Piyush Chawla (192), Sunil Narine (195+), and Ravichandran Ashwin (187) all surpassed Dwayne Bravo\'s 183-wicket mark.',
+    factCheck: 'Bhuvneshwar Kumar\'s 28 wickets for RCB in 2026 propelled him past both Dwayne Bravo and Piyush Chawla into second place on the all-time wicket chart behind Chahal.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['bhuvneshwar kumar']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['piyush chawla']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['sunil narine']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and ravichandran ashwin', 'ravichandran ashwin']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across nineteen IPL seasons from 2008 through 2026, only a select group of cricketers reached the milestone of 200 career IPL appearances—led by MS Dhoni (275+), Rohit Sharma (270+), Virat Kohli (265+), Dinesh Karthik (257), Ravindra Jadeja (250+), and Shikhar Dhawan (222). Which two players joined the 200-match club during the 2026 IPL season?',
+    a: ['ajinkya rahane (played his 200th match on 29 march 2026 for kkr vs mi) and sunil narine (played his 200th match on 16 may 2026 for kkr vs gt, becoming the first overseas player to reach 200 appearances)', 'sunil narine', 'mi', 'kkr', 'gt', 'ajinkya rahane', 'march', 'may'],
+    fact: 'Ajinkya Rahane (played his 200th match on 29 March 2026 for KKR vs MI) and Sunil Narine (played his 200th match on 16 May 2026 for KKR vs GT, becoming the first overseas player to reach 200 appearances).',
+    why: 'Suresh Raina (205), Robin Uthappa (205), Ambati Rayudu (204), and Ravichandran Ashwin (221) also belong to this exclusive 200-appearance club.',
+    factCheck: 'Sunil Narine remains the sole overseas cricketer to have played 200 or more IPL matches. PART 21: ICONIC RIVALRIES, HEAD-TO-HEAD FLASHPOINTS, AND DERBY CLASSICS (Q701–Q750)',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ajinkya rahane']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['sunil narine']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Contested in four championship finals (2010, 2013, 2015, and 2019), the rivalry between Chennai Super Kings and Mumbai Indians is the fiercest in IPL history—with Mumbai holding a slight overall head-to-head edge (including winning three of their four final meetings). Which franchise won their inaugural meeting in April 2008 at Chepauk by 6 runs after Matthew Hayden smashed 81 off 46 balls?',
+    a: ['chennai super kings (csk 208/5 beat mi 202/7)', 'chennai super kings', 'csk', 'mi'],
+    fact: 'Chennai Super Kings (CSK 208/5 beat MI 202/7).',
+    why: 'Suresh Raina (53) and MS Dhoni (30) supported Hayden before Joginder Sharma held off Abhishek Nayar (45\\* off 20) in the final over.',
+    factCheck: 'Mumbai Indians avenged that loss three weeks later at Wankhede Stadium behind Sanath Jayasuriya\'s 114\\* off 48 balls.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Pitting Virat Kohli against MS Dhoni across nearly two decades, the Southern Derby produced classic finishes—including Dhoni\'s 84\\* in a 1-run defeat in 2019, Albie Morkel\'s 28-run over off Kohli in 2012, and RCB\'s famous May 2024 league finale at Chinnaswamy where RCB needed to win by 18 runs to overtake CSK on Net Run Rate for the fourth playoff spot. By what exact margin did RCB win that May 2024 thriller?',
+    a: ['27 runs (rcb 218/5 beat csk 191/7)', 'csk', 'rcb'],
+    fact: '27 runs (RCB 218/5 beat CSK 191/7).',
+    why: 'With CSK needing 17 runs off Yash Dayal\'s final over to qualify on NRR, MS Dhoni hit a 110-metre six off the first ball before Dayal dismissed Dhoni on the second delivery and conceded just one run off the last four balls.',
+    factCheck: 'That victory capped RCB\'s six-match winning streak from eighth place into the 2024 playoffs.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'From Brendon McCullum\'s 158\\* on opening night in 2008 to RCB\'s 49 all-out in 2017, fixtures between Kolkata Knight Riders and Royal Challengers Bengaluru have produced the most extreme scorelines in IPL history. Which franchise defeated KKR by seven wickets at Eden Gardens in the opening match of the 2025 season on 22 March 2025?',
+    a: ['royal challengers bengaluru (chasing 175 in 16', 'virat kohli', 'phil salt', 'royal challengers bengaluru'],
+    fact: 'Royal Challengers Bengaluru (chasing 175 in 16.',
+    why: 'RCB\'s opening-night victory in Kolkata launched their championship-winning 2025 campaign under new captain Rajat Patidar.',
+    factCheck: 'Krunal Pandya took 3/29 in that 2025 opener before going on to win Player of the Match in the 2025 final.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Often decided by razor-thin margins, the clash between Rajasthan Royals and RCB saw Rajasthan eliminate RCB in both the 2022 Qualifier 2 (Jos Buttler 106\\*) and the 2024 Eliminator (Ravichandran Ashwin 2/19). In April 2024 at Jaipur, despite Virat Kohli scoring an unbeaten 113\\* off 72 balls for RCB, which Rajasthan Royals opener hit 100\\* off 58 balls—reaching his century with a six off the final delivery—to seal a six-wicket chase?',
+    a: ['jos buttler'],
+    fact: 'Jos Buttler.',
+    why: 'Buttler\'s unbeaten hundred on his 100th IPL appearance spoiled Kohli\'s eighth career IPL century.',
+    factCheck: 'Buttler\'s knock made him the first batter to score an IPL century on his 100th appearance in the tournament.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Hyderabad franchises (Deccan Chargers and Sunrisers Hyderabad) have repeatedly pulled off improbable low-scoring defenses against Mumbai Indians—including SRH defending 118 at Wankhede in 2018 (bowling MI out for 87) and Alzarri Joseph taking 6/12 for MI in Hyderabad in 2019 (bowling SRH out for 96). In May 2010 at DY Patil Stadium, which Mumbai off-spinner took 4/21 and scored 49\\* off 18 balls to defeat defending champions Deccan Chargers?',
+    a: ['harbhajan singh'],
+    fact: 'Harbhajan Singh.',
+    why: 'Harbhajan\'s all-round masterclass carried Mumbai Indians to a 63-run victory in Navi Mumbai.',
+    factCheck: 'Fourteen years later in March 2024, SRH and MI flipped the script entirely in Hyderabad, combining for 523 runs (SRH 277/3 vs MI 246/5).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Before Punjab Kings pulled off their all-time record 265-run chase against Delhi Capitals in April 2026, their rivalry had produced multiple Super Overs—including September 2020 in Dubai, where Kagiso Rabada took 2/2 in the Super Over after Marcus Stoinis (53 off 21) tied the game, and Chris Jordan was ruled short of a run by umpire Nitin Menon. Which Delhi batter hit the winning Super Over runs against Mohammed Shami in that September 2020 clash?',
+    a: ['rishabh pant (hitting a two and a wide to chase 3 runs)', 'rishabh pant'],
+    fact: 'Rishabh Pant (hitting a two and a wide to chase 3 runs).',
+    why: 'Nitin Menon\'s \"one-short\" call on Chris Jordan proved decisive as KXIP fell one run shy in regulation before Rabada dominated the Super Over.',
+    factCheck: 'Mayank Agarwal had scored 89 off 60 balls for KXIP in that match before falling with scores tied.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Since Gujarat Titans\' debut in 2022, their clashes with Rajasthan Royals have produced high-stakes drama—including the 2022 Qualifier 1, the 2022 IPL Final (won by GT by 7 wickets), and Vaibhav Sooryavanshi\'s 35-ball century in April 2025. Who hit 104 off 53 balls for Gujarat Titans to eliminate Rajasthan Royals in the 2026 Qualifier 2 at Mullanpur?',
+    a: ['shubman gill'],
+    fact: 'Shubman Gill.',
+    why: 'Gill\'s century powered GT to a seven-wicket chase of 215, propelling them into the 2026 final against RCB.',
+    factCheck: 'In April 2024 at Jaipur, Rashid Khan had also hit a final-ball four off Avesh Khan (24\\* off 11) alongside Rahul Tewatia to hand RR their first defeat of the 2024 season.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Owned by Sanjiv Goenka\'s RPSG Group—headquartered in Kolkata—Lucknow Super Giants\' clashes with Kolkata Knight Riders carry intense local pride in Bengal, even prompting LSG to wear a special maroon-and-green Mohun Bagan-inspired jersey at Eden Gardens in 2023 and 2024. Which KKR opener blasted 81 off 39 balls in Lucknow in May 2024 to power KKR to 235/6 and a 98-run victory?',
+    a: ['sunil narine'],
+    fact: 'Sunil Narine.',
+    why: 'KKR swept LSG in both 2024 meetings after LSG had won their first three encounters in 2022–2023 (including a 2-run thriller at DY Patil Stadium in 2022 where Quinton de Kock hit 140\\* and KL Rahul hit 68\\*).',
+    factCheck: 'Quinton de Kock\'s 140\\* off 70 balls against KKR in May 2022—sharing an unbroken 210-run opening stand with KL Rahul—remains the highest individual score in Lucknow Super Giants franchise history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the IPL\'s opening four seasons, clashes between Sourav Ganguly\'s Kolkata Knight Riders and Adam Gilchrist\'s Deccan Chargers were marquee television events. In April 2008 at Eden Gardens, Deccan Chargers were bowled out for 110 before KKR chased it down by five wickets. Who top-scored with 44\\* off 34 balls for KKR in that rain-interrupted Eden Gardens opener?',
+    a: ['david hussey (while murali kartik took 3/17)', 'david hussey', 'murali kartik'],
+    fact: 'David Hussey (while Murali Kartik took 3/17).',
+    why: 'In May 2009 in Johannesburg, Deccan Chargers avenged that defeat off the final delivery when Rohit Sharma (32\\*) hit Mashrafe Mortaza for a last-ball six.',
+    factCheck: 'In 2010, Deccan Chargers also defeated KKR in the opening match of the third edition at DY Patil Stadium despite Angelo Mathews and Owais Shah\'s fightback.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During his unbeaten 175 off 66 balls against Pune Warriors India in April 2013, Chris Gayle cleared the boundary 17 times—accounting for 102 runs in sixes alone. Which four Indian batters share the Indian single-innings record of 11 sixes in an IPL knock?',
+    a: ['murali vijay (127 vs rr, 2010), sanju samson (102\\* vs rcb, 2018), shreyas iyer (93\\* vs kkr, 2018), and vaibhav sooryavanshi (101 vs gt, 2025)', 'murali vijay', 'shreyas iyer', 'rcb', 'kkr', 'rr', 'gt', 'sanju samson', 'vaibhav sooryavanshi'],
+    fact: 'Murali Vijay (127 vs RR, 2010), Sanju Samson (102\\* vs RCB, 2018), Shreyas Iyer (93\\* vs KKR, 2018), and Vaibhav Sooryavanshi (101 vs GT, 2025).',
+    why: 'No Indian batter has yet hit 12 sixes in a single IPL innings, leaving 11 sixes as the shared Indian benchmark.',
+    factCheck: 'Brendon McCullum hit 13 sixes in his 158\\* in the very first IPL match in April 2008—the second-highest overseas tally behind Gayle\'s 17.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['murali vijay (127 vs rr', 'murali vijay', 'rr']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2010)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['sanju samson (102\\* vs rcb', 'rcb']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['2018)']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['shreyas iyer (93\\* vs kkr', 'shreyas iyer', 'kkr']
+      },
+      {
+        label: 'ANSWER 6',
+        answers: ['2018)']
+      },
+      {
+        label: 'ANSWER 7',
+        answers: ['and vaibhav sooryavanshi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the very first match of IPL history on April 18, 2008, Brendon McCullum scored 158\\* out of Kolkata Knight Riders\' team total of 222/3—accounting for 71.17% of KKR\'s runs. Which batter ranks second all-time in percentage of team runs in a completed 20-over IPL innings, scoring 128\\* out of Delhi Daredevils\' 187/5 (68.44%) in May 2018?',
+    a: ['rishabh pant'],
+    fact: 'Rishabh Pant.',
+    why: 'Chris Gayle\'s 175\\* out of RCB\'s 263/5 in 2013 accounted for 66.53%, placing third behind McCullum (71.17%) and Pant (68.44%).',
+    factCheck: 'In shortened/all-out innings, Manish Pandey\'s 114\\* out of RCB\'s 170/4 in 2009 accounted for 67.05%.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'While brothers like Hardik and Krunal Pandya, Yusuf and Irfan Pathan, and Albie and Morne Morkel have long been fixtures of the IPL, a historic first occurred in April 2023 at the Wankhede Stadium during a match between Mumbai Indians and Sunrisers Hyderabad. What sibling milestone did South African cricketers Marco Jansen and Duan Jansen achieve that afternoon?',
+    a: ['they became the first identical twins to play against each other in an ipl match (marco playing for srh and duan debuting for mi)', 'mi', 'srh', 'they', 'marco', 'duan'],
+    fact: 'They became the first identical twins to play against each other in an IPL match (Marco playing for SRH and Duan debuting for MI).',
+    why: 'Duan Jansen bowled four overs for Mumbai Indians while Marco Jansen featured for Sunrisers Hyderabad in MI\'s 14-run victory.',
+    factCheck: 'Steve and Mark Waugh never played in the IPL, making the Jansens the pioneering twin duo in league history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Three batters share the all-time IPL record for scoring half-centuries in five consecutive innings: Virender Sehwag (for Delhi Daredevils in 2012), Jos Buttler (for Rajasthan Royals in 2018), and which Australian left-handed opener who matched the streak for Sunrisers Hyderabad across 2018–2019?',
+    a: ['david warner'],
+    fact: 'David Warner.',
+    why: 'Buttler\'s five consecutive fifties in May 2018 (67, 51, 82, 95\\*, 94\\*) single-handedly dragged Rajasthan Royals into the playoffs after he was promoted to open.',
+    factCheck: 'Virat Kohli (four consecutive fifties in 2016) and KL Rahul (four in 2018) sit just behind the five-in-a-row trio.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2015 IPL season, which South African middle-order batter—representing Royal Challengers Bangalore—set the all-time single-season IPL record for the most outfield catches taken by a non-wicketkeeper with 19 catches in 16 matches?',
+    a: ['ab de villiers', 'villiers'],
+    fact: 'AB de Villiers.',
+    why: 'De Villiers held 19 catches at long-on, deep midwicket, and cover—ahead of Riyan Parag (17 catches in 2022) and Kieron Pollard (15 catches in 2017).',
+    factCheck: 'In 2022, Riyan Parag took 17 outfield catches for Rajasthan Royals, the highest single-season tally by an Indian non-wicketkeeper.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2013 IPL season, which Tamil Nadu wicketkeeper-batter representing Mumbai Indians set the all-time single-season IPL record for the most wicketkeeping dismissals with 26 dismissals (19 catches and 7 stumpings) in 19 matches—helping MI win their maiden championship?',
+    a: ['dinesh karthik'],
+    fact: 'Dinesh Karthik.',
+    why: 'Karthik\'s 26 dismissals in 2013 surpassed Adam Gilchrist\'s 18 dismissals (2009) and Rishabh Pant\'s 24 dismissals (2019).',
+    factCheck: 'Karthik also scored 510 runs in that 2013 championship campaign.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During his 28-wicket Purple Cap campaign for Gujarat Titans in 2023, Mohammed Shami claimed 17 wickets inside the mandatory six-over powerplay—breaking Trent Boult\'s 2020 record (16 powerplay wickets) and Mitchell Johnson\'s 2013 mark (16). Against which franchise did Shami take 4/11 entirely inside the powerplay in Ahmedabad in May 2023?',
+    a: ['delhi capitals (dismissing phil salt first ball, rilee rossouw, manish pandey, and priyam garg inside six overs)', 'manish pandey', 'phil salt', 'delhi capitals', 'rilee rossouw', 'priyam garg'],
+    fact: 'Delhi Capitals (dismissing Phil Salt first ball, Rilee Rossouw, Manish Pandey, and Priyam Garg inside six overs).',
+    why: 'Shami reduced Delhi Capitals to 23/4 inside the powerplay, though DC still defended 130/8 by five runs.',
+    factCheck: 'Shami\'s 17 powerplay wickets in 2023 remain the single-season powerplay benchmark in IPL history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2024 at the Wankhede Stadium, Mumbai Indians piled up 234/5 against Delhi Capitals—with Rohit Sharma top-scoring on 49 off 27 balls, supported by Ishan Kishan (42), Tim David (45\\*), and Romario Shepherd (39\\* off 10 balls). What unique T20 statistical record did this innings set?',
+    a: ['the highest team total in ipl (and men\'s t20) history without a single individual batter scoring a half-century'],
+    fact: 'The highest team total in IPL (and men\'s T20) history without a single individual batter scoring a half-century.',
+    why: 'Every top-order and lower-order Mumbai batter struck at over 180 without anyone passing 49, yielding 234/5 in a 29-run victory.',
+    factCheck: 'Tristan Stubbs hit 71\\* off 25 balls for Delhi Capitals in reply, yet MI\'s collective depth proved decisive.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Excluding rain-curtailed matches, only three innings in IPL history have ended all out below 60 runs: Royal Challengers Bangalore\'s 49 vs KKR (2017), Rajasthan Royals\' 58 vs RCB (2009), and Rajasthan Royals\' 59 vs RCB in Jaipur in May 2023. What remarkable common denominator links all three sub-60 totals?',
+    a: ['royal challengers bengaluru were involved in every single one of them—once as the batting victims (49) and twice as the bowling destroyers (58 and 59)', 'royal challengers bengaluru'],
+    fact: 'Royal Challengers Bengaluru were involved in every single one of them—once as the batting victims (49) and twice as the bowling destroyers (58 and 59).',
+    why: 'In May 2023 at Jaipur, Wayne Parnell (3/10), Michael Bracewell (2/16), and Karn Sharma (2/19) bowled Rajasthan Royals out for 59 in 10.3 overs for a 112-run victory.',
+    factCheck: 'Delhi Daredevils\' 66 vs MI (2017) and 67 vs KXIP (2017) sit directly above the sub-60 trio.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['royal challengers bengaluru were involved in every single one of them—once as the batting victims', 'royal challengers bengaluru']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['twice as the bowling destroyers']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Only three IPL matches have been decided by a margin of 140 or more runs: Mumbai Indians\' 146-run win over Delhi Daredevils in May 2017 (MI 212/3 vs DD 66 all out), RCB\'s 144-run win over Gujarat Lions in May 2016 (RCB 248/3 vs GL 104 all out), and which historic opening-night match decided by 140 runs?',
+    a: ['kolkata knight riders\' 140-run win over royal challengers bangalore on april 18, 2008 (kkr 222/3 vs rcb 82 all out)', 'royal challengers bangalore', 'rcb', 'kolkata knight riders', 'kkr', 'april'],
+    fact: 'Kolkata Knight Riders\' 140-run win over Royal Challengers Bangalore on April 18, 2008 (KKR 222/3 vs RCB 82 all out).',
+    why: 'In Mumbai Indians\' 146-run win in May 2017 at Feroz Shah Kotla—the largest victory margin by runs in IPL history—Lendl Simmons (66) and Kieron Pollard (63\\*) powered MI to 212/3 before Harbhajan Singh (3/22) and Karn Sharma (3/11) skittled Delhi for 66.',
+    factCheck: 'Delhi Daredevils suffered two sub-70 all-out collapses in a seven-day span in May 2017 (67 vs KXIP and 66 vs MI).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In May 2024 at Hyderabad, Lucknow Super Giants posted 165/4 against Sunrisers Hyderabad. In reply, Travis Head (89\\* off 30 balls) and Abhishek Sharma (75\\* off 28 balls) chased down 167/0 in just 9.4 overs (58 legal deliveries)—winning by 10 wickets with 62 balls remaining! What all-time IPL record did this chase establish?',
+    a: ['the fastest successful chase of a 150-plus target in ipl history (9'],
+    fact: 'The fastest successful chase of a 150-plus target in IPL history (9.',
+    why: 'SRH raced to 107/0 inside the 6-over powerplay and never lost a wicket, finishing the game before the halfway mark of the innings.',
+    factCheck: 'Overall, Mumbai Indians\' 8-wicket chase of KKR\'s 67 all out in 5.3 overs (87 balls remaining) at Wankhede in May 2008 holds the all-time record for most balls remaining in any IPL chase.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['the fastest successful chase of a 150-plus target in ipl history']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and the largest victory margin by balls remaining (62 balls) in a 150+ chase']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Among all 10-wicket victories in IPL history, the highest target ever chased without losing a wicket stands at 184—achieved by Kolkata Knight Riders against Gujarat Lions in Rajkot in April 2017 (184/0 in 14.5 overs) behind Chris Lynn (93\\* off 41) and which KKR opening captain who scored 76\\* off 48 balls?',
+    a: ['gautam gambhir'],
+    fact: 'Gautam Gambhir.',
+    why: 'Lynn and Gambhir broke the previous 10-wicket chase record of 163 (set by Adam Gilchrist and V.V.S. Laxman for Deccan Chargers against Mumbai Indians in 2008).',
+    factCheck: 'Other iconic 10-wicket chases include Devdutt Padikkal (101\\*) and Virat Kohli (72\\*) chasing 178 for RCB against Rajasthan Royals at Wankhede in April 2021, and Quinton de Kock (70\\*) and Ishan Kishan (68\\*) chasing 115 for MI against CSK in Sharjah in 2020.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Between 2015 and 2024, Kolkata Knight Riders dominated their head-to-head series against Royal Challengers Bengaluru, winning 12 of 16 encounters. In April 2019 at Bengaluru, with KKR needing 53 runs off the final three overs chasing RCB\'s 205/3 (Virat Kohli 84, AB de Villiers 63), which Jamaican all-rounder blasted 48\\* off 13 balls (1 four, 7 sixes) to seal a five-wicket chase with five balls to spare?',
+    a: ['andre russell'],
+    fact: 'Andre Russell.',
+    why: 'Russell dismantled Mohammed Siraj, Marcus Stoinis, and Tim Southee in the death overs, launching seven maximums in 13 deliveries.',
+    factCheck: 'This innings anchored Russell\'s 2019 MVP campaign in which he scored 510 runs at a strike rate of 204.81.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Winning the Purple Cap and the IPL championship in the exact same season has occurred only three times across nineteen editions (2008–2026)—never once between 2017 and 2026, when runners-up Kagiso Rabada (2020, 2026), Yuzvendra Chahal (2022), and Mohammed Shami (2023) all fell short in the final. Name all three bowlers who won both the Purple Cap and the IPL title in the same year.',
+    a: ['sohail tanvir (2008, rajasthan royals), r', 'bhuvneshwar kumar', 'sohail tanvir', 'sunrisers hyderabad', 'rajasthan royals', 'deccan chargers', 'singh'],
+    fact: 'Sohail Tanvir (2008, Rajasthan Royals), R.',
+    why: 'Remarkably, five-time champions Mumbai Indians and Chennai Super Kings never housed a Purple Cap winner during any of their ten combined title-winning seasons!',
+    factCheck: 'Dwayne Bravo won Purple Caps for CSK in 2013 (32 wickets) and 2015 (26 wickets), but CSK finished runners-up to Mumbai Indians in both finals.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sohail tanvir (2008', 'sohail tanvir']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rajasthan royals)', 'rajasthan royals']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['r. p. singh (2009']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['deccan chargers)', 'deccan chargers']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['and bhuvneshwar kumar', 'bhuvneshwar kumar']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During Chennai Super Kings\' 2023 championship run, which Mumbai right-arm fast bowler finished as CSK\'s leading wicket-taker (21 wickets) while simultaneously setting an all-time IPL record for conceding the most runs in a single season (564 runs in 16 matches)?',
+    a: ['tushar deshpande'],
+    fact: 'Tushar Deshpande.',
+    why: 'Despite conceding 564 runs at an economy of 9.92, Deshpande\'s 21 wickets proved vital to CSK\'s fifth title triumph.',
+    factCheck: 'Deshpande also holds the distinction of being the very first Impact Player in IPL history (March 31, 2023). PART 23: PLAYER CAREER ARCS, TRADE STORIES, AND UNHERALDED HEROES (Q731–Q790)'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Starting his IPL career as Shane Warne\'s \"Rockstar\" in Rajasthan Royals\' 2008 title triumph, serving a 2010 contract ban, playing for Kochi Tuskers Kerala in 2011, becoming a three-time champion with CSK (2018, 2021, 2023), and turning out for Gujarat Lions in 2016–2017, Ravindra Jadeja completed a full career circle in November 2025 when he was traded back to Rajasthan Royals. Which player moved from Rajasthan Royals to CSK in that exact trade?',
+    a: ['sanju samson (traded to csk for ₹18 crore, with jadeja at ₹14 crore and sam curran at ₹2', 'sam curran', 'csk', 'rr', 'sanju samson', 'jadeja'],
+    fact: 'Sanju Samson (traded to CSK for ₹18 crore, with Jadeja at ₹14 crore and Sam Curran at ₹2.',
+    why: 'Across his career, Jadeja became the first player in IPL history to achieve the double of 2,500+ runs and 150+ wickets, alongside taking over 100 outfield catches.',
+    factCheck: 'Jadeja\'s final-two-ball 6 and 4 off Mohit Sharma in the 2023 final remains one of the most iconic finishes in IPL history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Originally signed by Mumbai Indians in 2011 (playing just one IPL match for MI in 2013), Yuzvendra Chahal became Royal Challengers Bangalore\'s all-time leading wicket-taker across eight seasons (2014–2021, taking 139 wickets), won the 2022 Purple Cap with Rajasthan Royals (27 wickets), and joined Punjab Kings in the November 2024 Jeddah mega auction—where he claimed a hat-trick against CSK in April 2025. For what record sum did Punjab Kings sign Chahal in Jeddah?',
+    a: ['₹18 crore (making him the most expensive spin bowler in ipl auction history)'],
+    fact: '₹18 crore (making him the most expensive spin bowler in IPL auction history).',
+    why: 'Chahal surpassed Wanindu Hasaranga\'s ₹10.75 crore mark by over ₹7 crore, reinforcing his status as the IPL\'s all-time highest wicket-taker.',
+    factCheck: 'Chahal had also won the 2011 and 2013 Champions League T20 titles with Mumbai Indians earlier in his career.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Winning two IPL titles with Chennai Super Kings (2018 and 2021, scoring 86 in the 2021 final), turning out for Rising Pune Supergiant in 2016–2017, captaining Royal Challengers Bengaluru from 2022 to 2024 (scoring 730 runs in 2023), and deputising as captain for Delhi Capitals against Mumbai Indians in 2025, how many runs did du Plessis score in his runner-up 2021 Orange Cap race behind Ruturaj Gaikwad?',
+    a: ['633 runs (finishing just 2 runs behind csk opening partner ruturaj gaikwad\'s 635 runs)', 'ruturaj gaikwad', 'csk'],
+    fact: '633 runs (finishing just 2 runs behind CSK opening partner Ruturaj Gaikwad\'s 635 runs).',
+    why: 'Gaikwad and du Plessis shared 756 opening partnership runs in 2021 to power CSK to their fourth IPL title.',
+    factCheck: 'In 2023, du Plessis won the IPL Maximum Sixes award with 36 maximums for RCB.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Representing Rajasthan Royals across 2013–2015 and 2018–2025 (with two seasons at Delhi Daredevils during RR\'s suspension), Sanju Samson became Rajasthan\'s all-time leading run-scorer (over 4,000 runs for RR) and captained them to the 2022 IPL final before his ₹18 crore trade to Chennai Super Kings in November 2025. Which Australian captain did Samson succeed as RR skipper in 2021?',
+    a: ['steve smith (who was released by rr ahead of the 2021 auction after finishing last in 2020)', 'steve smith', 'rr'],
+    fact: 'Steve Smith (who was released by RR ahead of the 2021 auction after finishing last in 2020).',
+    why: 'Samson captained RR across five seasons (2021–2025) before Riyan Parag assumed full-time leadership in 2026.',
+    factCheck: 'Samson won the 2013 IPL Emerging Player award at age 18 after scoring 206 runs in 11 matches for Rajasthan.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'After scoring just 133 runs in 7 matches for KKR in 2022, Ajinkya Rahane was signed by Chennai Super Kings for ₹50 lakh at the 2023 auction—where he reinvented himself as an ultra-aggressive No. 3 batter (326 runs at a strike rate of 172.48, including a 19-ball fifty against MI at Wankhede) to win his first IPL title, before returning to captain KKR in 2025–2026. Which match marked his 200th IPL appearance in March 2026?',
+    a: ['kkr vs mumbai indians at wankhede stadium on 29 march 2026 (where rahane scored 67)', 'mumbai indians', 'kkr', 'wankhede', 'wankhede stadium', 'march', 'rahane'],
+    fact: 'KKR vs Mumbai Indians at Wankhede Stadium on 29 March 2026 (where Rahane scored 67).',
+    why: 'Rahane retired from all forms of cricket in July 2026 after representing six IPL franchises (MI, RR, RPS, DC, CSK, and KKR).',
+    factCheck: 'Rahane scored two IPL centuries in his career—both for Rajasthan Royals (103\\* vs RCB in 2012, and 105\\* vs Delhi Capitals in 2019).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Retiring from the IPL on 27 August 2025 with 187 wickets across 221 appearances, Ravichandran Ashwin began his career at Chennai Super Kings (2009–2015, winning titles in 2010 and 2011), represented Rising Pune Supergiant (2016), captained Kings XI Punjab (2018–2019), played for Delhi Capitals (2020–2021) and Rajasthan Royals (2022–2024), and concluded his playing career back at CSK in 2025. For how much did CSK re-sign Ashwin at the Jeddah mega auction?',
+    a: ['₹9'],
+    fact: '₹9.',
+    why: 'Ashwin\'s emotional homecoming to Chepauk in 2025 reunited him with MS Dhoni and Ravindra Jadeja for one final season before his retirement.',
+    factCheck: 'Ashwin remains the only bowler in IPL history to win two championships with CSK while also captaining another IPL franchise (KXIP).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Working as a liaison officer at DY Patil Stadium during the early editions of the IPL without ever playing first-class cricket, Mumbai leg-spinner Pravin Tambe was spotted in local club tournaments by Rahul Dravid and signed by Rajasthan Royals in 2013—debuting at age 41 years and 211 days. Which tournament immediately after IPL 2013 saw Tambe win the Golden Wicket as leading wicket-taker?',
+    a: ['the 2013 champions league t20 (clt20), where tambe took 12 wickets at an economy rate of 4', 'rajasthan royals', 'champions league', 'tambe'],
+    fact: 'The 2013 Champions League T20 (CLT20), where Tambe took 12 wickets at an economy rate of 4.',
+    why: 'Tambe\'s late-blooming rise inspired the 2022 biographical film *Kaun Pravin Tambe?*.',
+    factCheck: 'Tambe claimed 28 wickets across 33 IPL matches for Rajasthan Royals, Gujarat Lions, and Sunrisers Hyderabad.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Picked up on a ₹10 lakh domestic contract in 2008 without ever playing for India, Goan opening batter Swapnil Asnodkar formed an explosive opening partnership with South African captain Graeme Smith during Rajasthan Royals\' inaugural title triumph—scoring 311 runs in 9 matches at a strike rate of 133.47, including 60 off 34 balls against KKR at Eden Gardens. Who nicknamed Asnodkar the \"Goa Cannon\"?',
+    a: ['rajasthan royals captain-coach shane warne', 'shane warne', 'rajasthan royals'],
+    fact: 'Rajasthan Royals captain-coach Shane Warne.',
+    why: 'Asnodkar also faced the very first maiden over in IPL history, bowled by Glenn McGrath in April 2008.',
+    factCheck: 'Asnodkar played 20 IPL matches for Rajasthan Royals between 2008 and 2011, scoring 423 runs.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Drafted by Chennai Super Kings on an uncapped domestic contract in 2008, Punjab right-arm fast-medium bowler Manpreet Gony took 17 wickets in 16 matches during CSK\'s run to the inaugural final—earning an immediate India ODI call-up for the 2008 Asia Cup. Which other three franchises did Gony represent later in his IPL career?',
+    a: ['deccan chargers (2011–2012), kings xi punjab (2013), and gujarat lions (2017)', 'kings xi punjab', 'deccan chargers', 'gujarat lions', 'kings', 'punjab'],
+    fact: 'Deccan Chargers (2011–2012), Kings XI Punjab (2013), and Gujarat Lions (2017).',
+    why: 'In April 2013 at Mohali, Gony famously smashed 42 off 18 balls (4 fours, 3 sixes) for Kings XI Punjab against KKR to win Player of the Match in a 4-run thriller.',
+    factCheck: 'Gony took 37 wickets across 44 career IPL appearances.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['deccan chargers']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['kings xi punjab']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and gujarat lions', 'gujarat lions']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Another unheralded domestic star unearthed by MS Dhoni at Chennai Super Kings, Goan left-arm orthodox spinner Shadab Jakati claimed 13 wickets in 2010 (including 2/26 in the final against Mumbai Indians, dismissing Sachin Tendulkar and Saurabh Tiwary) and 10 wickets in 2011 to help CSK achieve back-to-back titles. Which franchise did Jakati debut for in South Africa in 2009 with back-to-back four-wicket hauls?',
+    a: ['chennai super kings (taking 4/24 against delhi daredevils and 4/22 against deccan chargers in may 2009)', 'chennai super kings', 'delhi daredevils', 'deccan chargers', 'may'],
+    fact: 'Chennai Super Kings (taking 4/24 against Delhi Daredevils and 4/22 against Deccan Chargers in May 2009).',
+    why: 'Jakati claimed 47 wickets across 59 IPL matches for CSK, RCB, and Gujarat Lions.',
+    factCheck: 'In the 2010 final at DY Patil Stadium, Jakati\'s dismissal of Orange Cap winner Sachin Tendulkar (48) turned the match decisively in CSK\'s favor.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Diagnosed with Bell\'s palsy (facial paralysis) shortly before the 2011 season, a 6-foot-4 Punjab leg-spinner delivered a breakout campaign for debutants Pune Warriors India—taking 16 wickets in 14 matches at an extraordinary economy rate of 5.46 (including 2/7 in four overs against Mumbai Indians at Wankhede), earning selection for India\'s ODI and T20I squads. Identify him.',
+    a: ['rahul sharma'],
+    fact: 'Rahul Sharma.',
+    why: 'His economy rate of 5.46 in 2011 remains one of the lowest single-season economy rates ever recorded by a leg-spinner in IPL history.',
+    factCheck: 'Rahul Sharma took 40 wickets across 44 IPL appearances for Deccan Chargers, Pune Warriors India, Delhi Daredevils, and Chennai Super Kings.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Winning consecutive IPL championships in 2016 (Sunrisers Hyderabad), 2017 (Mumbai Indians), and 2018 (Chennai Super Kings), leg-spinner Karn Sharma delivered his finest playoff spell in the 2017 Qualifier 2 at Bengaluru—returning 4/16 in four overs to help bowl Kolkata Knight Riders out for 107. Which four KKR batters did Karn Sharma dismiss in that 2017 Qualifier 2?',
+    a: ['sunil narine, gautam gambhir, colin de grandhomme, and ishank jaggi', 'gautam gambhir', 'sunil narine', 'colin', 'grandhomme', 'ishank jaggi'],
+    fact: 'Sunil Narine, Gautam Gambhir, Colin de Grandhomme, and Ishank Jaggi.',
+    why: 'Karn Sharma\'s 4/16 won Player of the Match and carried Mumbai Indians into the 2017 final in Hyderabad, where MI defeated Rising Pune Supergiant by 1 run.',
+    factCheck: 'Karn Sharma remains the only cricketer in IPL history to win three consecutive titles with three different franchises.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sunil narine']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['gautam gambhir']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['colin de grandhomme']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and ishank jaggi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Signed by Mumbai Indians at the 2022 mega-auction for ₹1.70 crore after representing India at the 2020 U-19 World Cup, Hyderabad left-hander Tilak Varma scored 397 runs in 2022 and 84\\* off 46 balls in his debut match against RCB in 2023, earning an ₹8 crore retention ahead of 2025. Against which franchise did Tilak smash his maiden IPL century (101\\* off 45 balls) on 20 April 2026?',
+    a: ['gujarat titans (in mumbai indians\' 99-run win at narendra modi stadium)', 'mumbai indians', 'gujarat titans', 'narendra modi stadium'],
+    fact: 'Gujarat Titans (in Mumbai Indians\' 99-run win at Narendra Modi Stadium).',
+    why: 'Tilak\'s maiden IPL hundred paired with Ashwani Kumar\'s 4/24 to hand Gujarat Titans one of their heaviest home defeats.',
+    factCheck: 'Tilak Varma was the youngest of Mumbai Indians\' five capped Indian retentions ahead of the 2025 mega auction.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Born on 27 March 2011 in Samastipur, Bihar, Vaibhav Sooryavanshi rewrote cricket history between November 2024 and November 2026: signed by Rajasthan Royals at age 13 for ₹1.1 crore (Nov 2024), debuting with a first-ball six at age 14y 23d (19 April 2025), hitting a 35-ball 101 vs GT at age 14y 32d (28 April 2025), hitting a 37-ball 103 vs SRH (25 April 2026), breaking Chris Gayle\'s season sixes record with 72 sixes in the 2026 Eliminator, and sweeping five major awards in 2026. How many runs did Sooryavanshi score to win the 2026 Orange Cap?',
+    a: ['776 runs (alongside 436'],
+    fact: '776 runs (alongside 436.',
+    why: 'Sooryavanshi became the youngest Orange Cap winner in IPL history (aged 15) and the first player ever to sweep five major awards in a single IPL campaign.',
+    factCheck: 'He also reached 1,000 career T20 runs in 473 balls (fastest ever by balls faced) and 1,000 IPL runs in 23 innings (fastest Indian by innings). PART 24: REGULATORY EVOLUTION, BROADCASTING, GOVERNANCE, AND GLOBAL IMPACT (Q751–Q800)'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'When the IPL launched in 2008, its inaugural promotional anthem—\"Manoranjan Ka Baap\"—featured Bollywood icons and set the template for sports-entertainment marketing in India. Which composer duo composed the iconic IPL stadium trumpet fanfare played between overs and after boundaries across every IPL ground since 2008?',
+    a: ['salim–sulaiman (salim merchant and sulaiman merchant)', 'salim', 'sulaiman', 'salim merchant', 'sulaiman merchant'],
+    fact: 'Salim–Sulaiman (Salim Merchant and Sulaiman Merchant).',
+    why: 'The instantly recognizable brass-and-percussion IPL bugle/trumpet theme has remained the signature sonic identity of the league across all 19 editions.',
+    factCheck: 'In the 2026 IPL final at Ahmedabad, playback singer Kailash Kher headlined the innings-break laser-and-fireworks closing ceremony.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across the IPL\'s nineteen seasons, corporate giants have held the league\'s title sponsorship rights: real estate developer DLF (2008–2012), beverage giant PepsiCo (2013–2015), smartphone maker Vivo (2016–2019 and 2021), fantasy sports platform Dream11 (for the 2020 UAE edition after Vivo paused), and Indian conglomerate Tata Group (from 2022 onward). For what record sum did Tata Group renew the IPL title sponsorship for the 2024–2028 cycle?',
+    a: ['₹2,500 crore (₹500 crore per season for five years—the highest title sponsorship deal in cricket history)'],
+    fact: '₹2,500 crore (₹500 crore per season for five years—the highest title sponsorship deal in cricket history).',
+    why: 'Tata Group exercised its right-to-match option in January 2024 to match Aditya Birla Group\'s ₹2,500 crore bid.',
+    factCheck: 'By comparison, DLF had originally acquired the inaugural 2008–2012 title rights for ₹200 crore total (₹40 crore per year)—a 12.5-fold increase over sixteen years.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'For its first ten seasons (2008–2017), the IPL was broadcast in India on Sony Pictures Networks (Sony MAX / Sony SIX), before Star India acquired global media rights for 2018–2022 at ₹16,347.50 crore, and the 2023–2027 cycle fetched ₹48,390 crore across Star Sports (TV) and Viacom18/JioCinema (Digital). Following the November 2024 merger of Reliance\'s Viacom18 and Disney Star, what unified streaming platform broadcast TATA IPL 2025 and 2026?',
+    a: ['jiohotstar (operated by the jiostar joint venture)'],
+    fact: 'JioHotstar (operated by the JioStar joint venture).',
+    why: 'The merger consolidated linear television (Star Sports) and digital streaming (JioHotstar) under a single corporate entity for the remainder of the 2023–2027 rights cycle.',
+    factCheck: 'The 2023–2027 media rights valuation of ₹48,390 crore made each IPL match worth roughly ₹118 crore (\\$14.5 million)—second globally only to the NFL.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Launched jointly by the BCCI, Cricket Australia, and Cricket South Africa in 2009, the Champions League Twenty20 pitted the top franchises from the IPL against domestic T20 champions from Australia, South Africa, England, the Caribbean, and New Zealand across six editions before being discontinued after 2014. Which two IPL franchises won two CLT20 titles each?',
+    a: ['chennai super kings (2010 and 2014) and mumbai indians (2011 and 2013)', 'chennai super kings', 'mumbai indians'],
+    fact: 'Chennai Super Kings (2010 and 2014) and Mumbai Indians (2011 and 2013).',
+    why: 'IPL teams won four of the six CLT20 tournaments, with New South Wales Blues (2009) and Sydney Sixers (2012) winning the other two editions.',
+    factCheck: 'In the 2014 CLT20 final in Bengaluru, Suresh Raina smashed 109\\* off 62 balls to lead CSK past KKR by eight wickets.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['chennai super kings (2010', 'chennai super kings']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2014)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['mumbai indians']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Following the 2013 spot-fixing scandal and the July 2015 Justice Lodha Committee verdict suspending CSK and RR, the Supreme Court of India appointed a four-member Committee of Administrators (CoA) in January 2017—headed by former Comptroller and Auditor General Vinod Rai—to oversee BCCI and IPL governance until elections were held in October 2019. Which former India women\'s cricket captain served on that four-member CoA?',
+    a: ['diana edulji (alongside vinod rai, ramachandra guha, and vikram limaye)', 'diana edulji', 'vinod rai', 'ramachandra guha', 'vikram limaye'],
+    fact: 'Diana Edulji (alongside Vinod Rai, Ramachandra Guha, and Vikram Limaye).',
+    why: 'During the CoA\'s tenure, the BCCI introduced standardized conflict-of-interest rules, preventing active national coaches (such as Rahul Dravid) from simultaneously holding IPL franchise roles.',
+    factCheck: 'Former India captain Sourav Ganguly was elected BCCI President in October 2019, concluding the CoA\'s mandate.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'While international Test and ODI cricket adopted the Decision Review System (DRS) in 2008–2009, the IPL operated for its first ten editions (2008–2017) without any player reviews—relying solely on on-field umpires and third-umpire run-out/boundary checks. In which IPL season was player DRS finally introduced (with one review per team per innings, later expanded to two in 2022)?',
+    a: ['2018 (the 11th edition of the ipl)'],
+    fact: '2018 (the 11th edition of the IPL).',
+    why: 'In 2022, alongside the expansion to ten teams, the IPL increased the allocation to two unsuccessful reviews per innings, and in 2023 expanded DRS to cover wides and waist-high no-balls.',
+    factCheck: 'The IPL\'s 2023 introduction of wide and no-ball reviews was later adopted by other major T20 leagues globally.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'To curb slow over-rates without suspending marquee captains from crucial fixtures, the IPL enforced an immediate in-game fielding restriction starting in 2022 whenever a bowling team fails to start the 20th over within the allotted 85-minute innings cut-off time. What is that in-game fielding penalty?',
+    a: ['four fielders outside the 30-yard circle', 'only four fielders outside the 30-yard circle', 'four fielders outside the circle', 'four outside the circle'],
+    fact: 'The fielding team is permitted only four fielders outside the 30-yard circle (instead of five) for the remaining overs of the innings.',
+    why: 'The extra-fielder-inside-the-circle penalty directly punishes slow over-rates during the high-scoring death overs.',
+    factCheck: 'In 2025, adopting the ICC Code of Conduct for T20Is further shifted individual over-rate sanctions toward demerit points rather than automatic carryover match bans.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across three consecutive editions—2020 (staged entirely in the UAE), 2021 (split between India and the UAE), and 2022 (league stage staged across four venues in Mumbai and Pune)—the IPL operated inside strict bio-secure bubbles with daily RT-PCR testing and charter-flight travel. Which franchise won the 2020 title in the empty Dubai stadium?',
+    a: ['mumbai indians (defeating delhi capitals by 5 wickets)', 'mumbai indians', 'delhi capitals'],
+    fact: 'Mumbai Indians (defeating Delhi Capitals by 5 wickets).',
+    why: 'Despite playing in front of empty stands in 2020, television viewership surged by 23% to over 400 million viewers during the pandemic lockdown.',
+    factCheck: 'Full stadium crowds returned for the 2022 playoffs in Kolkata and Ahmedabad, culminating in 101,566 spectators at the 2022 final. PART 25: HISTORIC SEASON-BY-SEASON SYNTHESIS AND CROSS-ERA COMPARISONS (Q761–Q830)'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Only two franchises in IPL history have won the championship in their very first season of existence: Rajasthan Royals in 2008 (under Shane Warne) and Gujarat Titans in 2022 (under Hardik Pandya). By what exact winning margin did each debut champion win its final?',
+    a: ['rajasthan royals won by 3 wickets (in 2008 vs csk), and gujarat titans won by 7 wickets (in 2022 vs rr)', 'csk', 'rajasthan royals', 'rr', 'gujarat titans'],
+    fact: 'Rajasthan Royals won by 3 wickets (in 2008 vs CSK), and Gujarat Titans won by 7 wickets (in 2022 vs RR).',
+    why: 'Ironically, Gujarat Titans defeated the original debut champions, Rajasthan Royals, in Ahmedabad on 29 May 2022 to replicate their feat.',
+    factCheck: 'Both franchises also topped the regular-season league table in their respective debut championship campaigns.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rajasthan royals won by 3 wickets', 'rajasthan royals']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['and gujarat titans won by 7 wickets', 'gujarat titans']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Only three franchises in IPL history have successfully defended their championship crown: Chennai Super Kings (2010 and 2011), Mumbai Indians (2019 and 2020), and Royal Challengers Bengaluru (2025 and 2026). What unique distinction unites all three back-to-back title runs regarding their captains and head coaches?',
+    a: ['every back-to-back champion retained the exact same captain and head coach across both title-winning seasons: ms dhoni & stephen fleming (csk), rohit sharma & mahela jayawardene (mi), and rajat patidar & andy flower (rcb)', 'ms dhoni', 'rohit sharma', 'csk', 'mi', 'rcb', 'every', 'dhoni', 'stephen fleming', 'mahela jayawardene'],
+    fact: 'Every back-to-back champion retained the exact same captain and head coach across both title-winning seasons: MS Dhoni & Stephen Fleming (CSK), Rohit Sharma & Mahela Jayawardene (MI), and Rajat Patidar & Andy Flower (RCB).',
+    why: 'Continuity of leadership proved decisive in overcoming the post-title complacency that derailed every other champion in IPL history.',
+    factCheck: 'RCB (2025–2026) became the first back-to-back champion to win both of its consecutive finals at the exact same stadium (Narendra Modi Stadium, Ahmedabad).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['every back-to-back champion retained the exact same captain']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['head coach across both title-winning seasons: ms dhoni & stephen fleming', 'ms dhoni']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['rohit sharma & mahela jayawardene', 'rohit sharma']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and rajat patidar & andy flower']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Finishing last (wooden spoon) on the IPL points table has spared almost no franchise: Deccan Chargers finished 8th in 2008, Mumbai Indians finished 10th in 2022 and 2024, Chennai Super Kings suffered their first-ever wooden spoon (10th) in 2025, and which expansion franchise finished 10th for the first time in 2026?',
+    a: ['lucknow super giants (finishing on 8 points with an nrr of −0', 'mumbai indians', 'lucknow super giants'],
+    fact: 'Lucknow Super Giants (finishing on 8 points with an NRR of −0.',
+    why: 'LSG\'s 2026 wooden spoon followed three consecutive playoff appearances (2022–2024) and a seventh-place finish in 2025.',
+    factCheck: 'Within weeks of that 10th-place finish, LSG traded captain Rishabh Pant back to Delhi Capitals in exchange for Kuldeep Yadav.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Which franchise holds the all-time IPL record for the most consecutive playoff appearances, qualifying for the postseason in every single active season from 2008 through 2019 (ten consecutive active editions, missing only 2016–2017 due to suspension, and reaching eight finals in that span)?',
+    a: ['chennai super kings'],
+    fact: 'Chennai Super Kings.',
+    why: 'CSK missed the playoffs for the very first time in franchise history in 2020 (finishing 7th in the UAE).',
+    factCheck: 'Sunrisers Hyderabad (5 consecutive playoffs from 2016 to 2020) and Mumbai Indians (5 consecutive playoffs from 2010 to 2014) rank next on the all-time streak chart.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Between reaching their first IPL final in 2014 (under George Bailey) and finally returning to the playoffs and topping the league table in 2025 (under Shreyas Iyer and Ricky Ponting), how many consecutive IPL seasons did Punjab Kings (formerly Kings XI Punjab) miss the playoffs—an all-time league record?',
+    a: ['ten consecutive seasons (2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, and 2024)', 'ten'],
+    fact: 'Ten consecutive seasons (2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, and 2024).',
+    why: 'During that ten-year drought, Punjab finished sixth four times and eighth twice before Shreyas Iyer\'s ₹26.75 crore arrival transformed the franchise in 2025.',
+    factCheck: 'Delhi Daredevils/Capitals previously endured a six-season playoff drought between 2013 and 2018.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Virat Kohli\'s 973 runs in 2016 stands as the all-time single-season run benchmark in IPL history. Name the four batters who occupy spots 2 through 5 on the all-time single-season run leaderboard through 2026.',
+    a: ['shubman gill (890 in 2023), jos buttler (863 in 2022), david warner (848 in 2016), and vaibhav sooryavanshi (776 in 2026 — ahead of sai sudharsan\'s 759 in 2025)', 'david warner', 'shubman gill', 'jos buttler', 'vaibhav sooryavanshi', 'sai sudharsan'],
+    fact: 'Shubman Gill (890 in 2023), Jos Buttler (863 in 2022), David Warner (848 in 2016), and Vaibhav Sooryavanshi (776 in 2026 — ahead of Sai Sudharsan\'s 759 in 2025).',
+    why: 'All five of the highest single-season run aggregates in IPL history exceed 775 runs, with Kohli (973) and Warner (848) achieving their totals in the exact same 2016 season!',
+    factCheck: 'Remarkably, none of the top five single-season run-scorers won the IPL championship in those record-breaking years.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['shubman gill']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['jos buttler']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['david warner']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and vaibhav sooryavanshi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Dwayne Bravo (32 wickets in 2013) and Harshal Patel (32 wickets in 2021) share the all-time single-season wicket record. Name the bowlers who round out the top five single-season wicket hauls in IPL history through 2026.',
+    a: ['kagiso rabada (30 wickets in 2020), kagiso rabada (29 wickets in 2026), and lasith malinga / james faulkner / mohammed shami / bhuvneshwar kumar (tied at 28 wickets in 2011, 2013, 2023, and 2026 respectively)', 'lasith malinga', 'bhuvneshwar kumar', 'mohammed shami', 'james faulkner', 'kagiso rabada'],
+    fact: 'Kagiso Rabada (30 wickets in 2020), Kagiso Rabada (29 wickets in 2026), and Lasith Malinga / James Faulkner / Mohammed Shami / Bhuvneshwar Kumar (tied at 28 wickets in 2011, 2013, 2023, and 2026 respectively).',
+    why: 'Kagiso Rabada is the only bowler in IPL history to feature twice in the top four single-season wicket hauls (30 in 2020 and 29 in 2026).',
+    factCheck: 'Bhuvneshwar Kumar\'s 28 wickets for RCB in 2026 matched his career-best season tally alongside Malinga (2011), Faulkner (2013), and Shami (2023).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kagiso rabada']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['kagiso rabada']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and lasith malinga / james faulkner / mohammed shami / bhuvneshwar kumar', 'lasith malinga', 'bhuvneshwar kumar', 'mohammed shami', 'james faulkner']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Amidst modern T20 boundary explosions, maintaining an economy rate under 5.50 across an entire IPL season is extraordinary. Which Afghan leg-spinner—representing Sunrisers Hyderabad in the 2020 UAE edition—set the all-time single-season economy benchmark of 5.37 across 64 overs (claiming 20 wickets), edging Sunil Narine\'s 5.47 in 2012?',
+    a: ['rashid khan'],
+    fact: 'Rashid Khan.',
+    why: 'In the 2020 UAE season, Rashid Khan conceded just 344 runs across 16 matches, stifling middle-order scoring throughout the tournament.',
+    factCheck: 'No bowler in IPL history has conceded fewer than 5.35 runs per over across a minimum of 50 overs bowled in a single edition.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2026 IPL season, 15-year-old Rajasthan Royals opener Vaibhav Sooryavanshi won the Highest Strike Rate award with a seasonal strike rate of 237.30—shattering which Australian opener\'s 2024 tournament record of 234.04?',
+    a: ['jake fraser-mcgurk (who struck 330 runs off 141 balls for delhi capitals in 2024)', 'delhi capitals', 'jake fraser'],
+    fact: 'Jake Fraser-McGurk (who struck 330 runs off 141 balls for Delhi Capitals in 2024).',
+    why: 'Prior to 2024, Andre Russell\'s 204.81 in 2019 (510 runs off 249 balls) had stood as the gold standard for full-season batting velocity.',
+    factCheck: 'Sooryavanshi\'s 237.30 strike rate in 2026 came across an entire 776-run Orange Cap season, making it the highest-volume explosive campaign in T20 history.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Breaking Chris Gayle\'s 14-year-old record of 59 sixes (set in 2012), Vaibhav Sooryavanshi hit 72 sixes in 2026. Which three batters occupy spots 3, 4, and 5 behind Sooryavanshi (72) and Gayle (59)?',
+    a: ['andre russell (52 sixes in 2019), chris gayle (51 sixes in 2013), and jos buttler (45 sixes in 2022, ahead of virat kohli\'s 44 in 2011 and abhishek sharma\'s 42 in 2024)', 'virat kohli', 'chris gayle', 'andre russell', 'jos buttler', 'abhishek sharma'],
+    fact: 'Andre Russell (52 sixes in 2019), Chris Gayle (51 sixes in 2013), and Jos Buttler (45 sixes in 2022, ahead of Virat Kohli\'s 44 in 2011 and Abhishek Sharma\'s 42 in 2024).',
+    why: 'Chris Gayle holds two of the top four single-season six-hitting tallies in tournament history (59 in 2012 and 51 in 2013).',
+    factCheck: 'In 2025, Nicholas Pooran led the tournament with 40 sixes for Lucknow Super Giants.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['andre russell']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['chris gayle']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and jos buttler', 'jos buttler']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Which Australian left-handed opener holds the all-time single-season IPL record for the most fours hit in a single edition—smashing 88 fours during his 848-run campaign for Sunrisers Hyderabad in 2016, a mark equalled in 2025 by Gujarat Titans\' Sai Sudharsan (88 fours)?',
+    a: ['david warner (88 fours in 2016) and sai sudharsan (88 fours in 2025), ahead of sachin tendulkar (86 fours in 2010) and shubman gill (85 fours in 2023)', 'sachin tendulkar', 'david warner', 'shubman gill', 'sai sudharsan'],
+    fact: 'David Warner (88 fours in 2016) and Sai Sudharsan (88 fours in 2025), ahead of Sachin Tendulkar (86 fours in 2010) and Shubman Gill (85 fours in 2023).',
+    why: 'Jos Buttler (83 fours in 2022) rounds out the top five single-season four-hitters in IPL history.',
+    factCheck: 'Sai Sudharsan followed his 88 fours in 2025 with 75 fours in 2026 to become the first back-to-back winner of the Most Fours trophy.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['david warner']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['sai sudharsan']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['ahead of sachin tendulkar', 'sachin tendulkar']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['shubman gill']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Introduced as an official end-of-season award in 2022 (won by Prasidh Krishna, followed by Mohammed Shami in 2023, Jasprit Bumrah in 2024, and Mohammed Siraj in 2025 and 2026), which South African fast bowler holds the all-time single-season IPL record for the most dot balls bowled in one campaign (212 dot balls in 2013)?',
+    a: ['dale steyn (representing sunrisers hyderabad in 2013)', 'sunrisers hyderabad', 'dale steyn'],
+    fact: 'Dale Steyn (representing Sunrisers Hyderabad in 2013).',
+    why: 'Steyn bowled over 35 overs\' worth of dot balls across 17 matches in 2013 at an economy rate of 5.66, carrying SRH into the playoffs in their debut season.',
+    factCheck: 'Jofra Archer bowled 175 dot balls in 14 matches during his 2020 MVP campaign for Rajasthan Royals.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In April 2021 at the Wankhede Stadium, Royal Challengers Bangalore chased down Rajasthan Royals\' 177/9 in 16.3 overs without losing a wicket (181/0)—with Devdutt Padikkal scoring 101\\* off 52 balls and Virat Kohli scoring 72\\* off 47 balls. What milestone did Padikkal achieve with that innings?',
+    a: ['he became the third uncapped indian batter in ipl history (after manish pandey in 2009 and paul valthaty in 2011) to score an ipl century', 'manish pandey', 'paul valthaty'],
+    fact: 'He became the third uncapped Indian batter in IPL history (after Manish Pandey in 2009 and Paul Valthaty in 2011) to score an IPL century.',
+    why: 'Padikkal\'s 51-ball hundred powered RCB to their fourth consecutive win at the start of the 2021 season.',
+    factCheck: 'Rajat Patidar (2022), Yashasvi Jaiswal (2023), Prabhsimran Singh (2023), and Vaibhav Sooryavanshi (2025) later expanded the uncapped Indian centurion club.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['he became the third uncapped indian batter in ipl history (after manish pandey in 2009', 'manish pandey']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['paul valthaty in 2011) to score an ipl century']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across the IPL playoff era (2011–2026), bowling attacks have repeatedly defended modest totals under knockout pressure: in an IPL Final, Mumbai Indians defended 129/8 against Rising Pune Supergiant in 2017 (winning by 1 run); in the 2010 semi-final, CSK defended 142/7 against Deccan Chargers. What is the lowest total ever defended in an IPL Eliminator?',
+    a: ['162/8 (defended by sunrisers hyderabad against kolkata knight riders in the 2016 eliminator at feroz shah kotla, winning by 22 runs)', 'kolkata knight riders', 'sunrisers hyderabad', 'feroz shah kotla'],
+    fact: '162/8 (defended by Sunrisers Hyderabad against Kolkata Knight Riders in the 2016 Eliminator at Feroz Shah Kotla, winning by 22 runs).',
+    why: 'Bhuvneshwar Kumar (3/19) and Moises Henriques (2/17 and 31) strangled KKR\'s chase to launch SRH\'s historic title run from third place.',
+    factCheck: 'Across all 19 IPL finals, no team batting first with fewer than 129 runs has ever won the championship.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2024 IPL season, Sunrisers Hyderabad redefined T20 batting aggression by posting 277/3 (vs MI), 287/3 (vs RCB), and 266/7 (vs DC)—becoming the first franchise in T20 history to score 250 or more runs three times in a single tournament. How many times total was the 250-run mark breached across all teams in the 2024 IPL season?',
+    a: ['eight times (srh 287/3, srh 277/3, kkr 272/7, srh 266/7, rcb 262/7, pbks 262/2, kkr 261/6, and dc 257/4)', 'rcb', 'kkr', 'srh', 'dc', 'pbks', 'eight'],
+    fact: 'Eight times (SRH 287/3, SRH 277/3, KKR 272/7, SRH 266/7, RCB 262/7, PBKS 262/2, KKR 261/6, and DC 257/4).',
+    why: 'Prior to 2024, the 250-run barrier had been crossed only twice in the first sixteen years of the IPL (RCB\'s 263/5 in 2013 and LSG\'s 257/5 in 2023).',
+    factCheck: 'The combination of the Impact Player rule, two bouncers per over, and flat pitches drove the 2024 scoring explosion.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During their 125/0 powerplay onslaught against Delhi Capitals at the Arun Jaitley Stadium on 20 April 2024, Sunrisers Hyderabad openers Travis Head and Abhishek Sharma reached the team 50 in 2.4 overs (16 balls) and the team 100 in 5.0 overs (30 balls)—the fastest team hundred in IPL history. Which franchise holds the record for the fastest team 50 in IPL history (15 balls, set in 2017)?',
+    a: ['kolkata knight riders (reaching 50 in 2', 'sunil narine', 'rcb', 'kolkata knight riders', 'chinnaswamy', 'chris lynn', 'may'],
+    fact: 'Kolkata Knight Riders (reaching 50 in 2.',
+    why: 'Sunil Narine\'s 15-ball half-century powered KKR to the fastest 50-run team launch in IPL history.',
+    factCheck: 'Rajasthan Royals also matched the 15-ball team fifty against KKR at Eden Gardens in May 2023 when Yashasvi Jaiswal hit 26 off Nitish Rana\'s first over.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Consistency across eras in the IPL is measured by crossing 400 runs season after season. Which left-handed Chennai Super Kings stalwart became the first player in IPL history to score 400 or more runs in seven consecutive seasons (2008 through 2014)?',
+    a: ['suresh raina (scoring 421, 434, 520, 438, 441, 548, and 523 runs from 2008 to 2014)', 'suresh raina'],
+    fact: 'Suresh Raina (scoring 421, 434, 520, 438, 441, 548, and 523 runs from 2008 to 2014).',
+    why: 'Raina crossed 400 runs in nine of his first eleven IPL campaigns, anchoring CSK\'s top order for over a decade.',
+    factCheck: 'David Warner (2014–2020) and Shikhar Dhawan (2016–2022) also compiled seven consecutive 400-plus run seasons.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Chris Gayle\'s 175\\* off 66 balls (2013) and Brendon McCullum\'s 158\\* off 73 balls (2008) stand as the two highest individual scores in IPL history. Which stadium hosted both of those historic innings?',
+    a: ['m', 'chinnaswamy', 'chinnaswamy stadium', 'bengaluru'],
+    fact: 'M.',
+    why: 'McCullum set the benchmark in the very first match of the IPL on April 18, 2008, and Gayle shattered it five years later on April 23, 2013, at the exact same venue.',
+    factCheck: 'KL Rahul\'s 152\\* off 67 balls for Delhi Capitals against Punjab Kings in April 2026 ranks third all-time (and first among Indian batters).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Chris Gayle (30 balls in 2013), 14-year-old Vaibhav Sooryavanshi (35 balls in 2025), and Yusuf Pathan (37 balls in 2010 — later matched by Sooryavanshi\'s 37-ball 103 in 2026) hold the top three spots for fastest IPL centuries. Which two of those four innings occurred in losing causes?',
+    a: ['yusuf pathan\'s 37-ball 100 (rr vs mi at brabourne in 2010, lost by 4 runs) and vaibhav sooryavanshi\'s 37-ball 103 (rr vs srh in jaipur in april 2026, lost by 5 wickets)', 'yusuf pathan', 'mi', 'srh', 'rr', 'jaipur', 'brabourne', 'vaibhav sooryavanshi', 'april'],
+    fact: 'Yusuf Pathan\'s 37-ball 100 (RR vs MI at Brabourne in 2010, lost by 4 runs) and Vaibhav Sooryavanshi\'s 37-ball 103 (RR vs SRH in Jaipur in April 2026, lost by 5 wickets).',
+    why: 'Both Gayle\'s 30-ball ton (2013) and Sooryavanshi\'s 35-ball ton (2025) propelled their sides to dominant victories.',
+    factCheck: 'David Miller\'s 38-ball 101\\* (2013) and Travis Head\'s 39-ball 102 (2024) complete the sub-40-ball IPL century club.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['yusuf pathan\'s 37-ball 100 (rr vs mi at brabourne in 2010', 'yusuf pathan', 'mi', 'rr', 'brabourne']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['lost by 4 runs)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['vaibhav sooryavanshi\'s 37-ball 103']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Alzarri Joseph (6/12 for MI vs SRH in 2019), Sohail Tanvir (6/14 for RR vs CSK in 2008), and Adam Zampa (6/19 for RPS vs SRH in 2016) hold the top three bowling figures in IPL history. Which two of those three six-wicket hauls occurred against Hyderabad-based franchises?',
+    a: ['alzarri joseph\'s 6/12 (against sunrisers hyderabad in hyderabad, 2019) and adam zampa\'s 6/19 (against sunrisers hyderabad in visakhapatnam, 2016)', 'adam zampa', 'sunrisers hyderabad', 'alzarri joseph', 'hyderabad', 'visakhapatnam'],
+    fact: 'Alzarri Joseph\'s 6/12 (against Sunrisers Hyderabad in Hyderabad, 2019) and Adam Zampa\'s 6/19 (against Sunrisers Hyderabad in Visakhapatnam, 2016).',
+    why: 'All three six-wicket hauls in IPL history were taken by overseas bowlers (West Indian, Pakistani, and Australian).',
+    factCheck: 'Anil Kumble (5/5 in 2009) and Akash Madhwal (5/5 in 2023) hold the top figures among Indian bowlers.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['alzarri joseph\'s 6/12 (against sunrisers hyderabad in hyderabad', 'sunrisers hyderabad']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2019)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['adam zampa\'s 6/19', 'adam zampa']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across nineteen seasons (2008–2026), Sunil Narine (3 MVPs: 2012, 2018, 2024), David Warner (3 Orange Caps: 2015, 2017, 2019), and Kagiso Rabada / Bhuvneshwar Kumar / Dwayne Bravo (2 Purple Caps each) define individual seasonal excellence. Which player in 2026 achieved the unprecedented feat of winning five major end-of-season awards in a single campaign?',
+    a: ['vaibhav sooryavanshi (winning orange cap, mvp, emerging player, most sixes, and highest strike rate in 2026 for rajasthan royals)', 'rajasthan royals', 'vaibhav sooryavanshi', 'orange cap', 'emerging player', 'most sixes', 'highest strike rate'],
+    fact: 'Vaibhav Sooryavanshi (winning Orange Cap, MVP, Emerging Player, Most Sixes, and Highest Strike Rate in 2026 for Rajasthan Royals).',
+    why: 'Sooryavanshi\'s five-trophy sweep surpassed Sai Sudharsan\'s four-trophy haul from 2025 and Jos Buttler\'s four-trophy sweep from 2022.',
+    factCheck: 'At age 15, Sooryavanshi became the youngest winner of every single one of those five awards.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Several international captains have lifted both an IPL championship trophy and an ICC global trophy (ODI World Cup, T20 World Cup, or World Test Championship)—including MS Dhoni, Shane Warne, Adam Gilchrist, Rohit Sharma, and Hardik Pandya. Which Australian captain won the 2023 WTC and 2023 ODI World Cup before leading Sunrisers Hyderabad to the 2024 IPL final?',
+    a: ['pat cummins'],
+    fact: 'Pat Cummins.',
+    why: 'Cummins was signed by SRH for ₹20.50 crore in December 2023 immediately after his twin ICC title triumphs.',
+    factCheck: 'In 2026, Royal Challengers Bengaluru also became the first franchise to win both the WPL (Smriti Mandhana) and IPL (Rajat Patidar) titles in the same calendar year.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'From India\'s victorious 2008 ICC Under-19 World Cup squad in Kuala Lumpur, captain Virat Kohli (RCB 2025, 2026), vice-captain Ravindra Jadeja (RR 2008; CSK 2018, 2021, 2023), Manish Pandey (KKR 2014, 2024), Saurabh Tiwary (MI 2017, 2020), and Siddarth Kaul (SRH 2016) all won IPL championships. Which wicketkeeper from that 2008 U-19 squad won the inaugural IPL Emerging Player award with RCB?',
+    a: ['shreevats goswami'],
+    fact: 'Shreevats Goswami.',
+    why: 'Goswami played for RCB, KKR, RR, and SRH across a decade-long IPL career.',
+    factCheck: 'Pradeep Sangwan, the left-arm pacer selected ahead of Virat Kohli in the 2008 U-19 draft by Delhi Daredevils, later won an IPL title as a squad member with Gujarat Titans in 2022.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Ten years later, India won the 2018 ICC Under-19 World Cup in New Zealand under Prithvi Shaw and coach Rahul Dravid. Four core members of that 2018 U-19 squad became marquee IPL stars: Shubman Gill (GT captain, 2023 Orange Cap), Abhishek Sharma (SRH opener), Arshdeep Singh (PBKS pace spearhead), and which Assam all-rounder who became full-time captain of Rajasthan Royals in 2026?',
+    a: ['riyan parag'],
+    fact: 'Riyan Parag.',
+    why: 'Parag debuted for Rajasthan Royals in 2019 at age 17, deputised as captain in 2025, and took over permanently in 2026 following Sanju Samson\'s trade to CSK.',
+    factCheck: 'Kamlesh Nagarkoti and Shivam Mavi were the express fast bowlers of that 2018 U-19 squad who both debuted for Kolkata Knight Riders.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'From India\'s 2020 ICC Under-19 World Cup runner-up squad in South Africa, three players emerged as pillars of the modern IPL: Yashasvi Jaiswal (RR opener, 13-ball fifty), Ravi Bishnoi (LSG leg-spinner, retained for ₹11 crore), and which Hyderabad left-hander who hit his maiden IPL century (101\\* off 45 balls) for Mumbai Indians in April 2026?',
+    a: ['tilak varma'],
+    fact: 'Tilak Varma.',
+    why: 'All three earned senior Indian national caps across formats after starring in the IPL.',
+    factCheck: 'Kartik Tyagi and Akash Singh were also drafted into IPL squads from that 2020 U-19 batch.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Following India\'s 2022 ICC Under-19 World Cup triumph in the West Indies under Yash Dhull, all-rounder Raj Bawa was signed by Punjab Kings for ₹2 crore, Yash Dhull joined Delhi Capitals, and which Maharashtra pace-bowling all-rounder debuted for Chennai Super Kings in 2023 (taking 3/36 against GT) during CSK\'s fifth title campaign?',
+    a: ['rajvardhan hangargekar'],
+    fact: 'Rajvardhan Hangargekar.',
+    why: 'Hangargekar bowled 140+ km/h and hit lower-order sixes under MS Dhoni\'s mentorship at CSK.',
+    factCheck: 'South African batter Dewald Brevis (\"Baby AB\"), who broke the run-scoring record at that 2022 U-19 World Cup, played for Mumbai Indians before joining CSK in the 2025–2026 cycle.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across the nineteen editions of the Indian Premier League from 2008 through 2026, eight different franchises have won the championship. Which franchise won the 2016 edition—the sole title won by its current corporate identity—by defeating Royal Challengers Bangalore by 8 runs in Bengaluru?',
+    a: ['sunrisers hyderabad (captained by david warner and coached by tom moody)', 'david warner', 'sunrisers hyderabad', 'tom moody'],
+    fact: 'Sunrisers Hyderabad (captained by David Warner and coached by Tom Moody).',
+    why: 'Counting RR (2008), Deccan Chargers (2009), CSK (2010, 2011, 2018, 2021, 2023), KKR (2012, 2014, 2024), MI (2013, 2015, 2017, 2019, 2020), SRH (2016), GT (2022), and RCB (2025, 2026) completes the 19-season ledger.',
+    factCheck: 'Every single season from 2008 through 2026 has been completed without cancellation, despite two general-election relocations (2009, 2014), two COVID-disrupted editions (2020, 2021), and an eight-day mid-season suspension in May 2025.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Featured on every jersey sleeve, boundary rope, and broadcast graphic since 2008, the iconic IPL logo depicts a batter playing an airborne lofted shot inside a blue-and-orange oval. According to former IPL Chairman Lalit Modi and the league\'s design team, which Bangladeshi cricketer\'s batting silhouette inspired the famous IPL logo?',
+    a: ['mashrafe mortaza (specifically a photograph of mortaza playing a lofted shot during the 2007 icc world cup)', 'mashrafe mortaza', 'mortaza', 'world cup'],
+    fact: 'Mashrafe Mortaza (specifically a photograph of Mortaza playing a lofted shot during the 2007 ICC World Cup).',
+    why: 'Though widely assumed to be AB de Villiers or Virender Sehwag, the silhouette was traced from an action shot of Mashrafe Mortaza.',
+    factCheck: 'Mashrafe Mortaza later played one IPL match for Kolkata Knight Riders in 2009.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Introduced in 2011 when the current gold-and-silver IPL trophy replaced the original 2008–2010 design, what does the Sanskrit inscription *\"Yatra Pratibha Avsara Prapnotihi\"* engraved around the trophy\'s rim translate to in English?',
+    a: ['\"where talent meets opportunity', 'where'],
+    fact: '\"Where talent meets opportunity.',
+    why: 'The motto encapsulates the league\'s core mission of providing a global stage for uncapped domestic cricketers—from Shaun Marsh and Swapnil Asnodkar in 2008 to Yashasvi Jaiswal, Rinku Singh, Sai Sudharsan, and Vaibhav Sooryavanshi in the modern era.',
+    factCheck: 'The names of all nineteen winning franchises (2008–2026) are engraved vertically down the central column of the trophy.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'From Brendon McCullum\'s 158\\* under the Bengaluru floodlights on 18 April 2008 to Virat Kohli\'s 75\\* and Royal Challengers Bengaluru\'s back-to-back title triumph in Ahmedabad on 31 May 2026, the Indian Premier League transformed global cricket. Which cricketer stands alone as the ONLY player in history to appear in all nineteen IPL editions (2008–2026) while representing a single franchise across every match of his career?',
+    a: ['virat kohli (royal challengers bangalore / royal challengers bengaluru — 2008–2026)', 'virat kohli', 'royal challengers bangalore', 'royal challengers bengaluru'],
+    fact: 'Virat Kohli (Royal Challengers Bangalore / Royal Challengers Bengaluru — 2008–2026).',
+    why: 'While MS Dhoni also appeared in all nineteen editions (2008–2026) before retiring after the 2026 season, he spent two seasons with Rising Pune Supergiant (2016–2017) during Chennai Super Kings\' suspension—leaving Virat Kohli as the sole unbroken one-club icon across the entire 19-year history of the IPL.',
+    factCheck: 'Across those 19 seasons, Kohli amassed over 8,600 runs, 8 centuries, 4 consecutive 600-run seasons (2023–2026), 2 Orange Caps (2016, 2024), and 2 IPL titles (2025, 2026). PART 28: FINAL RAPID-FIRE SYNTHESIS & DEEP RECALL BENCHMARKS (Q831–Q900)'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2009 IPL season in South Africa, which burly Australian left-handed opener won the Orange Cap with 572 runs for Chennai Super Kings—and later introduced the controversial long-handled, short-bladed \"Mongoose\" bat in 2010 (smashing 93 off 43 balls against Delhi Daredevils)?',
+    a: ['matthew hayden'],
+    fact: 'Matthew Hayden.',
+    why: 'Hayden\'s 572 runs in 12 innings (average 52.00, strike rate 144.81) powered CSK to the 2009 semi-finals.',
+    factCheck: 'Hayden was the second consecutive Australian opener to win the Orange Cap after Shaun Marsh in 2008.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In their solitary 2011 IPL season under Mahela Jayawardene and Parthiv Patel, Kochi Tuskers Kerala finished eighth with six wins—yet remarkably defeated Mumbai Indians (chasing 183 at Wankhede), defending champions Chennai Super Kings (by 7 wickets via DLS in Kochi), and Kolkata Knight Riders (twice). Who won Player of the Match in Kochi\'s April 2011 DLS upset over CSK?',
+    a: ['brendon mccullum (47 off 33 balls, leading kochi\'s chase of 135 in 17 overs)', 'brendon mccullum', 'brendon', 'kochi'],
+    fact: 'Brendon McCullum (47 off 33 balls, leading Kochi\'s chase of 135 in 17 overs).',
+    why: 'Kochi Tuskers Kerala swept KKR home and away in 2011, preventing KKR from finishing in the top two.',
+    factCheck: 'Kochi Tuskers were terminated by the BCCI in September 2011 over a bank guarantee dispute.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Gautam Gambhir\'s 2012 championship-winning Kolkata Knight Riders side revolutionized T20 strategy at Eden Gardens by routinely fielding three specialist spinners in their XI. Alongside Sunil Narine (24 wickets), which Bangladeshi left-arm spinning all-rounder and which domestic Indian left-arm spinner formed KKR\'s title-winning spin web?',
+    a: ['shakib al hasan and iqbal abdulla (supported by yusuf pathan\'s off-spin)', 'yusuf pathan', 'shakib al hasan', 'iqbal abdulla'],
+    fact: 'Shakib Al Hasan and Iqbal Abdulla (supported by Yusuf Pathan\'s off-spin).',
+    why: 'Shakib took 12 wickets at an economy of 6.50 in 2012 and played a decisive knock in the final against CSK.',
+    factCheck: 'Iqbal Abdulla had previously won the 2011 IPL Emerging Player award with KKR.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['shakib al hasan']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['iqbal abdulla']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2013 IPL season under captain Rahul Dravid and mentor Paddy Upton, Rajasthan Royals won all eight of their home fixtures at Jaipur\'s Sawai Mansingh Stadium—becoming the first franchise in IPL history to win every single home match across a full 16-game season. Which Australian all-rounder won his second career Player of the Tournament / MVP award for RR in 2013?',
+    a: ['shane watson (543 runs and 13 wickets)', 'shane watson'],
+    fact: 'Shane Watson (543 runs and 13 wickets).',
+    why: 'Watson joined Sunil Narine (3), Andre Russell (2), and Suryakumar Yadav (2) in the exclusive multi-time IPL MVP club.',
+    factCheck: 'Rajasthan Royals\' 2013 season was later overshadowed by the May 16 spot-fixing arrests of S. Sreesanth, Ankeet Chavan, and Ajit Chandila.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During Kings XI Punjab\'s run to the 2014 IPL final under coach Sanjay Bangar, the franchise deployed an unchanged four-overseas combination across almost the entire tournament: captain George Bailey, MVP Glenn Maxwell, finisher David Miller, and which Australian left-arm fast bowler signed from Mumbai Indians who took 17 wickets in 2014?',
+    a: ['mitchell johnson'],
+    fact: 'Mitchell Johnson.',
+    why: 'Johnson had just come off destroying England in the 2013–14 Ashes (37 wickets) and led Punjab\'s new-ball attack alongside Sandeep Sharma (18 wickets).',
+    factCheck: 'Three years later in 2017, Mitchell Johnson returned to Mumbai Indians and bowled the championship-winning final over in Hyderabad.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'After starting the 2015 season with four consecutive losses and sitting last after six games, Mumbai Indians won nine of their next ten fixtures to capture their second IPL title. Alongside Rohit Sharma, Lendl Simmons, and Kieron Pollard, which two Indian all-rounder brothers debuted for Mumbai Indians in 2015 and 2016 respectively?',
+    a: ['hardik pandya (debuted in 2015, smashing 21\\* off 8 balls vs csk and 61\\* off 31 vs kkr) and krunal pandya (debuted in 2016)', 'hardik pandya', 'csk', 'kkr', 'krunal pandya'],
+    fact: 'Hardik Pandya (debuted in 2015, smashing 21\\* off 8 balls vs CSK and 61\\* off 31 vs KKR) and Krunal Pandya (debuted in 2016).',
+    why: 'Scouted by Mumbai Indians\' talent network led by John Wright and Kiran More, the Pandya brothers formed the core of MI\'s 2017, 2019, and 2020 title triumphs.',
+    factCheck: 'Both brothers later won IPL final Player of the Match awards—Krunal in 2017 and 2025, and Hardik in 2022.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['hardik pandya (debuted in 2015', 'hardik pandya']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['smashing 21\\* off 8 balls vs csk', 'csk']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['61\\* off 31 vs kkr)', 'kkr']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['krunal pandya']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2016 final at Bengaluru, Sunrisers Hyderabad defeated RCB by 8 runs without injured veteran left-arm pacer Ashish Nehra—relying instead on David Warner, Shikhar Dhawan, Moises Henriques, Yuvraj Singh, Deepak Hooda, Ben Cutting, Naman Ojha, Bipul Sharma, Bhuvneshwar Kumar, Barinder Sran, and Mustafizur Rahman. How many overseas players featured in that SRH final XI?',
+    a: ['four (david warner, moises henriques, ben cutting, and mustafizur rahman)', 'david warner', 'moises henriques', 'ben cutting', 'mustafizur rahman'],
+    fact: 'Four (David Warner, Moises Henriques, Ben Cutting, and Mustafizur Rahman).',
+    why: 'Warner (848 runs), Bhuvneshwar (23 wickets, Purple Cap), and Mustafizur (17 wickets, Emerging Player) anchored SRH\'s lone championship triumph.',
+    factCheck: 'Barinder Sran took 1/41 in the final, removing Virat Kohli (54) with an inside edge onto his stumps in the 13th over to spark RCB\'s collapse.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Returning after a two-year ban in 2018 with a squad featuring MS Dhoni (36), Shane Watson (36), Dwayne Bravo (34), Ambati Rayudu (32), Faf du Plessis (33), Harbhajan Singh (37), and Imran Tahir (39), Chennai Super Kings silenced critics by winning their third title. Which Indian medium-pacer emerged as CSK\'s leading powerplay wicket-taker in 2018 (10 wickets) and went on to fetch ₹14 crore from CSK in 2022?',
+    a: ['deepak chahar'],
+    fact: 'Deepak Chahar.',
+    why: 'Chahar\'s ability to swing the new ball in the first six overs became MS Dhoni\'s primary powerplay weapon across 2018–2024.',
+    factCheck: 'In 2019, Deepak Chahar bowled an extraordinary spell of 4-1-13-3 against KKR at Chepauk that included 20 dot balls in a single four-over spell—an IPL record!'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Winning their fourth IPL title in 2019 via a 1-run final win over CSK in Hyderabad, Mumbai Indians fielded a balanced squad led by Rohit Sharma, Quinton de Kock (529 runs), Suryakumar Yadav (424 runs), Hardik Pandya (402 runs at SR 191.42 and 14 wickets), Kieron Pollard, Jasprit Bumrah, and Lasith Malinga. Which teenage leg-spinner took 13 wickets at an economy of 6.55 in 2019 to spearhead MI\'s spin attack?',
+    a: ['rahul chahar'],
+    fact: 'Rahul Chahar.',
+    why: 'Rahul Chahar took 1/14 in four overs in the 2019 final, stifling CSK\'s middle order alongside Krunal Pandya.',
+    factCheck: 'Rahul Chahar\'s cousin, Deepak Chahar, played for opponents Chennai Super Kings in that exact same 2019 final!'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Widely considered the most complete single-season team in IPL history, Mumbai Indians\' 2020 squad in the UAE boasted five batters who scored over 390 runs (Quinton de Kock 503, Suryakumar Yadav 480, Ishan Kishan 516, Rohit Sharma 332, Hardik Pandya 281 at SR 178.98) alongside three bowlers who took 15+ wickets each: Jasprit Bumrah (27), Trent Boult (25), and which leg-spinner who claimed 15 wickets?',
+    a: ['rahul chahar (15 wickets), alongside fast bowler james pattinson (11 wickets) and krunal pandya', 'rahul chahar', 'james pattinson', 'krunal pandya'],
+    fact: 'Rahul Chahar (15 wickets), alongside fast bowler James Pattinson (11 wickets) and Krunal Pandya.',
+    why: 'Mumbai Indians finished first on the table and defeated Delhi Capitals four times across the season to win back-to-back titles.',
+    factCheck: 'Ishan Kishan hit 30 sixes in 2020—more than any other batter in the tournament.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['rahul chahar']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['alongside fast bowler james pattinson']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['krunal pandya']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'After missing the playoffs for the first time in franchise history in 2020, Chennai Super Kings bounced back in 2021 to win their fourth championship behind openers Ruturaj Gaikwad (635 runs, Orange Cap) and Faf du Plessis (633 runs). Which two overseas players signed ahead of 2021—an English left-hander/off-spinner and a veteran Australian quick—anchored CSK\'s middle overs and bowling attack?',
+    a: ['moeen ali (357 runs and 6 wickets) and josh hazlewood (11 wickets, including 2/29 in the final)', 'josh hazlewood', 'moeen ali'],
+    fact: 'Moeen Ali (357 runs and 6 wickets) and Josh Hazlewood (11 wickets, including 2/29 in the final).',
+    why: 'Moeen Ali\'s promotion to No. 3 injected high-tempo strokeplay against spin, transforming CSK\'s batting tempo.',
+    factCheck: 'Ravindra Jadeja also contributed 227 runs at a strike rate of 145.51 (including his 37-run over off Harshal Patel) and 13 wickets in 2021.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['moeen ali (357 runs', 'moeen ali']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['6 wickets)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['josh hazlewood']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Entering their debut 2022 season after being criticized by pundits for a seemingly light batting lineup at the mega auction, Gujarat Titans topped the table with 20 points and won the championship by winning close chases through collective contributions—with five different players winning multiple Player of the Match awards. Which South African left-hander top-scored for GT in the middle order with 481 runs at an average of 68.71 and strike rate of 142.72?',
+    a: ['david miller (just behind captain hardik pandya\'s 487 runs and shubman gill\'s 483 runs)', 'hardik pandya', 'shubman gill', 'david miller'],
+    fact: 'David Miller (just behind captain Hardik Pandya\'s 487 runs and Shubman Gill\'s 483 runs).',
+    why: 'Combined with Mohammed Shami (20 wickets), Rashid Khan (19 wickets), and Lockie Ferguson (12 wickets), GT\'s bowling depth and finishing prowess proved unbeatable.',
+    factCheck: 'Gujarat Titans won 10 of their 14 league matches in 2022—the highest win tally of the ten-team debut season.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Capturing their fifth championship in the rain-delayed 2023 final in Ahmedabad, Chennai Super Kings overcame injuries to Deepak Chahar, Ben Stokes, and Mukesh Choudhary by turning to a slingy Sri Lankan death bowler nicknamed \"Baby Malinga\" (19 wickets) and a towering Mumbai left-hander who smashed 35 sixes at No. 4 (418 runs at SR 158.33). Identify both players.',
+    a: ['matheesha pathirana and shivam dube', 'matheesha pathirana', 'shivam dube'],
+    fact: 'Matheesha Pathirana and Shivam Dube.',
+    why: 'MS Dhoni utilized Pathirana exclusively in the death overs (overs 13–20), while Dube dismantled middle-overs spin across the tournament.',
+    factCheck: 'Ajinkya Rahane (326 runs at SR 172.48) and Devon Conway (672 runs) completed CSK\'s 2023 championship core.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['matheesha pathirana']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['shivam dube']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Under mentor Gautam Gambhir and captain Shreyas Iyer, Kolkata Knight Riders dominated the 2024 season—winning 11 of 14 completed matches and finishing with an all-time IPL record regular-season Net Run Rate of +1.428 before sweeping through Qualifier 1 and the Final. Which English wicketkeeper-opener formed a devastating opening partnership with Sunil Narine (scoring 435 runs at SR 182.00) before departing early for international duty prior to the playoffs?',
+    a: ['phil salt (replaced in the playoffs by rahmanullah gurbaz)', 'phil salt', 'rahmanullah gurbaz'],
+    fact: 'Phil Salt (replaced in the playoffs by Rahmanullah Gurbaz).',
+    why: 'Phil Salt\'s powerplay aggression alongside Sunil Narine gave KKR explosive starts throughout the league stage, before Salt joined Royal Challengers Bengaluru in 2025 to win another IPL title.',
+    factCheck: 'Varun Chakaravarthy (21 wickets), Harshit Rana (19 wickets), Andre Russell (19 wickets), Mitchell Starc (17 wickets), and Sunil Narine (17 wickets) gave KKR five bowlers with 17 or more wickets in 2024.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Captained by Rajat Patidar and coached by Andy Flower, Royal Challengers Bengaluru finally lifted their maiden IPL trophy on 3 June 2025 in Ahmedabad—defeating Punjab Kings by 6 runs behind Virat Kohli\'s 657-run season, Phil Salt\'s powerplay fireworks, Josh Hazlewood\'s pace, and Krunal Pandya\'s 2/17 in the final. Which former RCB wicketkeeper-batter served as RCB\'s batting coach and mentor during their 2025 and 2026 championship runs?',
+    a: ['dinesh karthik'],
+    fact: 'Dinesh Karthik.',
+    why: 'Having retired from playing for RCB in May 2024, Karthik immediately transitioned into their coaching staff and helped guide the franchise to consecutive titles in 2025 and 2026.',
+    factCheck: 'Leg-spinner Suyash Sharma (3/17 in Qualifier 1 vs PBKS) and finisher Jitesh Sharma also played pivotal roles in RCB\'s maiden title run.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Retaining their crown on 31 May 2026 in Ahmedabad with a 5-wicket win over Gujarat Titans (Virat Kohli 75\\*, Rasikh Salam 3/27, Venkatesh Iyer 32), Royal Challengers Bengaluru became only the third back-to-back IPL champion (after CSK and MI) and the first franchise in history to win both the WPL and IPL titles in the same calendar year. Which New Zealand fast bowler won Player of the Match on debut in RCB\'s 2026 season opener and took 3/39 in Qualifier 1?',
+    a: ['jacob duffy'],
+    fact: 'Jacob Duffy.',
+    why: 'Backed by Bhuvneshwar Kumar\'s 28 wickets, Josh Hazlewood\'s control, and Rajat Patidar\'s captaincy (including 93\\* off 33 balls in Qualifier 1 at Dharamshala), RCB completed a dominant title defence.',
+    factCheck: 'Following their 2026 double, RCB were acquired for an IPL-record US\\$1.78 billion by a consortium of Aditya Birla Group, The Times Group, and Blackstone.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across nineteen completed editions of the Indian Premier League from April 2008 through May 2026, eight distinct franchises have lifted the championship trophy. List all eight championship-winning franchises along with their exact title counts and championship years through 2026.',
+    a: ['1', 'chennai super kings', 'mumbai indians', 'royal challengers bengaluru', 'kolkata knight riders', 'sunrisers hyderabad', 'rajasthan royals', 'gujarat titans', 'deccan chargers'],
+    fact: '1.',
+    why: 'Together, these eight champions account for all 19 IPL seasons contested from 2008 through 2026.',
+    factCheck: 'Among active franchises in the ten-team league, only Delhi Capitals, Punjab Kings, and Lucknow Super Giants remain in pursuit of their maiden IPL championship.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Name the six batters who won the Orange Cap across the first six editions of the IPL (2008 through 2013) in chronological order.',
+    a: ['shaun marsh (2008 — 616), matthew hayden (2009 — 572), sachin tendulkar (2010 — 618), chris gayle (2011 — 608), chris gayle (2012 — 733), and michael hussey (2013 — 733)', 'sachin tendulkar', 'chris gayle', 'michael hussey', 'matthew hayden', 'shaun marsh'],
+    fact: 'Shaun Marsh (2008 — 616), Matthew Hayden (2009 — 572), Sachin Tendulkar (2010 — 618), Chris Gayle (2011 — 608), Chris Gayle (2012 — 733), and Michael Hussey (2013 — 733).',
+    why: 'Australian and West Indian openers won five of the first six Orange Caps, with Sachin Tendulkar (2010) standing as the lone Indian winner in that initial era.',
+    factCheck: 'Chris Gayle (2011–2012) remains the only batter in IPL history to win the Orange Cap in two consecutive seasons.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['shaun marsh']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['matthew hayden']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['sachin tendulkar']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['chris gayle']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['chris gayle']
+      },
+      {
+        label: 'ANSWER 6',
+        answers: ['and michael hussey', 'michael hussey']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Name the seven batters who won the Orange Cap from 2014 through 2020 in chronological order.',
+    a: ['robin uthappa (2014 — 660), david warner (2015 — 562), virat kohli (2016 — 973), david warner (2017 — 641), kane williamson (2018 — 735), david warner (2019 — 692), and kl rahul (2020 — 670)', 'virat kohli', 'david warner', 'kl rahul', 'robin uthappa', 'kane williamson', 'rahul'],
+    fact: 'Robin Uthappa (2014 — 660), David Warner (2015 — 562), Virat Kohli (2016 — 973), David Warner (2017 — 641), Kane Williamson (2018 — 735), David Warner (2019 — 692), and KL Rahul (2020 — 670).',
+    why: 'David Warner won three Orange Caps in a five-year span (2015, 2017, 2019), sandwiched around Virat Kohli\'s all-time record 973-run season in 2016.',
+    factCheck: 'In 2014, Robin Uthappa became the first Orange Cap winner to lift the IPL trophy in the same season.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['robin uthappa']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['david warner']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['david warner']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['kane williamson']
+      },
+      {
+        label: 'ANSWER 6',
+        answers: ['david warner']
+      },
+      {
+        label: 'ANSWER 7',
+        answers: ['and kl rahul', 'kl rahul']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Name the six batters who won the Orange Cap from 2021 through 2026 in chronological order.',
+    a: ['ruturaj gaikwad (2021 — 635), jos buttler (2022 — 863), shubman gill (2023 — 890), virat kohli (2024 — 741), sai sudharsan (2025 — 759), and vaibhav sooryavanshi (2026 — 776)', 'virat kohli', 'shubman gill', 'ruturaj gaikwad', 'jos buttler', 'sai sudharsan', 'vaibhav sooryavanshi'],
+    fact: 'Ruturaj Gaikwad (2021 — 635), Jos Buttler (2022 — 863), Shubman Gill (2023 — 890), Virat Kohli (2024 — 741), Sai Sudharsan (2025 — 759), and Vaibhav Sooryavanshi (2026 — 776).',
+    why: 'Five of the six Orange Caps in this modern era were won by Indian batters, highlighted by teenage phenoms Sai Sudharsan (2025) and Vaibhav Sooryavanshi (2026).',
+    factCheck: 'Virat Kohli (2016 and 2024) became the first Indian player to win multiple Orange Caps.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['ruturaj gaikwad']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['jos buttler']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['shubman gill']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['virat kohli']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['sai sudharsan']
+      },
+      {
+        label: 'ANSWER 6',
+        answers: ['and vaibhav sooryavanshi']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Name the six bowlers who won the Purple Cap across the first six editions of the IPL (2008 through 2013) in chronological order.',
+    a: ['sohail tanvir (2008 — 22), r', 'lasith malinga', 'dwayne bravo', 'sohail tanvir', 'singh', 'pragyan ojha', 'morne morkel'],
+    fact: 'Sohail Tanvir (2008 — 22), R.',
+    why: 'Six different bowlers from five different countries (Pakistan, India, Sri Lanka, South Africa, and West Indies) won the first six Purple Caps.',
+    factCheck: 'Pragyan Ojha (2010) was the first spin bowler to win the Purple Cap.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sohail tanvir']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['r. p. singh']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['pragyan ojha']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['lasith malinga']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['morne morkel']
+      },
+      {
+        label: 'ANSWER 6',
+        answers: ['and dwayne bravo', 'dwayne bravo']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Name the seven bowlers who won the Purple Cap from 2014 through 2020 in chronological order.',
+    a: ['mohit sharma (2014 — 23), dwayne bravo (2015 — 26), bhuvneshwar kumar (2016 — 23), bhuvneshwar kumar (2017 — 26), andrew tye (2018 — 24), imran tahir (2019 — 26), and kagiso rabada (2020 — 30)', 'bhuvneshwar kumar', 'dwayne bravo', 'kagiso rabada', 'mohit sharma', 'andrew tye', 'imran tahir'],
+    fact: 'Mohit Sharma (2014 — 23), Dwayne Bravo (2015 — 26), Bhuvneshwar Kumar (2016 — 23), Bhuvneshwar Kumar (2017 — 26), Andrew Tye (2018 — 24), Imran Tahir (2019 — 26), and Kagiso Rabada (2020 — 30).',
+    why: 'Bhuvneshwar Kumar (2016–2017) became the only bowler in IPL history to win back-to-back Purple Caps, while Imran Tahir (2019) became the oldest winner at age 40.',
+    factCheck: 'Kagiso Rabada\'s 30 wickets in 2020 made him the first bowler since Dwayne Bravo (2013) to reach 30 scalps in a season.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['mohit sharma']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['dwayne bravo']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['bhuvneshwar kumar']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['bhuvneshwar kumar']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['andrew tye']
+      },
+      {
+        label: 'ANSWER 6',
+        answers: ['imran tahir']
+      },
+      {
+        label: 'ANSWER 7',
+        answers: ['and kagiso rabada', 'kagiso rabada']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Name the six bowlers who won the Purple Cap from 2021 through 2026 in chronological order.',
+    a: ['harshal patel (2021 — 32), yuzvendra chahal (2022 — 27), mohammed shami (2023 — 28), harshal patel (2024 — 24), prasidh krishna (2025 — 25), and kagiso rabada (2026 — 29)', 'mohammed shami', 'yuzvendra chahal', 'kagiso rabada', 'prasidh krishna', 'harshal patel'],
+    fact: 'Harshal Patel (2021 — 32), Yuzvendra Chahal (2022 — 27), Mohammed Shami (2023 — 28), Harshal Patel (2024 — 24), Prasidh Krishna (2025 — 25), and Kagiso Rabada (2026 — 29).',
+    why: 'Indian fast bowlers won four of the six Purple Caps in this stretch, alongside wrist-spinner Yuzvendra Chahal (2022) and two-time winner Kagiso Rabada (2026).',
+    factCheck: 'Gujarat Titans housed three Purple Cap winners in four seasons: Mohammed Shami (2023), Prasidh Krishna (2025), and Kagiso Rabada (2026).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['harshal patel']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['yuzvendra chahal']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['mohammed shami']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['harshal patel']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['prasidh krishna']
+      },
+      {
+        label: 'ANSWER 6',
+        answers: ['and kagiso rabada', 'kagiso rabada']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'While Mumbai Indians and Chennai Super Kings share the top spot with five IPL titles apiece, Kolkata Knight Riders sit third all-time with three championships (2012, 2014, and 2024)—ahead of Royal Challengers Bengaluru (2 titles) and four single-title champions. Which two captains led KKR to those three championships?',
+    a: ['gautam gambhir (2012 and 2014) and shreyas iyer (2024, with gautam gambhir serving as team mentor)', 'gautam gambhir', 'shreyas iyer', 'team mentor'],
+    fact: 'Gautam Gambhir (2012 and 2014) and Shreyas Iyer (2024, with Gautam Gambhir serving as Team Mentor).',
+    why: 'Gautam Gambhir was directly involved in leadership roles across all three of Kolkata Knight Riders\' IPL title triumphs.',
+    factCheck: 'Trevor Bayliss coached KKR to their 2012 and 2014 titles, while Chandrakant Pandit coached them to their 2024 crown.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['gautam gambhir (2012', 'gautam gambhir']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2014)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['shreyas iyer']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'At the inaugural 2008 player auction, Chennai Super Kings spent \\$1.5 million on a single player—MS Dhoni. By contrast, approximately how much did Rajasthan Royals spend on their entire auction roster before winning the inaugural title under Shane Warne?',
+    a: ['roughly \\$2', 'roughly'],
+    fact: 'Roughly \\$2.',
+    why: 'Warne built a cohesive unit around budget signings Shane Watson (\\$125k), Sohail Tanvir ($100k), Graeme Smith ($250k), Yusuf Pathan ($475k), and uncapped domestic stars Swapnil Asnodkar and Ravindra Jadeja.',
+    factCheck: 'Following Rajasthan\'s 2008 strategy, the IPL introduced a mandatory minimum purse spend requirement (typically 75% of the salary cap) in future auctions.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'After finishing dead last in 2008 with just two wins in 14 matches, Deccan Chargers completely overhauled their branding ahead of the 2009 season in South Africa—replacing their original beige-and-black jersey and charging-bull crest with a sleek silver-and-blue kit, appointing Adam Gilchrist as captain, and winning the championship. Who coached Deccan Chargers during that 2009 turnaround?',
+    a: ['darren lehmann (former australian middle-order batter, who later coached australia\'s national team)', 'darren lehmann', 'australian', 'australia'],
+    fact: 'Darren Lehmann (former Australian middle-order batter, who later coached Australia\'s national team).',
+    why: 'Lehmann and Gilchrist transformed Deccan\'s team culture in just one off-season, achieving the only last-to-first championship turnaround in IPL history.',
+    factCheck: 'Deccan Chargers also reached the semi-finals in 2010 before financial insolvency led to their termination in 2012.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Despite signing marquee superstars including Yuvraj Singh, Sourav Ganguly, Robin Uthappa, Aaron Finch, Steve Smith, Angelo Mathews, Bhuvneshwar Kumar, Marlon Samuels, Mitchell Marsh, and Jesse Ryder between 2011 and 2013, Pune Warriors India finished 9th, 9th, and 8th across their three seasons—recording the lowest overall win percentage (26.66%, winning 12 of 45 completed matches) of any multi-season IPL franchise. Who coached Pune Warriors India in their inaugural 2011 season?',
+    a: ['geoff marsh (former australian opener and father of shaun and mitchell marsh)', 'geoff marsh', 'australian', 'shaun', 'mitchell marsh'],
+    fact: 'Geoff Marsh (former Australian opener and father of Shaun and Mitchell Marsh).',
+    why: 'Frequent captaincy changes (six captains in three years) and off-field ownership disputes with the BCCI prevented Pune Warriors from ever reaching the postseason.',
+    factCheck: 'Pune Warriors India conceded Chris Gayle\'s record 175\\* (263/5) in April 2013, just weeks before terminating their franchise agreement with the BCCI.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In their debut 2016 campaign, Gujarat Lions topped the regular-season points table with 18 points (9 wins in 14 games) thanks to an explosive overseas opening trio rotated at the top of the order alongside captain Suresh Raina and Dinesh Karthik. Name the three overseas openers who powered Gujarat Lions\' top order in 2016.',
+    a: ['brendon mccullum, aaron finch, and dwayne smith', 'brendon mccullum', 'aaron finch', 'brendon', 'dwayne smith'],
+    fact: 'Brendon McCullum, Aaron Finch, and Dwayne Smith.',
+    why: 'Together with Dwayne Bravo and Ravindra Jadeja, Gujarat Lions boasted one of the most experienced T20 rosters in the league before dissolving in 2017.',
+    factCheck: 'Suresh Raina missed his first-ever IPL match in 2016 when he flew to the Netherlands for the birth of his daughter Gracia, with Brendon McCullum captaining Gujarat Lions in his absence.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['brendon mccullum']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['aaron finch']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and dwayne smith']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Entering the IPL in 2022 as the most expensive franchise purchase in Indian sports history (₹7,090 crore by RPSG Group), Lucknow Super Giants finished third on the league table in both 2022 and 2023 under KL Rahul and coach Andy Flower. Which two franchises eliminated LSG in the Eliminator in 2022 and 2023 respectively?',
+    a: ['royal challengers bangalore in 2022 (at eden gardens, rajat patidar 112\\*) and mumbai indians in 2023 (at chepauk, akash madhwal 5/5)', 'akash madhwal', 'mumbai indians', 'royal challengers bangalore', 'chepauk', 'eden gardens', 'rajat patidar'],
+    fact: 'Royal Challengers Bangalore in 2022 (at Eden Gardens, Rajat Patidar 112\\*) and Mumbai Indians in 2023 (at Chepauk, Akash Madhwal 5/5).',
+    why: 'LSG subsequently missed the playoffs in 2024 (7th), 2025 (7th), and 2026 (10th), leading to Rishabh Pant\'s trade back to Delhi Capitals in June 2026.',
+    factCheck: 'LSG\'s 2022 debut featured Quinton de Kock\'s 140\\* and KL Rahul\'s 616-run campaign.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['royal challengers bangalore in 2022 (at eden gardens', 'royal challengers bangalore', 'eden gardens']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rajat patidar 112\\*)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['mumbai indians in 2023', 'mumbai indians']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'At the conclusion of the 2024 regular season, four franchises finished locked on 14 points (7 wins, 7 losses each) behind KKR (20), SRH (17), and RR (17)—leaving the fourth and final playoff spot to be decided strictly by Net Run Rate. Which franchise claimed that fourth playoff spot on NRR (+0.459) ahead of CSK (+0.392), DC (−0.377), and LSG (−0.667)?',
+    a: ['royal challengers bengaluru (sealing qualification on the final weekend by defeating csk by 27 runs at chinnaswamy)', 'csk', 'royal challengers bengaluru', 'chinnaswamy'],
+    fact: 'Royal Challengers Bengaluru (sealing qualification on the final weekend by defeating CSK by 27 runs at Chinnaswamy).',
+    why: 'RCB had stood in 10th place with just one win from their first eight matches before winning six straight games to sneak into the playoffs on Net Run Rate.',
+    factCheck: 'This set the stage for RCB\'s championship breakthrough the very next season in 2025.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'In the 2019 eight-team IPL season, three franchises finished tied on just 12 points (6 wins, 8 losses each)—Sunrisers Hyderabad, Kolkata Knight Riders, and Kings XI Punjab. Which franchise became the first team in IPL history to qualify for the playoffs with only 12 points (fewer wins than losses), advancing on Net Run Rate (+0.577 vs KKR\'s +0.028)?',
+    a: ['sunrisers hyderabad'],
+    fact: 'Sunrisers Hyderabad.',
+    why: 'SRH\'s dominant Net Run Rate—bolstered by big wins including their 118-run rout of RCB where Jonny Bairstow and David Warner both hit centuries—carried them into the Eliminator.',
+    factCheck: 'No other franchise in the 14-match IPL era has ever reached the playoffs with as few as 12 points.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'When the IPL launched in 2008, its playing conditions initially specified a five-bowler \"bowl-out\" (aiming at unguarded stumps, as used in the 2007 ICC World Twenty20 between India and Pakistan) to break tied matches. How many IPL matches were ever decided by a bowl-out before the Super Over replaced it in 2009?',
+    a: ['zero — not a single match ended in a tie during the inaugural 2008 season, meaning the bowl-out was retired unused when the super over was adopted in 2009', 'zero', 'super over'],
+    fact: 'Zero — not a single match ended in a tie during the inaugural 2008 season, meaning the bowl-out was retired unused when the Super Over was adopted in 2009.',
+    why: 'The very first tied match in IPL history occurred in April 2009 in Cape Town between Rajasthan Royals and Kolkata Knight Riders, debuting the Super Over format.',
+    factCheck: 'Since 2009, every tied IPL fixture has been resolved via Super Over (with consecutive Super Overs introduced in 2020 to replace boundary-count tiebreakers).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During his unbeaten 175 off 66 balls against Pune Warriors India in April 2013, Chris Gayle hit 13 fours (52 runs) and 17 sixes (102 runs). How many total runs did Gayle score strictly in boundaries in that innings—an all-time T20 world record?',
+    a: ['154 runs in boundaries (88% of his 175 runs came from fours and sixes, with only 21 runs scored via singles and twos)'],
+    fact: '154 runs in boundaries (88% of his 175 runs came from fours and sixes, with only 21 runs scored via singles and twos).',
+    why: 'Gayle\'s boundary-to-total ratio remains unmatched in professional cricket.',
+    factCheck: 'Brendon McCullum scored 118 runs in boundaries (10 fours, 13 sixes) during his 158\\* in 2008, while KL Rahul scored 104 runs in boundaries during his 152\\* in 2026.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Across the 2024–2026 high-scoring era, team scoring speed records tumbled repeatedly: Kolkata Knight Riders reached 50 in 2.3 overs (15 balls, 2017 vs RCB); Sunrisers Hyderabad reached 100 in 5.0 overs (30 balls, 2024 vs DC) and 150 in 8.3 overs (51 balls, 2024 vs DC); and which franchise reached the team 200 in the fewest overs in IPL history (14.1 overs, against RCB in April 2024)?',
+    a: ['sunrisers hyderabad (reaching 200/2 in 14', 'sunrisers hyderabad', 'chinnaswamy', 'april'],
+    fact: 'Sunrisers Hyderabad (reaching 200/2 in 14.',
+    why: 'Powered by Travis Head\'s 39-ball hundred and Heinrich Klaasen\'s 67 off 31 balls, SRH shattered the previous fastest team 200 mark (14.4 overs by RCB in their 263/5 in 2013).',
+    factCheck: 'In May 2024, SRH also chased 167 in 9.4 overs against LSG—averaging over 17 runs per over across nearly ten overs.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Awarded at the end-of-season presentation ceremony with a trophy and ₹10 lakh cheque, the IPL Catch of the Season prize celebrates the most athletic boundary-rope or infield catch of the tournament. Name the two players who won Catch of the Season in 2025 and 2026 respectively.',
+    a: ['kamindu mendis (2025 — sunrisers hyderabad) and manish pandey (2026 — kolkata knight riders)', 'manish pandey', 'kolkata knight riders', 'sunrisers hyderabad', 'kamindu mendis'],
+    fact: 'Kamindu Mendis (2025 — Sunrisers Hyderabad) and Manish Pandey (2026 — Kolkata Knight Riders).',
+    why: 'Sri Lankan ambidextrous all-rounder Kamindu Mendis claimed the 2025 prize, while veteran Indian batter Manish Pandey won in 2026.',
+    factCheck: 'Earlier notable Catch of the Season winners include Kieron Pollard, AB de Villiers, Trent Boult, Evin Lewis, Rashid Khan, and Ramandeep Singh (2024).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kamindu mendis']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['manish pandey']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Topped by Sunil Narine (who became the first overseas cricketer to reach 200 IPL appearances in May 2026), name the four overseas stars who joined Narine in the top five all-time overseas IPL appearances leaderboard through 2026.',
+    a: ['kieron pollard (189 matches), ab de villiers (184 matches), david warner (184 matches), and dwayne bravo (161 matches — alongside faf du plessis and shane watson)', 'shane watson', 'ab de villiers', 'david warner', 'faf du plessis', 'kieron pollard', 'dwayne bravo', 'villiers', 'faf', 'plessis'],
+    fact: 'Kieron Pollard (189 matches), AB de Villiers (184 matches), David Warner (184 matches), and Dwayne Bravo (161 matches — alongside Faf du Plessis and Shane Watson).',
+    why: 'Sunil Narine (200+) and Kieron Pollard (189) achieved all of their appearances for a single franchise each (KKR and MI respectively).',
+    factCheck: 'Rashid Khan also surged past 130+ IPL appearances by 2026, establishing himself as the premier overseas spinner of the modern era.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kieron pollard']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['ab de villiers']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['david warner']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['and dwayne bravo', 'dwayne bravo']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'With five IPL championships as head coach of Chennai Super Kings (2010, 2011, 2018, 2021, 2023), Stephen Fleming sits clear atop the coaching leaderboard. Who ranks second all-time among IPL head coaches with three championships (2017, 2019, and 2020 with Mumbai Indians)?',
+    a: ['mahela jayawardene'],
+    fact: 'Mahela Jayawardene.',
+    why: 'Trevor Bayliss (2012, 2014 with KKR) and Andy Flower (2025, 2026 with RCB) sit joint-third with two IPL championships each.',
+    factCheck: 'Ashish Nehra (2022 with GT) and Chandrakant Pandit (2024 with KKR) are the only two Indian head coaches to win an IPL title.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Sustained bowling excellence across a decade in the IPL is exemplified by which Indian leg-spinner—who claimed 18 or more wickets in six consecutive IPL seasons from 2019 through 2024 (18 in 2019, 21 in 2020, 18 in 2021, 27 in 2022, 21 in 2023, and 18 in 2024) across Royal Challengers Bangalore and Rajasthan Royals?',
+    a: ['yuzvendra chahal'],
+    fact: 'Yuzvendra Chahal.',
+    why: 'Chahal\'s metronomic wicket-taking consistency propelled him past Dwayne Bravo and Piyush Chawla to become the first bowler in IPL history to cross 200 career wickets.',
+    factCheck: 'Bhuvneshwar Kumar also took 18 or more wickets in five consecutive seasons for Sunrisers Hyderabad between 2014 and 2018.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Introduced to recognize the unsung curators and groundstaff who prepare high-quality sporting pitches across the season, the IPL Best Pitch and Ground award carries a ₹50 lakh cash prize—five times larger than any individual player trophy on awards night. Name the two stadiums that won this ₹50 lakh prize in 2025 and 2026 respectively.',
+    a: ['arun jaitley cricket stadium, new delhi (2025) and eden gardens, kolkata (2026)', 'eden gardens', 'arun jaitley', 'arun jaitley cricket stadium', 'new delhi', 'kolkata'],
+    fact: 'Arun Jaitley Cricket Stadium, New Delhi (2025) and Eden Gardens, Kolkata (2026).',
+    why: 'Both venues produced thrilling, high-scoring cricket throughout their respective seasons, earning top marks from match referees and umpires.',
+    factCheck: 'Previously, the Wankhede Stadium (Mumbai), Eden Gardens (Kolkata), and PCA Stadium (Mohali) had also won multiple Best Pitch awards.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['arun jaitley cricket stadium', 'arun jaitley']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['new delhi']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['eden gardens']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['kolkata']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Introduced as an official end-of-season award in 2022 to recognize economical powerplay and death bowling, the Most Dot Balls trophy was won in both 2025 and 2026 by the exact same fast bowler after he moved from Royal Challengers Bengaluru to Gujarat Titans for ₹12.25 crore at the Jeddah mega auction. Identify him.',
+    a: ['mohammed siraj'],
+    fact: 'Mohammed Siraj.',
+    why: 'Siraj became the first bowler to win the Most Dot Balls award in consecutive seasons, spearheading Gujarat Titans\' new-ball attack.',
+    factCheck: 'Prasidh Krishna (2022), Mohammed Shami (2023), and Jasprit Bumrah (2024) won the first three editions of the Most Dot Balls award.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Evaluated after every match by on-field and third umpires on adherence to the Spirit of Cricket, respect for opponents, and respect for the laws of the game, Chennai Super Kings lead all franchises with seven Fair Play titles (2008, 2010, 2011, 2013, 2014, 2015, and 2025). Name the three franchises that won the Fair Play Award in 2024, 2025, and 2026 in chronological order.',
+    a: ['sunrisers hyderabad (2024), chennai super kings (2025), and punjab kings (2026)', 'chennai super kings', 'sunrisers hyderabad', 'punjab kings'],
+    fact: 'Sunrisers Hyderabad (2024), Chennai Super Kings (2025), and Punjab Kings (2026).',
+    why: 'Punjab Kings\' disciplined conduct under Ricky Ponting and Shreyas Iyer earned them their first Fair Play trophy since 2009.',
+    factCheck: 'In 2025, Chennai Super Kings won the Fair Play Award despite finishing 10th (last) on the league table.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sunrisers hyderabad']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and punjab kings', 'punjab kings']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'When Royal Challengers Bengaluru defeated Gujarat Titans in Ahmedabad on 31 May 2026, they became the first franchise in Indian cricket history to hold both the Women\'s Premier League (WPL) and Indian Premier League (IPL) championships in the exact same calendar year. Name the two captains who lifted those two trophies for RCB in 2026.',
+    a: ['smriti mandhana (captain of rcb women, winning the 2026 wpl title) and rajat patidar (captain of rcb men, winning the 2026 ipl title)', 'rcb', 'smriti mandhana', 'women', 'rajat patidar', 'men'],
+    fact: 'Smriti Mandhana (captain of RCB Women, winning the 2026 WPL title) and Rajat Patidar (captain of RCB Men, winning the 2026 IPL title).',
+    why: 'Between March 2024 and May 2026, RCB captured four major franchise championships (WPL 2024, IPL 2025, WPL 2026, and IPL 2026), transforming their historical narrative completely.',
+    factCheck: 'Dinesh Karthik served as batting coach and mentor for RCB\'s men\'s squad during both of their IPL championship triumphs.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['smriti mandhana (captain of rcb women', 'rcb']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['winning the 2026 wpl title)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['rajat patidar']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'On 23 June 2026, following Lucknow Super Giants\' 10th-place finish in the 2026 season, Rishabh Pant—who had become the costliest player in IPL auction history at ₹27 crore in November 2024—was traded back to his original franchise Delhi Capitals at a reduced ₹15 crore salary. Which Indian left-arm wrist-spinner moved from Delhi Capitals to Lucknow Super Giants in that direct swap?',
+    a: ['kuldeep yadav'],
+    fact: 'Kuldeep Yadav.',
+    why: 'The trade reunited Rishabh Pant with Delhi Capitals—where he had debuted in 2016 and captained from 2021 to 2024—while giving LSG a premier Indian wrist-spinner.',
+    factCheck: 'Kuldeep Yadav had taken over 45 wickets for Delhi Capitals across the 2022–2024 cycle before his transfer to Lucknow.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'On 26 May 2026 at the HPCA Cricket Stadium in Dharamshala—hosting its first-ever IPL playoff match—Royal Challengers Bengaluru piled up 254/5 against Gujarat Titans before bowling them out for 162 to win by 92 runs. Whose unbeaten 93 off 33 balls shattered the all-time record for the highest team total in an IPL playoff match?',
+    a: ['rcb captain rajat patidar (93\\* off 33 balls, strike rate 281', 'rcb', 'rajat patidar'],
+    fact: 'RCB captain Rajat Patidar (93\\* off 33 balls, strike rate 281.',
+    why: 'RCB\'s 254/5 eclipsed Kings XI Punjab\'s 12-year-old playoff record of 226/6 (set in the 2014 Qualifier 2), while Jacob Duffy took 3/39 to seal the 92-run rout.',
+    factCheck: 'The very next evening (27 May 2026) in Mullanpur, Rajasthan Royals posted 243/8—the second-highest playoff score in IPL history—behind Vaibhav Sooryavanshi\'s 97 off 29 balls to eliminate Sunrisers Hyderabad.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During Rajasthan Royals\' 47-run Eliminator victory over Sunrisers Hyderabad in Mullanpur on 27 May 2026—where he blasted 97 off 29 balls—15-year-old opener Vaibhav Sooryavanshi broke Chris Gayle\'s 2012 record of 59 sixes in a single IPL season. How many total sixes did Sooryavanshi hit across the 2026 season?',
+    a: ['72 sixes (13 more than chris gayle\'s 2012 benchmark of 59)', 'chris gayle'],
+    fact: '72 sixes (13 more than Chris Gayle\'s 2012 benchmark of 59).',
+    why: 'Two days later in Qualifier 2 (29 May 2026), Sooryavanshi hit 96 off 47 balls to become the fastest Indian batter by innings (23) to reach 1,000 IPL runs.',
+    factCheck: 'Sooryavanshi finished the 2026 season with 776 runs, 72 sixes, a 237.30 strike rate, and 436.5 MVP points—sweeping five major end-of-season awards.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'On 25 April 2026 at the Arun Jaitley Stadium, Delhi Capitals posted 264/2 behind KL Rahul\'s record-breaking 152\\* off 67 balls (the highest individual score by an Indian in IPL history). Yet Punjab Kings chased down 265/4 in 18.5 overs behind Prabhsimran Singh\'s 76 off 26 balls to win by 6 wickets. Which franchise had held the previous IPL chase record (262)?',
+    a: ['punjab kings themselves (having chased 262/2 in 18', 'kolkata knight riders', 'punjab kings', 'eden gardens', 'april'],
+    fact: 'Punjab Kings themselves (having chased 262/2 in 18.',
+    why: 'Punjab Kings now own the two highest successful run chases in both IPL and men\'s T20 cricket history (265 and 262).',
+    factCheck: 'KL Rahul won Player of the Match in a losing cause for his unbeaten 152.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'During the 2026 IPL season, Mumbai Indians deployed three different captains across their 14 league fixtures: regular skipper Hardik Pandya, stand-in skipper Suryakumar Yadav (who led against LSG and RCB), and which Indian fast bowler who captained Mumbai Indians for the very first time in his IPL career against Punjab Kings?',
+    a: ['jasprit bumrah'],
+    fact: 'Jasprit Bumrah.',
+    why: 'Bumrah became the first specialist fast bowler to captain Mumbai Indians since Lasith Malinga led the side briefly in 2012.',
+    factCheck: 'Across the 2026 campaign, five different players served as stand-in captains league-wide: Ishan Kishan (SRH, 7 matches), Suryakumar Yadav (MI, 2 matches), Jasprit Bumrah (MI, 1 match), Jitesh Sharma (RCB, 1 match), and Yashasvi Jaiswal (RR, 1 match).'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'For the 2026 IPL season, the ten franchises were seeded into two five-team virtual groups based on total championships won—placing five-time champions Chennai Super Kings in Group A (alongside KKR, RR, RCB, and PBKS) and five-time champions Mumbai Indians in Group B (alongside SRH, GT, DC, and LSG). How many times did each franchise play intra-group opponents versus cross-group opponents?',
+    a: ['once against the four teams in its own group (4 matches) and twice against all five teams in the opposite group (10 matches), totaling 14 league matches per team', 'once'],
+    fact: 'Once against the four teams in its own group (4 matches) and twice against all five teams in the opposite group (10 matches), totaling 14 league matches per team.',
+    why: 'This reversed the 2025 scheduling matrix (where teams played intra-group opponents twice and cross-group opponents once) and ensured two CSK–MI clashes in 2026.',
+    factCheck: 'At the end of the 2026 league stage, RCB (+0.783), GT (+0.695), and SRH (+0.524) finished tied at the top on 18 points, separated solely by Net Run Rate.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['once against the four teams in its own group']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['twice against all five teams in the opposite group']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['totaling 14 league matches per team']
+      }
+    ]
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Between August 2025 and July 2026, several defining figures of the IPL\'s foundational era retired from the league—including Ravichandran Ashwin (August 2025), Andre Russell (November 2025), Mohit Sharma (December 2025), Ajinkya Rahane (July 2026), and which five-time title-winning Chennai Super Kings wicketkeeper-captain who retired after the 2026 season at age 44?',
+    a: ['ms dhoni (who appeared in all 19 editions from 2008 to 2026, retiring with 5 ipl titles as captain, over 5,200 runs, and over 190 wicketkeeping dismissals)', 'ms dhoni', 'dhoni'],
+    fact: 'MS Dhoni (who appeared in all 19 editions from 2008 to 2026, retiring with 5 IPL titles as captain, over 5,200 runs, and over 190 wicketkeeping dismissals).',
+    why: 'Inducted into the ICC Hall of Fame in June 2025, Dhoni stepped back into the CSK captaincy mid-season in 2025 before concluding his playing career following the 2026 campaign.',
+    factCheck: 'Together with Rohit Sharma and Virat Kohli, MS Dhoni formed the defining triumvirate of Indian cricket across the IPL\'s first nineteen editions.'
+  },
+  {
+    cat: 'IPL TOURNAMENT TRIVIA',
+    q: 'Concluding the 900-question IPL Master Question Bank: across nineteen seasons from 18 April 2008 to 31 May 2026, name the **only two franchises** to have won back-to-back titles in the 2010–2020 era, the **third franchise** that joined them by winning back-to-back titles in 2025–2026, and the **sole cricketer** to win Player of the Match in two IPL finals across that entire 19-year span.',
+    a: ['1', 'chennai super kings', 'mumbai indians', 'royal challengers bengaluru', 'pbks', 'sole', 'final player', 'krunal pandya'],
+    fact: '1.',
+    why: 'This synthesis connects the foundational dynasties of Chennai and Mumbai with Royal Challengers Bengaluru\'s modern back-to-back breakthrough and Krunal Pandya\'s unique individual final record.',
+    factCheck: 'Verified across all nineteen IPL editions (2008–2026).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['1. **2010–2020 back-to-back champions:** chennai super kings (2010', 'chennai super kings']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['2011)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['mumbai indians (2019', 'mumbai indians']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['2020) 2. **2025–2026 back-to-back champion:** royal challengers bengaluru (2025', 'royal challengers bengaluru']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['2026) 3. **sole two-time ipl final player of the match winner:** krunal pandya']
       }
     ]
   },
@@ -4017,346 +6927,304 @@ export const tournamentQuestions = [
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Chennai Super Kings home ground; stadium and city.',
-    a: ['stadium: m', 'chepauk', 'chidambaram', 'stadium', 'chidambaram stadium', 'city', 'chennai'],
-    fact: 'Stadium: M.',
-    why: 'CSK home Chepauk.',
-    factCheck: 'Finals often neutral.',
+    q: 'On January 24, 2008, the BCCI auctioned the ownership rights to the eight founding IPL franchises for a combined \\$723.59 million over ten years. Mukesh Ambani\'s Reliance Industries submitted the highest bid at $111.9 million for Mumbai, narrowly edging Vijay Mallya\'s UB Group ($111.6 million for Bangalore). Which consortium submitted the lowest winning bid at $67 million to acquire the Jaipur franchise?',
+    a: ['emerging media (led by manoj badale, purchasing rajasthan royals for \\$67 million)', 'rajasthan royals', 'emerging media', 'manoj badale'],
+    fact: 'Emerging Media (led by Manoj Badale, purchasing Rajasthan Royals for \\$67 million).',
+    why: 'Despite operating on the smallest franchise acquisition price and lowest player payroll in 2008, Rajasthan Royals won the inaugural IPL championship four months later.',
+    factCheck: 'By 2026, Rajasthan Royals\' valuation had multiplied more than 24-fold, selling to RedBird Capital Partners for \\$1.65 billion.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Located in Gahunje on the outskirts of Pune, the Maharashtra Cricket Association Stadium has served as the home ground for Pune Warriors India (2012–2013) and Rising Pune Supergiant (2016–2017), as well as the adopted home ground for Kings XI Punjab (2015) and Chennai Super Kings (2018). Which Indian batter scored an unbeaten 100 for CSK at this venue in May 2018?',
+    a: ['ambati rayudu (100\\* off 62 balls against sunrisers hyderabad)', 'ambati rayudu', 'sunrisers hyderabad'],
+    fact: 'Ambati Rayudu (100\\* off 62 balls against Sunrisers Hyderabad).',
+    why: 'Shane Watson also scored 106 off 57 balls for CSK against Rajasthan Royals at this exact ground in April 2018 during CSK\'s Pune exile.',
+    factCheck: 'In 2022, the MCA Stadium also hosted 15 league matches during the Maharashtra bio-bubble season.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Debuting as Royal Challengers Bangalore\'s Icon Player in 2008, Rahul Dravid captained Rajasthan Royals from 2011 to 2013, served as RR\'s mentor in 2014–2015, became Delhi Daredevils\' mentor in 2016–2017 before taking over India\'s NCA and senior national head coach roles (winning the 2024 T20 World Cup), and returned to the IPL in 2025 as head coach of which franchise?',
+    a: ['rajasthan royals'],
+    fact: 'Rajasthan Royals.',
+    why: 'Dravid rejoined Rajasthan Royals ahead of the November 2024 Jeddah mega auction—overseeing the signing of 13-year-old prodigy Vaibhav Sooryavanshi for ₹1.1 crore.',
+    factCheck: 'Dravid scored 2,174 runs across 89 IPL matches as a player for RCB and RR.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'By captaining Kolkata Knight Riders across the 2025 and 2026 seasons—having previously captained Rajasthan Royals (2018–2019) and stood in as captain for Rising Pune Supergiant (2017)—Ajinkya Rahane joined a select group of Indian cricketers to lead three different IPL franchises. Which other Indian batter captained Punjab Kings, Lucknow Super Giants, and Delhi Capitals?',
+    a: ['kl rahul (joining shreyas iyer, who captained dc, kkr, and pbks)', 'kl rahul', 'shreyas iyer', 'kkr', 'dc', 'pbks', 'rahul'],
+    fact: 'KL Rahul (joining Shreyas Iyer, who captained DC, KKR, and PBKS).',
+    why: 'Rahane, Rahul, and Iyer exemplify the modern mobility of senior Indian leadership figures across the ten-team IPL ecosystem.',
+    factCheck: 'Mahela Jayawardene (KXIP, Kochi Tuskers Kerala, Delhi Daredevils) and Steve Smith (PWI, RPS, RR) are among the overseas players who captained three distinct IPL franchises.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'In September 2020, Kolkata Knight Riders signed an Ohio-based, Pakistan-born fast bowler—who had starred for Trinbago Knight Riders in the Caribbean Premier League—as an injury replacement for English seamer Harry Gurney, making him the first United States cricketer ever signed to an IPL contract. Name him.',
+    a: ['ali khan'],
+    fact: 'Ali Khan.',
+    why: 'Although a side strain prevented Ali Khan from making an on-field appearance for KKR in 2020, his signing marked a milestone for American cricket.',
+    factCheck: 'Former India U-19 World Cup-winning captain Unmukt Chand later emigrated to the USA after playing IPL cricket for DD, MI, and RR.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Between May 2014 and April 2015, Kolkata Knight Riders won ten consecutive IPL matches—closing out their 2014 championship run with nine straight victories before winning their 2015 season opener against Mumbai Indians at Eden Gardens. Which franchise snapped KKR\'s 10-match IPL winning streak in April 2015?',
+    a: ['royal challengers bangalore (winning by 3 wickets at eden gardens behind chris gayle\'s 96)', 'chris gayle', 'royal challengers bangalore', 'eden gardens'],
+    fact: 'Royal Challengers Bangalore (winning by 3 wickets at Eden Gardens behind Chris Gayle\'s 96).',
+    why: 'KKR\'s 10-match streak remains the longest continuous winning streak by any franchise in IPL history.',
+    factCheck: 'Chennai Super Kings (7 consecutive wins in 2013) and Rajasthan Royals (7 consecutive wins in 2008) rank next on the all-time streak list.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'During the two seasons when CSK and RR were suspended, temporary rivals Gujarat Lions and Rising Pune Supergiant met four times—with Gujarat Lions winning their first three encounters in 2016 and April 2017 (highlighted by Andrew Tye\'s debut hat-trick and 5/17) before Ben Stokes\'s 103\\* gave Pune their lone victory in May 2017. Which Gujarat Lions opener scored 85 off 49 balls in their April 2016 chase at Rajkot?',
+    a: ['aaron finch (partnering brendon mccullum\'s 43 to chase 164)', 'brendon mccullum', 'aaron finch', 'brendon'],
+    fact: 'Aaron Finch (partnering Brendon McCullum\'s 43 to chase 164).',
+    why: 'Both temporary franchises dissolved immediately after the 2017 season when CSK and RR returned.',
+    factCheck: 'In their April 2017 meeting in Rajkot, Dwayne Smith (47) and Brendon McCullum (45) helped Gujarat chase 172 despite Steve Smith\'s 43 for Pune. PART 22: STATISTICAL QUIRKS, RARE DISMISSALS, AND UNBROKEN RECORDS (Q711–Q760)'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Across the 19 IPL editions from 2008 through 2026, only two batters ever won the Orange Cap and lifted the championship trophy in the exact same season: Robin Uthappa (2014, KKR) and Ruturaj Gaikwad (2021, CSK)—since in 2025 (Sai Sudharsan, GT) and 2026 (Vaibhav Sooryavanshi, RR), RCB won both titles while Virat Kohli finished outside the Orange Cap top spot. What were Virat Kohli\'s exact run tallies in RCB\'s 2025 and 2026 title-winning campaigns?',
+    a: ['657 runs in 2025 and 675 runs in 2026'],
+    fact: '657 runs in 2025 and 675 runs in 2026.',
+    why: 'Kohli\'s consistency (exceeding 650 runs in both championship seasons, plus 75\\* in the 2026 final) allowed Rajat Patidar\'s squad to capture back-to-back trophies.',
+    factCheck: 'In 2016, when Kohli scored a record 973 runs and won the Orange Cap, RCB lost the final by 8 runs to SRH.',
     parts: [
       {
-        label: 'Stadium',
-        answers: ['m', 'chepauk', 'chidambaram']
+        label: 'ANSWER 1',
+        answers: ['657 runs in 2025']
       },
       {
-        label: 'City',
-        answers: ['chennai']
+        label: 'ANSWER 2',
+        answers: ['675 runs in 2026']
       }
     ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Mumbai Indians home ground; stadium and city.',
-    a: ['stadium: wankhede stadium city: mumbai', 'wankhede', 'stadium', 'wankhede stadium city', 'mumbai'],
-    fact: 'Stadium: Wankhede Stadium City: Mumbai.',
-    why: 'MI home Wankhede.',
-    factCheck: 'Finals often neutral.',
+    q: 'Debuting for Mumbai Indians in a single appearance in 2012 before spending four transformative seasons as Kolkata Knight Riders\' vice-captain and finisher (2014–2017, winning the 2014 title), Suryakumar Yadav returned to Mumbai Indians at the 2018 mega-auction for ₹3.2 crore—immediately blossoming into a prolific No. 3 batter and winning two IPL MVP awards (2023 and 2025). List the three seasons in which Suryakumar won IPL titles.',
+    a: ['2014 (with kolkata knight riders), 2019 (with mumbai indians), and 2020 (with mumbai indians)', 'mumbai indians', 'kolkata knight riders'],
+    fact: '2014 (with Kolkata Knight Riders), 2019 (with Mumbai Indians), and 2020 (with Mumbai Indians).',
+    why: 'In 2020, Suryakumar scored 480 runs at a strike rate of 145.01 to anchor Mumbai\'s title defence.',
+    factCheck: 'Suryakumar also captained India to victory in the 2026 ICC Men\'s T20 World Cup before handing over India\'s T20I captaincy to Shreyas Iyer in June 2026.',
     parts: [
       {
-        label: 'Stadium',
-        answers: ['wankhede stadium', 'wankhede']
+        label: 'ANSWER 1',
+        answers: ['2014']
       },
       {
-        label: 'City',
-        answers: ['mumbai']
+        label: 'ANSWER 2',
+        answers: ['2019']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and 2020']
       }
     ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Kolkata Knight Riders home ground; stadium and city.',
-    a: ['stadium: eden gardens city: kolkata', 'eden gardens', 'stadium', 'eden gardens city', 'kolkata'],
-    fact: 'Stadium: Eden Gardens City: Kolkata.',
-    why: 'KKR home Eden.',
-    factCheck: 'Finals often neutral.',
+    q: 'After representing Pune Warriors India (2011–2013) and spending eleven seasons as Sunrisers Hyderabad\'s swing spearhead (2014–2024, winning back-to-back Purple Caps in 2016 and 2017 and the 2016 title), Bhuvneshwar Kumar joined Royal Challengers Bengaluru at the Jeddah mega auction—helping RCB win back-to-back titles in 2025 and 2026 and finishing second on the 2026 Purple Cap table with 28 wickets. List the three years in which Bhuvneshwar won IPL titles.',
+    a: ['2016 (with sunrisers hyderabad), 2025 (with royal challengers bengaluru), and 2026 (with royal challengers bengaluru)', 'royal challengers bengaluru', 'sunrisers hyderabad'],
+    fact: '2016 (with Sunrisers Hyderabad), 2025 (with Royal Challengers Bengaluru), and 2026 (with Royal Challengers Bengaluru).',
+    why: 'In the 2026 final against Gujarat Titans in Ahmedabad, Bhuvneshwar removed Orange Cap contender Sai Sudharsan early in the powerplay to set up RCB\'s five-wicket victory.',
+    factCheck: 'Bhuvneshwar\'s 28 wickets in 2026 represented his highest single-season wicket tally across his entire 16-year IPL career.',
     parts: [
       {
-        label: 'Stadium',
-        answers: ['eden gardens']
+        label: 'ANSWER 1',
+        answers: ['2016']
       },
       {
-        label: 'City',
-        answers: ['kolkata']
+        label: 'ANSWER 2',
+        answers: ['2025']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and 2026']
       }
     ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Royal Challengers Bengaluru home ground; stadium and city.',
-    a: ['stadium: m', 'chinnaswamy', 'stadium', 'chinnaswamy stadium city', 'bengaluru'],
-    fact: 'Stadium: M.',
-    why: 'RCB home Chinnaswamy.',
-    factCheck: 'Finals often neutral.',
+    q: 'Debuting with Sunrisers Hyderabad in 2015, playing for KKR in 2017 and Delhi in 2018–2019, winning the 2020 title with Mumbai Indians (taking 25 wickets and winning Final POTM), starring for Rajasthan Royals from 2022 to 2024, and returning to Mumbai Indians at the Jeddah mega auction in 2025, how many wickets did Boult take in his 2020 championship season for MI?',
+    a: ['25 wickets (finishing third behind kagiso rabada\'s 30 and jasprit bumrah\'s 27)', 'jasprit bumrah', 'kagiso rabada'],
+    fact: '25 wickets (finishing third behind Kagiso Rabada\'s 30 and Jasprit Bumrah\'s 27).',
+    why: 'Boult\'s new-ball swing inside the powerplay made him the highest powerplay wicket-taker across the 2020–2024 IPL cycle.',
+    factCheck: 'Boult\'s first-ball dismissal of Marcus Stoinis in the 2020 final remains the only first-ball wicket in IPL final history.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Beginning with Kolkata Knight Riders\' acquisition of Trinbago Knight Riders in the Caribbean Premier League in 2015, IPL franchise owners expanded globally into South Africa\'s SA20 (where all six franchises are owned by IPL parent groups), the UAE\'s ILT20, and Major League Cricket (MLC) in the United States. Which IPL franchise group owns MI Cape Town (SA20), MI Emirates (ILT20), and MI New York (MLC)?',
+    a: ['reliance industries / indiawin sports (owners of mumbai indians)', 'mumbai indians', 'reliance industries', 'indiawin sports'],
+    fact: 'Reliance Industries / Indiawin Sports (owners of Mumbai Indians).',
+    why: 'Mumbai Indians\' global network won the inaugural 2023 MLC title (MI New York), the 2024 ILT20 title (MI Emirates), and the 2025 SA20 title (MI Cape Town), making them the first ownership group to win titles across four continents\' T20 leagues.',
+    factCheck: 'Chennai Super Kings (Joburg Super Kings, Texas Super Kings), Rajasthan Royals (Paarl Royals, Barbados Royals), Delhi Capitals (Pretoria Capitals, Dubai Capitals, Seattle Orcas), and Sunrisers Hyderabad (Sunrisers Eastern Cape) also operate multi-league global portfolios.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Between 2012 and 2024, Kolkata Knight Riders captured three IPL championships (2012, 2014, and 2024) while finishing runners-up once (2021). What calendar-year pattern unites all three of KKR\'s championship victories—contrasting with Mumbai Indians\' four odd-year titles between 2013 and 2019?',
+    a: ['all three of kkr\'s ipl championships (2012, 2014, and 2024) were won in even-numbered calendar years', 'kkr', 'all'],
+    fact: 'All three of KKR\'s IPL championships (2012, 2014, and 2024) were won in even-numbered calendar years.',
+    why: 'By contrast, Chennai Super Kings have won titles in both even years (2010, 2018) and odd years (2011, 2021, 2023).',
+    factCheck: 'Sunil Narine is the only cricketer to have played in all three of KKR\'s championship triumphs (2012, 2014, and 2024).',
     parts: [
       {
-        label: 'Stadium',
-        answers: ['m', 'chinnaswamy']
+        label: 'ANSWER 1',
+        answers: ['all three of kkr\'s ipl championships (2012', 'kkr']
       },
       {
-        label: 'City',
-        answers: ['bengaluru']
+        label: 'ANSWER 2',
+        answers: ['2014']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and 2024) were won in even-numbered calendar years']
       }
     ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Sunrisers Hyderabad home ground; stadium and city.',
-    a: ['stadium: rajiv gandhi international cricket stadium city: hyderabad', 'rajiv gandhi', 'stadium', 'rajiv gandhi international cricket stadium city', 'hyderabad'],
-    fact: 'Stadium: Rajiv Gandhi International Cricket Stadium City: Hyderabad.',
-    why: 'SRH home RGI.',
-    factCheck: 'Finals often neutral.',
+    q: 'After Royal Challengers Bengaluru ended their 18-season title drought with back-to-back championships in 2025 and 2026, only three active franchises in the ten-team IPL have yet to lift the trophy. Name all three active titleless franchises.',
+    a: ['delhi capitals, punjab kings, and lucknow super giants', 'delhi capitals', 'punjab kings', 'lucknow super giants'],
+    fact: 'Delhi Capitals, Punjab Kings, and Lucknow Super Giants.',
+    why: 'Both Delhi Capitals (2020) and Punjab Kings (2014, 2025) have reached IPL finals without winning, whereas Lucknow Super Giants (founded in 2022) have reached the Eliminator three times (2022, 2023, 2024) without advancing to a final.',
+    factCheck: 'Among defunct franchises, Pune Warriors India (2011–2013), Kochi Tuskers Kerala (2011), and Gujarat Lions (2016–2017) never won a title, while Rising Pune Supergiant finished runners-up in 2017.',
     parts: [
       {
-        label: 'Stadium',
-        answers: ['rajiv gandhi international cricket stadium', 'rajiv gandhi']
+        label: 'ANSWER 1',
+        answers: ['delhi capitals']
       },
       {
-        label: 'City',
-        answers: ['hyderabad']
+        label: 'ANSWER 2',
+        answers: ['punjab kings']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and lucknow super giants', 'lucknow super giants']
       }
     ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Delhi Capitals home ground; stadium and city.',
-    a: ['stadium: arun jaitley stadium (feroz shah kotla) city: delhi', 'feroz shah kotla', 'arun jaitley', 'stadium', 'arun jaitley stadium', 'city', 'delhi'],
-    fact: 'Stadium: Arun Jaitley Stadium (Feroz Shah Kotla) City: Delhi.',
-    why: 'DC home Arun Jaitley.',
-    factCheck: 'Formerly Feroz Shah Kotla.',
+    q: 'Across the 2008–2026 era, which Trinidadian mystery spinner holds the all-time IPL record for taking the most career wickets against a single opponent—claiming over 35 wickets against Punjab Kings (formerly Kings XI Punjab), including his 2012 5/19 and 2013 hat-trick?',
+    a: ['sunil narine (36+ wickets against punjab kings, ahead of yuzvendra chahal and bhuvneshwar kumar)', 'sunil narine', 'bhuvneshwar kumar', 'yuzvendra chahal', 'punjab kings'],
+    fact: 'Sunil Narine (36+ wickets against Punjab Kings, ahead of Yuzvendra Chahal and Bhuvneshwar Kumar).',
+    why: 'Narine consistently dominated Punjab\'s middle order across 15 seasons with Kolkata Knight Riders.',
+    factCheck: 'Similarly, Dwayne Bravo claimed 32 wickets against Mumbai Indians—the highest tally by a fast bowler against a single IPL opponent.'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Which two iconic openers—one an Australian southpaw who dominated Kolkata Knight Riders and Punjab Kings, and the other an Indian right-hander who surpassed 1,100 career IPL runs against both Delhi Capitals and Chennai Super Kings—sit atop the all-time IPL charts for most runs against a single opponent?',
+    a: ['david warner (1,134+ runs against punjab kings and 1,093+ runs against kkr) and virat kohli (1,100+ runs against chennai super kings and delhi capitals)', 'virat kohli', 'david warner', 'chennai super kings', 'kkr', 'delhi capitals', 'punjab kings'],
+    fact: 'David Warner (1,134+ runs against Punjab Kings and 1,093+ runs against KKR) and Virat Kohli (1,100+ runs against Chennai Super Kings and Delhi Capitals).',
+    why: 'Rohit Sharma also crossed 1,000 career IPL runs against Kolkata Knight Riders, making Warner, Kohli, and Rohit the first batters in the 1,000-run-vs-one-opponent club.',
+    factCheck: 'Shikhar Dhawan also surpassed 1,000 career runs against Chennai Super Kings.',
     parts: [
       {
-        label: 'Stadium',
-        answers: ['arun jaitley stadium (feroz shah kotla)', 'feroz shah kotla', 'arun jaitley']
+        label: 'ANSWER 1',
+        answers: ['david warner (1', 'david warner']
       },
       {
-        label: 'City',
-        answers: ['delhi']
+        label: 'ANSWER 2',
+        answers: ['134+ runs against punjab kings', 'punjab kings']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['1']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['093+ runs against kkr)', 'kkr']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['virat kohli']
       }
     ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Rajasthan Royals home ground; stadium and city.',
-    a: ['stadium: sawai mansingh stadium city: jaipur', 'sawai mansingh', 'jaipur', 'stadium', 'sawai mansingh stadium city'],
-    fact: 'Stadium: Sawai Mansingh Stadium City: Jaipur.',
-    why: 'RR home Sawai Mansingh.',
-    factCheck: 'Finals often neutral.',
+    q: 'Across the nineteen IPL seasons from 2008 through 2026, one franchise has housed the tournament\'s Most Valuable Player / Player of the Tournament five times—more than any other team—courtesy of Sunil Narine (2012, 2018, 2024) and Andre Russell (2015, 2019). Identify this franchise.',
+    a: ['kolkata knight riders (five mvp winners across 2012–2024)', 'kolkata knight riders'],
+    fact: 'Kolkata Knight Riders (five MVP winners across 2012–2024).',
+    why: 'Rajasthan Royals rank second with four MVP winners: Shane Watson (2008, 2013), Jofra Archer (2020), Jos Buttler (2022), and Vaibhav Sooryavanshi (2026).',
+    factCheck: 'Remarkably, Chennai Super Kings—despite winning five championships and reaching ten finals—have never had a player win the seasonal MVP / Player of the Tournament award!'
+  },
+  {
+    cat: 'FRANCHISE CHRONICLES',
+    q: 'Despite Chennai Super Kings winning five IPL championships (2010, 2011, 2018, 2021, 2023), zero CSK players have ever won the seasonal Most Valuable Player / Player of the Tournament award. Conversely, which two franchises share the all-time record for housing the most Orange Cap winners (four each) across 2008–2026?',
+    a: ['sunrisers hyderabad (four orange caps: david warner in 2015, 2017, and 2019, plus kane williamson in 2018) and royal challengers bengaluru (four orange caps: chris gayle in 2011 and 2012, plus virat kohli in 2016 and 2024)', 'virat kohli', 'chris gayle', 'david warner', 'kane williamson', 'royal challengers bengaluru', 'sunrisers hyderabad', 'orange caps'],
+    fact: 'Sunrisers Hyderabad (four Orange Caps: David Warner in 2015, 2017, and 2019, plus Kane Williamson in 2018) and Royal Challengers Bengaluru (four Orange Caps: Chris Gayle in 2011 and 2012, plus Virat Kohli in 2016 and 2024).',
+    why: 'SRH and RCB share the all-time Orange Cap franchise record with four apiece, ahead of CSK (3: Matthew Hayden 2009, Michael Hussey 2013, Ruturaj Gaikwad 2021).',
+    factCheck: 'On the Purple Cap leaderboard, Sunrisers Hyderabad / Deccan Chargers (4 combined: RP Singh, Pragyan Ojha, Bhuvneshwar Kumar x2) and Gujarat Titans (3: Mohammed Shami 2023, Prasidh Krishna 2025, Kagiso Rabada 2026) lead the modern era.',
     parts: [
       {
-        label: 'Stadium',
-        answers: ['sawai mansingh stadium', 'sawai mansingh']
+        label: 'ANSWER 1',
+        answers: ['sunrisers hyderabad (four orange caps: david warner in 2015', 'david warner', 'sunrisers hyderabad']
       },
       {
-        label: 'City',
-        answers: ['jaipur']
+        label: 'ANSWER 2',
+        answers: ['2017']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and 2019']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['plus kane williamson in 2018)', 'kane williamson']
+      },
+      {
+        label: 'ANSWER 5',
+        answers: ['royal challengers bengaluru']
       }
     ]
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Punjab Kings home ground; stadium and city.',
-    a: ['stadium: pca stadium city: mohali', 'pca stadium', 'mohali', 'stadium', 'stadium city'],
-    fact: 'Stadium: PCA Stadium City: Mohali.',
-    why: 'PBKS home PCA Mohali; also Dharamshala.',
-    factCheck: 'Renamed.',
-    parts: [
-      {
-        label: 'Stadium',
-        answers: ['pca stadium']
-      },
-      {
-        label: 'City',
-        answers: ['mohali']
-      }
-    ]
+    q: 'In January 2008, all eight founding IPL franchises combined were sold by the BCCI for US\\$723.59 million (led by Mumbai Indians at $111.9 million and Royal Challengers Bangalore at $111.6 million). By 2026, two founding franchises alone—Rajasthan Royals ($1.65 billion to RedBird Capital Partners) and Royal Challengers Bengaluru ($1.78 billion to the Aditya Birla–Times Group–Blackstone consortium)—sold for a combined US$3.43 billion. By approximately what multiple did RCB\'s valuation grow between 2008 and 2026?',
+    a: ['nearly 16-fold (from \\$111', 'nearly'],
+    fact: 'Nearly 16-fold (from \\$111.',
+    why: 'Back-to-back IPL championships in 2025 and 2026, combined with the 2026 WPL title and the ₹48,390 crore media rights cycle, propelled RCB to the highest valuation in franchise cricket history.',
+    factCheck: 'Rajasthan Royals\' growth from \\$67 million (2008) to $1.65 billion (2026) represented a 24.6-fold increase over 18 years.'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Gujarat Titans home ground; stadium and city.',
-    a: ['stadium: narendra modi stadium city: ahmedabad', 'narendra modi stadium', 'stadium', 'narendra modi stadium city', 'ahmedabad'],
-    fact: 'Stadium: Narendra Modi Stadium City: Ahmedabad.',
-    why: 'GT home NMS.',
-    factCheck: 'Won title here 2022.',
-    parts: [
-      {
-        label: 'Stadium',
-        answers: ['narendra modi stadium']
-      },
-      {
-        label: 'City',
-        answers: ['ahmedabad']
-      }
-    ]
+    q: 'By defeating Gujarat Titans on 31 May 2026 after winning the WPL earlier in the year, Royal Challengers Bengaluru became the first franchise to win both trophies in the same calendar year. Which is the only other franchise organization to have won championships in both the IPL and the Women\'s Premier League (WPL)?',
+    a: ['mumbai indians (5 ipl titles: 2013, 2015, 2017, 2019, 2020; and 2 wpl titles: 2023 and 2025 under harmanpreet kaur)', 'mumbai indians', 'harmanpreet kaur'],
+    fact: 'Mumbai Indians (5 IPL titles: 2013, 2015, 2017, 2019, 2020; and 2 WPL titles: 2023 and 2025 under Harmanpreet Kaur).',
+    why: 'Across the first four WPL seasons (2023–2026), Mumbai Indians (2023, 2025) and Royal Challengers Bengaluru (2024, 2026) split all four championships.',
+    factCheck: 'Delhi Capitals finished runners-up in each of the first three WPL finals (2023, 2024, 2025) under Meg Lanning.'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Lucknow Super Giants home ground; stadium and city.',
-    a: ['stadium: ekana cricket stadium city: lucknow', 'stadium', 'ekana cricket stadium city', 'lucknow'],
-    fact: 'Stadium: Ekana Cricket Stadium City: Lucknow.',
-    why: 'LSG home Ekana.',
-    factCheck: 'Added 2022.',
-    parts: [
-      {
-        label: 'Stadium',
-        answers: ['ekana cricket stadium']
-      },
-      {
-        label: 'City',
-        answers: ['lucknow']
-      }
-    ]
+    q: 'Having operated on a 10-team, 74-match schedule (70 league + 4 playoff) for five consecutive seasons from 2022 through 2026 (after deferring a planned 84-match expansion in 2026), what full-round-robin match count is projected when the next IPL media-rights cycle begins in 2028?',
+    a: ['94 matches (90 league matches—18 per team in a full home-and-away double round-robin—plus 4 playoff matches)'],
+    fact: '94 matches (90 league matches—18 per team in a full home-and-away double round-robin—plus 4 playoff matches).',
+    why: 'A 94-match schedule will restore complete schedule symmetry among all ten franchises for the first time since the eight-team era ended in 2021.',
+    factCheck: 'In 2026, the ten teams were seeded into two virtual five-team groups based on historical championships won so that each side played 14 league fixtures.'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'The eight franchises in inaugural 2008.',
-    a: ['teams: chennai super kings, delhi daredevils, kolkata knight riders, kings xi punjab, mumbai indians, rajasthan royals, royal challengers bangalore, deccan chargers', 'chennai super kings', 'mumbai indians', 'royal challengers bangalore', 'kolkata knight riders', 'rajasthan royals', 'delhi daredevils', 'kings xi punjab', 'deccan chargers', 'teams'],
-    fact: 'Teams: Chennai Super Kings, Delhi Daredevils, Kolkata Knight Riders, Kings XI Punjab, Mumbai Indians, Rajasthan Royals, Royal Challengers Bangalore, Deccan Chargers.',
-    why: '2008 eight teams.',
-    factCheck: 'Names changed since.'
+    q: 'In the 2010 IPL season, Chennai Super Kings won only two of their first seven matches and squeaked into the semi-finals in third place on 14 points (7 wins, 7 losses) only after MS Dhoni hit 54\\* off 29 balls in Dharamshala—before defeating Deccan Chargers and Mumbai Indians to win their maiden trophy. What unique distinction does CSK\'s 2010 campaign hold?',
+    a: ['they are the only franchise in ipl history to win the championship after winning only half (7 of 14) of their regular-season league matches', 'they'],
+    fact: 'They are the only franchise in IPL history to win the championship after winning only half (7 of 14) of their regular-season league matches.',
+    why: 'CSK\'s 2010 triumph initiated a golden decade in which they appeared in eight of the next eleven IPL finals.',
+    factCheck: 'No other IPL champion has ever finished the regular league phase with fewer than 16 points.'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Franchises no longer in IPL; list several.',
-    a: ['defunct: deccan chargers, kochi tuskers kerala, pune warriors india, rising pune supergiant, gujarat lions', 'deccan chargers', 'kochi tuskers kerala', 'pune warriors india', 'rising pune supergiant', 'gujarat lions', 'defunct'],
-    fact: 'Defunct: Deccan Chargers, Kochi Tuskers Kerala, Pune Warriors India, Rising Pune Supergiant, Gujarat Lions.',
-    why: 'Verified.',
-    factCheck: 'SRH replaced Deccan; Kochi terminated; Pune exited; RPS/GL 2016-17.'
+    q: 'Across the 2008–2026 era, fifteen IPL matches ended in ties decided by Super Overs. Which franchise holds the all-time IPL record for winning the most Super Over tiebreakers (four Super Over victories, including wins in 2013, 2019, 2020, and 2025)?',
+    a: ['delhi capitals (defeating srh in 2013, kkr in 2019, kxip in 2020, and rajasthan royals on 16 april 2025)', 'kkr', 'srh', 'rajasthan royals', 'delhi capitals', 'kxip', 'april'],
+    fact: 'Delhi Capitals (defeating SRH in 2013, KKR in 2019, KXIP in 2020, and Rajasthan Royals on 16 April 2025).',
+    why: 'Led by bowlers like Kagiso Rabada and Mitchell Starc, Delhi Capitals have consistently thrived in one-over eliminators.',
+    factCheck: 'Punjab Kings (three Super Over wins, including the 2020 Double Super Over vs MI) and Rajasthan Royals (three wins, including the 2009 inaugural Super Over and 2014 boundary-count tiebreaker) rank second.'
   },
   {
     cat: 'FRANCHISE CHRONICLES',
-    q: 'Franchise renamings; give old→new + year.',
-    a: ['change 1: delhi daredevils → delhi capitals (2018) change 2: kings xi punjab → punjab kings (2021) change 3: royal challengers bangalore → royal challengers bengaluru (2024)', 'royal challengers bangalore', 'royal challengers bengaluru', 'delhi capitals', 'delhi daredevils', 'kings xi punjab', 'punjab kings', 'change', 'kings', 'punjab'],
-    fact: 'Change 1: Delhi Daredevils → Delhi Capitals (2018) Change 2: Kings XI Punjab → Punjab Kings (2021) Change 3: Royal Challengers Bangalore → Royal Challengers Bengaluru (2024).',
-    why: 'Verified.',
-    factCheck: 'Identities retained.',
-    parts: [
-      {
-        label: 'Change 1',
-        answers: ['delhi daredevils → delhi capitals (2018)', 'delhi capitals', 'delhi daredevils']
-      },
-      {
-        label: 'Change 2',
-        answers: ['kings xi punjab → punjab kings (2021)', 'kings xi punjab', 'punjab kings']
-      },
-      {
-        label: 'Change 3',
-        answers: ['royal challengers bangalore → royal challengers bengaluru (2024)', 'royal challengers bangalore', 'royal challengers bengaluru']
-      }
-    ]
-  },
-  {
-    cat: 'FRANCHISE CHRONICLES',
-    q: 'Sunrisers Hyderabad succeeded Deccan Chargers.',
-    a: ['predecessor: deccan chargers replacement: sunrisers hyderabad year: 2013 title: srh won 2016', 'sunrisers hyderabad', 'srh', 'deccan chargers', 'predecessor', 'deccan chargers replacement', 'sunrisers hyderabad year', 'title'],
-    fact: 'Predecessor: Deccan Chargers Replacement: Sunrisers Hyderabad Year: 2013 Title: SRH won 2016.',
-    why: 'DC ceased 2012; SRH 2013; title 2016.',
-    factCheck: 'Rohit started with DC.',
-    parts: [
-      {
-        label: 'Predecessor',
-        answers: ['deccan chargers']
-      },
-      {
-        label: 'Replacement',
-        answers: ['sunrisers hyderabad']
-      },
-      {
-        label: 'Year',
-        answers: ['2013']
-      },
-      {
-        label: 'Title',
-        answers: ['srh won 2016', 'srh']
-      }
-    ]
-  },
-  {
-    cat: 'FRANCHISE CHRONICLES',
-    q: 'Kochi Tuskers Kerala, 2011.',
-    a: ['team: kochi tuskers kerala season: 2011 fate: terminated for contractual breach', 'kochi tuskers kerala', 'kochi tuskers kerala season', 'fate', 'terminated'],
-    fact: 'Team: Kochi Tuskers Kerala Season: 2011 Fate: Terminated for contractual breach.',
-    why: 'One season; BCCI terminated.',
-    factCheck: '10-team era.',
-    parts: [
-      {
-        label: 'Team',
-        answers: ['kochi tuskers kerala']
-      },
-      {
-        label: 'Season',
-        answers: ['2011']
-      },
-      {
-        label: 'Fate',
-        answers: ['terminated for contractual breach']
-      }
-    ]
-  },
-  {
-    cat: 'FRANCHISE CHRONICLES',
-    q: '2016-2017 suspended pair + replacements.',
-    a: ['suspended 1: chennai super kings suspended 2: rajasthan royals replacement 1: gujarat lions replacement 2: rising pune supergiant', 'chennai super kings', 'rajasthan royals', 'rising pune supergiant', 'gujarat lions', 'suspended', 'chennai super kings suspended', 'rajasthan royals replacement', 'gujarat lions replacement'],
-    fact: 'Suspended 1: Chennai Super Kings Suspended 2: Rajasthan Royals Replacement 1: Gujarat Lions Replacement 2: Rising Pune Supergiant.',
-    why: '2013 betting case; two-year ban; returned 2018.',
-    factCheck: '2017 champion MI.',
-    parts: [
-      {
-        label: 'Suspended 1',
-        answers: ['chennai super kings']
-      },
-      {
-        label: 'Suspended 2',
-        answers: ['rajasthan royals']
-      },
-      {
-        label: 'Replacement 1',
-        answers: ['gujarat lions']
-      },
-      {
-        label: 'Replacement 2',
-        answers: ['rising pune supergiant']
-      }
-    ]
-  },
-  {
-    cat: 'FRANCHISE CHRONICLES',
-    q: '2022 expansion teams + cities.',
-    a: ['team 1: gujarat titans city 1: ahmedabad team 2: lucknow super giants city 2: lucknow', 'gujarat titans', 'lucknow super giants', 'gujarat titans city', 'ahmedabad team', 'lucknow super giants city', 'lucknow'],
-    fact: 'Team 1: Gujarat Titans City 1: Ahmedabad Team 2: Lucknow Super Giants City 2: Lucknow.',
-    why: 'Added 2022; 10 teams.',
-    factCheck: 'GT first champions among new.',
-    parts: [
-      {
-        label: 'Team 1',
-        answers: ['gujarat titans']
-      },
-      {
-        label: 'City 1',
-        answers: ['ahmedabad']
-      },
-      {
-        label: 'Team 2',
-        answers: ['lucknow super giants']
-      },
-      {
-        label: 'City 2',
-        answers: ['lucknow']
-      }
-    ]
-  },
-  {
-    cat: 'FRANCHISE CHRONICLES',
-    q: 'Most IPL titles.',
-    a: ['tied leaders: chennai super kings & mumbai indians titles: 5 each csk years: 2010, 2011, 2018, 2021, 2023 mi years: 2013, 2015, 2017, 2019, 2020', 'chennai super kings', 'csk', 'mumbai indians', 'mi', 'mumbai indians titles'],
-    fact: 'Tied leaders: Chennai Super Kings & Mumbai Indians Titles: 5 each CSK years: 2010, 2011, 2018, 2021, 2023 MI years: 2013, 2015, 2017, 2019, 2020.',
-    why: 'Verified Q500 + table.',
-    factCheck: 'KKR 3; RCB 2; others 1.',
-    parts: [
-      {
-        label: 'Tied leaders',
-        answers: ['chennai super kings & mumbai indians', 'chennai super kings', 'mumbai indians']
-      },
-      {
-        label: 'Titles',
-        answers: ['5 each']
-      },
-      {
-        label: 'CSK years',
-        answers: ['csk']
-      },
-      {
-        label: 'MI years',
-        answers: ['mi']
-      }
-    ]
+    q: 'Across the IPL\'s expansion and suspension cycles, Pune had two franchises (Pune Warriors India 2011–2013; Rising Pune Supergiant 2016–2017) and Gujarat had two franchises (Gujarat Lions 2016–2017; Gujarat Titans 2022–present). Which Australian white-ball captain represented Pune Warriors India (2013), Gujarat Lions (2016–2017), and seven other franchises across his nine-team nomadic career?',
+    a: ['aaron finch'],
+    fact: 'Aaron Finch.',
+    why: 'Finch\'s nine franchises (RR, DD, PWI, SRH, MI, GL, KXIP, RCB, KKR) span every era of IPL expansion and realignment.',
+    factCheck: 'Left-arm pacer Jaydev Unadkat ranks second all-time with eight distinct IPL franchises.'
   }
 ];

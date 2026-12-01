@@ -10461,6 +10461,12 @@ The extra-fielder-inside-the-circle penalty directly punishes slow over-rates du
 Additional fact check:
 In 2025, adopting the ICC Code of Conduct for T20Is further shifted individual over-rate sanctions toward demerit points rather than automatic carryover match bans.
 
+Accepted:
+four fielders outside the 30-yard circle
+only four fielders outside the 30-yard circle
+four fielders outside the circle
+four outside the circle
+
 Q760. Level 3 — The COVID-19 Bio-Bubble Era (2020–2022): Three Seasons Under Strict Protocols
 Across three consecutive editions—2020 (staged entirely in the UAE), 2021 (split between India and the UAE), and 2022 (league stage staged across four venues in Mumbai and Pune)—the IPL operated inside strict bio-secure bubbles with daily RT-PCR testing and charter-flight travel. Which franchise won the 2020 title in the empty Dubai stadium?
 

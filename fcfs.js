@@ -31,11 +31,16 @@ export const FCFS_THIRD_POINTS = FCFS_POINTS[2];
 
 const asCount = n => (Number.isFinite(n) ? Math.max(0, Math.floor(n)) : 0);
 
-/** Stable order by submission time. `order` ascending; ties keep input order. */
+/**
+ * Stable order by submission time. `order` ascending; ties keep input order.
+ * A missing/NaN `order` (e.g. an unresolved server timestamp) sorts LAST, not
+ * first, so it can never make a submission appear to have arrived earliest.
+ */
+const orderKey = s => (typeof s.order === 'number' && !Number.isNaN(s.order) ? s.order : Number.POSITIVE_INFINITY);
 function orderedSubmissions(submissions) {
   return [...(submissions || [])]
     .map((s, i) => ({ ...s, _i: i }))
-    .sort((a, b) => (a.order - b.order) || (a._i - b._i))
+    .sort((a, b) => (orderKey(a) - orderKey(b)) || (a._i - b._i))
     .map(({ _i, ...s }) => s);
 }
 

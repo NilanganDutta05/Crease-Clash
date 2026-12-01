@@ -261,13 +261,24 @@ function listenToFcfsSubmissions() {
   const key = `${round}:${index}`;
   fcfsUnsub = onSnapshot(collection(db, 'rooms', roomId, 'submissions', key, 'entries'), snap => {
     if (!roomId || (roomData?.roundNumber || 1) !== round || fcfsIndex() !== index) return;
-    fcfsSubmissions = snap.docs.map(item => {
-      const data = item.data();
-      // Server timestamps arrive as Firestore Timestamps; fcfs.js ranks by a
-      // numeric `order`, so normalize before scoring.
-      const order = typeof data.order?.toMillis === 'function' ? data.order.toMillis() : (Number(data.order) || 0);
-      return { ...data, order };
-    });
+    // Only score RANKING on SERVER-CONFIRMED submissions. A locally-written
+    // `order: serverTimestamp()` arrives as `null` (and `hasPendingWrites`) in
+    // the local snapshot before the server timestamp resolves; counting it as
+    // order 0 would sort every client's OWN pending submission first, making
+    // everyone score +3. Skip pending writes and require a numeric order; the
+    // collection is then identical on every client, so ranking is consistent.
+    fcfsSubmissions = snap.docs
+      .filter(item => !item.metadata?.hasPendingWrites)
+      .map(item => {
+        const data = item.data();
+        // Firestore Timestamp -> comparable number with nanosecond precision.
+        const ts = data.order;
+        const order = typeof ts?.toMillis === 'function'
+          ? (Number(ts.seconds) * 1000) + (Number(ts.nanoseconds) / 1e6)
+          : null;
+        return { ...data, order };
+      })
+      .filter(submission => typeof submission.order === 'number' && !Number.isNaN(submission.order));
     fcfsClosed = fcfsQuestionClosed(fcfsSubmissions, fcfsPlayerCount());
     if (fcfsClosed) {
       settleFcfsQuestion(`${roomId}:${key}`, index);
@@ -516,11 +527,14 @@ async function submitAnswer() {
   if (isFcfsRoom()) {
     // Rules allow exactly these four keys. A server timestamp gives every
     // player the same clock; scoreFcfsQuestion ranks correct answers by it.
+    // Lock NOW, before awaiting: our own pending write can close the question
+    // and advance the room (resetting fcfsSubmitted for the next question)
+    // before setDoc resolves; we must NOT re-set fcfsSubmitted afterwards.
+    fcfsSubmitted = true;
     try {
       await setDoc(doc(db, 'rooms', roomId, 'submissions', fcfsQuestionKey(), 'entries', uid), {
         playerId: uid, order: serverTimestamp(), correct, starred: !!item.starred
       });
-      fcfsSubmitted = true;
       refreshMultiplayer();
     } catch (error) {
       fcfsSubmitted = false;

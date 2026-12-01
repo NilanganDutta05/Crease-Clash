@@ -637,6 +637,204 @@ export const historyQuestions = [
     ]
   },
   {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'At the second IPL player auction held in Goa in February 2009, two England teammates shattered MS Dhoni\'s inaugural $1.5 million record by commanding identical $1.55 million (\\~₹7.5 crore) bids from Royal Challengers Bangalore and Chennai Super Kings respectively. Identify both English stars.',
+    a: ['kevin pietersen (rcb — \\$1', 'csk', 'rcb', 'kevin pietersen', 'andrew flintoff'],
+    fact: 'Kevin Pietersen (RCB — \\$1.',
+    why: 'Both England stars were capped at \\$1.55 million due to the $2 million purse limit per franchise in 2009, though injury and international schedules limited Flintoff to just three IPL appearances.',
+    factCheck: 'Pietersen captained RCB in six matches in South Africa in 2009 before Anil Kumble took over and guided RCB to the final.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['kevin pietersen']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['andrew flintoff']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Ahead of the January 2011 mega-auction—the first major squad reset in IPL history—franchises were allowed to retain up to four existing players (with a maximum of three Indians), incurring purse deductions of \\$1.8m, $1.3m, $900k, and $500k from their $9 million salary cap. Only two franchises exercised all four retention slots: Chennai Super Kings and Mumbai Indians. Name the four players retained by each of those two franchises in 2011.',
+    a: ['chennai super kings: ms dhoni, suresh raina, murali vijay, and albie morkel', 'ms dhoni', 'sachin tendulkar', 'lasith malinga', 'suresh raina', 'kieron pollard', 'albie morkel', 'harbhajan singh', 'murali vijay', 'chennai super kings'],
+    fact: 'Chennai Super Kings: MS Dhoni, Suresh Raina, Murali Vijay, and Albie Morkel.',
+    why: 'Retaining their core quartets enabled CSK to win the 2011 title and laid the foundation for Mumbai Indians\' decade-long dynasty.',
+    factCheck: 'Royal Challengers Bangalore retained only one player (Virat Kohli), while Kolkata Knight Riders and Kings XI Punjab retained zero players.',
+    parts: [
+      {
+        label: 'Chennai Super Kings',
+        answers: ['ms dhoni, suresh raina, murali vijay, and albie morkel', 'ms dhoni', 'suresh raina', 'albie morkel', 'murali vijay', 'chennai super kings']
+      },
+      {
+        label: 'Mumbai Indians',
+        answers: ['sachin tendulkar, harbhajan singh, kieron pollard, and lasith malinga', 'sachin tendulkar', 'lasith malinga', 'kieron pollard', 'harbhajan singh', 'mumbai indians']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Ahead of the February 2014 mega-auction in Bengaluru, the IPL introduced Right to Match (RTM) cards alongside up to five retentions. Kolkata Knight Riders retained Gautam Gambhir (₹12.5 crore) and Sunil Narine (₹9.5 crore), and used RTM cards in the auction room to secure three players who formed the backbone of their 2014 title triumph. Identify those three RTM acquisitions.',
+    a: ['robin uthappa (₹5 crore), shakib al hasan (₹2', 'robin uthappa', 'yusuf pathan', 'shakib al hasan'],
+    fact: 'Robin Uthappa (₹5 crore), Shakib Al Hasan (₹2.',
+    why: 'Retaining that championship nucleus propelled KKR on their nine-match winning streak to lift the 2014 trophy.',
+    factCheck: 'Dinesh Karthik was the second-most expensive buy of the 2014 auction at ₹12.5 crore (to Delhi Daredevils), trailing only Yuvraj Singh (₹14 crore to RCB).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['robin uthappa']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['shakib al hasan']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['and yusuf pathan', 'yusuf pathan']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'At the February 2017 player auction in Bengaluru, an English left-arm fast bowler who bowled exclusively T20 cricket due to a congenital spinal condition triggered a fierce bidding war between Royal Challengers Bangalore and Mumbai Indians, signing with RCB for ₹12 crore (\\~\\$1.8 million)—making him the second-most expensive buy of the 2017 sale behind Ben Stokes (₹14.5 crore). Name him.',
+    a: ['tymal mills'],
+    fact: 'Tymal Mills.',
+    why: 'Mills took 5 wickets in 5 matches for RCB in 2017 before injury ended his campaign, returning briefly to the IPL with Mumbai Indians in 2022.',
+    factCheck: 'Afghan teenagers Rashid Khan (₹4 crore to SRH) and Mohammad Nabi (₹30 lakh to SRH) were also bought at the same 2017 auction, becoming the first Afghan cricketers in IPL history.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'During the first afternoon of the February 2022 mega-auction in Bengaluru, veteran British auctioneer Hugh Edmeades suffered a sudden postural hypotension fainting spell on stage while taking bids for Sri Lankan leg-spinner Wanindu Hasaranga at ₹10.75 crore. Who stepped in on short notice to conduct the remainder of the two-day auction—and who later became the permanent IPL auctioneer from 2024 onward?',
+    a: ['charu sharma (stepped in for the rest of the 2022 auction), while mallika sagar became permanent auctioneer from the december 2023 auction onward', 'charu sharma', 'mallika sagar', 'december'],
+    fact: 'Charu Sharma (stepped in for the rest of the 2022 auction), while Mallika Sagar became permanent auctioneer from the December 2023 auction onward.',
+    why: 'Veteran sports broadcaster Charu Sharma took over the gavel within hours in Bengaluru so the 2022 auction could proceed smoothly, with Edmeades returning briefly on Day 2 for the final accelerated rounds.',
+    factCheck: 'Mallika Sagar later conducted the 2024 (Dubai), 2025 (Jeddah), and 2026 (Abu Dhabi) auctions.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'When the IPL Governing Council set retention deductions ahead of the 2018 mega-auction at ₹15 crore (Player 1), ₹11 crore (Player 2), and ₹7 crore (Player 3) for three retained capped players, what happened if a franchise agreed to pay a retained player more than the fixed slab—as RCB did when paying Virat Kohli ₹17 crore?',
+    a: ['the higher actual salary (₹17 crore) was deducted from the franchise\'s auction purse rather than the ₹15 crore base slab'],
+    fact: 'The higher actual salary (₹17 crore) was deducted from the franchise\'s auction purse rather than the ₹15 crore base slab.',
+    why: 'Conversely, if a retained player agreed to a salary lower than the slab, the fixed slab figure was still deducted from the team\'s purse to prevent under-the-table cap circumvention.',
+    factCheck: 'Ahead of the 2025 mega-auction, the five capped retention slabs were raised to ₹18 crore, ₹14 crore, ₹11 crore, ₹18 crore, and ₹14 crore (totaling ₹75 crore for five capped players).'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Ahead of the February 2022 mega-auction—which introduced Lucknow Super Giants and Gujarat Titans—existing franchises were permitted to retain a maximum of how many players (with no Right to Match cards allowed), forcing stars like Hardik Pandya, Rashid Khan, KL Rahul, Shreyas Iyer, and Yuzvendra Chahal into the open market?',
+    a: ['maximum four players (at most three indians and at most two overseas players), with zero rtm cards', 'maximum', 'indians'],
+    fact: 'Maximum four players (at most three Indians and at most two overseas players), with zero RTM cards.',
+    why: 'Limiting existing teams to four retentions and banning RTM cards ensured enough marquee Indian and overseas stars entered the pool for expansion teams GT and LSG to build competitive rosters.',
+    factCheck: 'By contrast, ahead of the 2025 mega-auction, the retention limit was expanded to six players (with RTM cards restored).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['maximum four players (at most three indians']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['at most two overseas players)']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['with zero rtm cards']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'After the BCCI terminated Kochi Tuskers Kerala in September 2011, their players were placed into a special mini-auction in February 2012. When both Chennai Super Kings and Deccan Chargers bid the maximum \\$2 million cap for Saurashtra all-rounder Ravindra Jadeja, how did CSK win his signature?',
+    a: ['via a secret tie-breaker bid submitted in a sealed envelope, with csk\'s undisclosed premium going directly to the bcci', 'csk', 'via'],
+    fact: 'Via a secret tie-breaker bid submitted in a sealed envelope, with CSK\'s undisclosed premium going directly to the BCCI.',
+    why: 'Jadeja went on to represent CSK across 2012–2015 and 2018–2025, winning three championships before his November 2025 trade back to Rajasthan Royals.',
+    factCheck: 'In that same 2012 Kochi dispersal auction, Brendon McCullum returned to KKR for \\$900,000 and Mahela Jayawardene joined Delhi Daredevils for $1.4 million.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Located in the capital of the United Arab Emirates, Abu Dhabi\'s Sheikh Zayed Cricket Stadium hosted the opening match of the 2014 IPL, the opener of the 2020 season (where CSK defeated MI behind Ambati Rayudu\'s 71), and the December 2025 IPL mini-auction in Abu Dhabi. Which bowler took 3/15 and 2/2 in a three-ball Super Over at this stadium in October 2020?',
+    a: ['lockie ferguson (for kolkata knight riders against sunrisers hyderabad)', 'lockie ferguson', 'kolkata knight riders', 'sunrisers hyderabad'],
+    fact: 'Lockie Ferguson (for Kolkata Knight Riders against Sunrisers Hyderabad).',
+    why: 'Abu Dhabi also witnessed Mohammed Siraj\'s historic back-to-back wicket-maiden overs (4-2-8-3) for RCB against KKR in October 2020.',
+    factCheck: 'The 2026 mini-auction on 16 December 2025 marked the third consecutive IPL player auction staged in the Middle East (following Dubai in 2023 and Jeddah in 2024).'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'At the February 2008 inaugural auction in New Delhi, MS Dhoni fetched \\$1.5 million (CSK) and Andrew Symonds fetched $1.35 million (Deccan Chargers). Which Sri Lankan opener and which Indian fast bowler fetched the next-highest open auction bids at $975,000 and $950,000?',
+    a: ['sanath jayasuriya (\\$975,000 to mumbai indians) and ishant sharma ($950,000 to kolkata knight riders — ahead of brett lee at $900,000 to kxip and jacques kallis at $900,000 to rcb)', 'mumbai indians', 'rcb', 'kolkata knight riders', 'kxip', 'sanath jayasuriya', 'ishant sharma', 'brett lee', 'jacques kallis'],
+    fact: 'Sanath Jayasuriya (\\$975,000 to Mumbai Indians) and Ishant Sharma ($950,000 to Kolkata Knight Riders — ahead of Brett Lee at $900,000 to KXIP and Jacques Kallis at $900,000 to RCB).',
+    why: 'Ishant Sharma\'s \\$950,000 fee automatically set KKR Icon Player Sourav Ganguly\'s salary at $1,092,500 under the 15% top-up formula.',
+    factCheck: 'Shane Warne was the very first player sold in the 2008 auction at his base price of \\$450,000 to Rajasthan Royals.',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['sanath jayasuriya (\\$975']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['000 to mumbai indians)', 'mumbai indians']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['ishant sharma']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Trace how the all-time IPL player auction record escalated across the league\'s history: MS Dhoni (\\$1.5m in 2008), Pietersen & Flintoff ($1.55m in 2009), Gautam Gambhir ($2.4m in 2011), Yuvraj Singh (₹14 cr in 2014 and ₹16 cr in 2015), Chris Morris (₹16.25 cr in 2021), Sam Curran (₹18.50 cr in 2023), Pat Cummins (₹20.50 cr in 2024), Mitchell Starc (₹24.75 cr in 2024), Shreyas Iyer (₹26.75 cr in Nov 2024), and who set the all-time ₹27.00 crore benchmark hours after Shreyas Iyer?',
+    a: ['rishabh pant (signed by lucknow super giants for ₹27', 'rishabh pant', 'lucknow super giants', 'jeddah', 'november'],
+    fact: 'Rishabh Pant (signed by Lucknow Super Giants for ₹27.',
+    why: 'In December 2025 in Abu Dhabi, Cameron Green also set the all-time overseas auction record at ₹25.20 crore (bought by KKR).',
+    factCheck: 'Among uncapped players, Prashant Veer and Kartik Sharma hold the joint all-time record at ₹14.20 crore each (bought by CSK in December 2025).'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Across nineteen IPL seasons, only four auctioneers have wielded the hammer at official IPL player auctions: British auctioneer Richard Madley (2008–2018), British auctioneer Hugh Edmeades (2019–2022), Indian broadcaster Charu Sharma (who stepped in mid-auction in February 2022), and which Mumbai-based art collector who became the first woman to conduct three consecutive IPL auctions (2024 Dubai, 2025 Jeddah, and 2026 Abu Dhabi)?',
+    a: ['mallika sagar'],
+    fact: 'Mallika Sagar.',
+    why: 'Sagar presided over the record-breaking ₹24.75 crore (Mitchell Starc), ₹26.75 crore (Shreyas Iyer), ₹27.00 crore (Rishabh Pant), and ₹25.20 crore (Cameron Green) bidding wars.',
+    factCheck: 'Richard Madley conducted the very first IPL auction in New Delhi on February 20, 2008, selling Shane Warne as Lot 1.'
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'Executed on 13 November 2025 ahead of the retention deadline for the 2026 IPL season, which landmark player-for-player trade between two founding franchises saw Sanju Samson (₹18 crore) move to Chennai Super Kings in exchange for Ravindra Jadeja (₹14 crore) and Sam Curran (₹2.4 crore)?',
+    a: ['chennai super kings and rajasthan royals', 'chennai super kings', 'rajasthan royals'],
+    fact: 'Chennai Super Kings and Rajasthan Royals.',
+    why: 'The trade reunited Ravindra Jadeja with Rajasthan Royals—where he had won the inaugural 2008 IPL title—while giving CSK a long-term Indian top-order batter and wicketkeeper.',
+    factCheck: 'Two days later (15 November 2025), Mohammed Shami moved from Sunrisers Hyderabad to Lucknow Super Giants (₹10 crore) and Shardul Thakur moved from LSG to Mumbai Indians (₹2 crore).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['chennai super kings']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['rajasthan royals']
+      }
+    ]
+  },
+  {
+    cat: 'IPL AUCTIONS & TRANSFERS',
+    q: 'At the single-day mini-auction held in Abu Dhabi on 16 December 2025 ahead of the 19th IPL edition (where franchises operated with a record ₹125 crore purse and 77 players were sold), Cameron Green became the costliest overseas player in IPL history at ₹25.20 crore (KKR). Who were the joint-second most expensive purchases of that Abu Dhabi auction at ₹14.20 crore each?',
+    a: ['uncapped indian youngsters prashant veer (uttar pradesh all-rounder) and kartik sharma (rajasthan wicketkeeper-batter), both bought by chennai super kings for ₹14', 'chennai super kings', 'uncapped indian', 'prashant veer', 'uttar pradesh', 'kartik sharma', 'rajasthan'],
+    fact: 'Uncapped Indian youngsters Prashant Veer (Uttar Pradesh all-rounder) and Kartik Sharma (Rajasthan wicketkeeper-batter), both bought by Chennai Super Kings for ₹14.',
+    why: 'Both signings shattered the previous uncapped player auction record (₹8.5 crore) by ₹5.70 crore apiece.',
+    factCheck: 'Kolkata Knight Riders made the most purchases at the Abu Dhabi auction (13 players), while Punjab Kings made the fewest (4 players).',
+    parts: [
+      {
+        label: 'ANSWER 1',
+        answers: ['uncapped indian youngsters prashant veer']
+      },
+      {
+        label: 'ANSWER 2',
+        answers: ['kartik sharma']
+      },
+      {
+        label: 'ANSWER 3',
+        answers: ['both bought by chennai super kings for ₹14.20 crore each', 'chennai super kings']
+      }
+    ]
+  },
+  {
     cat: 'IPL ICONIC PLAYERS',
     q: 'At the 2008 player auction, this Australian seam-bowling all-rounder, whose international career had been repeatedly stalled by stress fractures and hamstring tears, was signed as a budget recruit for $125,000 by a franchise operating on the lowest payroll in the league. Deployed at No. 3 in the batting order and as the primary first-change bowler, he scored 472 runs at a strike rate of 151.76 and claimed 17 wickets at an average of 22.52, earning the league\'s first-ever Player of the Tournament award. Identify the cricketer, his franchise, his captain, and the opponent his team defeated off the final ball of the championship decider.',
     a: ['player: shane watson', 'shane warne', 'shane watson', 'chennai super kings', 'rajasthan royals', 'defeated'],
@@ -1236,272 +1434,182 @@ export const historyQuestions = [
   },
   {
     cat: 'IPL ICONIC PLAYERS',
-    q: 'Only Indian to win the Orange Cap.',
-    a: ['player: sachin tendulkar season: 2010 franchise: mumbai indians runs: 618', 'sachin tendulkar', 'mumbai indians', 'sachin tendulkar season', 'mumbai indians runs'],
-    fact: 'Player: Sachin Tendulkar Season: 2010 Franchise: Mumbai Indians Runs: 618.',
-    why: 'Sachin 618 2010; only Indian; Player of Tournament.',
-    factCheck: 'CSK champions 2010.',
+    q: 'In May 2011 at Mohali, Mumbai Indians restricted Kings XI Punjab to 163/8 thanks to a Gujarat fast bowler\'s career-best IPL spell of 5/21 (removing Shaun Marsh, Dinesh Karthik, David Hussey, Ryan Harris, and Praveen Kumar)—yet Mumbai collapsed to 87 all out in 12.5 overs to lose by 76 runs. Identify the five-wicket bowler.',
+    a: ['munaf patel'],
+    fact: 'Munaf Patel.',
+    why: 'Munaf\'s 5/21 was overshadowed by Bhargav Bhatt\'s 4/22 and Piyush Chawla\'s 3/17 as Mumbai suffered one of their heaviest batting collapses.',
+    factCheck: 'Munaf Patel was a key member of Mumbai Indians\' 2013 championship squad after previously winning the 2008 title with Rajasthan Royals.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Having previously taken a famous hat-trick for Rajasthan Royals against KKR at Brabourne Stadium in 2022 (dismissing Shreyas Iyer, Shivam Mavi, and Pat Cummins on his way to 5/40), which Indian leg-spinner claimed another IPL hat-trick for Punjab Kings against Chennai Super Kings in April 2025—moving further clear atop the all-time IPL wicket charts?',
+    a: ['yuzvendra chahal'],
+    fact: 'Yuzvendra Chahal.',
+    why: 'Chahal dismantled CSK\'s lower order in the 19th over at Chepauk, adding to his status as the tournament\'s all-time leading wicket-taker.',
+    factCheck: 'Chahal had become the first bowler in IPL history to pass 200 career wickets in April 2024.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'After Anil Kumble retired following the 2010 season, Royal Challengers Bangalore signed former New Zealand captain Daniel Vettori at the January 2011 mega-auction and appointed him skipper—leading RCB to the 2011 final against CSK. After retiring as an active IPL player in 2012, Vettori served as RCB head coach (2014–2018) and later returned to the IPL as head coach of which southern franchise from 2024 onward?',
+    a: ['sunrisers hyderabad (guiding srh to the 2024 ipl final alongside pat cummins)', 'pat cummins', 'sunrisers hyderabad', 'srh'],
+    fact: 'Sunrisers Hyderabad (guiding SRH to the 2024 IPL final alongside Pat Cummins).',
+    why: 'Vettori\'s aggressive tactical blueprint in 2024 saw SRH post record totals of 277/3 and 287/3.',
+    factCheck: 'Vettori also coached Birmingham Phoenix in The Hundred and served as Australia\'s assistant coach alongside Pat Cummins and Travis Head.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'While Pravin Tambe debuted at age 41 years and 211 days in 2013 and played until age 44 in May 2016 (44 years and 219 days), which Australian left-arm wrist-spinner—representing Rajasthan Royals (2012–2013) and Kolkata Knight Riders (2015–2016)—became the oldest player ever to appear in an IPL match at age 45 years and 92 days in May 2016?',
+    a: ['brad hogg'],
+    fact: 'Brad Hogg.',
+    why: 'Hogg played his final IPL match for KKR against Gujarat Lions at Eden Gardens on May 8, 2016, claiming 34 wickets across 21 career IPL appearances at an economy rate of 7.47.',
+    factCheck: 'MS Dhoni (playing through May 2026 at age 44 years and 10 months) joined Hogg and Tambe as the only players aged 44 or older to appear in the IPL.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Across the IPL\'s statistical milestones, Adam Gilchrist was first to 1,000 runs (2010), while Suresh Raina was first to 2,000 (2012), 3,000 (2014), 4,000 (2016), and 5,000 runs (2019). Which cricketer was the first to breach 6,000 (2021), 7,000 (2023), and 8,000 (2024) IPL runs?',
+    a: ['virat kohli'],
+    fact: 'Virat Kohli.',
+    why: 'Kohli passed 6,000 runs against Rajasthan Royals in April 2021, 7,000 against Delhi Capitals in May 2023, and 8,000 in the 2024 Eliminator against RR, before surpassing 8,600 runs during RCB\'s 2026 title-retaining run.',
+    factCheck: 'In 2026, 15-year-old Vaibhav Sooryavanshi became the fastest Indian batter by innings (23) to reach 1,000 IPL runs.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Across the 2008–2026 era, which South African batting virtuoso holds the all-time overseas record with 25 Player of the Match awards across 184 appearances for Delhi Daredevils and Royal Challengers Bangalore?',
+    a: ['ab de villiers (25 player of the match awards, ahead of chris gayle\'s 22 and rohit sharma/virat kohli/ms dhoni)', 'virat kohli', 'ms dhoni', 'rohit sharma', 'chris gayle', 'ab de villiers', 'villiers', 'dhoni'],
+    fact: 'AB de Villiers (25 Player of the Match awards, ahead of Chris Gayle\'s 22 and Rohit Sharma/Virat Kohli/MS Dhoni).',
+    why: 'De Villiers won 23 of his 25 Player of the Match trophies in RCB colours, reflecting his unmatched match-winning impact from No. 3 and No. 4.',
+    factCheck: 'Despite winning 25 POTM awards, de Villiers retired in November 2021 without winning an IPL championship trophy.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'In his final IPL appearance in May 2013 at Dharamshala, Kings XI Punjab captain Adam Gilchrist handed his wicketkeeping gloves to Gurkeerat Singh Mann, removed his pads, and walked up to bowl the final over of Mumbai Indians\' innings—dismissing Harbhajan Singh caught at midwicket off his very first delivery before immediately ending his bowling spell! What were Gilchrist\'s official career IPL bowling figures?',
+    a: ['0'],
+    fact: '0.',
+    why: 'Gilchrist celebrated the wicket by doing \"Gangnam Style\" dance steps with his KXIP teammates as Punjab won by 50 runs.',
+    factCheck: 'Gilchrist remains the only player in IPL history to take a wicket with the only ball he ever bowled in the tournament.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Across their legendary careers, both Virat Kohli and MS Dhoni occasionally rolled their arm over with the ball in the IPL. While Virat Kohli claimed four career IPL wickets (including dismissing Kevin Pietersen), how many deliveries did MS Dhoni bowl across his entire 19-season IPL career—and how many wickets did he take?',
+    a: ['12 deliveries (2 overs) and 0 wickets (conceding 25 runs)'],
+    fact: '12 deliveries (2 overs) and 0 wickets (conceding 25 runs).',
+    why: 'Kohli famously bowled the 19th over at Chepauk in 2012 where Albie Morkel hit him for 28 runs, after which Kohli phased out his medium pace in the IPL.',
+    factCheck: 'Rohit Sharma, by contrast, claimed 15 career IPL wickets—including a famous hat-trick for Deccan Chargers against Mumbai Indians in 2009.',
     parts: [
       {
-        label: 'Player',
-        answers: ['sachin tendulkar']
+        label: 'ANSWER 1',
+        answers: ['12 deliveries']
       },
       {
-        label: 'Season',
-        answers: ['2010']
-      },
-      {
-        label: 'Franchise',
-        answers: ['mumbai indians']
-      },
-      {
-        label: 'Runs',
-        answers: ['618']
+        label: 'ANSWER 2',
+        answers: ['0 wickets']
       }
     ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
-    q: 'Most Orange Caps.',
-    a: ['player: david warner count: 3 seasons: 2011, 2015, 2019', 'david warner', 'david warner count', 'seasons'],
-    fact: 'Player: David Warner Count: 3 Seasons: 2011, 2015, 2019.',
-    why: 'Warner 3 Orange Caps.',
-    factCheck: '2019 692 record; 562 in 2011 & 2015.',
+    q: 'After Virat Kohli finally ended his 18-season title drought with Royal Challengers Bengaluru in 2025 and 2026, which Indian wicketkeeper-batter—who has captained Punjab Kings, Lucknow Super Giants, and Delhi Capitals while amassing over 5,200 career IPL runs—holds the distinction of scoring the most career IPL runs without winning an IPL championship through 2026?',
+    a: ['kl rahul (edging ab de villiers\'s 5,162 runs)', 'ab de villiers', 'kl rahul', 'rahul', 'villiers'],
+    fact: 'KL Rahul (edging AB de Villiers\'s 5,162 runs).',
+    why: 'Shikhar Dhawan won the 2016 IPL with SRH, David Warner won in 2016, Virat Kohli won in 2025 and 2026, and Rohit Sharma/Suresh Raina/MS Dhoni/Robin Uthappa/Gautam Gambhir all won multiple titles—leaving KL Rahul and AB de Villiers atop the trophyless run charts.',
+    factCheck: 'Rahul holds the all-time record for the highest individual score by an Indian in IPL history (152\\* in 2026).'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Scouted by Mumbai Indians\' John Wright during the 2012–13 Syed Mushtaq Ali Trophy for Gujarat, a 19-year-old Jasprit Bumrah made his IPL debut on April 4, 2013, at the M. Chinnaswamy Stadium against Royal Challengers Bangalore, returning 3/32 in four overs. Who was the very first IPL wicket of Jasprit Bumrah\'s career?',
+    a: ['virat kohli (trapped lbw in bumrah\'s opening over after kohli had struck him for three consecutive fours)', 'virat kohli', 'bumrah', 'kohli'],
+    fact: 'Virat Kohli (trapped LBW in Bumrah\'s opening over after Kohli had struck him for three consecutive fours).',
+    why: 'Bumrah also dismissed Mayank Agarwal and Karun Nair on debut, initiating an iconic one-franchise career that yielded five IPL titles and a maiden MI captaincy stint in 2026.',
+    factCheck: 'Bumrah\'s 2024 IPL campaign (20 wickets in 13 matches at an extraordinary economy rate of 6.48 amidst a 250+ scoring boom) stands among the finest seasons by a fast bowler in T20 history.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Adopted by the ICC in 2019 and introduced into the IPL ahead of the 2020 UAE edition, the concussion substitute rule allows a like-for-like replacement if a player suffers a head or neck injury during a match. How does the concussion substitute regulation differ fundamentally from the tactical Impact Player rule introduced in 2023?',
+    a: ['a concussion substitute is strictly a medical safety replacement requiring match doctor and match referee approval for a like-for-like role replacement, whereas an impact player is an unrestricted tactical substitution chosen from five pre-named substitutes at any natural break in play', 'impact player'],
+    fact: 'A concussion substitute is strictly a medical safety replacement requiring match doctor and match referee approval for a like-for-like role replacement, whereas an Impact Player is an unrestricted tactical substitution chosen from five pre-named substitutes at any natural break in play.',
+    why: 'In 2023, the IPL also introduced post-toss playing XI nominations, allowing captains to finalize their starting XI and five Impact Player substitutes after learning the toss outcome.',
+    factCheck: 'Crucially, an Impact Player can bat and bowl a full four-over quota regardless of whether the player they replaced had already batted or bowled.',
     parts: [
       {
-        label: 'Player',
-        answers: ['david warner']
+        label: 'ANSWER 1',
+        answers: ['a concussion substitute is strictly a medical safety replacement requiring match doctor']
       },
       {
-        label: 'Count',
-        answers: ['3']
+        label: 'ANSWER 2',
+        answers: ['match referee approval for a like-for-like role replacement']
       },
       {
-        label: 'Seasons',
-        answers: ['2011, 2015, 2019']
+        label: 'ANSWER 3',
+        answers: ['whereas an impact player is an unrestricted tactical substitution chosen from five pre-named substitutes at any natural break in play']
       }
     ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
-    q: 'Record runs in an IPL season.',
-    a: ['player: david warner runs: 692 season: 2019 franchise: sunrisers hyderabad award: orange cap', 'david warner', 'sunrisers hyderabad', 'david warner runs', 'sunrisers hyderabad award', 'orange cap'],
-    fact: 'Player: David Warner Runs: 692 Season: 2019 Franchise: Sunrisers Hyderabad Award: Orange Cap.',
-    why: 'Verified.',
-    factCheck: 'SRH 2019.',
+    q: 'While Virat Kohli and AB de Villiers hold the overall IPL partnership record (229 runs for the 2nd wicket in 2016), two different opening pairs share the all-time IPL record for the highest first-wicket partnership at 210 runs: Quinton de Kock and KL Rahul (LSG vs KKR, 2022), and which Gujarat Titans opening duo who matched 210 against CSK in Ahmedabad in May 2024?',
+    a: ['shubman gill (104) and sai sudharsan (103)', 'shubman gill', 'sai sudharsan'],
+    fact: 'Shubman Gill (104) and Sai Sudharsan (103).',
+    why: 'Both Gill and Sudharsan scored centuries in that 210-run opening stand at Narendra Modi Stadium, powering GT to 231/3 and a 35-run victory over CSK.',
+    factCheck: 'This was the third time in IPL history (after Kohli/de Villiers in 2016 and Bairstow/Warner in 2019) that two batters from the same team scored centuries in the same innings.',
     parts: [
       {
-        label: 'Player',
-        answers: ['david warner']
+        label: 'ANSWER 1',
+        answers: ['shubman gill']
       },
       {
-        label: 'Runs',
-        answers: ['692']
-      },
-      {
-        label: 'Season',
-        answers: ['2019']
-      },
-      {
-        label: 'Franchise',
-        answers: ['sunrisers hyderabad']
-      },
-      {
-        label: 'Award',
-        answers: ['orange cap']
+        label: 'ANSWER 2',
+        answers: ['sai sudharsan']
       }
     ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
-    q: 'Only non-Indian Purple Cap.',
-    a: ['player: lasith malinga nationality: sri lankan franchise: mumbai indians', 'lasith malinga', 'mumbai indians', 'lasith malinga nationality', 'sri lankan franchise'],
-    fact: 'Player: Lasith Malinga Nationality: Sri Lankan Franchise: Mumbai Indians.',
-    why: 'Malinga; only non-Indian Purple Cap.',
-    factCheck: 'Multiple Purple Caps; hat-tricks.',
+    q: 'From inaugural winner Shreevats Goswami (2008) and Rohit Sharma (2009) to Nitish Kumar Reddy (2024), Sai Sudharsan (2025), and Vaibhav Sooryavanshi (2026), the Emerging Player award has served as a springboard to international stardom. Which Rajasthan Royals left-handed opener won the Emerging Player award in 2023 after scoring 625 runs?',
+    a: ['yashasvi jaiswal'],
+    fact: 'Yashasvi Jaiswal.',
+    why: 'Jaiswal\'s 625 runs in 2023—highlighted by a 13-ball fifty and a 62-ball 124—earned him the Emerging Player trophy and immediate India Test and T20I selection.',
+    factCheck: 'Saurabh Tiwary (2010), Iqbal Abdulla (2011), Mandeep Singh (2012), Axar Patel (2014), Shreyas Iyer (2015), Basil Thampi (2017), Rishabh Pant (2018), Shubman Gill (2019), Devdutt Padikkal (2020), Ruturaj Gaikwad (2021), and Umran Malik (2022) complete the roll of honour.'
+  },
+  {
+    cat: 'IPL ICONIC PLAYERS',
+    q: 'Across the entire 2008–2026 era, only a tiny handful of cricketers have won an IPL championship, an Orange or Purple Cap, AND a seasonal MVP / Player of the Tournament trophy across their careers—including Sachin Tendulkar (2013 title + 2010 Orange Cap + 2010 MVP). Which Chennai Super Kings opener achieved the same career triple across 2021 and 2023?',
+    a: ['ruturaj gaikwad (2021 & 2023 titles + 2021 orange cap + 2021 emerging player), while shane watson and sunil narine both won multiple titles and multiple mvp awards without ever claiming an orange or purple cap', 'shane watson', 'sunil narine', 'ruturaj gaikwad', 'orange cap', 'emerging player', 'orange', 'purple cap'],
+    fact: 'Ruturaj Gaikwad (2021 & 2023 titles + 2021 Orange Cap + 2021 Emerging Player), while Shane Watson and Sunil Narine both won multiple titles and multiple MVP awards without ever claiming an Orange or Purple Cap.',
+    why: 'Because individual caps and MVP awards are heavily contested across 10 franchises, combining seasonal statistical caps with team championships remains one of the rarest career achievements in the IPL.',
+    factCheck: 'Bhuvneshwar Kumar won three IPL titles (2016, 2025, 2026) and back-to-back Purple Caps (2016, 2017).',
     parts: [
       {
-        label: 'Player',
-        answers: ['lasith malinga']
+        label: 'ANSWER 1',
+        answers: ['ruturaj gaikwad']
       },
       {
-        label: 'Nationality',
-        answers: ['sri lankan']
+        label: 'ANSWER 2',
+        answers: ['while shane watson', 'shane watson']
       },
       {
-        label: 'Franchise',
-        answers: ['mumbai indians']
+        label: 'ANSWER 3',
+        answers: ['sunil narine both won multiple titles', 'sunil narine']
+      },
+      {
+        label: 'ANSWER 4',
+        answers: ['multiple mvp awards without ever claiming an orange or purple cap']
       }
     ]
   },
   {
     cat: 'IPL ICONIC PLAYERS',
-    q: 'Only two players in IPL history share the record for most titles as a player, with six each but very different paths to six medals. Name both players and list their title seasons.',
-    a: ['player 1: rohit sharma rohit titles: deccan chargers 2009; mumbai indians 2013, 2015, 2017, 2019, 2020 player 2: ambati rayudu rayudu titles: mumbai indians 2013, 2015, 2017; chennai super kings 2018, 2021, 2023', 'rohit sharma', 'ambati rayudu', 'chennai super kings', 'mumbai indians', 'deccan chargers', 'rohit sharma rohit', 'ambati rayudu rayudu'],
-    fact: 'Player 1: Rohit Sharma Rohit titles: Deccan Chargers 2009; Mumbai Indians 2013, 2015, 2017, 2019, 2020 Player 2: Ambati Rayudu Rayudu titles: Mumbai Indians 2013, 2015, 2017; Chennai Super Kings 2018, 2021, 2023.',
-    why: 'Only two cricketers have six IPL titles. Rohit Sharma (one with Deccan, five as Mumbai captain) and Ambati Rayudu (three with Mumbai, three with Chennai). Rohit also leads MI to five as captain.',
-    factCheck: 'Rohit six total; Rayudu six total. Rayudu never captained. Rayudu retired after IPL 2023. MS Dhoni five; Hardik Pandya five across MI and GT.',
-    parts: [
-      {
-        label: 'Player 1',
-        answers: ['rohit sharma']
-      },
-      {
-        label: 'Rohit titles',
-        answers: ['deccan chargers 2009; mumbai indians 2013, 2015, 2017, 2019, 2020', 'mumbai indians', 'deccan chargers']
-      },
-      {
-        label: 'Player 2',
-        answers: ['ambati rayudu']
-      },
-      {
-        label: 'Rayudu titles',
-        answers: ['mumbai indians 2013, 2015, 2017; chennai super kings 2018, 2021, 2023', 'chennai super kings', 'mumbai indians']
-      }
-    ]
+    q: 'Across nineteen editions of the IPL, which left-handed Chennai Super Kings batter—nicknamed \"Mr. IPL\"—long held the all-time record for scoring the most career runs in IPL playoff matches (714 runs in 24 playoff innings, including 7 half-centuries and his famous 87 off 25 balls in 2014)?',
+    a: ['suresh raina'],
+    fact: 'Suresh Raina.',
+    why: 'Raina averaged 37.57 at a strike rate of 155.21 in knockout fixtures, ahead of MS Dhoni, Shane Watson, Faf du Plessis, Shubman Gill, and Virat Kohli.',
+    factCheck: 'In IPL finals specifically, Shane Watson (236 runs across four finals, including 117\\* in 2018 and 80 in 2019) and Suresh Raina (249 runs across eight finals) set the historical benchmarks.'
   },
   {
     cat: 'IPL ICONIC PLAYERS',
-    q: 'Captain with five titles (CSK).',
-    a: ['captain: ms dhoni franchise: chennai super kings titles: 5 seasons: 2010, 2011, 2018, 2021, 2023', 'ms dhoni', 'chennai super kings', 'dhoni franchise', 'chennai super kings titles', 'seasons'],
-    fact: 'Captain: MS Dhoni Franchise: Chennai Super Kings Titles: 5 Seasons: 2010, 2011, 2018, 2021, 2023.',
-    why: 'Dhoni 5 CSK.',
-    factCheck: 'Tied; retired 2024.',
-    parts: [
-      {
-        label: 'Captain',
-        answers: ['ms dhoni']
-      },
-      {
-        label: 'Franchise',
-        answers: ['chennai super kings']
-      },
-      {
-        label: 'Titles',
-        answers: ['5']
-      },
-      {
-        label: 'Seasons',
-        answers: ['2010, 2011, 2018, 2021, 2023']
-      }
-    ]
-  },
-  {
-    cat: 'IPL ICONIC PLAYERS',
-    q: 'Mumbai captain five titles.',
-    a: ['captain: rohit sharma franchise: mumbai indians titles: 5 seasons: 2013, 2015, 2017, 2019, 2020', 'rohit sharma', 'mumbai indians', 'rohit sharma franchise', 'mumbai indians titles', 'seasons'],
-    fact: 'Captain: Rohit Sharma Franchise: Mumbai Indians Titles: 5 Seasons: 2013, 2015, 2017, 2019, 2020.',
-    why: 'Rohit 5 MI as captain.',
-    factCheck: 'Six incl DC 2009.',
-    parts: [
-      {
-        label: 'Captain',
-        answers: ['rohit sharma']
-      },
-      {
-        label: 'Franchise',
-        answers: ['mumbai indians']
-      },
-      {
-        label: 'Titles',
-        answers: ['5']
-      },
-      {
-        label: 'Seasons',
-        answers: ['2013, 2015, 2017, 2019, 2020']
-      }
-    ]
-  },
-  {
-    cat: 'IPL ICONIC PLAYERS',
-    q: 'Highest individual IPL score.',
-    a: ['player: chris gayle score: 175 not out season: 2013 match: rcb vs pune warriors', 'chris gayle', 'rcb', 'chris gayle score', 'pune warriors'],
-    fact: 'Player: Chris Gayle Score: 175 not out Season: 2013 Match: RCB vs Pune Warriors.',
-    why: 'Highest T20; verified.',
-    factCheck: 'Not Rohit 177*.',
-    parts: [
-      {
-        label: 'Player',
-        answers: ['chris gayle']
-      },
-      {
-        label: 'Score',
-        answers: ['175 not out']
-      },
-      {
-        label: 'Season',
-        answers: ['2013']
-      },
-      {
-        label: 'Match',
-        answers: ['rcb vs pune warriors', 'rcb']
-      }
-    ]
-  },
-  {
-    cat: 'IPL ICONIC PLAYERS',
-    q: 'Rohit Sharma IPL centuries.',
-    a: ['player: rohit sharma centuries: 2 scores: 109 not out vs kkr 2012; 105 not out vs csk 2024', 'rohit sharma', 'csk', 'kkr', 'rohit sharma centuries', 'scores'],
-    fact: 'Player: Rohit Sharma Centuries: 2 Scores: 109 not out vs KKR 2012; 105 not out vs CSK 2024.',
-    why: 'Rohit highest 109* (2012); second 105* 2024.',
-    factCheck: 'NOT 177*; verified web.',
-    parts: [
-      {
-        label: 'Player',
-        answers: ['rohit sharma']
-      },
-      {
-        label: 'Centuries',
-        answers: ['2']
-      },
-      {
-        label: 'Scores',
-        answers: ['csk', 'kkr']
-      }
-    ]
-  },
-  {
-    cat: 'IPL ICONIC PLAYERS',
-    q: 'Dhoni highest IPL score.',
-    a: ['player: ms dhoni score: 84 not out note: keeper-captain', 'ms dhoni', 'dhoni score', 'note', 'keeper'],
-    fact: 'Player: MS Dhoni Score: 84 not out Note: Keeper-captain.',
-    why: 'Dhoni highest 84*; NOT 91* in 2011 final.',
-    factCheck: '2011 final Dhoni 22.',
-    parts: [
-      {
-        label: 'Player',
-        answers: ['ms dhoni']
-      },
-      {
-        label: 'Score',
-        answers: ['84 not out']
-      },
-      {
-        label: 'Note',
-        answers: ['keeper-captain']
-      }
-    ]
-  },
-  {
-    cat: 'IPL ICONIC PLAYERS',
-    q: 'Virat Kohli most IPL runs.',
-    a: ['player: virat kohli franchise: royal challengers bengaluru note: most runs in ipl history', 'virat kohli', 'royal challengers bengaluru', 'virat kohli franchise', 'royal challengers bengaluru note', 'most'],
-    fact: 'Player: Virat Kohli Franchise: Royal Challengers Bengaluru Note: Most runs in IPL history.',
-    why: 'Kohli RCB; most IPL runs.',
-    factCheck: '2016 Player of Series.',
-    parts: [
-      {
-        label: 'Player',
-        answers: ['virat kohli']
-      },
-      {
-        label: 'Franchise',
-        answers: ['royal challengers bengaluru']
-      },
-      {
-        label: 'Note',
-        answers: ['most runs in ipl history']
-      }
-    ]
+    q: 'Which West Indian death-bowling specialist holds the all-time IPL record for claiming the most wickets in IPL playoff matches—taking 28 wickets across 22 playoff appearances for Mumbai Indians, Chennai Super Kings, and Gujarat Lions?',
+    a: ['dwayne bravo'],
+    fact: 'Dwayne Bravo.',
+    why: 'Bravo\'s slower balls and wide yorkers proved lethal in high-pressure knockouts, finishing ahead of Ravichandran Ashwin, Lasith Malinga, Jasprit Bumrah, and Bhuvneshwar Kumar.',
+    factCheck: 'Akash Madhwal\'s 5/5 in the 2023 Eliminator remains the best individual bowling spell in a single IPL playoff match.'
   }
-];;;;;;;;;;;;;;;;;;;;
+];;;;;;;;;;;;;;;;;;;;;;

@@ -135,6 +135,13 @@ for i, header in enumerate(headers):
     if not has('Answer'):
         print(f'SKIPPED Q{q_num}: no Answer block')
         continue
+    # Fill any missing heading instead of dropping the question. Append a
+    # missing trailing fact-check marker FIRST so the Why insertion below has
+    # an anchor (a question missing BOTH Why and Additional fact check must
+    # still split into all seven fields).
+    if not has('Additional fact check'):
+        section = section.rstrip() + '\n\nAdditional fact check: \n'
+        print(f'Q{q_num}: missing Additional fact check block, left it blank')
     if not has('Why'):
         derived = re.search(r'\*{0,2}Answer:\*{0,2}\s*(.*?)\s*(?=\*{0,2}Additional fact check:\*{0,2}|$)', section, re.S)
         derived_why = re.sub(r'\s+', ' ', derived.group(1)).strip() if derived else ''
@@ -144,9 +151,6 @@ for i, header in enumerate(headers):
             section, count=1,
         )
         print(f'Q{q_num}: missing Why block, derived it from the answer')
-    if not has('Additional fact check'):
-        section = section.rstrip() + '\n\nAdditional fact check: \n'
-        print(f'Q{q_num}: missing Additional fact check block, left it blank')
 
     # Parse the section
     parts = re.split(r'\*{0,2}(Answer|Why|Additional fact check):\*{0,2}', section)

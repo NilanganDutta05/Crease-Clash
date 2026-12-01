@@ -3,7 +3,6 @@
 // every question's placeholder without a DOM.
 
 const MULTI_ANSWER_Q_RE = /\b(identify both|name both|identify the two|name the two|identify these two|identify these three|name these three|name all three|identify the three|both cricketers|both batsmen|both bowlers|both players|both teams|both franchises|which three)\b/i;
-const MULTI_LABEL_RE = /\b(both|two|three|four|five|franchises|stadiums|seasons|years|batters|batsmen|bowlers|teams|players|cricketers|venues|winners|cities|awards|captains|grounds|hosts)\b/i;
 const SPLIT_RE = /\s*,\s*|\s+and\s+|\s*&\s*|\s+—\s+|\s+–\s+/;
 
 const norm = text => (text || '')
@@ -68,7 +67,7 @@ export function answerFields(item) {
       placeholder: part?.placeholder || String(label).toUpperCase(),
       answers: Array.isArray(part?.answers) ? part.answers : []
     };
-    if (!MULTI_LABEL_RE.test(label) || !Array.isArray(part?.answers)) return [plainField];
+    if (!Array.isArray(part?.answers)) return [plainField];
 
     const combined = [...part.answers].sort((a, b) => String(b).length - String(a).length)[0];
     const pieces = splitCombined(combined);
