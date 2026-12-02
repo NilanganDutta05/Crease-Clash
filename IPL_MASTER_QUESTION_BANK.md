@@ -4107,11 +4107,11 @@ At the end of the 2026 league phase, three franchises finished tied at the top o
 
 Answer:
 
-Royal Challengers Bengaluru (+0.783)
+Franchise 1: Royal Challengers Bengaluru (+0.783)
 
-Gujarat Titans (+0.695)
+Franchise 2: Gujarat Titans (+0.695)
 
-Sunrisers Hyderabad (+0.524)
+Franchise 3: Sunrisers Hyderabad (+0.524)
 
 Why:
 Under IPL tiebreaker rules (points, then wins, then net run rate), RCB edged Gujarat Titans for first place while Sunrisers Hyderabad dropped to third and were subsequently knocked out by fourth-placed Rajasthan Royals (16 points) in the Eliminator.
@@ -6359,9 +6359,9 @@ While Hardik Pandya's November 2023 return from Gujarat Titans to Mumbai Indians
 
 Answer:
 
-Ravindra Jadeja (₹14 crore)
+Trade 1: Ravindra Jadeja
 
-Sam Curran (₹2.4 crore)
+Trade 2: Sam Curran
 
 Why:
 Completed on 13 November 2025 ahead of the retention deadline, the deal sent Sanju Samson to Chepauk while bringing Ravindra Jadeja back to the franchise where he began his IPL career in 2008.

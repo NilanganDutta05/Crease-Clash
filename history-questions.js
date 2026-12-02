@@ -557,10 +557,20 @@ export const historyQuestions = [
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
     q: 'While Hardik Pandya\'s November 2023 return from Gujarat Titans to Mumbai Indians was an all-cash transfer (alongside Cameron Green moving from MI to RCB in a separate cash deal), the November 2025 pre-auction window featured direct player-for-player exchanges between founding franchises. Identify the two players traded directly to Rajasthan Royals from Chennai Super Kings in exchange for Sanju Samson (₹18 crore).',
-    a: ['ravindra jadeja (₹14 crore) sam curran (₹2', 'ravindra jadeja', 'sam curran'],
-    fact: 'Ravindra Jadeja (₹14 crore) Sam Curran (₹2.',
+    a: ['trade 1: ravindra jadeja trade 2: sam curran', 'ravindra jadeja', 'sam curran', 'ravindra jadeja trade'],
+    fact: 'Trade 1: Ravindra Jadeja Trade 2: Sam Curran.',
     why: 'Completed on 13 November 2025 ahead of the retention deadline, the deal sent Sanju Samson to Chepauk while bringing Ravindra Jadeja back to the franchise where he began his IPL career in 2008.',
-    factCheck: 'Two days later (15 November 2025), Mohammed Shami moved from SRH to LSG (₹10 crore) and Shardul Thakur moved from LSG to MI (₹2 crore).'
+    factCheck: 'Two days later (15 November 2025), Mohammed Shami moved from SRH to LSG (₹10 crore) and Shardul Thakur moved from LSG to MI (₹2 crore).',
+    parts: [
+      {
+        label: 'Trade 1',
+        answers: ['ravindra jadeja']
+      },
+      {
+        label: 'Trade 2',
+        answers: ['sam curran']
+      }
+    ]
   },
   {
     cat: 'IPL AUCTIONS & TRANSFERS',
@@ -1504,4 +1514,4 @@ export const historyQuestions = [
       }
     ]
   }
-];;;;;;;;;;;;;;;;;;;;
+];;;;;;;;;;;;;;;;;;;;;

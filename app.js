@@ -2268,9 +2268,23 @@ const bank = [
     cat: 'IPL TOURNAMENT TRIVIA',
     q: 'At the end of the 2026 league phase, three franchises finished tied at the top of the table with nine wins, five losses, and 18 points each, separated solely by net run rate—meaning the third-placed side had to enter the Eliminator despite matching the top two on points and wins. Identify the three 18-point teams in exact finishing order alongside their net run rates.',
     a: ['royal challengers bengaluru gujarat titans sunrisers hyderabad', 'rcb gt srh'],
-    fact: 'Royal Challengers Bengaluru (+0.',
+    fact: 'Franchise 1: Royal Challengers Bengaluru (+0.',
     why: 'Under IPL tiebreaker rules (points, then wins, then net run rate), RCB edged Gujarat Titans for first place while Sunrisers Hyderabad dropped to third and were subsequently knocked out by fourth-placed Rajasthan Royals (16 points) in the Eliminator.',
-    factCheck: 'At the bottom of the 2026 table, Mumbai Indians (−0.584) and Lucknow Super Giants (−0.740) also finished tied on eight points, with NRR consigning Lucknow to 10th place.'
+    factCheck: 'At the bottom of the 2026 table, Mumbai Indians (−0.584) and Lucknow Super Giants (−0.740) also finished tied on eight points, with NRR consigning Lucknow to 10th place.',
+    parts: [
+      {
+        label: 'Franchise 1',
+        answers: ['royal challengers bengaluru (+0', 'royal challengers bengaluru']
+      },
+      {
+        label: 'Franchise 2',
+        answers: ['gujarat titans (+0', 'gujarat titans']
+      },
+      {
+        label: 'Franchise 3',
+        answers: ['sunrisers hyderabad (+0', 'sunrisers hyderabad']
+      }
+    ]
   },
   {
     cat: 'IPL TOURNAMENT TRIVIA',
